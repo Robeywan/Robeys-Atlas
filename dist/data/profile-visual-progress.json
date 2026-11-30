@@ -6,8 +6,8 @@
     "selectedProfiles": 2273,
     "existingApache": 1,
     "newProfileTreatments": 2272,
-    "newTreatmentsWithPhotographs": 2101,
-    "decorativeTreatmentsAwaitingPhotographs": 171,
+    "newTreatmentsWithPhotographs": 2102,
+    "decorativeTreatmentsAwaitingPhotographs": 170,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -108818,14 +108818,60 @@
       "hue": 245,
       "angle": -25,
       "composition": "ribbon",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "nj-ramapo-lake-state-forest-naip",
+          "title": "Ramapo Lake and Ramapo Mountain State Forest",
+          "alt": "Aerial view of Ramapo Lake surrounded by the forests of the Ramapo Mountains in New Jersey.",
+          "scope": "2023. The public lake and surrounding state forest illustrate the Ramapo Mountains landscape discussed in the Alliance’s land stewardship sources.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2023-08-09",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-11-30",
+          "profileSlugs": [
+            "ramapo-munsee-land-alliance"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.279%2C41.0258%2C-74.245%2C41.048&bboxSR=4326&imageSR=3857&size=1280%2C1108&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B126063%2C126068%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.279%2C41.0258%2C-74.245%2C41.048&bboxSR=4326&imageSR=3857&size=1280%2C1108&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B126063%2C126068%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Bergen County’s Ramapo Mountain State Forest listing",
+              "url": "https://bergencountynj.gov/tourism/outdoor-activities/recreation/"
+            },
+            {
+              "title": "The project partners’ regional land stewardship announcement",
+              "url": "https://www.tlc-nj.org/post/ramapo-reclaim-split-rock"
+            }
+          ],
+          "asset": "assets/profile-visuals/nj-ramapo-lake-state-forest-naip.jpg",
+          "cardAsset": "assets/profile-visuals/nj-ramapo-lake-state-forest-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 1039,
+              "bytes": 246377,
+              "sha256": "0000c7f2d9fe36717029888e0fff724720746d6a496fed3395f62b5e31ba63b0"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 589,
+              "bytes": 73680,
+              "sha256": "04b35dc4855f6f75a1b47eef03d450ef79fa47310043461a6213c5d5ba85e6f2"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:245;--profile-angle:-25deg;--profile-photo:none",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:245;--profile-angle:-25deg;--profile-photo:url(\"../../assets/profile-visuals/nj-ramapo-lake-state-forest-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
