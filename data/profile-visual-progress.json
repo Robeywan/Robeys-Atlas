@@ -3,12 +3,14 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2241,
+    "selectedProfiles": 2246,
     "existingApache": 1,
-    "newProfileTreatments": 2240,
-    "newTreatmentsWithPhotographs": 2070,
-    "decorativeTreatmentsAwaitingPhotographs": 170,
-    "autoEnrolledThisBuild": []
+    "newProfileTreatments": 2245,
+    "newTreatmentsWithPhotographs": 2074,
+    "decorativeTreatmentsAwaitingPhotographs": 171,
+    "autoEnrolledThisBuild": [
+      "accohannock-indian-tribe"
+    ]
   },
   "treatments": [
     {
@@ -690,6 +692,29 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 15
+    },
+    {
+      "slug": "accohannock-indian-tribe",
+      "name": "Accohannock Indian Tribe",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 136,
+      "angle": -53,
+      "composition": "fold",
+      "images": [],
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:136;--profile-angle:-53deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "acho-dene-koe-first-nation",
@@ -20380,6 +20405,74 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:206;--profile-angle:55deg;--profile-photo:url(\"../../assets/profile-visuals/ms-chickasaw-village-site-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "chicone-village",
+      "name": "Chicone Village",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 195,
+      "angle": 64,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "md-chicone-village-licensed-photo",
+          "title": "Nanticoke River at Vienna, Maryland",
+          "alt": "The Nanticoke River at Vienna, with the Nanticoke Memorial Bridge in the background.",
+          "scope": "A modern view of the Nanticoke River at Vienna. The linked public history sources place Chicone Village in this river landscape. The web copies are resized and recompressed.",
+          "creator": "Acroterion",
+          "credit": "Acroterion / Wikimedia Commons · CC BY-SA 4.0",
+          "cardCredit": "Acroterion / Wikimedia Commons · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "chicone-village"
+          ],
+          "reviewedAt": "2026-11-29",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanticoke_River_at_Vienna_MD1.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Nanticoke_River_at_Vienna_MD1.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "rightsLabel": "CC BY-SA 4.0",
+          "contextSources": [
+            {
+              "title": "Handsell",
+              "url": "https://www.nps.gov/places/handsell.htm"
+            },
+            {
+              "title": "The Nanticokes and the Chicone Village Project",
+              "url": "https://www.restorehandsell.org/?page_id=42"
+            }
+          ],
+          "asset": "assets/profile-visuals/md-chicone-village-licensed-photo.jpg",
+          "cardAsset": "assets/profile-visuals/md-chicone-village-licensed-photo-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 740,
+              "bytes": 139231,
+              "sha256": "38998e54b160a8bb5ab8fdef67f34ff5b249eb6125b6e8154e95620ba1952420"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 419,
+              "bytes": 49115,
+              "sha256": "87190e6a5442878bb75e8d2f3b8f124d638a770dcdb2e556dce044ee99f4b227"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:195;--profile-angle:64deg;--profile-photo:url(\"../../assets/profile-visuals/md-chicone-village-licensed-photo.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -68443,6 +68536,70 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "mattawoman",
+      "name": "Mattawoman",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 296,
+      "angle": 77,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "md-mattawoman-licensed-photo",
+          "title": "Mattawoman Creek’s tidal estuary",
+          "alt": "Two egrets in flight above the tidal waters of Mattawoman Creek.",
+          "scope": "The tidal estuary of Mattawoman Creek in Charles County. The landscape study links the historical Mattawoman community to this watershed. The web copies are resized and recompressed.",
+          "creator": "Nemophylla",
+          "credit": "Nemophylla / Wikimedia Commons · CC BY-SA 3.0",
+          "cardCredit": "Nemophylla / Wikimedia Commons · CC BY-SA 3.0",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "mattawoman"
+          ],
+          "reviewedAt": "2026-11-29",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mattawoman_tidal_with_two_egrets_in_flight_27-259.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mattawoman_tidal_with_two_egrets_in_flight_27-259.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "rightsLabel": "CC BY-SA 3.0",
+          "contextSources": [
+            {
+              "title": "Defining the Indigenous Cultural Landscape for the Nanjemoy and Mattawoman Creek Watersheds",
+              "url": "https://www.nps.gov/cajo/learn/upload/ICL-Piscataway_Nanjemoy-508.pdf"
+            }
+          ],
+          "asset": "assets/profile-visuals/md-mattawoman-licensed-photo.jpg",
+          "cardAsset": "assets/profile-visuals/md-mattawoman-licensed-photo-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 888,
+              "bytes": 165848,
+              "sha256": "1a4f8b71ed7c5ab91dddf1a1b7c0486baade72bba75257f8874973a4a56c28d9"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 503,
+              "bytes": 63103,
+              "sha256": "bb81880f83cee225f9b19e441bd838b0d966be49dcb24c6ae4269d671660bd78"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:296;--profile-angle:77deg;--profile-photo:url(\"../../assets/profile-visuals/md-mattawoman-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "mattis-point",
       "name": "Mattis Point",
       "originalId": null,
@@ -77300,6 +77457,70 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "nanjemoy",
+      "name": "Nanjemoy",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 14,
+      "angle": 46,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "md-nanjemoy-licensed-photo",
+          "title": "Potomac marsh in the Nanjemoy area",
+          "alt": "Trees frame a marsh on the Potomac shoreline in the Nanjemoy Wildlife Management Area.",
+          "scope": "A landscape view from the present-day Nanjemoy Wildlife Management Area in Charles County, near the Potomac tributary region described in the study. The web copies are resized and recompressed.",
+          "creator": "Famartin",
+          "credit": "Famartin / Wikimedia Commons · CC BY-SA 4.0",
+          "cardCredit": "Famartin / Wikimedia Commons · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "nanjemoy"
+          ],
+          "reviewedAt": "2026-11-29",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-08-27_12_15_28_View_west_through_trees_across_a_marsh_along_the_Potomac_River_from_Maryland_State_Route_224_(Riverside_Road)_in_the_former_Purse_State_Park_(now_Nanjemoy_Wildlife_Management_Area),_Charles_County,_Maryland.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/2016-08-27_12_15_28_View_west_through_trees_across_a_marsh_along_the_Potomac_River_from_Maryland_State_Route_224_%28Riverside_Road%29_in_the_former_Purse_State_Park_%28now_Nanjemoy_Wildlife_Management_Area%29%2C_Charles_County%2C_Maryland.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "rightsLabel": "CC BY-SA 4.0",
+          "contextSources": [
+            {
+              "title": "Defining the Indigenous Cultural Landscape for the Nanjemoy and Mattawoman Creek Watersheds",
+              "url": "https://www.nps.gov/cajo/learn/upload/ICL-Piscataway_Nanjemoy-508.pdf"
+            }
+          ],
+          "asset": "assets/profile-visuals/md-nanjemoy-licensed-photo.jpg",
+          "cardAsset": "assets/profile-visuals/md-nanjemoy-licensed-photo-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 900,
+              "bytes": 389775,
+              "sha256": "1c422968b70bb46af6f950c91070f9fa96c8a633253d473a4d3d3eb54d106c4b"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 138541,
+              "sha256": "ff1e8680280394c887177f967c92816a24de8b34f73c59c2c28f60f368ceea34"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:14;--profile-angle:46deg;--profile-photo:url(\"../../assets/profile-visuals/md-nanjemoy-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "nanoose-first-nation",
       "name": "Nanoose First Nation",
       "originalId": null,
@@ -78565,6 +78786,70 @@
         "used": 0
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:324;--profile-angle:-60deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "native-american-and-indigenous-student-union-university-of-maryland",
+      "name": "Native American and Indigenous Student Union (University of Maryland)",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 159,
+      "angle": 59,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "md-native-american-and-indigenous-student-union-university-of-maryland-licensed-photo",
+          "title": "McKeldin Mall at the University of Maryland",
+          "alt": "Sunset over McKeldin Mall on the University of Maryland campus in College Park.",
+          "scope": "The University of Maryland campus in College Park provides the setting for this student-organization guide. The web copies are resized and recompressed.",
+          "creator": "Blacktupelo",
+          "credit": "Blacktupelo / Wikimedia Commons · CC BY-SA 4.0",
+          "cardCredit": "Blacktupelo / Wikimedia Commons · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "native-american-and-indigenous-student-union-university-of-maryland"
+          ],
+          "reviewedAt": "2026-11-29",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:McKeldin_Mall_sunset_University_Maryland_College_Park.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/McKeldin_Mall_sunset_University_Maryland_College_Park.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "rightsLabel": "CC BY-SA 4.0",
+          "contextSources": [
+            {
+              "title": "Celebrating Native and Indigenous Heritage Month 2026",
+              "url": "https://windtunnel.umd.edu/news/story/celebrating-native-and-indigenous-heritage-month-2026"
+            }
+          ],
+          "asset": "assets/profile-visuals/md-native-american-and-indigenous-student-union-university-of-maryland-licensed-photo.jpg",
+          "cardAsset": "assets/profile-visuals/md-native-american-and-indigenous-student-union-university-of-maryland-licensed-photo-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 766,
+              "bytes": 194110,
+              "sha256": "008e7cdfbcb4800d72df7e99bfdc81e459d37f07214a3e08e0aef93237f6b70d"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 434,
+              "bytes": 70433,
+              "sha256": "cd2e2aeab4cc5e89ef37c885a4e31f8cb81f62152b89fb346e6adcf198223d9d"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:159;--profile-angle:59deg;--profile-photo:url(\"../../assets/profile-visuals/md-native-american-and-indigenous-student-union-university-of-maryland-licensed-photo.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
