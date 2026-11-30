@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2254,
+    "selectedProfiles": 2255,
     "existingApache": 1,
-    "newProfileTreatments": 2253,
-    "newTreatmentsWithPhotographs": 2081,
-    "decorativeTreatmentsAwaitingPhotographs": 172,
+    "newProfileTreatments": 2254,
+    "newTreatmentsWithPhotographs": 2083,
+    "decorativeTreatmentsAwaitingPhotographs": 171,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -7282,6 +7282,75 @@
         "used": 0
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:342;--profile-angle:17deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "assateague-people-of-delmarva",
+      "name": "Assateague People of Delmarva",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 255,
+      "angle": -24,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "cypress-park-assateague-drums-naip-2023",
+          "title": "Cypress Park, a venue for Drums on the Pocomoke",
+          "alt": "Aerial view of Cypress Park along the Pocomoke River, with playing courts, open grass and the Bridge Street crossing.",
+          "scope": "A 2023 aerial photograph of Cypress Park and the riverfront in Pocomoke City, Maryland. The Assateague People of Delmarva hosted the 18th annual Drums on the Pocomoke powwow at the park in 2011. This photograph shows the venue in August 2023.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2023-08-19",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-11-30",
+          "profileSlugs": [
+            "assateague-people-of-delmarva"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-75.5721%2C38.0753%2C-75.56713%2C38.07881&bboxSR=4326&imageSR=3857&size=1320%2C1184&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B73592%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=95&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-75.5721%2C38.0753%2C-75.56713%2C38.07881&bboxSR=4326&imageSR=3857&size=1320%2C1184&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B73592%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=95&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Indian Country Today’s 2011 powwow guide",
+              "url": "https://ictnews.org/archive/pow-wow-summer-guide-northeast-region/"
+            },
+            {
+              "title": "Cypress Park and Nature Trail",
+              "url": "https://cityofpocomoke.com/attraction/cypress-park-and-nature-trail"
+            }
+          ],
+          "asset": "assets/profile-visuals/cypress-park-assateague-drums-naip-2023.jpg",
+          "cardAsset": "assets/profile-visuals/cypress-park-assateague-drums-naip-2023-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 1076,
+              "bytes": 282492,
+              "sha256": "369ced3c37e0cd6ad9e17c7b4cf130cf347d30185b3b8a3483c56239f515f959"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 610,
+              "bytes": 103827,
+              "sha256": "1f840e7470c7c3a08003eafd695fed6366e2add62433c58613dde287b6ff1ef8"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:255;--profile-angle:-24deg;--profile-photo:url(\"../../assets/profile-visuals/cypress-park-assateague-drums-naip-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -80253,14 +80322,64 @@
       "hue": 197,
       "angle": -26,
       "composition": "orbit",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "delaware-art-museum-native-roots-program-naip-2023",
+          "title": "Delaware Art Museum grounds, a venue for the Powwow of Arts and Culture",
+          "alt": "Aerial view of the Delaware Art Museum building and the curved paths and lawns of its sculpture garden.",
+          "scope": "A July 11, 2023 aerial photograph of the Delaware Art Museum and its grounds in Wilmington. Native Roots Farm Foundation lists the July 2023 Powwow of Arts and Culture among its programs. The museum’s event announcement identifies the Copeland Sculpture Garden as the venue for July 22.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2023-07-11",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-11-30",
+          "profileSlugs": [
+            "native-roots-farm-foundation"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-75.56694%2C39.76365%2C-75.56236%2C39.76662&bboxSR=4326&imageSR=3857&size=1320%2C1114&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B34254%2C34255%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=95&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-75.56694%2C39.76365%2C-75.56236%2C39.76662&bboxSR=4326&imageSR=3857&size=1320%2C1114&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B34254%2C34255%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=95&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Native Roots Farm Foundation’s 2023 Programs & Events",
+              "url": "https://www.nativerootsde.org/blog/2023-programs"
+            },
+            {
+              "title": "Delaware Art Museum’s 2023 cultural festival announcement",
+              "url": "https://delart.org/delaware-art-museums-summer-of-cultural-festivals/"
+            },
+            {
+              "title": "Copeland Sculpture Garden",
+              "url": "https://delart.org/collection/copeland-sculpture-garden/"
+            }
+          ],
+          "asset": "assets/profile-visuals/delaware-art-museum-native-roots-program-naip-2023.jpg",
+          "cardAsset": "assets/profile-visuals/delaware-art-museum-native-roots-program-naip-2023-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 1013,
+              "bytes": 285052,
+              "sha256": "ad1ef4f848ac8ce204f759fab047eade69b0c60a93b3fd96670b1bfe6a200e4e"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 574,
+              "bytes": 105454,
+              "sha256": "07853cbdbea8c2d61cbfbfaac8d96ca6fe52470bb5ace40f4c125eb2e0d0cdfd"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:197;--profile-angle:-26deg;--profile-photo:none",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:197;--profile-angle:-26deg;--profile-photo:url(\"../../assets/profile-visuals/delaware-art-museum-native-roots-program-naip-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
