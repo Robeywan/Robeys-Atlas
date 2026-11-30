@@ -6,14 +6,9 @@
     "selectedProfiles": 2254,
     "existingApache": 1,
     "newProfileTreatments": 2253,
-    "newTreatmentsWithPhotographs": 2079,
-    "decorativeTreatmentsAwaitingPhotographs": 174,
-    "autoEnrolledThisBuild": [
-      "broad-creek-reservation",
-      "confederation-of-sovereign-nanticokelenape-tribes",
-      "nanticoke-language-project",
-      "native-roots-farm-foundation"
-    ]
+    "newTreatmentsWithPhotographs": 2081,
+    "decorativeTreatmentsAwaitingPhotographs": 172,
+    "autoEnrolledThisBuild": []
   },
   "treatments": [
     {
@@ -14434,14 +14429,56 @@
       "hue": 97,
       "angle": -73,
       "composition": "ribbon",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "de-broad-creek-laurel-aerial-usgs-1954",
+          "title": "Broad Creek and Laurel from the air, 1954",
+          "alt": "A black-and-white aerial photograph showing the town of Laurel, fields, and the winding Broad Creek.",
+          "scope": "U.S. Geological Survey frame AR1VBW000010092, photographed October 28, 1954. The view covers Laurel and Broad Creek, the setting described in Delaware Public Archives’ Wading Place account. The web copies preserve the public browse frame and are recompressed for display.",
+          "creator": "U.S. Geological Survey",
+          "date": "1954-10-28",
+          "credit": "U.S. Geological Survey · Public domain",
+          "cardCredit": "U.S. Geological Survey · Public domain",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-11-29",
+          "profileSlugs": [
+            "broad-creek-reservation"
+          ],
+          "sourceUrl": "https://earthexplorer.usgs.gov/scene/metadata/full/5e83d8e4870f4473/AR1VBW000010092/",
+          "sourceImageUrl": "https://ims.cr.usgs.gov/browse/aircraft/phoenix/aerial/6LYL/6LYL08042/6LYL08042_092.jpg",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-aerial-photo-single-frames",
+          "rightsLabel": "Public domain (U.S. Geological Survey)",
+          "contextSources": [
+            {
+              "title": "Wading Place",
+              "url": "https://archives.delaware.gov/delaware-historical-markers/wading-place/"
+            }
+          ],
+          "asset": "assets/profile-visuals/de-broad-creek-laurel-aerial-usgs-1954.jpg",
+          "cardAsset": "assets/profile-visuals/de-broad-creek-laurel-aerial-usgs-1954-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 800,
+              "height": 723,
+              "bytes": 91737,
+              "sha256": "7f4b5113e95e886122470b212926a59d270d7daaa1340844fdf8553eda1652d3"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 615,
+              "bytes": 99720,
+              "sha256": "f5b09c23a6c1ed624f43d65073656f92c02bd2fd0f3b71160c1d416290af096f"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:97;--profile-angle:-73deg;--profile-photo:none",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:97;--profile-angle:-73deg;--profile-photo:url(\"../../assets/profile-visuals/de-broad-creek-laurel-aerial-usgs-1954.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -78064,14 +78101,60 @@
       "hue": 128,
       "angle": 46,
       "composition": "sweep",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "de-nanticoke-language-project-museum-context",
+          "title": "Nanticoke Indian Museum, Millsboro, Delaware",
+          "creator": "Photographer unrecorded",
+          "credit": "National Park Service · Public domain",
+          "sourceUrl": "https://www.nps.gov/thingstodo/nanticoke-museum.htm",
+          "rightsLabel": "Public domain (NPS image credit)",
+          "rightsUrl": "https://www.nps.gov/thingstodo/nanticoke-museum.htm",
+          "date": "Date unrecorded",
+          "alt": "The shingled wooden exterior of the Nanticoke Indian Museum, with the museum name on the wall.",
+          "scope": "The Nanticoke Indian Museum in Millsboro, Delaware. The Tribe’s program for Heritage Day on May 4, 2024 listed Keith Cunningham, a coauthor of a Nanticoke language textbook. This photograph shows the venue’s exterior.",
+          "profileSlugs": [
+            "nanticoke-language-project"
+          ],
+          "asset": "assets/profile-visuals/nanticoke-indian-museum-millsboro.jpg",
+          "cardAsset": "assets/profile-visuals/nanticoke-indian-museum-millsboro.jpg",
+          "sourceImageUrl": "https://www.nps.gov/common/uploads/cropped_image/primary/16CD86C8-BE54-B48C-FC573BF7A0024383.jpg?mode=crop&quality=90&width=1300",
+          "reviewedAt": "2026-11-29",
+          "mediaType": "photograph",
+          "cardCredit": "National Park Service · Public domain",
+          "contextSources": [
+            {
+              "title": "Heritage Day at the Nanticoke Indian Museum",
+              "url": "https://www.nanticokeindians.org/event/heritage-day-at-the-nanticoke-indian-museum/"
+            },
+            {
+              "title": "PhD student collaborates on Nanticoke textbook",
+              "url": "https://linguistics.georgetown.edu/news/announcements/phd-student-collaborates-on-nanticoke-textbook/"
+            }
+          ],
+          "derivatives": {
+            "asset": {
+              "width": 1300,
+              "height": 731,
+              "bytes": 276603,
+              "sha256": "7004a5d169fa611730aa60a1eacec47d2cb0b33ab9728c4e504386561c198cee"
+            },
+            "cardAsset": {
+              "width": 1300,
+              "height": 731,
+              "bytes": 276603,
+              "sha256": "7004a5d169fa611730aa60a1eacec47d2cb0b33ab9728c4e504386561c198cee"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:128;--profile-angle:46deg;--profile-photo:none",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:128;--profile-angle:46deg;--profile-photo:url(\"../../assets/profile-visuals/nanticoke-indian-museum-millsboro.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
