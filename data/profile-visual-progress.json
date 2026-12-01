@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2350,
+    "selectedProfiles": 2355,
     "existingApache": 1,
-    "newProfileTreatments": 2349,
-    "newTreatmentsWithPhotographs": 2179,
+    "newProfileTreatments": 2354,
+    "newTreatmentsWithPhotographs": 2184,
     "decorativeTreatmentsAwaitingPhotographs": 170,
     "autoEnrolledThisBuild": []
   },
@@ -6868,6 +6868,75 @@
         "used": 0
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:84;--profile-angle:-5deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "aranama",
+      "name": "Aranama",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 22,
+      "angle": -43,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "tx-goliad-espiritu-santo-mettendorf",
+          "title": "Restored Mission Espíritu Santo in Goliad",
+          "alt": "The restored light-colored Mission Espíritu Santo church and its grounds in Goliad",
+          "scope": "The photograph shows the restored mission site in Goliad. Campbell documents the historical Aranama connection to the mission after it moved to the Goliad area.",
+          "creator": "Ernest Mettendorf",
+          "date": "2004",
+          "credit": "Ernest Mettendorf / Wikimedia Commons · Public domain (photographer release) (resized)",
+          "cardCredit": "Ernest Mettendorf / Wikimedia Commons · Public domain (photographer release) (resized)",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "aranama"
+          ],
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_Esp%C3%ADritu_Santo,_Goliad_TX.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mission_Esp%C3%ADritu_Santo%2C_Goliad_TX.jpg",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Mission_Esp%C3%ADritu_Santo,_Goliad_TX.jpg",
+          "rightsLabel": "Public domain (photographer release)",
+          "contextSources": [
+            {
+              "title": "Aranama Indians",
+              "url": "https://www.tshaonline.org/handbook/entries/aranama-indians"
+            },
+            {
+              "title": "Goliad State Park & Historic Site",
+              "url": "https://tpwd.texas.gov/state-parks/goliad"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-goliad-espiritu-santo-mettendorf.jpg",
+          "cardAsset": "assets/profile-visuals/tx-goliad-espiritu-santo-mettendorf-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 900,
+              "bytes": 205632,
+              "sha256": "dcb0e9f2a550fa106c9242557eefa472ef1053260dbe0b9a71eb68a3b2ac3a5b"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 68852,
+              "sha256": "c2621fdd5e9e54022af5bce20f7c39a528a6daa9cb6bc07ef2dfdaf56a24dce5"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:22;--profile-angle:-43deg;--profile-photo:url(\"../../assets/profile-visuals/tx-goliad-espiritu-santo-mettendorf.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -16661,6 +16730,75 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "calmecac-indigenous-organization",
+      "name": "Calmecac Indigenous Organization",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 230,
+      "angle": 78,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "tx-houston-tony-marron-park-naip",
+          "title": "Tony Marron Park and Buffalo Bayou in Houston",
+          "alt": "Aerial view of Buffalo Bayou and the Tony Marron Park area in Houston’s East End",
+          "scope": "2022. Buffalo Bayou Partnership lists Tony Marron Park as the venue for the organization’s Indigenous Peoples’ Day event.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022-09-14",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "calmecac-indigenous-organization"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-95.3491761%2C29.7414959%2C-95.3357761%2C29.7494073&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B178835%2C178865%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-95.3491761%2C29.7414959%2C-95.3357761%2C29.7494073&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B178835%2C178865%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Tony Marron Park",
+              "url": "https://www.buffalobayou.org/our-work/tony-marron-park/"
+            },
+            {
+              "title": "Indigenous Peoples’ Day with Calmecac Indigenous Organization",
+              "url": "https://buffalobayou.org/event/indigenous-peoples-day-camecac-indigenous-organization/"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-houston-tony-marron-park-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-houston-tony-marron-park-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 816,
+              "bytes": 264733,
+              "sha256": "9fd7422c6ea64cbdbe974cb05be6303fc23038021f3131df2f1e805493d3aab6"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 462,
+              "bytes": 101562,
+              "sha256": "e614905e8193ddb075dcf5338b0a7d352a8afaaeb82f3a51d8a275edac2f396b"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:230;--profile-angle:78deg;--profile-photo:url(\"../../assets/profile-visuals/tx-houston-tony-marron-park-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "calusa",
       "name": "Calusa",
       "originalId": 40,
@@ -17950,6 +18088,71 @@
         "used": 1
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:304;--profile-angle:8deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-tlingit-haida-tongass-cabin-beard-2026.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "central-texas-cherokee-township",
+      "name": "Central Texas Cherokee Township",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 334,
+      "angle": 6,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "tx-austin-lady-bird-lake-mx",
+          "title": "Austin skyline from Lady Bird Lake",
+          "alt": "Austin’s downtown skyline seen across Lady Bird Lake",
+          "scope": "A city view of Austin, the place named for Central Texas Cherokee Township in the Cherokee at-large directory.",
+          "creator": "MX",
+          "date": "2018-09-13",
+          "credit": "MX / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "MX / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "central-texas-cherokee-township"
+          ],
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_-_Skyline_-_2018.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Austin_-_Skyline_-_2018.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "rightsLabel": "CC BY-SA 4.0",
+          "contextSources": [
+            {
+              "title": "Communities",
+              "url": "https://cherokeesatlarge.org/communities"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-austin-lady-bird-lake-mx.jpg",
+          "cardAsset": "assets/profile-visuals/tx-austin-lady-bird-lake-mx-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 639,
+              "bytes": 172728,
+              "sha256": "04b3b36f68f2f3bda9009381583f54987f1c844cbb530d14ef97ae1064c19923"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 362,
+              "bytes": 58498,
+              "sha256": "6b1e327a0144f1cfc12d20ab55df6212405c6c56869e42abf7520a8ffa35279b"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:334;--profile-angle:6deg;--profile-photo:url(\"../../assets/profile-visuals/tx-austin-lady-bird-lake-mx.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -82909,6 +83112,75 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "native-american-cultural-center-austin",
+      "name": "Native American Cultural Center (Austin)",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 207,
+      "angle": 70,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "tx-austin-exposition-center-naip",
+          "title": "Travis County Exposition Center in Austin",
+          "alt": "Aerial view of the Travis County Exposition Center and its grounds in Austin",
+          "scope": "2022. The Austin Powwow’s 2026 event listing gives the Travis County Exposition Center as its venue.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "native-american-cultural-center-austin"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.6328203%2C30.2922737%2C-97.6148203%2C30.3028419&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B181849%2C181854%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.6328203%2C30.2922737%2C-97.6148203%2C30.3028419&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B181849%2C181854%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Travis County Exposition Center Rental Information",
+              "url": "https://www.traviscountytx.gov/exposition-center/rental"
+            },
+            {
+              "title": "Austin Powwow and American Indian Heritage Festival 2026",
+              "url": "https://www.usefestkit.com/events/great-promise-for-american-indians/austin-powwow-american-indian-heritage-festival-2026"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-austin-exposition-center-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-austin-exposition-center-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 816,
+              "bytes": 228235,
+              "sha256": "93bcce7a81c813bffdf998b67fb4df34a2c03e2945bb323e8c16c13ae052bc2f"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 462,
+              "bytes": 83152,
+              "sha256": "7e324b6de82dcfe4c5451c2a052a0f9af2d0d184ae6ff3ff0de729b8e896e391"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:207;--profile-angle:70deg;--profile-photo:url(\"../../assets/profile-visuals/tx-austin-exposition-center-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "native-american-educational-and-cultural-center-purdue-university",
       "name": "Native American Educational and Cultural Center (Purdue University)",
       "originalId": null,
@@ -83082,6 +83354,71 @@
         "used": 1
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:248;--profile-angle:-24deg;--profile-photo:url(\"../../assets/profile-visuals/tn-native-american-indian-association-of-tennessee-aerial.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "native-american-intertribal-group",
+      "name": "Native American Inter-Tribal Group",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 334,
+      "angle": -49,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "tx-san-jose-bell-tower-nps",
+          "title": "Mission San José bell tower, San Antonio",
+          "alt": "Stone bell tower at Mission San José in San Antonio",
+          "scope": "The National Park Service’s 2018 listing names the Native American Inter-Tribal Group in a public program in the Mission San José area.",
+          "creator": "National Park Service",
+          "date": "2019-08-19",
+          "credit": "National Park Service / Wikimedia Commons · Public domain (U.S. National Park Service) (resized)",
+          "cardCredit": "National Park Service / Wikimedia Commons · Public domain (U.S. National Park Service) (resized)",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "native-american-intertribal-group"
+          ],
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_San_Jose_Bell_Tower_(03095ba4-8161-4982-8033-9cd625a0bb5c).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mission_San_Jose_Bell_Tower_%2803095ba4-8161-4982-8033-9cd625a0bb5c%29.jpg",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Mission_San_Jose_Bell_Tower_(03095ba4-8161-4982-8033-9cd625a0bb5c).jpg",
+          "rightsLabel": "Public domain (U.S. National Park Service)",
+          "contextSources": [
+            {
+              "title": "Día de los Muertos ~ Celebrando las Misiones",
+              "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=8CCEC577-96D1-8EF3-4E156B6ADF1DE0EF"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-san-jose-bell-tower-nps.jpg",
+          "cardAsset": "assets/profile-visuals/tx-san-jose-bell-tower-nps-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 900,
+              "bytes": 147878,
+              "sha256": "22428ccea3d02d8ee278f47a767799e4a978ec703b3fd7f76077c947269a1c44"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 50036,
+              "sha256": "7fecf873a2899bd5e40ad917c975a2c638fdc9b04b1ef5f454f457ce9b75b58a"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:334;--profile-angle:-49deg;--profile-photo:url(\"../../assets/profile-visuals/tx-san-jose-bell-tower-nps.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
