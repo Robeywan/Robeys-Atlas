@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2341,
+    "selectedProfiles": 2345,
     "existingApache": 1,
-    "newProfileTreatments": 2340,
-    "newTreatmentsWithPhotographs": 2170,
+    "newProfileTreatments": 2344,
+    "newTreatmentsWithPhotographs": 2174,
     "decorativeTreatmentsAwaitingPhotographs": 170,
     "autoEnrolledThisBuild": []
   },
@@ -43600,6 +43600,75 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "hainai",
+      "name": "Hainai",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 247,
+      "angle": -70,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "tx-angelina-river-lufkin-naip",
+          "title": "Angelina River near Lufkin, East Texas",
+          "alt": "Aerial view of a winding river and wooded land near Lufkin, Texas",
+          "scope": "2022. A modern view of the Angelina River. Krieger names this river as part of the historical Hainai setting.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022-09-15",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "hainai"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-94.735728%2C31.451731%2C-94.716928%2C31.462636&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B183954%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-94.735728%2C31.451731%2C-94.716928%2C31.462636&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B183954%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Hainai Indians",
+              "url": "https://www.tshaonline.org/handbook/entries/hainai-indians"
+            },
+            {
+              "title": "Angelina River near Lufkin",
+              "url": "https://waterdata.usgs.gov/monitoring-location/USGS-08037180/"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-angelina-river-lufkin-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-angelina-river-lufkin-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 816,
+              "bytes": 265563,
+              "sha256": "e393a2c2f0f78b5607390a77b7e7514fbb1433fbf124ee846f958ad774227a4b"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 462,
+              "bytes": 93946,
+              "sha256": "e85edd4ff4958e33f301f581c020ef73c95fcd82cd620aaa5478d303e896f86c"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:247;--profile-angle:-70deg;--profile-photo:url(\"../../assets/profile-visuals/tx-angelina-river-lufkin-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "haisla",
@@ -95112,6 +95181,71 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "north-texas-chickasaw-citizen-connection",
+      "name": "North Texas Chickasaw Citizen Connection",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 307,
+      "angle": 63,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "tx-grapevine-main-street-wildstoo",
+          "title": "Main Street in Grapevine, Texas",
+          "alt": "Street-level view of Main Street in Grapevine, Texas",
+          "scope": "A view of Grapevine, where the Chickasaw Nation lists a North Texas Chickasaw Citizen Connection gathering.",
+          "creator": "Wildstoo",
+          "date": "2012-10-17",
+          "credit": "Wildstoo / Wikimedia Commons · CC BY-SA 3.0 (frame 1, resized)",
+          "cardCredit": "Wildstoo / Wikimedia Commons · CC BY-SA 3.0 (frame 1, resized)",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "north-texas-chickasaw-citizen-connection"
+          ],
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Street,_Grapevine,_TX,_Oct_2012.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Main_Street%2C_Grapevine%2C_TX%2C_Oct_2012.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "rightsLabel": "CC BY-SA 3.0",
+          "contextSources": [
+            {
+              "title": "Texas – Chickasaw Citizen Groups",
+              "url": "https://www.chickasaw.net/Our-Nation/Community/Chickasaw-Citizen-Groups/Texas"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-grapevine-main-street-wildstoo.jpg",
+          "cardAsset": "assets/profile-visuals/tx-grapevine-main-street-wildstoo-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 900,
+              "bytes": 166159,
+              "sha256": "375a48ff238bdf379ca28db1a5f5cea7518aba10b378cac5fc5afdec62d9c0e2"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 59892,
+              "sha256": "970df2fdf4ce449ac388b5b1989b62c1e7e6d6140ed99d480c3e39c010bb588e"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:307;--profile-angle:63deg;--profile-photo:url(\"../../assets/profile-visuals/tx-grapevine-main-street-wildstoo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "north-thompson-aboriginal-cultural-centre-society",
       "name": "North Thompson Aboriginal Cultural Centre Society",
       "originalId": null,
@@ -124070,6 +124204,71 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "society-of-native-nations",
+      "name": "Society of Native Nations",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 194,
+      "angle": -71,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "tx-san-antonio-downtown-alexd210",
+          "title": "Downtown San Antonio",
+          "alt": "Buildings in the downtown San Antonio skyline",
+          "scope": "A city view of San Antonio, the locality given on the Society of Native Nations’ contact page.",
+          "creator": "Alexd210",
+          "date": "2020-11-11",
+          "credit": "Alexd210 / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Alexd210 / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "society-of-native-nations"
+          ],
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_San_Antonio_2021.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Downtown_San_Antonio_2021.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "rightsLabel": "CC BY-SA 4.0",
+          "contextSources": [
+            {
+              "title": "Contact Society of Native Nations",
+              "url": "https://www.societyofnativenations.org/contact"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-san-antonio-downtown-alexd210.jpg",
+          "cardAsset": "assets/profile-visuals/tx-san-antonio-downtown-alexd210-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 174505,
+              "sha256": "4593740e36946965eceb822fdf58022fb575673926d4d6b58d02a93b243ca5ea"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 453,
+              "bytes": 61240,
+              "sha256": "1aee816fd26c52ffe8f2d302a309d51298d5721bdf972b6bb7903426ffec7078"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:194;--profile-angle:-71deg;--profile-photo:url(\"../../assets/profile-visuals/tx-san-antonio-downtown-alexd210.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "sokaogon-chippewa-community",
       "name": "Sokaogon Chippewa Community",
       "originalId": null,
@@ -124816,6 +125015,75 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:108;--profile-angle:-17deg;--profile-photo:url(\"../../assets/profile-visuals/bc-photo-south-okanagan-similkameen-metis-association.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "south-texas-chickasaw-citizen-connection",
+      "name": "South Texas Chickasaw Citizen Connection",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 5,
+      "angle": -15,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "tx-northern-san-antonio-naip",
+          "title": "Northern San Antonio near the airport",
+          "alt": "Aerial view of roads, buildings, and neighborhoods around San Antonio International Airport",
+          "scope": "2022. A view of the northern San Antonio airport area, where the Chickasaw Nation lists a South Texas gathering location.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022-06-07",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "south-texas-chickasaw-citizen-connection"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.5012%2C29.5264%2C-98.4779%2C29.54015&bboxSR=4326&imageSR=3857&size=1280%2C868&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B179656%2C179661%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.5012%2C29.5264%2C-98.4779%2C29.54015&bboxSR=4326&imageSR=3857&size=1280%2C868&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B179656%2C179661%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Texas – Chickasaw Citizen Groups",
+              "url": "https://www.chickasaw.net/Our-Nation/Community/Chickasaw-Citizen-Groups/Texas"
+            },
+            {
+              "title": "Embassy Suites San Antonio Airport Maps and Directions",
+              "url": "https://www.hilton.com/en-gb/hotels/satjmes-embassy-suites-san-antonio-airport/hotel-location/"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-northern-san-antonio-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-northern-san-antonio-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 814,
+              "bytes": 278992,
+              "sha256": "18e191568575de04a6c1195960e8fef8ca335c0e9ef50d4ce39cc04827b0b0e2"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 461,
+              "bytes": 98849,
+              "sha256": "dc3ee3dfe8b9148d52fbc22e20fa2c8ed2743a4a32db70e8b0b84edea8f5a283"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:5;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/tx-northern-san-antonio-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
