@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2345,
+    "selectedProfiles": 2350,
     "existingApache": 1,
-    "newProfileTreatments": 2344,
-    "newTreatmentsWithPhotographs": 2174,
+    "newProfileTreatments": 2349,
+    "newTreatmentsWithPhotographs": 2179,
     "decorativeTreatmentsAwaitingPhotographs": 170,
     "autoEnrolledThisBuild": []
   },
@@ -2407,6 +2407,79 @@
         "used": 1
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:176;--profile-angle:-33deg;--profile-photo:url(\"../../assets/profile-visuals/nt-photo-aklavik.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "akokisa",
+      "name": "Akokisa",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 342,
+      "angle": 22,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "tx-lower-trinity-wallisville-naip",
+          "title": "Lower Trinity River near Wallisville",
+          "alt": "Aerial view of the lower Trinity River, roads, and wetlands near Wallisville, Texas",
+          "scope": "2022. A modern view of the lower Trinity River, part of the Southeast Texas setting described in the guide’s historical sources.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022-09-11",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "akokisa"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-94.7413087%2C29.8065434%2C-94.7213087%2C29.8183435&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B178680%2C178682%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-94.7413087%2C29.8065434%2C-94.7213087%2C29.8183435&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B178680%2C178682%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Akokisa Indians",
+              "url": "https://www.tshaonline.org/handbook/entries/akokisa-indians"
+            },
+            {
+              "title": "El Orcoquisac",
+              "url": "https://www.texasbeyondhistory.net/coast/images/he2.html"
+            },
+            {
+              "title": "Trinity River at Wallisville",
+              "url": "https://waterdata.usgs.gov/monitoring-location/USGS-08067252/"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-lower-trinity-wallisville-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-lower-trinity-wallisville-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 816,
+              "bytes": 195548,
+              "sha256": "3a0bd80b50076edf6c3aaac19277114daced579e2fa0f9a7953b9eaefde5ae63"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 462,
+              "bytes": 66099,
+              "sha256": "710dc0d009e816c7abf3f56e65e2bec5284b91f44be5e736793652db46053a3a"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:342;--profile-angle:22deg;--profile-photo:url(\"../../assets/profile-visuals/tx-lower-trinity-wallisville-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -12053,6 +12126,75 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:170;--profile-angle:26deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-berens-river-first-nation.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "bidai",
+      "name": "Bidai",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 238,
+      "angle": -11,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "tx-bedias-grimes-county-naip",
+          "title": "Bedias in Grimes County, Texas",
+          "alt": "Aerial view of rural streets, houses, and fields around Bedias, Texas",
+          "scope": "2022. Modern Bedias is in Grimes County, one of the present-day counties Campbell names in his account of the historical Bidai.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "bidai"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-95.953381%2C30.7764946%2C-95.935781%2C30.7867766&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B181201%2C181202%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-95.953381%2C30.7764946%2C-95.935781%2C30.7867766&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B181201%2C181202%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Bidai Indians",
+              "url": "https://www.tshaonline.org/handbook/entries/bidai-indians"
+            },
+            {
+              "title": "Census Bureau Texas incorporated places",
+              "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_incplace_tx.html"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-bedias-grimes-county-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-bedias-grimes-county-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 816,
+              "bytes": 225006,
+              "sha256": "08e8555561214ea720eb8067ad3aa84bbb1def437d3e846080cffcbe2abede64"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 462,
+              "bytes": 84630,
+              "sha256": "066244843d30167b95bd4959c85b222747ddf2436cb70a37f3b966f2a5f03025"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:238;--profile-angle:-11deg;--profile-photo:url(\"../../assets/profile-visuals/tx-bedias-grimes-county-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -80081,6 +80223,75 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "nabedache",
+      "name": "Nabedache",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 108,
+      "angle": 53,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "tx-mission-tejas-state-park-naip",
+          "title": "Mission Tejas State Park area, East Texas",
+          "alt": "Forested East Texas landscape with roads and nearby fields around Mission Tejas State Park",
+          "scope": "2022. The modern state park provides landscape context in the East Texas region where Krieger places historical Nabedache communities.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022-07-20",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "nabedache"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-95.244456%2C31.535739%2C-95.223056%2C31.548141&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B184196%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-95.244456%2C31.535739%2C-95.223056%2C31.548141&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B184196%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Nabedache Indians",
+              "url": "https://www.tshaonline.org/handbook/entries/nabedache-indians"
+            },
+            {
+              "title": "Mission Tejas State Park",
+              "url": "https://tpwd.texas.gov/state-parks/mission-tejas"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-mission-tejas-state-park-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-mission-tejas-state-park-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 816,
+              "bytes": 265278,
+              "sha256": "62f8278e8c49a7832a66acbee51e99e96a6c88f1c980ceaa22c285f3dd05a26c"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 462,
+              "bytes": 92983,
+              "sha256": "23ec93be7191dd3de8c92d4ef294cc2363fc6fde8eeebc333de5f0c9e91336e5"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:108;--profile-angle:53deg;--profile-photo:url(\"../../assets/profile-visuals/tx-mission-tejas-state-park-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "nacogdoche",
       "name": "Nacogdoche",
       "originalId": null,
@@ -116162,6 +116373,75 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "san-antonio-mission-indian-descendants",
+      "name": "San Antonio Mission Indian Descendants",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 4,
+      "angle": 35,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "tx-mission-concepcion-jkulick",
+          "title": "Mission Concepción in San Antonio",
+          "alt": "Exterior of the stone Mission Concepción church in San Antonio",
+          "scope": "Mission Concepción is part of San Antonio Missions National Historical Park, whose acknowledgement names San Antonio Mission Indian Descendants.",
+          "creator": "Jkulick",
+          "date": "2016-03-19",
+          "credit": "Jkulick / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Jkulick / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "san-antonio-mission-indian-descendants"
+          ],
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_Concepcion,_San_Antonio,_Texas.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mission_Concepcion%2C_San_Antonio%2C_Texas.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "rightsLabel": "CC BY-SA 4.0",
+          "contextSources": [
+            {
+              "title": "Mission Concepción",
+              "url": "https://www.nps.gov/places/mission-concepcion.htm"
+            },
+            {
+              "title": "Land and Water Acknowledgement",
+              "url": "https://home.nps.gov/saan/learn/historyculture/land-and-water-acknowledgement.htm"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-mission-concepcion-jkulick.jpg",
+          "cardAsset": "assets/profile-visuals/tx-mission-concepcion-jkulick-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 900,
+              "bytes": 212884,
+              "sha256": "75966181dd544f56697a0cd11793225d34c06370a4c95ca84dec4a221c466879"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 69657,
+              "sha256": "ac0bfadcadefc9330cff346a76bac0d770d2d84626692f2381fd12655a448779"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:4;--profile-angle:35deg;--profile-photo:url(\"../../assets/profile-visuals/tx-mission-concepcion-jkulick.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "san-ildefonso-pueblo",
       "name": "San Ildefonso Pueblo",
       "originalId": 332,
@@ -131732,6 +132012,75 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:306;--profile-angle:-52deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-saxman-satellite-2025.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "tehuan-band-of-mission-indians",
+      "name": "Tehuan Band of Mission Indians",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 358,
+      "angle": -46,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "tx-mission-marquee-plaza-naip",
+          "title": "Mission Marquee Plaza area in San Antonio",
+          "alt": "Aerial view of Roosevelt Avenue and the grounds near Mission Marquee Plaza",
+          "scope": "2022. The park’s event listing names the band in a program in the Mission Marquee Plaza area. San Antonio also credits the band in the nearby public Gathering Circle project.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022-06-07",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-01",
+          "profileSlugs": [
+            "tehuan-band-of-mission-indians"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.4872902%2C29.3628238%2C-98.4750902%2C29.3700538&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B179723%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.4872902%2C29.3628238%2C-98.4750902%2C29.3700538&bboxSR=4326&imageSR=3857&size=1280%2C870&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B179723%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Día de los Muertos ~ Celebrando las Misiones",
+              "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=8CCEC577-96D1-8EF3-4E156B6ADF1DE0EF"
+            },
+            {
+              "title": "“Gathering Circle” Dedication Honors Indigenous Traditions",
+              "url": "https://www.sa.gov/Directory/News-Releases/Gathering-Circle-Dedication-Honors-Indigenous-Traditions"
+            }
+          ],
+          "asset": "assets/profile-visuals/tx-mission-marquee-plaza-naip.jpg",
+          "cardAsset": "assets/profile-visuals/tx-mission-marquee-plaza-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 816,
+              "bytes": 231461,
+              "sha256": "f61a790b050d4877126aa53526ea902814b94f15b43b5c46666f4960ae4d3748"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 462,
+              "bytes": 89818,
+              "sha256": "5bc98a3ddd4561ef3ac5c2a7095b2e18f2d1c2a69634b3c5d9325cb604914be6"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:358;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/tx-mission-marquee-plaza-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
