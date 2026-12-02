@@ -121783,7 +121783,9 @@
     "publisher": "National Park Service report, archived by NPS History",
     "type": "Historical study of mission and regional records",
     "topics": [
-      "Southern Texas, including the Medina, Frio and Nueces river regions and Mission San José in San Antonio"
+      "Southern Texas, including the Medina, Frio and Nueces river regions and Mission San José in San Antonio",
+      "Southern Texas, including the lower Frio River region and Mission San José in San Antonio",
+      "San Antonio and the region between the San Antonio and Frio rivers, southern Texas"
     ],
     "accessed": "2026-12-01",
     "contentReviewedAt": "2026-12-01",
@@ -121794,6 +121796,14 @@
       {
         "name": "Pampopa",
         "slug": "pampopa"
+      },
+      {
+        "name": "Pastia",
+        "slug": "pastia"
+      },
+      {
+        "name": "Sulujam",
+        "slug": "sulujam"
       }
     ],
     "profileContexts": [
@@ -121814,6 +121824,44 @@
         "contentReviewedAt": "2026-12-01",
         "annotation": "The study uses mission founding accounts and other records to describe the Pampopa presence in southern Texas.",
         "contentReviewScope": "The study uses mission founding accounts and other records to describe the Pampopa presence in southern Texas.",
+        "countsTowardMinimum": false
+      },
+      {
+        "profileName": "Pastia",
+        "profileSlug": "pastia",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-pastia-2-20261201",
+        "profileAnchor": "source-2",
+        "title": "Indian Groups and Mission San José",
+        "url": "https://npshistory.com/publications/saan/campbell/sec3.htm",
+        "publisher": "National Park Service report, archived by NPS History",
+        "type": "Historical study of mission and regional records",
+        "topics": [
+          "Southern Texas, including the lower Frio River region and Mission San José in San Antonio"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "The report identifies the Pastia in the founding records and describes their association with the Pampopa.",
+        "contentReviewScope": "The report identifies the Pastia in the founding records and describes their association with the Pampopa.",
+        "countsTowardMinimum": false
+      },
+      {
+        "profileName": "Sulujam",
+        "profileSlug": "sulujam",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-sulujam-2-20261201",
+        "profileAnchor": "source-2",
+        "title": "Indian Groups and Mission San José",
+        "url": "https://npshistory.com/publications/saan/campbell/sec3.htm",
+        "publisher": "National Park Service report, archived by NPS History",
+        "type": "Historical study of mission and regional records",
+        "topics": [
+          "San Antonio and the region between the San Antonio and Frio rivers, southern Texas"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "The study identifies the Sulujam in San José founding records and discusses evidence of a connection to places downstream from San Antonio.",
+        "contentReviewScope": "The study identifies the Sulujam in San José founding records and discusses evidence of a connection to places downstream from San Antonio.",
         "countsTowardMinimum": false
       }
     ],
@@ -182898,6 +182946,52 @@
     ]
   },
   {
+    "id": "s-tx-eyeish-east-texas-2-20261201",
+    "title": "Mission Dolores History",
+    "url": "https://thc.texas.gov/state-historic-sites/mission-dolores/mission-dolores-history",
+    "publisher": "Texas Historical Commission",
+    "type": "History of the mission and its East Texas setting",
+    "topics": [
+      "Ayish Bayou and the vicinity of present-day San Augustine, East Texas"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "The commission documents the local Ais in connection with Mission Dolores and describes the site near present-day San Augustine.",
+    "contentReviewScope": "The commission documents the local Ais in connection with Mission Dolores and describes the site near present-day San Augustine.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Eyeish (East Texas)",
+        "slug": "eyeish-east-texas"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Eyeish (East Texas)",
+        "profileSlug": "eyeish-east-texas",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-eyeish-east-texas-2-20261201",
+        "profileAnchor": "source-2",
+        "title": "Mission Dolores History",
+        "url": "https://thc.texas.gov/state-historic-sites/mission-dolores/mission-dolores-history",
+        "publisher": "Texas Historical Commission",
+        "type": "History of the mission and its East Texas setting",
+        "topics": [
+          "Ayish Bayou and the vicinity of present-day San Augustine, East Texas"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "The commission documents the local Ais in connection with Mission Dolores and describes the site near present-day San Augustine.",
+        "contentReviewScope": "The commission documents the local Ais in connection with Mission Dolores and describes the site near present-day San Augustine.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-af33e3fba79466e9",
+    "perspectives": [
+      "Other / see annotation"
+    ]
+  },
+  {
     "id": "s-tx-piro-1-20261201",
     "title": "Old Socorro Mission History",
     "url": "https://thc.texas.gov/state-historic-sites/old-socorro-mission/old-socorro-mission-history",
@@ -183472,6 +183566,52 @@
     "sourceKey": "ref-1b5c70ebb483c5d4",
     "perspectives": [
       "Government"
+    ]
+  },
+  {
+    "id": "s-tx-eyeish-east-texas-1-20261201",
+    "title": "Ais Indians",
+    "url": "https://www.tshaonline.org/handbook/entries/ais-indians",
+    "publisher": "Texas State Historical Association",
+    "type": "Handbook of Texas article by Margery H. Krieger",
+    "topics": [
+      "Ayish Bayou and the vicinity of present-day San Augustine, East Texas"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "Krieger identifies Eyeish as a name for the East Texas community and places it along Ayish Bayou.",
+    "contentReviewScope": "Krieger identifies Eyeish as a name for the East Texas community and places it along Ayish Bayou.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Eyeish (East Texas)",
+        "slug": "eyeish-east-texas"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Eyeish (East Texas)",
+        "profileSlug": "eyeish-east-texas",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-eyeish-east-texas-1-20261201",
+        "profileAnchor": "source-1",
+        "title": "Ais Indians",
+        "url": "https://www.tshaonline.org/handbook/entries/ais-indians",
+        "publisher": "Texas State Historical Association",
+        "type": "Handbook of Texas article by Margery H. Krieger",
+        "topics": [
+          "Ayish Bayou and the vicinity of present-day San Augustine, East Texas"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "Krieger identifies Eyeish as a name for the East Texas community and places it along Ayish Bayou.",
+        "contentReviewScope": "Krieger identifies Eyeish as a name for the East Texas community and places it along Ayish Bayou.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-5a7db9ff748556c7",
+    "perspectives": [
+      "Other / see annotation"
     ]
   },
   {
@@ -184439,6 +184579,52 @@
     ]
   },
   {
+    "id": "s-tx-pastia-1-20261201",
+    "title": "Pastia Indians",
+    "url": "https://www.tshaonline.org/handbook/entries/pastia-indians",
+    "publisher": "Texas State Historical Association",
+    "type": "Handbook of Texas article by Thomas N. Campbell",
+    "topics": [
+      "Southern Texas, including the lower Frio River region and Mission San José in San Antonio"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "Campbell describes the Pastia sites south of San Antonio and the historical presence at Mission San José.",
+    "contentReviewScope": "Campbell describes the Pastia sites south of San Antonio and the historical presence at Mission San José.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Pastia",
+        "slug": "pastia"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Pastia",
+        "profileSlug": "pastia",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-pastia-1-20261201",
+        "profileAnchor": "source-1",
+        "title": "Pastia Indians",
+        "url": "https://www.tshaonline.org/handbook/entries/pastia-indians",
+        "publisher": "Texas State Historical Association",
+        "type": "Handbook of Texas article by Thomas N. Campbell",
+        "topics": [
+          "Southern Texas, including the lower Frio River region and Mission San José in San Antonio"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "Campbell describes the Pastia sites south of San Antonio and the historical presence at Mission San José.",
+        "contentReviewScope": "Campbell describes the Pastia sites south of San Antonio and the historical presence at Mission San José.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-1ec7877ddeabdfc8",
+    "perspectives": [
+      "Other / see annotation"
+    ]
+  },
+  {
     "id": "s-tx-patiri-1-20261201",
     "title": "Patiri Indians",
     "url": "https://www.tshaonline.org/handbook/entries/patiri-indians",
@@ -184601,6 +184787,52 @@
     ]
   },
   {
+    "id": "s-tx-xarame-2-20261201",
+    "title": "Sijame Indians",
+    "url": "https://www.tshaonline.org/handbook/entries/sijame-indians",
+    "publisher": "Texas State Historical Association",
+    "type": "Handbook article with a documented encounter at San Pedro Springs",
+    "topics": [
+      "Southern Texas, with documented connections to San Antonio"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "The Sijame article names the Xarame among groups recorded at San Pedro Springs in 1709.",
+    "contentReviewScope": "The Sijame article names the Xarame among groups recorded at San Pedro Springs in 1709.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Xarame",
+        "slug": "xarame"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Xarame",
+        "profileSlug": "xarame",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-xarame-2-20261201",
+        "profileAnchor": "source-2",
+        "title": "Sijame Indians",
+        "url": "https://www.tshaonline.org/handbook/entries/sijame-indians",
+        "publisher": "Texas State Historical Association",
+        "type": "Handbook article with a documented encounter at San Pedro Springs",
+        "topics": [
+          "Southern Texas, with documented connections to San Antonio"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "The Sijame article names the Xarame among groups recorded at San Pedro Springs in 1709.",
+        "contentReviewScope": "The Sijame article names the Xarame among groups recorded at San Pedro Springs in 1709.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-5913f660c2a4c260",
+    "perspectives": [
+      "Other / see annotation"
+    ]
+  },
+  {
     "id": "s-tx-siquipil-1-20261201",
     "title": "Siquipil Indians",
     "url": "https://www.tshaonline.org/handbook/entries/siquipil-indians",
@@ -184642,6 +184874,52 @@
       }
     ],
     "sourceKey": "ref-14a8d82b169ec660",
+    "perspectives": [
+      "Other / see annotation"
+    ]
+  },
+  {
+    "id": "s-tx-sulujam-1-20261201",
+    "title": "Sulujam Indians",
+    "url": "https://www.tshaonline.org/handbook/entries/sulujam-indians",
+    "publisher": "Texas State Historical Association",
+    "type": "Handbook of Texas article by Thomas N. Campbell",
+    "topics": [
+      "San Antonio and the region between the San Antonio and Frio rivers, southern Texas"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "Campbell discusses the San Antonio records, the likely regional setting, and the two mission connections.",
+    "contentReviewScope": "Campbell discusses the San Antonio records, the likely regional setting, and the two mission connections.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Sulujam",
+        "slug": "sulujam"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Sulujam",
+        "profileSlug": "sulujam",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-sulujam-1-20261201",
+        "profileAnchor": "source-1",
+        "title": "Sulujam Indians",
+        "url": "https://www.tshaonline.org/handbook/entries/sulujam-indians",
+        "publisher": "Texas State Historical Association",
+        "type": "Handbook of Texas article by Thomas N. Campbell",
+        "topics": [
+          "San Antonio and the region between the San Antonio and Frio rivers, southern Texas"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "Campbell discusses the San Antonio records, the likely regional setting, and the two mission connections.",
+        "contentReviewScope": "Campbell discusses the San Antonio records, the likely regional setting, and the two mission connections.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-0c5d0400c834353d",
     "perspectives": [
       "Other / see annotation"
     ]
@@ -184790,6 +185068,52 @@
     "sourceKey": "ref-48e3344fb0a85eae",
     "perspectives": [
       "Academic / reference"
+    ]
+  },
+  {
+    "id": "s-tx-xarame-1-20261201",
+    "title": "Xarame Indians",
+    "url": "https://www.tshaonline.org/handbook/entries/xarame-indians",
+    "publisher": "Texas State Historical Association",
+    "type": "Handbook of Texas article by Thomas N. Campbell",
+    "topics": [
+      "Southern Texas, with documented connections to San Antonio"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "Campbell describes the probable regional range and identifies Xarame people in Texas mission records.",
+    "contentReviewScope": "Campbell describes the probable regional range and identifies Xarame people in Texas mission records.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Xarame",
+        "slug": "xarame"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Xarame",
+        "profileSlug": "xarame",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-xarame-1-20261201",
+        "profileAnchor": "source-1",
+        "title": "Xarame Indians",
+        "url": "https://www.tshaonline.org/handbook/entries/xarame-indians",
+        "publisher": "Texas State Historical Association",
+        "type": "Handbook of Texas article by Thomas N. Campbell",
+        "topics": [
+          "Southern Texas, with documented connections to San Antonio"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "Campbell describes the probable regional range and identifies Xarame people in Texas mission records.",
+        "contentReviewScope": "Campbell describes the probable regional range and identifies Xarame people in Texas mission records.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-f25ca781650f025c",
+    "perspectives": [
+      "Other / see annotation"
     ]
   },
   {
@@ -186127,6 +186451,52 @@
     "sourceKey": "ref-47ef64ddf610d7cd",
     "perspectives": [
       "Academic / reference"
+    ]
+  },
+  {
+    "id": "s-tx-raiderland-native-american-student-association-1-20261201",
+    "title": "2019 Raider Welcome",
+    "url": "https://www.depts.ttu.edu/studentengagement/raiderwelcome/includes/2019-raiderwelcome.pdf#page=29",
+    "publisher": "Texas Tech University",
+    "type": "Campus program identifying the association as an event sponsor",
+    "topics": [
+      "Texas Tech University, Lubbock, Texas"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "The official 2019 program names the group as an event sponsor and identifies the Student Union venue.",
+    "contentReviewScope": "The official 2019 program names the group as an event sponsor and identifies the Student Union venue.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Raiderland Native American Student Association",
+        "slug": "raiderland-native-american-student-association"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Raiderland Native American Student Association",
+        "profileSlug": "raiderland-native-american-student-association",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-raiderland-native-american-student-association-1-20261201",
+        "profileAnchor": "source-1",
+        "title": "2019 Raider Welcome",
+        "url": "https://www.depts.ttu.edu/studentengagement/raiderwelcome/includes/2019-raiderwelcome.pdf#page=29",
+        "publisher": "Texas Tech University",
+        "type": "Campus program identifying the association as an event sponsor",
+        "topics": [
+          "Texas Tech University, Lubbock, Texas"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "The official 2019 program names the group as an event sponsor and identifies the Student Union venue.",
+        "contentReviewScope": "The official 2019 program names the group as an event sponsor and identifies the Student Union venue.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-2e1dd5bfb1eda383",
+    "perspectives": [
+      "Other / see annotation"
     ]
   },
   {
@@ -187642,6 +188012,52 @@
     "sourceKey": "ref-1520d99c4dda941c",
     "perspectives": [
       "Academic / reference"
+    ]
+  },
+  {
+    "id": "s-tx-raiderland-native-american-student-association-2-20261201",
+    "title": "Wyoming Indian Schools",
+    "url": "https://kweksociety.org/project/wyoming-indian-schools/",
+    "publisher": "The Kwek Society",
+    "type": "Organization account documenting support from the association’s student members in 2019",
+    "topics": [
+      "Texas Tech University, Lubbock, Texas"
+    ],
+    "accessed": "2026-12-01",
+    "contentReviewedAt": "2026-12-01",
+    "annotation": "The Kwek Society describes a 2019 project supported by students from the Raiderland Native American Student Association.",
+    "contentReviewScope": "The Kwek Society describes a 2019 project supported by students from the Raiderland Native American Student Association.",
+    "countsTowardMinimum": false,
+    "nations": [
+      {
+        "name": "Raiderland Native American Student Association",
+        "slug": "raiderland-native-american-student-association"
+      }
+    ],
+    "profileContexts": [
+      {
+        "profileName": "Raiderland Native American Student Association",
+        "profileSlug": "raiderland-native-american-student-association",
+        "profileOriginalId": null,
+        "sourceId": "s-tx-raiderland-native-american-student-association-2-20261201",
+        "profileAnchor": "source-2",
+        "title": "Wyoming Indian Schools",
+        "url": "https://kweksociety.org/project/wyoming-indian-schools/",
+        "publisher": "The Kwek Society",
+        "type": "Organization account documenting support from the association’s student members in 2019",
+        "topics": [
+          "Texas Tech University, Lubbock, Texas"
+        ],
+        "accessed": "2026-12-01",
+        "contentReviewedAt": "2026-12-01",
+        "annotation": "The Kwek Society describes a 2019 project supported by students from the Raiderland Native American Student Association.",
+        "contentReviewScope": "The Kwek Society describes a 2019 project supported by students from the Raiderland Native American Student Association.",
+        "countsTowardMinimum": false
+      }
+    ],
+    "sourceKey": "ref-e847a0b3ac143998",
+    "perspectives": [
+      "Other / see annotation"
     ]
   },
   {
