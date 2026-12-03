@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2470,
+    "selectedProfiles": 2474,
     "existingApache": 1,
-    "newProfileTreatments": 2469,
-    "newTreatmentsWithPhotographs": 2297,
+    "newProfileTreatments": 2473,
+    "newTreatmentsWithPhotographs": 2301,
     "decorativeTreatmentsAwaitingPhotographs": 172,
     "autoEnrolledThisBuild": []
   },
@@ -26749,6 +26749,75 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 15
+    },
+    {
+      "slug": "coeur-dalene-tribal-school",
+      "name": "Coeur d’Alene Tribal School",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 231,
+      "angle": -42,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "idaho-desmet-tribal-school-area",
+          "title": "Coeur d’Alene Tribal School area, DeSmet",
+          "alt": "Aerial view of the school area, with buildings, open grounds, and surrounding fields in DeSmet.",
+          "scope": "USDA aerial photography centered on the school location documented by the National Center for Education Statistics.",
+          "profileSlugs": [
+            "coeur-dalene-tribal-school"
+          ],
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+          "creator": "USDA National Agriculture Imagery Program / USGS National Map",
+          "date": "2021",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-03",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-116.918999%2C47.144818%2C-116.910999%2C47.149818&bboxSR=4326&imageSR=3857&size=1340%2C1220&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B52961%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "credit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "About Coeur d’Alene Tribal School",
+              "url": "https://cdatribalschool.org/about/"
+            },
+            {
+              "title": "Coeur d’Alene Tribal School",
+              "url": "https://libraries.idaho.gov/idaho-library-directory/listing/coeur-dalene-tribal-school/"
+            }
+          ],
+          "asset": "assets/profile-visuals/idaho-desmet-tribal-school-area.jpg",
+          "cardAsset": "assets/profile-visuals/idaho-desmet-tribal-school-area-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 1202,
+              "bytes": 317779,
+              "sha256": "53205ff851221b83e5d30189799da215d79e1b5d8f6dd9da202d4a9dd2624a3f"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 619,
+              "bytes": 105032,
+              "sha256": "0914d33c3b997221d2350d78361e568af95b3552bfb75fdb54326cd0777a54f4"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:231;--profile-angle:-42deg;--profile-photo:url(\"../../assets/profile-visuals/idaho-desmet-tribal-school-area.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "coeur-dalene-tribe",
@@ -97530,6 +97599,71 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "niimiipuu-language-program",
+      "name": "Niimiipuu Language Program",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 6,
+      "angle": -80,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "idaho-university-campus",
+          "title": "University of Idaho Administration Building",
+          "alt": "The University of Idaho’s brick Administration Building in Moscow.",
+          "scope": "The University of Idaho campus in Moscow. The university library documents a Nez Perce language class taught on campus in 2001.",
+          "profileSlugs": [
+            "niimiipuu-language-program"
+          ],
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "creator": "Apstrinka",
+          "date": "2017-09-23",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-03",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:University_of_Idaho_Administration_Building.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/University_of_Idaho_Administration_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Apstrinka / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Apstrinka / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Language Program and Some Lessons",
+              "url": "https://cdil.lib.uidaho.edu/nimiipuu-l3/culture/language-program.html"
+            }
+          ],
+          "asset": "assets/profile-visuals/idaho-university-campus.jpg",
+          "cardAsset": "assets/profile-visuals/idaho-university-campus-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 880,
+              "bytes": 256964,
+              "sha256": "3c2858429f247d65ec0af7a95e43cd9c8f51d486bcd8ed3103b4fad7d8d06341"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 453,
+              "bytes": 68287,
+              "sha256": "9c7a0e3aab6b8ede20a7ecbe45b726a71f5d113c9e3892d73a52d8f6a44cf775"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:6;--profile-angle:-80deg;--profile-photo:url(\"../../assets/profile-visuals/idaho-university-campus.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "niisaachewan-anishinaabe-nation",
       "name": "Niisaachewan Anishinaabe Nation",
       "originalId": null,
@@ -105258,6 +105392,71 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:348;--profile-angle:18deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-saxman-satellite-2025.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "original-boise-valley-people-llc",
+      "name": "Original Boise Valley People, LLC",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 137,
+      "angle": 62,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "idaho-boise-city-hall-bell",
+          "title": "Central School bell at Boise City Hall",
+          "alt": "The historic Central School bell on display at Boise City Hall.",
+          "scope": "The historic bell at Boise City Hall, where the organizers held the opening of the 2018 Return of the Boise Valley People.",
+          "profileSlugs": [
+            "original-boise-valley-people-llc"
+          ],
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "creator": "Tamanoeconomico",
+          "date": "2018-11-24",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-03",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_School_Bell_(Boise_City_Hall).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Central_School_Bell_%28Boise_City_Hall%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Tamanoeconomico / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Tamanoeconomico / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Events",
+              "url": "https://www.obvp.org/events"
+            }
+          ],
+          "asset": "assets/profile-visuals/idaho-boise-city-hall-bell.jpg",
+          "cardAsset": "assets/profile-visuals/idaho-boise-city-hall-bell-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 880,
+              "bytes": 292162,
+              "sha256": "f34fc8232869c3cc2f21373747a5963109cbaebde9143a4d8aafc0465a0775bb"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 453,
+              "bytes": 83458,
+              "sha256": "0a00c413c36093748782e20e49ba33a253fda0646e9f1d56dc08ccb36e72851f"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:137;--profile-angle:62deg;--profile-photo:url(\"../../assets/profile-visuals/idaho-boise-city-hall-bell.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -146970,6 +147169,75 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:242;--profile-angle:15deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-twin-hills-satellite-2025.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "twin-rivers-hatchery",
+      "name": "Twin Rivers Hatchery",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 288,
+      "angle": -24,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "idaho-moyie-river",
+          "title": "Moyie River in Boundary County",
+          "alt": "A wooden dock extends over the water, with a forested bank beyond.",
+          "scope": "The Moyie River in the Bonners Ferry Ranger District. The hatchery is located at the river’s confluence with the Kootenai, near Bonners Ferry.",
+          "profileSlugs": [
+            "twin-rivers-hatchery"
+          ],
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Moyie_River_(53641110324).jpg#Licensing",
+          "creator": "Cheryl Hogan / USDA Forest Service",
+          "date": "2024-04-08",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-03",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moyie_River_(53641110324).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Moyie_River_%2853641110324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Cheryl Hogan / USDA Forest Service / Wikimedia Commons · Public domain (U.S.) (resized)",
+          "cardCredit": "Cheryl Hogan / USDA Forest Service / Wikimedia Commons · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "Burbot Across the Border",
+              "url": "https://www.fws.gov/story/2022-09/burbot-across-border"
+            },
+            {
+              "title": "EA-1901: Kootenai River White Sturgeon and Burbot Hatcheries Project",
+              "url": "https://www.energy.gov/nepa/ea-1901-kootenai-river-white-sturgeon-and-burbot-hatcheries-project-bonners-ferry-boundary"
+            }
+          ],
+          "asset": "assets/profile-visuals/idaho-moyie-river.jpg",
+          "cardAsset": "assets/profile-visuals/idaho-moyie-river-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 990,
+              "height": 1320,
+              "bytes": 339700,
+              "sha256": "0245c81f51c4759e56f8a8c263d70075584d5a4e658e4e16d61916aaf7ffc6bd"
+            },
+            "cardAsset": {
+              "width": 510,
+              "height": 680,
+              "bytes": 95908,
+              "sha256": "8ad6f429c7bf197f60989d63f25200120c0ab3caa65df68e002bdc931c30b35b"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:288;--profile-angle:-24deg;--profile-photo:url(\"../../assets/profile-visuals/idaho-moyie-river.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
