@@ -53,18 +53,31 @@ export function renderResearchStudy(study) {
     '" width="'+image.width+'" height="'+image.height+'" loading="lazy" decoding="async" style="max-width:100%;height:auto">'+
     '<figcaption><strong>'+escapeHTML(image.title)+'</strong>. '+escapeHTML(image.caption)+
     ' <a href="'+escapeHTML(image.source)+'">'+escapeHTML(image.creator)+'</a> · '+
-    '<a href="'+escapeHTML(image.rights)+'">'+escapeHTML(image.rightsLabel)+'</a>. Resized for the web.</figcaption></figure>';
+    '<a href="'+escapeHTML(image.rights)+'">'+escapeHTML(image.rightsLabel)+'</a>.'+
+    (image.reproduction === undefined ? ' Resized for the web.' :
+      (image.reproduction ? ' '+escapeHTML(image.reproduction) : ''))+'</figcaption></figure>';
   const sections = study.sections.map(section =>
     '<section id="'+escapeHTML(section.id)+'"><h2>'+escapeHTML(section.heading)+'</h2>'+
     section.paragraphs.map(paragraph => '<p>'+escapeHTML(paragraph.text)+' '+
       paragraph.sources.map(citation).join(' ')+'</p>').join('')+
     (section.image?figure(study.artwork[section.image]):'')+'</section>').join('');
+  const dates = study.timeline ?? [];
+  const timeline = dates.length ? '<section id="dated-events"><h2>Selected dates</h2><ol>'+dates.map(event => {
+    if (!Number.isInteger(event.year)) throw Error('Invalid study timeline year');
+    return '<li><strong>'+event.year+'</strong> '+escapeHTML(event.text)+' '+
+      event.sources.map(citation).join(' ')+'</li>';
+  }).join('')+'</ol></section>' : '';
+  const guides = study.relatedGuides ?? [];
+  const atlas = guides.length ? '<section id="atlas-guides"><h2>Explore the Atlas directory</h2><ul>'+guides.map(guide => {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(guide.slug)) throw Error('Invalid study directory slug');
+    return '<li><a href="../../nations/'+guide.slug+'/">'+escapeHTML(guide.title)+'</a></li>';
+  }).join('')+'</ul></section>' : '';
   const reading = study.sources.map(source =>
     '<li id="'+anchorId(source.id)+'"><a href="'+escapeHTML(source.url)+'">'+escapeHTML(source.title)+
     '</a> · '+escapeHTML(source.author)+'. '+escapeHTML(source.note)+'</li>').join('');
   return '<main id="main" class="wrap"><article class="prose"><p><a href="../../study-guides/#'+
     escapeHTML(study.key)+'">← Study guides</a></p><h1>'+escapeHTML(study.title)+'</h1><p>'+escapeHTML(study.intro)+'</p>'+
-    sections+'<section id="reading-questions"><h2>Questions for readers</h2><ol>'+
+    sections+timeline+atlas+'<section id="reading-questions"><h2>Questions for readers</h2><ol>'+
     study.questions.map(question => '<li>'+escapeHTML(question)+'</li>').join('')+
     '</ol></section><section id="sources"><h2>Sources and further reading</h2><ol>'+reading+'</ol></section>'+
     '</article></main>';
