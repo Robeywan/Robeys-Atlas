@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2487,
+    "selectedProfiles": 2493,
     "existingApache": 1,
-    "newProfileTreatments": 2486,
-    "newTreatmentsWithPhotographs": 2312,
+    "newProfileTreatments": 2492,
+    "newTreatmentsWithPhotographs": 2318,
     "decorativeTreatmentsAwaitingPhotographs": 174,
     "autoEnrolledThisBuild": []
   },
@@ -34801,6 +34801,75 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:265;--profile-angle:48deg;--profile-photo:url(\"../../assets/profile-visuals/sc-eastern-cherokee-southern-iroquois-and-united-tribes-of-south-carolina-aerial.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "eastern-niantic",
+      "name": "Eastern Niantic",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 332,
+      "angle": -39,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "ri-ninigret-pond",
+          "title": "Ninigret Pond in Charlestown",
+          "alt": "A rocky shore and water receding into fog at Ninigret Pond.",
+          "scope": "A coastal pond in Charlestown, Rhode Island. Historical accounts describe Eastern Niantic communities in this part of southwestern Rhode Island.",
+          "profileSlugs": [
+            "eastern-niantic"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Ninigret_Pond_in_Charlestown,_RI.JPG",
+          "creator": "Juliancolton",
+          "date": "2009-08-02",
+          "reviewedAt": "2026-12-04",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ninigret_Pond_in_Charlestown,_RI.JPG",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ninigret_Pond_in_Charlestown%2C_RI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Juliancolton / Wikimedia Commons · Public domain (resized)",
+          "cardCredit": "Juliancolton / Wikimedia Commons · Public domain (resized)",
+          "contextSources": [
+            {
+              "title": "Historic Contact: Early Relations Between Indian People and Colonists in Northeastern North America, 1524–1783",
+              "url": "https://irma.nps.gov/DataStore/FileSource/Get/2193370?filename=Historic_Contact%2C_Early_Relations_Between_Indian_People_and_Colonists_in_Northeastern_North_America%2C_1524-1783.pdf#page=115"
+            },
+            {
+              "title": "Historical and Architectural Resources of Charlestown, Rhode Island: A Preliminary Report",
+              "url": "https://preservation.ri.gov/sites/g/files/xkgbur406/files/pdfs_zips_downloads/survey_pdfs/charlestown.pdf#page=15"
+            }
+          ],
+          "asset": "assets/profile-visuals/ri-ninigret-pond.jpg",
+          "cardAsset": "assets/profile-visuals/ri-ninigret-pond-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 884,
+              "bytes": 89463,
+              "sha256": "608047cfc0d92a634f53f9e105fdabefdc5a706a48c802767ab708f643fe9eb5"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 455,
+              "bytes": 27014,
+              "sha256": "d01505c54743c5049210581192e49f7979ea70459cac1b1e4b5d28236393417c"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:332;--profile-angle:-39deg;--profile-photo:url(\"../../assets/profile-visuals/ri-ninigret-pond.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -85920,7 +85989,8 @@
         {
           "id": "c12-narragansett-photo",
           "profileSlugs": [
-            "narragansett"
+            "narragansett",
+            "narragansett-indian-church"
           ],
           "mediaType": "photograph",
           "title": "Narragansett Indian Church in Charlestown",
@@ -85979,6 +86049,80 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "narragansett-indian-church",
+      "name": "Narragansett Indian Church",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 39,
+      "angle": 39,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "c12-narragansett-photo",
+          "profileSlugs": [
+            "narragansett",
+            "narragansett-indian-church"
+          ],
+          "mediaType": "photograph",
+          "title": "Narragansett Indian Church in Charlestown",
+          "creator": "Magicpiano",
+          "archive": "Wikimedia Commons; photographer’s item-specific identification and explicit license body inspected",
+          "date": "November 8,2019 (item record)",
+          "credit": "Magicpiano / Wikimedia Commons. CC BY-SA 4.0.",
+          "cardCredit": "Photo: Magicpiano · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NarragansettRes_StoneChurch.jpg",
+          "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/NarragansettRes_StoneChurch.jpg/960px-NarragansettRes_StoneChurch.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20191109175435",
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/NarragansettRes_StoneChurch.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "reviewedAt": "2026-10-28",
+          "alt": "Stone Narragansett Indian Church with two white doors and a sign above the window, among autumn trees.",
+          "scope": "A dated exterior of the stone church in the Narragansett historic village. The Tribe’s perseverance history specifically identifies the Indian Meeting House/Church as a former setting for community meetings. Not an image of a ceremony, all Narragansett religious practice or a current boundary/title claim. Complete available retrieved JPEG imported unchanged. Background/card CSS crops and overlays affect presentation; the opened page retains the complete available frame proportionally.",
+          "contextSources": [
+            {
+              "title": "Perseverance — meetings, community organization and the Longhouse",
+              "url": "https://narragansettindiannation.org/history/perseverance/",
+              "inspectionScope": "Selected Reservations and Wompesu, Illegal Detribalization, Perseverance, and The Longhouse units, web-reader lines108–124. Later land claims, federal recognition, present totals and membership rules not used."
+            }
+          ],
+          "asset": "assets/profile-visuals/c10-narragansett-photo.jpg",
+          "cardAsset": "assets/profile-visuals/c10-narragansett-photo.jpg",
+          "recordInspection": "Exact item description, creator, date, source and media-specific license body read in normal HTTP 200 metadata page; footer metadata CC0 is not the reuse basis.",
+          "status": "actual-available-frame-inspected-ready",
+          "reproductionNote": "Root retrieved the exact provider-exposed 960 × 637 available frame normally with HTTP 200. This researcher individually viewed the complete file with view_image. Larger linked original pixels were not retrieved or inspected. No new pixel crop, retouching, colorization or generation; JPEG bytes retained. Card/background CSS crops and overlays must be disclosed while the opened-page image preserves the full available frame proportionally. Complete available retrieved JPEG imported unchanged.",
+          "accessLimits": "No museum interior, ceremony, collection object, named person, current conditions, leadership authority or private record inspected through the image. Reuse does not imply photographer/community endorsement or newly licensed separately owned artwork.",
+          "width": 960,
+          "height": 637,
+          "retrievedSourceSha256": "1a386f044883efb2c0f73b859136c4a5fcf2b09426bba8d484f0f9eaab382c06",
+          "inputFileSha256": "1a386f044883efb2c0f73b859136c4a5fcf2b09426bba8d484f0f9eaab382c06",
+          "assetSha256": "1a386f044883efb2c0f73b859136c4a5fcf2b09426bba8d484f0f9eaab382c06",
+          "fileInspection": {
+            "decoded": true,
+            "visuallyInspected": true,
+            "tool": "view_image",
+            "date": "2026-10-28",
+            "width": 960,
+            "height": 637,
+            "fullAvailableFrame": true,
+            "sha256": "1a386f044883efb2c0f73b859136c4a5fcf2b09426bba8d484f0f9eaab382c06"
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:39;--profile-angle:39deg;--profile-photo:url(\"../../assets/profile-visuals/c10-narragansett-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "narsaq",
@@ -114437,6 +114581,71 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "pokanoket",
+      "name": "Pokanoket",
+      "originalId": 300,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 77,
+      "angle": -31,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "ri-mount-hope-bay",
+          "title": "Mount Hope Bridge and the bay",
+          "alt": "A green suspension bridge spans the blue waters of Mount Hope Bay.",
+          "scope": "Mount Hope Bay in eastern Rhode Island. Brown University’s land-transfer account documents Pokanoket ties to the Mount Hope area in Bristol.",
+          "profileSlugs": [
+            "pokanoket"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "creator": "John McDaid",
+          "date": "2008-01-12",
+          "reviewedAt": "2026-12-04",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Hope_Bridge-1.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Mount_Hope_Bridge-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "John McDaid / Wikimedia Commons · CC BY-SA 2.0 (resized)",
+          "cardCredit": "John McDaid / Wikimedia Commons · CC BY-SA 2.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Brown Transfers Land in Bristol to Preservation Trust Established by Pokanoket Tribe",
+              "url": "https://www.brown.edu/news/2024-11-15/bristol-land"
+            }
+          ],
+          "asset": "assets/profile-visuals/ri-mount-hope-bay.jpg",
+          "cardAsset": "assets/profile-visuals/ri-mount-hope-bay-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 990,
+              "bytes": 194614,
+              "sha256": "c308be5bb56574fa567b48be707edd4fbf9f4629b593e00d444df76962d4212f"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 52633,
+              "sha256": "2bb317ac2f703c7e95f91b7d9efaa0c91bdfae29363cfc515bb02d59aa833fbd"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:77;--profile-angle:-31deg;--profile-photo:url(\"../../assets/profile-visuals/ri-mount-hope-bay.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "pompton-indian-community",
       "name": "Pompton Indian Community",
       "originalId": null,
@@ -120000,6 +120209,71 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "rhode-island-indian-council",
+      "name": "Rhode Island Indian Council",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 179,
+      "angle": 72,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "ri-indian-council-broad-street",
+          "title": "Broad Street in Providence",
+          "alt": "Aerial view of Broad Street and the surrounding neighborhood in Providence.",
+          "scope": "Broad Street in Providence, where Rhode Island’s registry locates the council’s principal office. USDA aerial photography from 2023.",
+          "profileSlugs": [
+            "rhode-island-indian-council"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+          "creator": "USDA National Agriculture Imagery Program / USGS National Map",
+          "date": "2023",
+          "reviewedAt": "2026-12-04",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-71.420541%2C41.800289%2C-71.416541%2C41.803089&bboxSR=4326&imageSR=3857&size=1340%2C1220&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B164935%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "credit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "Rhode Island Indian Council, Inc.",
+              "url": "https://business.sos.ri.gov/CorpWeb/CorpSearch/CorpSummary.aspx?FEIN=000028379"
+            }
+          ],
+          "asset": "assets/profile-visuals/ri-indian-council-broad-street.jpg",
+          "cardAsset": "assets/profile-visuals/ri-indian-council-broad-street-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 1202,
+              "bytes": 395183,
+              "sha256": "3a0fd0330f8e5d125f8de7f232ea6dbd554b92ea57d6fc535fb7fdd917b3bddd"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 619,
+              "bytes": 137077,
+              "sha256": "67c366cb6b8362b5bc9a74c25b410df14a4385fecb23a73df5d710ef126a7dd7"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:179;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/ri-indian-council-broad-street.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "rigolet",
       "name": "Rigolet",
       "originalId": null,
@@ -125537,6 +125811,75 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:195;--profile-angle:49deg;--profile-photo:url(\"../../assets/profile-visuals/bc-photo-seabird-island-indian-band.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "seaconke-wampanoag-tribe",
+      "name": "Seaconke Wampanoag Tribe",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 287,
+      "angle": 5,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "ri-seekonk-river",
+          "title": "Seekonk River in Providence",
+          "alt": "A view across blue water with low shorelines, trees, and docks.",
+          "scope": "The Seekonk River from George Redman Linear Park in Providence. The group describes its name in connection with the Seaconke Plain and lists a Providence mailing contact.",
+          "profileSlugs": [
+            "seaconke-wampanoag-tribe"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "creator": "Waz8",
+          "date": "2016-07-04",
+          "reviewedAt": "2026-12-04",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seekonk_River_viewed_from_the_George_Redman_Linear_Park.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Seekonk_River_viewed_from_the_George_Redman_Linear_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Waz8 / Wikimedia Commons · CC0 1.0 (resized)",
+          "cardCredit": "Waz8 / Wikimedia Commons · CC0 1.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Seaconke Wampanoag Tribe",
+              "url": "https://www.seaconkewampanoag.org/"
+            },
+            {
+              "title": "Contact the Seaconke Wampanoag Tribe",
+              "url": "https://www.seaconkewampanoag.org/contact"
+            }
+          ],
+          "asset": "assets/profile-visuals/ri-seekonk-river.jpg",
+          "cardAsset": "assets/profile-visuals/ri-seekonk-river-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 743,
+              "bytes": 199830,
+              "sha256": "fd130420e615373405caa8171d8119e009be84588ead1e333e0d56de6ea4be13"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 383,
+              "bytes": 52854,
+              "sha256": "8fa51c833f5976e3e22484dd73e03c9de7500f167904321b6ac219daa0029234"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:287;--profile-angle:5deg;--profile-photo:url(\"../../assets/profile-visuals/ri-seekonk-river.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -143858,6 +144201,71 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "tomaquag-museum",
+      "name": "Tomaquag Museum",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 295,
+      "angle": -34,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "ri-tomaquag-museum-area",
+          "title": "Tomaquag Museum area in Exeter",
+          "alt": "Aerial view of a road and buildings among trees and fields in Exeter.",
+          "scope": "The Summit Road area in Exeter, where Tomaquag Museum lists its visitor location. USDA aerial photography from 2023.",
+          "profileSlugs": [
+            "tomaquag-museum"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+          "creator": "USDA National Agriculture Imagery Program / USGS National Map",
+          "date": "2023",
+          "reviewedAt": "2026-12-04",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-71.702172%2C41.554505%2C-71.694572%2C41.559905&bboxSR=4326&imageSR=3857&size=1340%2C1220&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B164964%2C164966%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "credit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "Plan Your Visit",
+              "url": "https://www.tomaquagmuseum.org/plan-your-visit"
+            }
+          ],
+          "asset": "assets/profile-visuals/ri-tomaquag-museum-area.jpg",
+          "cardAsset": "assets/profile-visuals/ri-tomaquag-museum-area-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 1202,
+              "bytes": 483412,
+              "sha256": "1bb8a345263f1146fefdfb41ad8493f21d7310850f4c24dd5dbe0472277d704b"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 619,
+              "bytes": 149331,
+              "sha256": "a9823ecc66a4ff1a698bb5b7e62db502f54cd3c5aaab4555e9a2e721ec5661e8"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:295;--profile-angle:-34deg;--profile-photo:url(\"../../assets/profile-visuals/ri-tomaquag-museum-area.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "tomotley",
