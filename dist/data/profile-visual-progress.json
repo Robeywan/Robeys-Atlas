@@ -3,11 +3,11 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2519,
+    "selectedProfiles": 2527,
     "existingApache": 1,
-    "newProfileTreatments": 2518,
-    "newTreatmentsWithPhotographs": 2343,
-    "decorativeTreatmentsAwaitingPhotographs": 175,
+    "newProfileTreatments": 2526,
+    "newTreatmentsWithPhotographs": 2349,
+    "decorativeTreatmentsAwaitingPhotographs": 177,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -584,6 +584,72 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "abenaki-circle-of-courage-inc",
+      "name": "Abenaki Circle of Courage, Inc.",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 259,
+      "angle": 72,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-missisquoi-cranberry-wetland",
+          "title": "Missisquoi National Wildlife Refuge",
+          "alt": "A wetland bordered by trees in fall color.",
+          "scope": "The Cranberry wetland at Missisquoi National Wildlife Refuge, shown as landscape context for the Swanton area.",
+          "profileSlugs": [
+            "abenaki-nation-of-missisquoi",
+            "abenaki-circle-of-courage-inc"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cranberry_pool_2011_(1)_(6537929519).jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cranberry_pool_2011_(1)_(6537929519).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cranberry_pool_2011_%281%29_%286537929519%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "U. S. Fish and Wildlife Service - Northeast Region",
+          "date": "2011-09-26",
+          "reviewedAt": "2026-12-04",
+          "credit": "U. S. Fish and Wildlife Service - Northeast Region / Wikimedia Commons · Public domain (resized)",
+          "cardCredit": "U. S. Fish and Wildlife Service - Northeast Region / Wikimedia Commons · Public domain (resized)",
+          "contextSources": [
+            {
+              "title": "Abenaki Nation of Missisquoi",
+              "url": "https://abenakination.com/"
+            }
+          ],
+          "asset": "assets/profile-visuals/vt-missisquoi-cranberry-wetland.jpg",
+          "cardAsset": "assets/profile-visuals/vt-missisquoi-cranberry-wetland-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 880,
+              "bytes": 308953,
+              "sha256": "5ee9e25f96a5f4ad98c6bead6f7e058c7f918698acbe41a97c9227c700557a21"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 453,
+              "bytes": 79034,
+              "sha256": "0d4875f29dce06296c1b844fe4c708f11f4eabed07e7cd70bfc841487a2bfe52"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:259;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/vt-missisquoi-cranberry-wetland.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "abenaki-helping-abenaki",
       "name": "Abenaki Helping Abenaki",
       "originalId": null,
@@ -669,7 +735,8 @@
           "alt": "A wetland bordered by trees in fall color.",
           "scope": "The Cranberry wetland at Missisquoi National Wildlife Refuge, shown as landscape context for the Swanton area.",
           "profileSlugs": [
-            "abenaki-nation-of-missisquoi"
+            "abenaki-nation-of-missisquoi",
+            "abenaki-circle-of-courage-inc"
           ],
           "mediaType": "photograph",
           "rightsLabel": "Public domain",
@@ -48566,6 +48633,29 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "herring-pond-wampanoag-tribe",
+      "name": "Herring Pond Wampanoag Tribe",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 353,
+      "angle": -26,
+      "composition": "ribbon",
+      "images": [],
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:353;--profile-angle:-26deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "hesquiaht-first-nation",
       "name": "Hesquiaht First Nation",
       "originalId": null,
@@ -75563,6 +75653,71 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "mashpee-wampanoag-tribe",
+      "name": "Mashpee Wampanoag Tribe",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 161,
+      "angle": 0,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "ma-mashpee-wampanoag-museum",
+          "title": "Mashpee Wampanoag Museum",
+          "alt": "The exterior of the historic Bourne-Avant House.",
+          "scope": "The Bourne-Avant House in Mashpee is the building identified by the tribe as its museum.",
+          "profileSlugs": [
+            "mashpee-wampanoag-tribe"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MashpeeMA_AvantHouse.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/MashpeeMA_AvantHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Magicpiano",
+          "date": "2016-11-04 11:11:23",
+          "reviewedAt": "2026-12-04",
+          "credit": "Magicpiano · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Magicpiano · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Mashpee Wampanoag Museum",
+              "url": "https://mashpeewampanoagtribe-nsn.gov/museum"
+            }
+          ],
+          "asset": "assets/profile-visuals/ma-mashpee-wampanoag-museum.jpg",
+          "cardAsset": "assets/profile-visuals/ma-mashpee-wampanoag-museum-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1024,
+              "height": 680,
+              "bytes": 258937,
+              "sha256": "82d6cd63cd03f5edb30d1265dd1c8086e4e55eb14b151998136f3837694e934a"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 510,
+              "bytes": 142277,
+              "sha256": "2dea6cdac8cd28e56486f93bd636f48c22cf88d8f00d20474045dc91e6392d4b"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:161;--profile-angle:0deg;--profile-photo:url(\"../../assets/profile-visuals/ma-mashpee-wampanoag-museum.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "mashteuiatsh",
       "name": "Mashteuiatsh",
       "originalId": null,
@@ -75640,7 +75795,8 @@
         {
           "id": "c12-massachusett-photo",
           "profileSlugs": [
-            "massachusett"
+            "massachusett",
+            "massachusett-tribe-at-ponkapoag"
           ],
           "mediaType": "photograph",
           "title": "Neponset River in Dorchester",
@@ -75699,6 +75855,80 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "massachusett-tribe-at-ponkapoag",
+      "name": "Massachusett Tribe at Ponkapoag",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 226,
+      "angle": 8,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "c12-massachusett-photo",
+          "profileSlugs": [
+            "massachusett",
+            "massachusett-tribe-at-ponkapoag"
+          ],
+          "mediaType": "photograph",
+          "title": "Neponset River in Dorchester",
+          "creator": "ButteBag",
+          "archive": "Wikimedia Commons; photographer’s item-specific identification and explicit license body inspected",
+          "date": "October 22,2017 (item record)",
+          "credit": "ButteBag / Wikimedia Commons. CC BY-SA 4.0.",
+          "cardCredit": "Photo: ButteBag · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neponset_River_in_Dorchester.jpg",
+          "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Neponset_River_in_Dorchester.jpg/960px-Neponset_River_in_Dorchester.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20171110173051",
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Neponset_River_in_Dorchester.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "reviewedAt": "2026-10-28",
+          "alt": "The Neponset River in Dorchester between banks of autumn trees under a blue sky.",
+          "scope": "A modern Neponset River landscape in Dorchester. The Tribe at Ponkapoag’s own Neponset history and removal essay explicitly connect its community history with Neponset/Milton/Dorchester. Not a reconstructed precolonial scene, legal boundary, proof of ownership or image of current members. Complete available retrieved JPEG imported unchanged. Background/card CSS crops and overlays affect presentation; the opened page retains the complete available frame proportionally.",
+          "contextSources": [
+            {
+              "title": "History of the Neponset Band of the Indigenous Massachusett Tribe",
+              "url": "https://massachusetttribe.org/the-history-of-the-neponset",
+              "inspectionScope": "Complete short main Neponset historical prose after the heading and before Tribal History links; synthesis limited to community relationships and livelihoods. Numerical epidemic/migration estimates and images not used."
+            }
+          ],
+          "asset": "assets/profile-visuals/c10-massachusett-photo.jpg",
+          "cardAsset": "assets/profile-visuals/c10-massachusett-photo.jpg",
+          "recordInspection": "Exact item description, creator, date, source and media-specific license body read in normal HTTP 200 metadata page; footer metadata CC0 is not the reuse basis.",
+          "status": "actual-available-frame-inspected-ready",
+          "reproductionNote": "Root retrieved the exact provider-exposed 960 × 720 available frame normally with HTTP 200. This researcher individually viewed the complete file with view_image. Larger linked original pixels were not retrieved or inspected. No new pixel crop, retouching, colorization or generation; JPEG bytes retained. Card/background CSS crops and overlays must be disclosed while the opened-page image preserves the full available frame proportionally. Complete available retrieved JPEG imported unchanged.",
+          "accessLimits": "No museum interior, ceremony, collection object, named person, current conditions, leadership authority or private record inspected through the image. Reuse does not imply photographer/community endorsement or newly licensed separately owned artwork.",
+          "width": 960,
+          "height": 720,
+          "retrievedSourceSha256": "b9b3b23e8304f67797e62a7a38e7384aeb86477ecbf980cb1878be9d2c0cc665",
+          "inputFileSha256": "b9b3b23e8304f67797e62a7a38e7384aeb86477ecbf980cb1878be9d2c0cc665",
+          "assetSha256": "b9b3b23e8304f67797e62a7a38e7384aeb86477ecbf980cb1878be9d2c0cc665",
+          "fileInspection": {
+            "decoded": true,
+            "visuallyInspected": true,
+            "tool": "view_image",
+            "date": "2026-10-28",
+            "width": 960,
+            "height": 720,
+            "fullAvailableFrame": true,
+            "sha256": "b9b3b23e8304f67797e62a7a38e7384aeb86477ecbf980cb1878be9d2c0cc665"
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:226;--profile-angle:8deg;--profile-photo:url(\"../../assets/profile-visuals/c10-massachusett-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "massey-drive",
@@ -101293,6 +101523,29 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "north-american-indian-center-of-boston",
+      "name": "North American Indian Center of Boston",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 47,
+      "angle": -60,
+      "composition": "sweep",
+      "images": [],
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:47;--profile-angle:-60deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "north-bay-metis-council",
       "name": "North Bay Métis Council",
       "originalId": null,
@@ -115724,6 +115977,71 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:49;--profile-angle:11deg;--profile-photo:url(\"../../assets/profile-visuals/ri-fogland-beach-tiverton.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "pocumtuck",
+      "name": "Pocumtuck",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 22,
+      "angle": 37,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "ma-pocumtuck-sugarloaf-valley",
+          "title": "Connecticut River Valley from Mount Sugarloaf",
+          "alt": "The Connecticut River curves through open fields beneath wooded hills.",
+          "scope": "The central Connecticut River Valley viewed from Mount Sugarloaf in South Deerfield, part of the setting discussed in the Pocumtuck history.",
+          "profileSlugs": [
+            "pocumtuck"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connecticut_River_Valley_(8575464880).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Connecticut_River_Valley_%288575464880%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "U.S. Fish and Wildlife Service, Northeast Region",
+          "date": "2011-10-15",
+          "reviewedAt": "2026-12-04",
+          "credit": "U.S. Fish and Wildlife Service, Northeast Region · Wikimedia Commons · CC BY 2.0 (resized)",
+          "cardCredit": "U.S. Fish and Wildlife Service, Northeast Region · Wikimedia Commons · CC BY 2.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Pocumtuck People and History",
+              "url": "https://www.historic-deerfield.org/wp-content/uploads/2025/03/HD-Magazine-350-issue.pdf#page=5"
+            }
+          ],
+          "asset": "assets/profile-visuals/ma-pocumtuck-sugarloaf-valley.jpg",
+          "cardAsset": "assets/profile-visuals/ma-pocumtuck-sugarloaf-valley-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 900,
+              "bytes": 148702,
+              "sha256": "ba69020ff13a71b74ba15d51936b23990d6870e0d490022d15fda564e2634bdc"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 576,
+              "bytes": 62133,
+              "sha256": "afb06513362aabfc892d284ed759f49760687557ba701be7d7f65365c376c74d"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:22;--profile-angle:37deg;--profile-photo:url(\"../../assets/profile-visuals/ma-pocumtuck-sugarloaf-valley.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -134054,6 +134372,71 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "sokoki",
+      "name": "Sokoki",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 109,
+      "angle": 58,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-sokoki-brattleboro-historical-view",
+          "title": "Historic view across the Connecticut River toward Brattleboro",
+          "alt": "A color postcard view of Brattleboro, fields, and the Connecticut River.",
+          "scope": "A published 1905 postcard view of Brattleboro in southern Vermont, shown as landscape context for the wider Sokoki region.",
+          "profileSlugs": [
+            "sokoki"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_View_of_Brattleboro,_VT.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_View_of_Brattleboro,_VT.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bird%27s-eye_View_of_Brattleboro%2C_VT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Detroit Photographic Company (publisher)",
+          "date": "1905",
+          "reviewedAt": "2026-12-04",
+          "credit": "Detroit Photographic Company (publisher) · Wikimedia Commons · Public domain (U.S.) (resized)",
+          "cardCredit": "Detroit Photographic Company (publisher) · Wikimedia Commons · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "Locating “Wissatinnewag”",
+              "url": "https://www.westfield.ma.edu/historical-journal/wp-content/uploads/2018/06/Bruchac-and-Thomas-winter-2006-combined.pdf#page=3"
+            }
+          ],
+          "asset": "assets/profile-visuals/vt-sokoki-brattleboro-historical-view.jpg",
+          "cardAsset": "assets/profile-visuals/vt-sokoki-brattleboro-historical-view-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 942,
+              "height": 501,
+              "bytes": 182223,
+              "sha256": "53b0f8b1203ed62b0559239bec64489cbe2aff0c8ce9f8e77f1d70a1f05ae1a1"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 408,
+              "bytes": 135576,
+              "sha256": "3dfaf2b3ff645461ff05173893a2985cc6ae6226e7029f685269003a699a9736"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:109;--profile-angle:58deg;--profile-photo:url(\"../../assets/profile-visuals/vt-sokoki-brattleboro-historical-view.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "solomon",
@@ -155339,6 +155722,71 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "wampanoag-tribe-of-gay-head-aquinnah",
+      "name": "Wampanoag Tribe of Gay Head (Aquinnah)",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 34,
+      "angle": -11,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "ma-aquinnah-clay-cliffs",
+          "title": "Aquinnah cliffs on Martha’s Vineyard",
+          "alt": "Coastal cliffs above the beach and ocean near Aquinnah.",
+          "scope": "The Aquinnah cliffs on the western end of Martha’s Vineyard, shown as landscape context for the community’s location.",
+          "profileSlugs": [
+            "wampanoag-tribe-of-gay-head-aquinnah"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "CC BY 2.5",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.5/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gay_Head_Cliffs_-_Aquinnah_-_Martha%27s_Vineyard_-_MA_-_USA.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gay_Head_Cliffs_-_Aquinnah_-_Martha%27s_Vineyard_-_MA_-_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Alberto Fernandez Fernandez",
+          "date": "2006-07",
+          "reviewedAt": "2026-12-04",
+          "credit": "Alberto Fernandez Fernandez · Wikimedia Commons · CC BY 2.5 (resized)",
+          "cardCredit": "Alberto Fernandez Fernandez · Wikimedia Commons · CC BY 2.5 (resized)",
+          "contextSources": [
+            {
+              "title": "Wampanoag Tribe of Gay Head (Aquinnah)",
+              "url": "https://wampanoagtribe-nsn.gov/"
+            }
+          ],
+          "asset": "assets/profile-visuals/ma-aquinnah-clay-cliffs.jpg",
+          "cardAsset": "assets/profile-visuals/ma-aquinnah-clay-cliffs-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 880,
+              "bytes": 212937,
+              "sha256": "d50fb818e12d1c2d11e5d501cd04d5f0ed9a18cb7cf5fc04afaceada27123c9a"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 512,
+              "bytes": 79978,
+              "sha256": "ebcc924ac95636e084fede57706e19c883bfdf427b1f207ad25567672e8dde98"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:34;--profile-angle:-11deg;--profile-photo:url(\"../../assets/profile-visuals/ma-aquinnah-clay-cliffs.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "wando",
