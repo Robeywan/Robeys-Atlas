@@ -1,17 +1,14 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
     "selectedProfiles": 2529,
     "existingApache": 1,
     "newProfileTreatments": 2528,
-    "newTreatmentsWithPhotographs": 2349,
-    "decorativeTreatmentsAwaitingPhotographs": 179,
-    "autoEnrolledThisBuild": [
-      "massachusetts-center-for-native-american-awareness",
-      "united-american-indians-of-new-england"
-    ]
+    "newTreatmentsWithPhotographs": 2353,
+    "decorativeTreatmentsAwaitingPhotographs": 175,
+    "autoEnrolledThisBuild": []
   },
   "treatments": [
     {
@@ -48644,14 +48641,60 @@
       "hue": 353,
       "angle": -26,
       "composition": "ribbon",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "ma-herring-pond-canal-at-sunset",
+          "title": "Cape Cod Canal in Bourne at sunset",
+          "alt": "A bridge over the Cape Cod Canal in silhouette with sunlight reflected on the water.",
+          "scope": "The Cape Cod Canal in Bourne provides regional landscape context for the Herring Pond Wampanoag community. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "herring-pond-wampanoag-tribe"
+          ],
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://www.dvidshub.net/about/copyright",
+          "sourceUrl": "https://www.dvidshub.net/image/6363560/cape-bridges-sunset",
+          "sourceImageUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2009/6363560/1000w_q95.jpg",
+          "creator": "AnnMarie Harvie",
+          "date": "2007-02-15",
+          "reviewedAt": "2026-12-05",
+          "credit": "AnnMarie Harvie · U.S. Army Corps of Engineers via DVIDS · Public domain (U.S.) (resized)",
+          "cardCredit": "AnnMarie Harvie · U.S. Army Corps of Engineers via DVIDS · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "Herring Pond Wampanoag Tribe",
+              "url": "https://www.herringpondtribe.org/"
+            },
+            {
+              "title": "Massachusetts Executive Order No. 637",
+              "url": "https://www.mass.gov/doc/executive-order-herring-pond-wampanoag-tribe/download#page=2"
+            }
+          ],
+          "asset": "assets/profile-visuals/ma-herring-pond-canal-at-sunset.jpg",
+          "cardAsset": "assets/profile-visuals/ma-herring-pond-canal-at-sunset-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1000,
+              "height": 804,
+              "bytes": 89859,
+              "sha256": "90ec0f84d8a47ba5d67a36765ad42b4ff81b7320e096efafaca838aba8e5d909"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 617,
+              "bytes": 52548,
+              "sha256": "e5fb68db8dd28d0794f0c281f29f7e4b7b41df27c9a5ebf6abdefb4020b7e4c2"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:353;--profile-angle:-26deg;--profile-photo:none",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:353;--profile-angle:-26deg;--profile-photo:url(\"../../assets/profile-visuals/ma-herring-pond-canal-at-sunset.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -75942,14 +75985,60 @@
       "hue": 324,
       "angle": 5,
       "composition": "ribbon",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "ma-mcnaa-plug-pond",
+          "title": "Plug Pond (Lake Saltonstall), Haverhill",
+          "alt": "The grassy bank of Plug Pond with a leafless tree overlooking the water.",
+          "scope": "The center's Cultural-Traditional Arts page identifies Plug Pond in Haverhill as the site of its 2019 powwow.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "massachusetts-center-for-native-american-awareness"
+          ],
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Saltonstall,_Haverhill_MA.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Lake_Saltonstall%2C_Haverhill_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "John Phelan",
+          "date": "2022-11-24 13:39:58",
+          "reviewedAt": "2026-12-05",
+          "credit": "John Phelan · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "John Phelan · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Cultural-Traditional Arts",
+              "url": "https://www.mcnaa.org/cultural-arts"
+            },
+            {
+              "title": "Plug Pond (Lake Saltonstall) Recreation Area",
+              "url": "https://www.haverhillma.gov/parks-recreation-culture/recreation-department/plugs-pond/"
+            }
+          ],
+          "asset": "assets/profile-visuals/ma-mcnaa-plug-pond.jpg",
+          "cardAsset": "assets/profile-visuals/ma-mcnaa-plug-pond-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 990,
+              "bytes": 386271,
+              "sha256": "b0df58622b2115a67899eec30fb8796dc0ae3f994c45fbd591746db0c4892f76"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 576,
+              "bytes": 117952,
+              "sha256": "4b2edcf151a415aaefb5e5cb2cb0bc700716603be72114d6aeaf614722184672"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:324;--profile-angle:5deg;--profile-photo:none",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:324;--profile-angle:5deg;--profile-photo:url(\"../../assets/profile-visuals/ma-mcnaa-plug-pond.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -101557,14 +101646,56 @@
       "hue": 47,
       "angle": -60,
       "composition": "sweep",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "ma-naicob-jamaica-plain-library",
+          "title": "Boston Public Library's Jamaica Plain Branch",
+          "alt": "The west side of the Jamaica Plain Branch with a tree and a bench in front.",
+          "scope": "The library is shown as neighborhood context for the North American Indian Center of Boston's location in Jamaica Plain.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "north-american-indian-center-of-boston"
+          ],
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston_Public_Library_Jamaica_Plain_Branch;_west_side.JPG",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Boston_Public_Library_Jamaica_Plain_Branch%3B_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Emw",
+          "date": "2011-04-17 14:43:04",
+          "reviewedAt": "2026-12-05",
+          "credit": "Emw · Wikimedia Commons · CC BY-SA 3.0 (resized)",
+          "cardCredit": "Emw · Wikimedia Commons · CC BY-SA 3.0 (resized)",
+          "contextSources": [
+            {
+              "title": "North American Indian Center of Boston",
+              "url": "https://www.naicob.org/"
+            }
+          ],
+          "asset": "assets/profile-visuals/ma-naicob-jamaica-plain-library.jpg",
+          "cardAsset": "assets/profile-visuals/ma-naicob-jamaica-plain-library-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 990,
+              "bytes": 362269,
+              "sha256": "48ff851b1cc17f23564af50453a2c0977ce1fd3d70708ada55c07649d64c3bf5"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 576,
+              "bytes": 115149,
+              "sha256": "d101fe29ad4eae46c92faf1d697678ff36f5e7185df7176474d3f6323c26c414"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:47;--profile-angle:-60deg;--profile-photo:none",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:47;--profile-angle:-60deg;--profile-photo:url(\"../../assets/profile-visuals/ma-naicob-jamaica-plain-library.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -151744,14 +151875,56 @@
       "hue": 291,
       "angle": 16,
       "composition": "arc",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "ma-uaine-coles-hill-place",
+          "title": "Cole's Hill in Plymouth",
+          "alt": "Stone steps climb the grassy slope of Cole's Hill in Plymouth, Massachusetts.",
+          "scope": "United American Indians of New England identifies Cole's Hill in Plymouth as the gathering place for the National Day of Mourning.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "united-american-indians-of-new-england"
+          ],
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cole%27s_Hill_in_Plymouth_MA.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cole%27s_Hill_in_Plymouth_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Swampyank",
+          "date": "24 October 2009 (original upload date)",
+          "reviewedAt": "2026-12-05",
+          "credit": "Swampyank · Wikimedia Commons · CC BY-SA 3.0 (resized)",
+          "cardCredit": "Swampyank · Wikimedia Commons · CC BY-SA 3.0 (resized)",
+          "contextSources": [
+            {
+              "title": "United American Indians of New England",
+              "url": "https://uaine.org/"
+            }
+          ],
+          "asset": "assets/profile-visuals/ma-uaine-coles-hill-place.jpg",
+          "cardAsset": "assets/profile-visuals/ma-uaine-coles-hill-place-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 990,
+              "bytes": 318512,
+              "sha256": "257764ea317b7c59d0038773b5fdf971a6e2cfaf01c9f1f9530e5b577a35017d"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 576,
+              "bytes": 109787,
+              "sha256": "6dcabd422d2b37273635df405eacfa860ec38fd70fb37ec4b6ae4449f15977ee"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:291;--profile-angle:16deg;--profile-photo:none",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:291;--profile-angle:16deg;--profile-photo:url(\"../../assets/profile-visuals/ma-uaine-coles-hill-place.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
