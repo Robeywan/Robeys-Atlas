@@ -3,11 +3,11 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2529,
+    "selectedProfiles": 2531,
     "existingApache": 1,
-    "newProfileTreatments": 2528,
-    "newTreatmentsWithPhotographs": 2353,
-    "decorativeTreatmentsAwaitingPhotographs": 175,
+    "newProfileTreatments": 2530,
+    "newTreatmentsWithPhotographs": 2356,
+    "decorativeTreatmentsAwaitingPhotographs": 174,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -53328,14 +53328,60 @@
       "hue": 296,
       "angle": -58,
       "composition": "sweep",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "ma-ipn-westport-harbor",
+          "title": "Westport River harbor mouth, Massachusetts",
+          "alt": "Boats on the water beyond a rocky, grassy bank at the Westport River harbor mouth.",
+          "scope": "The Indigenous People’s Network lists programming at Wainer Woods in Westport. This coastal photo shows the wider Westport setting.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "indigenous-peoples-network"
+          ],
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbor_mouth,_Westport_MA.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Harbor_mouth%2C_Westport_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Mspice6",
+          "date": "2023-05-21",
+          "reviewedAt": "2026-12-05",
+          "credit": "Mspice6 · Wikimedia Commons · CC0 1.0 (resized)",
+          "cardCredit": "Mspice6 · Wikimedia Commons · CC0 1.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Indigenous People’s Network",
+              "url": "https://www.pocassetlandtrust.org/about/indigenous-peoples-network/"
+            },
+            {
+              "title": "Wainer Woods Farm",
+              "url": "https://www.pocassetlandtrust.org/land-sovereignty/wainer-woods/"
+            }
+          ],
+          "derivatives": {
+            "asset": {
+              "width": 750,
+              "height": 1000,
+              "bytes": 183289,
+              "sha256": "63a56a65a5c7f7cf4c83c9b3e662c07e192e0e44517d32415280784ff7577594"
+            },
+            "cardAsset": {
+              "width": 750,
+              "height": 1000,
+              "bytes": 156307,
+              "sha256": "335f0efc6215f7aa153714037acb3873cb5daa19629962e30c3f98d685645543"
+            }
+          },
+          "asset": "assets/profile-visuals/ma-ipn-westport-harbor.jpg",
+          "cardAsset": "assets/profile-visuals/ma-ipn-westport-harbor-card.jpg"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:296;--profile-angle:-58deg;--profile-photo:none",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:296;--profile-angle:-58deg;--profile-photo:url(\"../../assets/profile-visuals/ma-ipn-westport-harbor.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -105535,6 +105581,71 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "ohketeau-cultural-center",
+      "name": "Ohketeau Cultural Center",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 10,
+      "angle": -49,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "ma-ohketeau-ashfield-town-hall",
+          "title": "Ashfield Town Hall, Massachusetts",
+          "alt": "A white town hall tower with an open belfry in Ashfield, Massachusetts.",
+          "scope": "Ohketeau Cultural Center lists workshops in Ashfield. This photo shows the town hall in the community where those workshops take place.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "ohketeau-cultural-center"
+          ],
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashfield_Town_Hall_-_Ashfield,_Massachusetts_-_DSC06453.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ashfield_Town_Hall_-_Ashfield%2C_Massachusetts_-_DSC06453.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Daderot",
+          "date": "2017-06-03",
+          "reviewedAt": "2026-12-05",
+          "credit": "Daderot · Wikimedia Commons · CC0 1.0 (resized)",
+          "cardCredit": "Daderot · Wikimedia Commons · CC0 1.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Regalia Workshop Series",
+              "url": "https://www.ohketeau.org/events1/regalia-workshop-series"
+            }
+          ],
+          "derivatives": {
+            "asset": {
+              "width": 822,
+              "height": 1000,
+              "bytes": 148330,
+              "sha256": "2fe460a1dda21296e7ed7b2ef4d920061ab52c8a57131988c1aa9693a16dad27"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 934,
+              "bytes": 111971,
+              "sha256": "51424ba1c300729dce8bef64d1052b7d5a4791ccc6ffb001ed9557dc367fd59d"
+            }
+          },
+          "asset": "assets/profile-visuals/ma-ohketeau-ashfield-town-hall.jpg",
+          "cardAsset": "assets/profile-visuals/ma-ohketeau-ashfield-town-hall-card.jpg"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:10;--profile-angle:-49deg;--profile-photo:url(\"../../assets/profile-visuals/ma-ohketeau-ashfield-town-hall.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "ojibway-nation-of-saugeen",
       "name": "Ojibway Nation of Saugeen",
       "originalId": null,
@@ -152200,6 +152311,75 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:163;--profile-angle:-35deg;--profile-photo:url(\"../../assets/profile-visuals/ga-new-echota-state-historic-site-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "united-native-american-cultural-center",
+      "name": "United Native American Cultural Center",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 346,
+      "angle": 53,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "ma-unacc-rogers-field",
+          "title": "Rogers Field, Devens, Massachusetts",
+          "alt": "A lawn at Rogers Field with former Fort Devens buildings beyond it.",
+          "scope": "Rogers Field shows the Devens setting of the United Native American Cultural Center. The Devens annual report describes the center's home in a former Fort Devens building.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "united-native-american-cultural-center"
+          ],
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DevensMA_RogersField.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/DevensMA_RogersField.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Magicpiano",
+          "date": "2012",
+          "reviewedAt": "2026-12-05",
+          "credit": "Magicpiano · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Magicpiano · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "contextSources": [
+            {
+              "title": "United Native American Cultural Center",
+              "url": "https://www.unacc.org/"
+            },
+            {
+              "title": "Devens annual report, Celebrating Culture & Heritage",
+              "url": "https://malegislature.gov/Reports/56156/Devens_AR_2026.pdf#page=21"
+            }
+          ],
+          "derivatives": {
+            "asset": {
+              "width": 1024,
+              "height": 680,
+              "bytes": 179968,
+              "sha256": "176abd0086b14541c40d7863d6803590d372255f0aaea80673e45f6a55993c55"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 510,
+              "bytes": 81368,
+              "sha256": "928aedf185ace81a376addd863fe75fa20b3331069558391caae52b19b9fbfdb"
+            }
+          },
+          "asset": "assets/profile-visuals/ma-unacc-rogers-field.jpg",
+          "cardAsset": "assets/profile-visuals/ma-unacc-rogers-field-card.jpg"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:346;--profile-angle:53deg;--profile-photo:url(\"../../assets/profile-visuals/ma-unacc-rogers-field.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
