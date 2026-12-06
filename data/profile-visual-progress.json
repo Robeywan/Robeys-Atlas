@@ -3,13 +3,14 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2547,
+    "selectedProfiles": 2550,
     "existingApache": 1,
-    "newProfileTreatments": 2546,
-    "newTreatmentsWithPhotographs": 2370,
-    "decorativeTreatmentsAwaitingPhotographs": 176,
+    "newProfileTreatments": 2549,
+    "newTreatmentsWithPhotographs": 2371,
+    "decorativeTreatmentsAwaitingPhotographs": 178,
     "autoEnrolledThisBuild": [
-      "passamaquoddy-tribe-at-indian-township"
+      "wabanaki-alliance",
+      "wabanaki-reach"
     ]
   },
   "treatments": [
@@ -337,6 +338,75 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:167;--profile-angle:45deg;--profile-photo:url(\"../../assets/profile-visuals/gl-photo-aasiaat.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "abbe-museum",
+      "name": "Abbe Museum",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 270,
+      "angle": -52,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "me-abbe-museum-exterior",
+          "title": "Abbe Museum entrance in Bar Harbor",
+          "alt": "A yellow door beneath an Abbe Museum sign in a blue-green entryway.",
+          "scope": "This photograph shows an Abbe Museum entrance in Bar Harbor, Maine, in July 2014.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "abbe-museum"
+          ],
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abbe_Museum,_Bar_Harbor,_ME_IMG_2296.JPG",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Abbe_Museum%2C_Bar_Harbor%2C_ME_IMG_2296.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Billy Hathorn",
+          "date": "2014-07-01",
+          "reviewedAt": "2026-12-06",
+          "credit": "Billy Hathorn · Wikimedia Commons · CC BY-SA 3.0 (resized)",
+          "cardCredit": "Billy Hathorn · Wikimedia Commons · CC BY-SA 3.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Visit the Abbe Museum",
+              "url": "https://www.abbemuseum.org/two-locations"
+            },
+            {
+              "title": "Abbe Museum",
+              "url": "https://barharbormaine.gov/382/Abbe-Museum"
+            }
+          ],
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 880,
+              "bytes": 256019,
+              "sha256": "aeb4f2ce33b5d99a3997d5929ee540f3e7ff01222e755e9e3447b0a01e16bdf9"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 512,
+              "bytes": 92046,
+              "sha256": "649cc972b1b08cfd0324a33fa04579013d1cd8a0edc4f6facf9d33ee278af337"
+            }
+          },
+          "asset": "assets/profile-visuals/me-abbe-museum-exterior.jpg",
+          "cardAsset": "assets/profile-visuals/me-abbe-museum-exterior-card.jpg"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:270;--profile-angle:-52deg;--profile-photo:url(\"../../assets/profile-visuals/me-abbe-museum-exterior.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -155785,6 +155855,52 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:221;--profile-angle:-28deg;--profile-photo:url(\"../../assets/profile-visuals/yt-photo-vuntut-gwitchin.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wabanaki-alliance",
+      "name": "Wabanaki Alliance",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 5,
+      "angle": -35,
+      "composition": "sweep",
+      "images": [],
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:5;--profile-angle:-35deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wabanaki-reach",
+      "name": "Wabanaki REACH",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 231,
+      "angle": 78,
+      "composition": "sweep",
+      "images": [],
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:231;--profile-angle:78deg;--profile-photo:none",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
