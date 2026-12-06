@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2542,
+    "selectedProfiles": 2543,
     "existingApache": 1,
-    "newProfileTreatments": 2541,
-    "newTreatmentsWithPhotographs": 2366,
+    "newProfileTreatments": 2542,
+    "newTreatmentsWithPhotographs": 2367,
     "decorativeTreatmentsAwaitingPhotographs": 175,
     "autoEnrolledThisBuild": []
   },
@@ -113804,6 +113804,75 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "pequawket",
+      "name": "Pequawket",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 156,
+      "angle": 14,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "nh-pequawket-saco-river",
+          "title": "Saco River valley near North Conway",
+          "alt": "The Saco River curves around gravel bars with trees and mountains beyond.",
+          "scope": "A 2012 photograph of the Saco River near North Conway, New Hampshire. It shows the modern river setting discussed in the linked sources.",
+          "profileSlugs": [
+            "pequawket"
+          ],
+          "mediaType": "photograph",
+          "creator": "EgorovaSvetlana",
+          "date": "2012-07-28",
+          "reviewedAt": "2026-12-06",
+          "credit": "EgorovaSvetlana · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "EgorovaSvetlana · Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saco_River_Flows_South-Southeast_White_Mountains_North_Conway_New_Hampshire.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Saco_River_Flows_South-Southeast_White_Mountains_North_Conway_New_Hampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "contextSources": [
+            {
+              "title": "Pre-Colonial Period: Native Americans in Gilmanton",
+              "url": "https://gilmantonhistoricalsociety.org/native-americans-in-gilmanton/"
+            },
+            {
+              "title": "The Saco River",
+              "url": "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/rl-11.pdf#page=1"
+            }
+          ],
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 990,
+              "bytes": 165472,
+              "sha256": "7f85e9988f8a963a6f9b5751300ec294228aec623b580913e37e0c7933852cdf"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 576,
+              "bytes": 51977,
+              "sha256": "fc5daab08782df957dc8fc74776d370f3274ef3e0bbed1ceb47682f74b806f46"
+            }
+          },
+          "asset": "assets/profile-visuals/nh-pequawket-saco-river.jpg",
+          "cardAsset": "assets/profile-visuals/nh-pequawket-saco-river-card.jpg"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:156;--profile-angle:14deg;--profile-photo:url(\"../../assets/profile-visuals/nh-pequawket-saco-river.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "pequot",
