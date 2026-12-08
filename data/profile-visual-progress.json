@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
     "selectedProfiles": 2552,
     "existingApache": 1,
     "newProfileTreatments": 2551,
-    "newTreatmentsWithPhotographs": 2376,
-    "decorativeTreatmentsAwaitingPhotographs": 175,
+    "newTreatmentsWithPhotographs": 2377,
+    "decorativeTreatmentsAwaitingPhotographs": 174,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -111709,14 +111709,63 @@
       "hue": 17,
       "angle": 77,
       "composition": "orbit",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "me-indian-township-grand-falls-naip",
+          "title": "Grand Falls Flowage near Indian Township",
+          "alt": "Aerial photograph of dark reservoir water winding between wooded islands and peninsulas.",
+          "scope": "This 2018 aerial photograph shows a section of Grand Falls Flowage in Washington County, Maine. The Passamaquoddy Tribe at Indian Township identifies the flowage among the waterways in its environmental program.",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "passamaquoddy-tribe-at-indian-township"
+          ],
+          "creator": "USDA FPAC-BC-GEO, National Agriculture Imagery Program",
+          "date": "2018",
+          "reviewedAt": "2026-12-06",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://gis.maine.gov/image/rest/services/NAIP/orthoNaip2018/ImageServer",
+          "credit": "USDA FPAC-BC-GEO · Maine GeoLibrary · 2018 NAIP · Public domain (aerial imagery export)",
+          "cardCredit": "USDA FPAC-BC-GEO · Maine GeoLibrary · 2018 NAIP · Public domain (aerial imagery export)",
+          "asset": "assets/profile-visuals/me-indian-township-grand-falls-naip.jpg",
+          "cardAsset": "assets/profile-visuals/me-indian-township-grand-falls-naip-card.jpg",
+          "contextSources": [
+            {
+              "title": "Environment — Passamaquoddy Tribe at Indian Township",
+              "url": "https://www.passamaquoddy.com/?page_id=134"
+            },
+            {
+              "title": "Grand Falls Flowage — Water Quality Portal",
+              "url": "https://waterqualitydata-wjc-vip.epa.gov/provider/STORET/PTI_ITS_WQX/PTI_ITS_WQX-GFF1/"
+            },
+            {
+              "title": "National Agriculture Imagery Program public-domain information",
+              "url": "https://www.fgdc.gov/resources/whitepapers-reports/annual%20reports/2011/web-version/AppendixC.html"
+            }
+          ],
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 880,
+              "bytes": 321548,
+              "sha256": "550bba28bbe101332cb207dd12707cda910863237edb1179ab9a2b010befea44"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 512,
+              "bytes": 90389,
+              "sha256": "a7f762e012fd3ab467bc70f8597a128c92490fcfbf013c53c1e7317a6d8baed5"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:17;--profile-angle:77deg;--profile-photo:none",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:17;--profile-angle:77deg;--profile-photo:url(\"../../assets/profile-visuals/me-indian-township-grand-falls-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
