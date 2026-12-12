@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2665,
+    "selectedProfiles": 2705,
     "existingApache": 1,
-    "newProfileTreatments": 2664,
-    "newTreatmentsWithPhotographs": 2494,
+    "newProfileTreatments": 2704,
+    "newTreatmentsWithPhotographs": 2534,
     "decorativeTreatmentsAwaitingPhotographs": 170,
     "autoEnrolledThisBuild": []
   },
@@ -145,6 +145,76 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "aaniiih-nakoda-college",
+      "name": "Aaniiih Nakoda College",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 195,
+      "angle": -56,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mt-aan-2021",
+          "title": "Fort Belknap Agency near the Milk River",
+          "alt": "Buildings, curving roads and a meandering river at Fort Belknap Agency.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The photograph shows the area around Aaniiih Nakoda College near the Milk River. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4810834_ne_12_060_20210904).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-aan-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-aan-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "aaniiih-nakoda-college"
+          ],
+          "contextSources": [
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            },
+            {
+              "url": "https://www.ancollege.edu/history",
+              "title": "History"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 197357,
+              "sha256": "0fcf23e286c63587390681b39b5a86446eeeb7ae094f03f84bc07fa31abc934b",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12108154,6187050,-12105814,6188610&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 38582,
+              "sha256": "f7d25c6733f13184ca159f96cee36c4f744d8ec58321d5cdb50e0753e2756367",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12108154,6187050,-12105814,6188610&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:195;--profile-angle:-56deg;--profile-photo:url(\"../../assets/profile-visuals/mt-aan-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "aappilattoq-nanortalik",
@@ -4694,6 +4764,76 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "all-nations-health-center",
+      "name": "All Nations Health Center",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 248,
+      "angle": -19,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-clark-2021",
+          "title": "Missoula and the Clark Fork",
+          "alt": "The Clark Fork flows below hills and through the street grid of Missoula.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "This overview shows the city where All Nations Health Center developed. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4611309_nw_12_060_20210829).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-clark-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-clark-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "all-nations-health-center"
+          ],
+          "contextSources": [
+            {
+              "url": "https://allnations.health/our-mission/",
+              "title": "Our Mission and History"
+            },
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 288470,
+              "sha256": "823b154b00ef10f93f186acfdc93ce846647a2ed6d018de4abdf05415f86890d",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12697231,5915736,-12684727,5924072&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 50230,
+              "sha256": "11105ecb3b58d9549dff0d47a2e9fb976b86447e13473b1a73ef3970c8dc260f",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12697231,5915736,-12684727,5924072&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:248;--profile-angle:-19deg;--profile-photo:url(\"../../assets/profile-visuals/mt-clark-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "allakaket-traditional-council",
       "name": "Allakaket Traditional Council",
       "originalId": null,
@@ -6098,6 +6238,76 @@
         "used": 0
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:184;--profile-angle:23deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "american-indian-hall",
+      "name": "American Indian Hall",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 67,
+      "angle": 3,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mt-msu-2021",
+          "title": "Montana State University in Bozeman",
+          "alt": "The university campus with paths between buildings and playing fields along one edge.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The image shows the Bozeman campus where American Indian Hall opened in 2021. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4511124_se_12_060_20210930).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-msu-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-msu-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "american-indian-hall"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.montana.edu/aih/",
+              "title": "American Indian Hall"
+            },
+            {
+              "url": "https://www.montana.edu/accreditation/documents/accdocs/Montana%20State%20University%202023%20Accreditation%20Report-optmized-file.pdf#page=78",
+              "title": "University Accreditation Report — American Indian Hall"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 286380,
+              "sha256": "d755d0ad59d6a7206d51fb32d80fad1cec024aff7e3f415206cd7f3ea4e2d1c6",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12363207,5725978,-12360183,5727994&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 52845,
+              "sha256": "5e6c398f6b919bbc7ee0f0cb9c4901cb678a77b92e05754842b46e5baf4a2621",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12363207,5725978,-12360183,5727994&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:67;--profile-angle:3deg;--profile-photo:url(\"../../assets/profile-visuals/mt-msu-2021.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -9070,6 +9280,76 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "arlee-celebration",
+      "name": "Arlee Celebration",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 257,
+      "angle": 47,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mt-arlee-2012",
+          "title": "Arlee Celebration in July 2012",
+          "creator": "Montanabw",
+          "date": "2012-07-04",
+          "alt": "Dancers in colorful regalia at the Arlee Celebration, with a fringed shawl in the foreground.",
+          "scope": "The photographer identifies this as the 2012 Arlee Celebration. The family history in the guide describes an earlier gathering in 1923. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Montanabw · CC BY-SA 3.0",
+          "cardCredit": "Montanabw · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arlee_Powwow2.JPG",
+          "contextSources": [
+            {
+              "url": "https://cskt.org/arlee-powwow/",
+              "title": "Arlee Powwow"
+            },
+            {
+              "url": "https://cskt.org/wp-content/uploads/2026/09/2022-09-07-Beartracks-history-sm.pdf#page=9",
+              "title": "Beartracks Family History — Arlee Celebration, 1923"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "arlee-celebration"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-arlee-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mt-arlee-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1163,
+              "bytes": 315124,
+              "sha256": "091354410bebc06b88aa24555694dd5c12725a18fa0b7d6e9e5ed4f6efa11097",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arlee_Powwow2.JPG/960px-Arlee_Powwow2.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 606,
+              "bytes": 96989,
+              "sha256": "8be42bd0ee5e785ff13f99c27deeffcdb73f1c81290f88de62699a6417519bbb",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arlee_Powwow2.JPG/500px-Arlee_Powwow2.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:257;--profile-angle:47deg;--profile-photo:url(\"../../assets/profile-visuals/mt-arlee-2012.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "aroland-first-nation",
@@ -12951,6 +13231,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "bear-paw-battlefield",
+      "name": "Bear Paw Battlefield",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 53,
+      "angle": 36,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-paw-0000",
+          "title": "Bear Paw Battlefield",
+          "creator": "National Park Service",
+          "date": "Undated",
+          "alt": "Low hills and tawny grassland at Bear Paw in north-central Montana.",
+          "scope": "The image shows the public historic site south of Chinook where the 1877 flight ended for many families. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "National Park Service · Public domain, U.S. government work",
+          "cardCredit": "National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bear_Paw_Battlefield.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/nepe/planyourvisit/bear-paw-battlefield.htm",
+              "title": "Visit Bear Paw Battlefield"
+            },
+            {
+              "url": "https://www.nps.gov/nepe/learn/historyculture/bear-paw-battlefield-history.htm",
+              "title": "Bear Paw Battlefield History"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "bear-paw-battlefield"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-paw-0000.jpg",
+          "cardAsset": "assets/profile-visuals/mt-paw-0000-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 130204,
+              "sha256": "bacf31cf170bc6de6f771c935d34c4a4211909c3f0d75500aa742aa34da7abcf",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bear_Paw_Battlefield.jpg/960px-Bear_Paw_Battlefield.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 35412,
+              "sha256": "b107b5022f6d633d109855290e7590133af4bf455b517087336cea9546743b60",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bear_Paw_Battlefield.jpg/500px-Bear_Paw_Battlefield.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:53;--profile-angle:36deg;--profile-photo:url(\"../../assets/profile-visuals/mt-paw-0000.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "bear-river-first-nation",
       "name": "Bear River First Nation",
       "originalId": null,
@@ -14473,6 +14823,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "big-hole-national-battlefield",
+      "name": "Big Hole National Battlefield",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 20,
+      "angle": -13,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mt-bighole-0000",
+          "title": "Big Hole National Battlefield",
+          "creator": "National Park Service Digital Image Archives",
+          "date": "Undated",
+          "alt": "A stream winds among willows across a broad valley with distant hills.",
+          "scope": "This National Park Service photograph shows the valley where Nimiipuu families camped in August 1877. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "National Park Service Digital Image Archives · Public domain, U.S. government work",
+          "cardCredit": "National Park Service Digital Image Archives · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Hole_National_Battlefield_BIHO0639.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/articles/bighole.htm",
+              "title": "Montana — Big Hole National Battlefield"
+            },
+            {
+              "url": "https://nezperce.org/war-memorials/",
+              "title": "War Memorials"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "big-hole-national-battlefield"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-bighole-0000.jpg",
+          "cardAsset": "assets/profile-visuals/mt-bighole-0000-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 188306,
+              "sha256": "80c40c5c27ab74c10dca149a4f18851c6ea98f370d05e3fe6b3bcc24b0da471a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Big_Hole_National_Battlefield_BIHO0639.jpg/960px-Big_Hole_National_Battlefield_BIHO0639.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 64062,
+              "sha256": "8e62ddd6fc1a3b6ba650fa18e7adb43905c8f8db9100c96e769523695d5faca2",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Big_Hole_National_Battlefield_BIHO0639.jpg/500px-Big_Hole_National_Battlefield_BIHO0639.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:20;--profile-angle:-13deg;--profile-photo:url(\"../../assets/profile-visuals/mt-bighole-0000.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "big-island-lake-cree-nation",
       "name": "Big Island Lake Cree Nation",
       "originalId": null,
@@ -14742,6 +15162,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "bighorn-canyon-national-recreation-area",
+      "name": "Bighorn Canyon National Recreation Area",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 295,
+      "angle": -34,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mt-bighorn-2012",
+          "title": "Bighorn Lake at Ok-A-Beh",
+          "creator": "Sara goth",
+          "date": "2012-06-12",
+          "alt": "A small boat passes a wall of reddish stone along Bighorn Lake.",
+          "scope": "The modern reservoir occupies part of the Bighorn Canyon landscape in Crow country. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Sara goth · CC BY-SA 3.0",
+          "cardCredit": "Sara goth · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bighorn_Lake_ok-a-beh.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/bica/planyourvisit/basicinfo.htm",
+              "title": "Bighorn Canyon — Districts and Access"
+            },
+            {
+              "url": "https://www.nps.gov/bica/learn/historyculture/crow-history-and-bighorn-country.htm",
+              "title": "Crow History and Bighorn Country"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "bighorn-canyon-national-recreation-area"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-bighorn-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mt-bighorn-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 213020,
+              "sha256": "7f8e65d89ef0734c2523ce0affc44fa07f40de87728ad9d016ea6894b620d0b6",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bighorn_Lake_ok-a-beh.JPG/960px-Bighorn_Lake_ok-a-beh.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 59570,
+              "sha256": "fe33c723c2224cc69244a4e139b1a1283e2b572bbedb2393589a5447164f6240",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bighorn_Lake_ok-a-beh.JPG/500px-Bighorn_Lake_ok-a-beh.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:295;--profile-angle:-34deg;--profile-photo:url(\"../../assets/profile-visuals/mt-bighorn-2012.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "bigstone-cree-nation",
       "name": "Bigstone Cree Nation",
       "originalId": null,
@@ -14947,6 +15437,76 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "billings-urban-indian-health-and-wellness-center",
+      "name": "Billings Urban Indian Health and Wellness Center",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 275,
+      "angle": 14,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mt-billings-2021",
+          "title": "Billings and the Yellowstone River",
+          "alt": "An aerial view of Billings, with the river at the right and streets extending across the valley.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The city provides context for the urban community served by the center. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4510812_se_12_060_20210915).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-billings-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-billings-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "billings-urban-indian-health-and-wellness-center"
+          ],
+          "contextSources": [
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            },
+            {
+              "url": "https://billingsurbanindianhealth.org/about-us/",
+              "title": "About Us"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 312026,
+              "sha256": "f1f9208abfe337ce61e4a3e6db21a4fe1fdb2da6e48fe89768e82b2a052c5191",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12087294,5741895,-12071262,5752583&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 54396,
+              "sha256": "cd03d922c6d8206f8e624044e35777e971d6a27ba525fea87104328e82d0b75d",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12087294,5741895,-12071262,5752583&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:275;--profile-angle:14deg;--profile-photo:url(\"../../assets/profile-visuals/mt-billings-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "biloxi",
@@ -15935,6 +16495,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "blackfeet-community-college",
+      "name": "Blackfeet Community College",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 108,
+      "angle": 28,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mt-browning-2021",
+          "title": "Browning on the Blackfeet Reservation",
+          "alt": "Aerial view of the street grid in Browning with open grassland on either side.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "Browning is home to Blackfeet Community College. This photograph shows the town around the college. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4811332_se_12_060_20210813).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-browning-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-browning-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "blackfeet-community-college"
+          ],
+          "contextSources": [
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            },
+            {
+              "url": "https://bfcc.edu/files/galleries/BFCC_2024-26_Catalog.pdf#page=11",
+              "title": "College Catalog — History and Organization"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 181356,
+              "sha256": "9f3ed36478078de3a297fc333c458d875ff8fd00e8a0f94b90a67528fe62e841",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12584532,6197469,-12577368,6202245&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 33555,
+              "sha256": "83d08ab94b36445627f772a3c9d06a1616a17370ebe9f0b473fceb934af402ce",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12584532,6197469,-12577368,6202245&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:108;--profile-angle:28deg;--profile-photo:url(\"../../assets/profile-visuals/mt-browning-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "blackfeet-tribe-of-the-blackfeet-indian-reservation-of-montana",
       "name": "Blackfeet Tribe of the Blackfeet Indian Reservation of Montana",
       "originalId": null,
@@ -15944,6 +16574,52 @@
       "angle": -23,
       "composition": "wash",
       "images": [
+        {
+          "id": "mt-black-2013",
+          "title": "Entering the Blackfeet Reservation",
+          "creator": "Royalbroil",
+          "date": "2013-08-23",
+          "alt": "A welcome sign beside a road and a wooded hillside on the Blackfeet Reservation.",
+          "scope": "The road sign identifies the Montana community of the Blackfeet Nation. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Royalbroil · CC BY-SA 4.0",
+          "cardCredit": "Royalbroil · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackfeet_Reservation_Entrance_Montana_US2.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.bia.gov/regional-offices/rocky-mountain/blackfeet-agency",
+              "title": "Blackfeet Agency"
+            },
+            {
+              "url": "https://blackfootconfederacy.ca/governance/",
+              "title": "Governance"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "blackfeet-tribe-of-the-blackfeet-indian-reservation-of-montana"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/mt-black-2013.jpg",
+          "cardAsset": "assets/profile-visuals/mt-black-2013-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 132904,
+              "sha256": "6a03a8d7dfdbbe83d362486597591fbaaabbf6ece790bde61ddd44a863df887e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Blackfeet_Reservation_Entrance_Montana_US2.jpg/960px-Blackfeet_Reservation_Entrance_Montana_US2.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 37802,
+              "sha256": "da4044005a6eadaaf95dced719428825bb10029171d42efc63adedfafb775a37",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Blackfeet_Reservation_Entrance_Montana_US2.jpg/500px-Blackfeet_Reservation_Entrance_Montana_US2.jpg"
+            }
+          }
+        },
         {
           "id": "blackfeet-conservation-nrcs-2012",
           "profileSlugs": [
@@ -15998,10 +16674,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:263;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/blackfeet-conservation-nrcs-2012.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:263;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/mt-black-2013.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -24687,6 +25363,146 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "chief-dull-knife-college",
+      "name": "Chief Dull Knife College",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 58,
+      "angle": 2,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mt-cdkc-2003",
+          "title": "Chief Dull Knife College sign",
+          "creator": "Phil Konstantin",
+          "date": "2003-05-22",
+          "alt": "A wooden sign bearing the college’s name and a portrait outside the library.",
+          "scope": "The sign in Lame Deer shows the name adopted by the college in 2001. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Phil Konstantin · Public domain, released by the photographer",
+          "cardCredit": "Phil Konstantin · Public domain, released by the photographer",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChiefDullKnifeCollegeByPhilKonstantin.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.cdkc.edu/wp-content/uploads/cdkc-25-26Catalog.pdf#page=15",
+              "title": "College Catalog — History"
+            },
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "chief-dull-knife-college"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, released by the photographer",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-cdkc-2003.jpg",
+          "cardAsset": "assets/profile-visuals/mt-cdkc-2003-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 719,
+              "bytes": 130153,
+              "sha256": "d1b6c5f104581bd5a6da493c9ee96abae979fbda16b5bc0c9bf433d20f3653c8",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/ChiefDullKnifeCollegeByPhilKonstantin.jpg/960px-ChiefDullKnifeCollegeByPhilKonstantin.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 49439,
+              "sha256": "e779676e3594aed9d053c147819c621517e933bb121406de9a1996597d9e8044",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/ChiefDullKnifeCollegeByPhilKonstantin.jpg/500px-ChiefDullKnifeCollegeByPhilKonstantin.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:58;--profile-angle:2deg;--profile-photo:url(\"../../assets/profile-visuals/mt-cdkc-2003.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "chief-plenty-coups-state-park",
+      "name": "Chief Plenty Coups State Park",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 119,
+      "angle": -21,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mt-chief-1997",
+          "title": "Chief Plenty Coups’ home at Pryor",
+          "creator": "National Park Service",
+          "date": "1997",
+          "alt": "A wooden house with a porch and dormer windows beneath tall trees.",
+          "scope": "This archival photograph shows the home at the Crow leader’s farmstead near Pryor. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "National Park Service · Public domain, U.S. government work",
+          "cardCredit": "National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plenty_Coups_Home_NPS_(1997).jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/chief-plenty-coups/",
+              "title": "Chief Plenty Coups State Park"
+            },
+            {
+              "url": "https://www.nps.gov/bica/learn/historyculture/chief-plenty-coups.htm",
+              "title": "Chief Plenty Coups"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "chief-plenty-coups-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-chief-1997.jpg",
+          "cardAsset": "assets/profile-visuals/mt-chief-1997-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 205,
+              "height": 149,
+              "bytes": 61273,
+              "sha256": "5253adf9d127fe12d49d4ad434e3b51d43e918c2a13687719a48e6a5e904f55e",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Plenty_Coups_Home_NPS_%281997%29.jpg"
+            },
+            "cardAsset": {
+              "width": 205,
+              "height": 149,
+              "bytes": 61273,
+              "sha256": "5253adf9d127fe12d49d4ad434e3b51d43e918c2a13687719a48e6a5e904f55e",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Plenty_Coups_Home_NPS_%281997%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:119;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/mt-chief-1997.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "chief-vann-house-state-historic-site",
       "name": "Chief Vann House State Historic Site",
       "originalId": null,
@@ -29742,6 +30558,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "confederated-salish-and-kootenai-tribes",
+      "name": "Confederated Salish and Kootenai Tribes",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 143,
+      "angle": 22,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-cskt-2013",
+          "title": "Mission Mountains from the Bison Range",
+          "creator": "Jaix Chaix",
+          "date": "2013-02-18",
+          "alt": "A gravel road crosses grassland toward the snow-covered Mission Mountains.",
+          "scope": "The Bison Range lies on the Flathead Reservation and is managed by the Confederated Salish and Kootenai Tribes. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Jaix Chaix · CC BY-SA 2.0",
+          "cardCredit": "Jaix Chaix · CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_Mountains_National_Bison_Range_Montana.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.bisonrange.org/history/",
+              "title": "Our History"
+            },
+            {
+              "url": "https://cskt.org/our-story/",
+              "title": "Who We Are"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "confederated-salish-and-kootenai-tribes"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/mt-cskt-2013.jpg",
+          "cardAsset": "assets/profile-visuals/mt-cskt-2013-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 213562,
+              "sha256": "bea224978c3caca138d2d5d4f4fc9589c3c05a1aa9c60ca4fc969347c1b7c101",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mission_Mountains_National_Bison_Range_Montana.jpg/960px-Mission_Mountains_National_Bison_Range_Montana.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 59661,
+              "sha256": "fc67af0e42beefb2149df97e86b1fe9bdd49eca9924d5dea147a5001093b3834",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mission_Mountains_National_Bison_Range_Montana.jpg/500px-Mission_Mountains_National_Bison_Range_Montana.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:143;--profile-angle:22deg;--profile-photo:url(\"../../assets/profile-visuals/mt-cskt-2013.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "confederation-of-sovereign-nanticokelenape-tribes",
       "name": "Confederation of Sovereign Nanticoke-Lenape Tribes",
       "originalId": null,
@@ -32379,6 +33265,76 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:355;--profile-angle:-16deg;--profile-photo:url(\"../../assets/profile-visuals/ms-crystal-ridge-community-aerial.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "cskt-bison-range",
+      "name": "CSKT Bison Range",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 202,
+      "angle": -40,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mt-bison-2008",
+          "title": "A herd grazing at the Bison Range",
+          "creator": "U.S. Fish and Wildlife Service",
+          "date": "2008-06-24",
+          "alt": "Bison grazing in golden grass among scattered trees with rolling hills beyond.",
+          "scope": "This photograph predates the transfer to full Tribal management. At the time, the site was called the National Bison Range. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "U.S. Fish and Wildlife Service · Public domain, U.S. government work",
+          "cardCredit": "U.S. Fish and Wildlife Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bison_herd_grazing_at_the_National_Bison_Range.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.bisonrange.org/history/",
+              "title": "Our History"
+            },
+            {
+              "url": "https://www.bisonrange.org/faq/",
+              "title": "Frequently Asked Questions"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "cskt-bison-range"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-bison-2008.jpg",
+          "cardAsset": "assets/profile-visuals/mt-bison-2008-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 641,
+              "bytes": 209270,
+              "sha256": "b9644bae0c99112b8befcb8d5d47efbc3a2f304bdee2e0ececfdd28fd94b6f78",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Bison_herd_grazing_at_the_National_Bison_Range.jpg/960px-Bison_herd_grazing_at_the_National_Bison_Range.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 334,
+              "bytes": 65706,
+              "sha256": "42a19a46721ced9cc92a1c2216b0c8b7311fbc8f14284b0df40779490f690614",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Bison_herd_grazing_at_the_National_Bison_Range.jpg/500px-Bison_herd_grazing_at_the_National_Bison_Range.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:202;--profile-angle:-40deg;--profile-photo:url(\"../../assets/profile-visuals/mt-bison-2008.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -41110,6 +42066,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "first-peoples-buffalo-jump-state-park",
+      "name": "First Peoples Buffalo Jump State Park",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 282,
+      "angle": 40,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mt-first-2012",
+          "title": "First Peoples Buffalo Jump near Ulm",
+          "creator": "Montanabw",
+          "date": "2012-06-01",
+          "alt": "A park sign with a bison silhouette stands below a long rocky ridge.",
+          "scope": "The photograph places the modern park entrance in the grassland below the jump. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Montanabw · CC BY-SA 3.0",
+          "cardCredit": "Montanabw · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIrst_People's_Buffalo_Jump_State_Park_1.jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/first-peoples-buffalo-jump",
+              "title": "First Peoples Buffalo Jump"
+            },
+            {
+              "url": "https://montanastateparksfoundation.org/parks/first-peoples-buffalo-jump-state-park/",
+              "title": "First Peoples Buffalo Jump State Park"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "first-peoples-buffalo-jump-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-first-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mt-first-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 600,
+              "bytes": 162230,
+              "sha256": "6f2d5b950670bdedaee40754365ca87e53e2e444cb4c681e711e6ed4eb929e27",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/FIrst_People%27s_Buffalo_Jump_State_Park_1.jpg/960px-FIrst_People%27s_Buffalo_Jump_State_Park_1.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 312,
+              "bytes": 47929,
+              "sha256": "6ab553f489b6b2ee27b1fa90668106eb3e5b53a004b967a1d1c31013fd0bacb3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/FIrst_People%27s_Buffalo_Jump_State_Park_1.jpg/500px-FIrst_People%27s_Buffalo_Jump_State_Park_1.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:282;--profile-angle:40deg;--profile-photo:url(\"../../assets/profile-visuals/mt-first-2012.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "first-peoples-conservation-council",
       "name": "First Peoples’ Conservation Council",
       "originalId": null,
@@ -41530,6 +42556,76 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:1;--profile-angle:-80deg;--profile-photo:url(\"../../assets/profile-visuals/sd-flandreau-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "flathead-bitterroot-salish",
+      "name": "Flathead (Bitterroot Salish)",
+      "originalId": 108,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 200,
+      "angle": 5,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-bitt-2006",
+          "title": "Bitterroot Valley from El Capitan",
+          "creator": "G. Thomas",
+          "date": "2006 (uploaded)",
+          "alt": "Ridges and forested slopes above the Bitterroot Valley in western Montana.",
+          "scope": "The Bitterroot Valley forms part of the Séliš homeland. The year records the upload. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "G. Thomas · Public domain, released by the photographer",
+          "cardCredit": "G. Thomas · Public domain, released by the photographer",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BitterrootValleyMT.jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/fort-owen/",
+              "title": "Fort Owen State Park"
+            },
+            {
+              "url": "https://cskt.org/our-story/",
+              "title": "Who We Are"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "flathead-bitterroot-salish"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, released by the photographer",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-bitt-2006.jpg",
+          "cardAsset": "assets/profile-visuals/mt-bitt-2006-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 397,
+              "bytes": 111058,
+              "sha256": "8f6db05e600f651190a71d6b3fa861a48c955288b893d295910a7c711e996b04",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/BitterrootValleyMT.jpg/960px-BitterrootValleyMT.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 207,
+              "bytes": 44791,
+              "sha256": "120f672b6c1272a3b7382196b16e95e3f9178eaeb77d518caa2e475b0c5a0845",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/BitterrootValleyMT.jpg/500px-BitterrootValleyMT.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:200;--profile-angle:5deg;--profile-photo:url(\"../../assets/profile-visuals/mt-bitt-2006.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -42834,6 +43930,146 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:359;--profile-angle:34deg;--profile-photo:url(\"../../assets/profile-visuals/bc-photo-fort-nelson-first-nation.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fort-owen-state-park",
+      "name": "Fort Owen State Park",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 41,
+      "angle": 65,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mt-owen-1965",
+          "title": "The east barracks at Fort Owen",
+          "creator": "Al Huntsman",
+          "date": "1965-07",
+          "alt": "A black-and-white photograph of a long low building with a gable roof.",
+          "scope": "The surviving building dates to the fort’s history on land in the Bitterroot Salish homeland. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Al Huntsman · Public domain, U.S. government work",
+          "cardCredit": "Al Huntsman · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Owen_barracks.jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/fort-owen/",
+              "title": "Fort Owen State Park"
+            },
+            {
+              "url": "https://montanastateparksfoundation.org/parks/fort-owen-state-park/",
+              "title": "Fort Owen State Park"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fort-owen-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-owen-1965.jpg",
+          "cardAsset": "assets/profile-visuals/mt-owen-1965-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 669,
+              "bytes": 141409,
+              "sha256": "e96f6f29c48dfe0018cf22c4ca5c9c3f0b52898b82c4eb88f5b5c0ed3588257d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fort_Owen_barracks.jpg/960px-Fort_Owen_barracks.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 348,
+              "bytes": 55736,
+              "sha256": "662244399aeae4d1e24fec8946de8b6d15c91e0226cea891b6d8ce6d2474f069",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fort_Owen_barracks.jpg/500px-Fort_Owen_barracks.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:41;--profile-angle:65deg;--profile-photo:url(\"../../assets/profile-visuals/mt-owen-1965.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fort-peck-community-college",
+      "name": "Fort Peck Community College",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 174,
+      "angle": 11,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mt-fortpeck-2021",
+          "title": "Poplar on the Fort Peck Reservation",
+          "alt": "A grid of streets and buildings near a bend in the river in Poplar.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "This is the Poplar community around the college. Fort Peck Community College also has facilities in Wolf Point. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4810563_nw_13_060_20210613).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-fortpeck-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-fortpeck-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fort-peck-community-college"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.fpcc.edu/about",
+              "title": "About Fort Peck Community College"
+            },
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 217648,
+              "sha256": "975698f7814b6cb03fc2b87c47c5e499ee30d1e149dae5d9670b9cddfe327d7e",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11711432,6124826,-11708582,6126726&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 39235,
+              "sha256": "a1bac8589a13a05cebe57e1cb21c2bc9a2b6d7bb5551da318ec5845d2d0fffed",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11711432,6124826,-11708582,6126726&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:174;--profile-angle:11deg;--profile-photo:url(\"../../assets/profile-visuals/mt-fortpeck-2021.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -46676,6 +47912,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:237;--profile-angle:-26deg;--profile-photo:url(\"../../assets/profile-visuals/nu-photo-gjoa-haven.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "glacier-national-park",
+      "name": "Glacier National Park",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 206,
+      "angle": -35,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-gl-2012",
+          "title": "Sinopah Mountain and Two Medicine Lake",
+          "creator": "Tim Rains, National Park Service",
+          "date": "2012-01-26",
+          "alt": "Sinopah Mountain and surrounding peaks reflected in the still surface of Two Medicine Lake.",
+          "scope": "Two Medicine lies on the east side of Glacier in the wider homeland of the Blackfeet. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Tim Rains, National Park Service · Public domain, U.S. government work",
+          "cardCredit": "Tim Rains, National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Medicine_Lake%2C_Sinopah_Mtn.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/glac/learn/historyculture/tribes.htm",
+              "title": "American Indian Tribes at Glacier"
+            },
+            {
+              "url": "https://www.nps.gov/glac/learn/education/american_indians.htm",
+              "title": "American Indians of the Glacier Region"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "glacier-national-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-gl-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mt-gl-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 563,
+              "bytes": 140020,
+              "sha256": "1dd69ada2c4ba0d3a1994e40ef98b27c7810cfd854888803559b642f9d9a1e39",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Two_Medicine_Lake%2C_Sinopah_Mtn.jpg/960px-Two_Medicine_Lake%2C_Sinopah_Mtn.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 293,
+              "bytes": 41093,
+              "sha256": "df954569e24ffc69140a7bc46578be474adf10b608f758aa7c3f6da1ce7003eb",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Two_Medicine_Lake%2C_Sinopah_Mtn.jpg/500px-Two_Medicine_Lake%2C_Sinopah_Mtn.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:206;--profile-angle:-35deg;--profile-photo:url(\"../../assets/profile-visuals/mt-gl-2012.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -51521,6 +52827,76 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "helena-indian-alliance",
+      "name": "Helena Indian Alliance",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 182,
+      "angle": -33,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mt-helena-2021",
+          "title": "Helena, Montana",
+          "alt": "The streets of Helena between hills at the southwest and open land to the northeast.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The Alliance grew out of organizing by Native community members in Helena. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4611232_ne_12_060_20210628).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-helena-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-helena-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "helena-indian-alliance"
+          ],
+          "contextSources": [
+            {
+              "url": "https://hia-mt.org/hia-community",
+              "title": "Our Clinic History"
+            },
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 326962,
+              "sha256": "026edffef44c0b05662c0d80c1dacd61f068a07493edd8b5c3a23d5cc891f07e",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12474739,5873361,-12466171,5879073&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 55640,
+              "sha256": "4507926a6af1d157c32ebe283fb92d63fa266a6bcb71a1267ef07c7dee9cf218",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12474739,5873361,-12466171,5879073&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:182;--profile-angle:-33deg;--profile-photo:url(\"../../assets/profile-visuals/mt-helena-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "henvey-inlet-first-nation",
       "name": "Henvey Inlet First Nation",
       "originalId": null,
@@ -55706,6 +57082,146 @@
         "used": 0
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:94;--profile-angle:1deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "indian-education-for-all",
+      "name": "Indian Education for All",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 345,
+      "angle": -72,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mt-capitol-2021",
+          "title": "Montana’s state capital",
+          "alt": "An aerial view of the state capitol grounds surrounded by residential streets in Helena.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The capitol grounds provide context for a statewide education program involving schools and Tribal communities across Montana. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4611232_ne_12_060_20210628).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-capitol-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-capitol-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "indian-education-for-all"
+          ],
+          "contextSources": [
+            {
+              "url": "https://opi.mt.gov/Academic-Outcomes/Indian-Education/Indian-Education-for-All",
+              "title": "Indian Education for All"
+            },
+            {
+              "url": "https://opi.mt.gov/Academic-Outcomes/Indian-Education/",
+              "title": "Indian Education"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 319679,
+              "sha256": "2ceb60091592a5b8d9bb2b1464048b963579039056148268369e6c891a2613a1",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12471482,5873548,-12468092,5875808&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 59454,
+              "sha256": "e090874ddccb2cfaff8ed6350724dffce45a677fc4b618dcbc9d387921299ea6",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12471482,5873548,-12468092,5875808&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:345;--profile-angle:-72deg;--profile-photo:url(\"../../assets/profile-visuals/mt-capitol-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "indian-family-health-clinic",
+      "name": "Indian Family Health Clinic",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 297,
+      "angle": -28,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mt-greatfalls-2021",
+          "title": "Great Falls, Montana",
+          "alt": "The Missouri River curves through city blocks and beneath several bridges in Great Falls.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The city is the home of Indian Family Health Clinic. This is a view of the broader community. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4711130_se_12_060_20210617).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-greatfalls-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-greatfalls-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "indian-family-health-clinic"
+          ],
+          "contextSources": [
+            {
+              "url": "https://ifhcgf.org/",
+              "title": "Indian Family Health Clinic in Great Falls"
+            },
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 244533,
+              "sha256": "7327486dba29924d9f4f8e65f44b4cae515fca75977a337c322e5a244d4cfb92",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12396256,6021274,-12383908,6029506&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 42360,
+              "sha256": "6fa68687571031c7ea9c17c9bc8614ac5add62d007d9e7fcd2f804564d90396a",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12396256,6021274,-12383908,6029506&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:297;--profile-angle:-28deg;--profile-photo:url(\"../../assets/profile-visuals/mt-greatfalls-2021.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -75095,6 +76611,146 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "little-big-horn-college",
+      "name": "Little Big Horn College",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 108,
+      "angle": -27,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-little-2021",
+          "title": "Crow Agency, Montana",
+          "alt": "An aerial view of Crow Agency beside the winding Little Bighorn River.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "Crow Agency is home to Little Big Horn College. The view shows the community around the campus. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4510729_nw_13_060_20210609).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-little-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-little-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "little-big-horn-college"
+          ],
+          "contextSources": [
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            },
+            {
+              "url": "https://www.ctlb.org/wp-content/uploads/2018/02/JAR-17-22-A-Resolution-Designating-Little-Big-Horn-College-as-the-Apsaalooke-Educational-Research-Center.pdf",
+              "title": "Joint Action Resolution 17-22 — Apsaalooke Educational Research Center"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 234887,
+              "sha256": "b503628107c34474476f868d4e4ad2e7fb27159d0a89a83512550898a1296c96",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11963312,5716107,-11960606,5717911&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 43195,
+              "sha256": "ddf8a65db8e635e9df9bad8c1596639f7bd4148e6a6384d3bfe08acc2a8b5b63",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11963312,5716107,-11960606,5717911&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:108;--profile-angle:-27deg;--profile-photo:url(\"../../assets/profile-visuals/mt-little-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "little-bighorn-battlefield-national-monument",
+      "name": "Little Bighorn Battlefield National Monument",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 5,
+      "angle": -80,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mt-littlehorn-2021",
+          "title": "Little Bighorn Valley near Crow Agency",
+          "alt": "A winding river lined with trees runs beside open hills in the Little Bighorn Valley.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The valley provides geographic context for the national monument and Indian Memorial near Crow Agency. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4510729_ne_13_060_20210609).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-littlehorn-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-littlehorn-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "little-bighorn-battlefield-national-monument"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/libi/index.htm",
+              "title": "Little Bighorn Battlefield National Monument"
+            },
+            {
+              "url": "https://www.nps.gov/libi/learn/historyculture/indian-memorial.htm",
+              "title": "Indian Memorial at Little Bighorn"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 172514,
+              "sha256": "a509d2c86038a80c4265553dca264921a5aab853b6bb2ca3e937c60084939e14",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11964729,5707611,-11952441,5715803&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 31630,
+              "sha256": "8ee87e710c43d8d4a1a1efbee588578aecf56ea9d7076f0636cad1cc7fc6e6b2",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11964729,5707611,-11952441,5715803&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:5;--profile-angle:-80deg;--profile-photo:url(\"../../assets/profile-visuals/mt-littlehorn-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "little-black-bear-first-nation",
       "name": "Little Black Bear First Nation",
       "originalId": null,
@@ -76266,6 +77922,76 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:246;--profile-angle:35deg;--profile-photo:url(\"../../assets/profile-visuals/pa-ambridge-ohio-river-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "lolo-trail-and-pass",
+      "name": "Lolo Trail and Pass",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 30,
+      "angle": -17,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-lolo-2017",
+          "title": "Walking trail at Lolo Pass",
+          "creator": "John Manard",
+          "date": "2017-06-25",
+          "alt": "A visitor on a wooden bench faces a green meadow and tall conifers.",
+          "scope": "This modern visitor area at Lolo Pass illustrates the mountain landscape along the route. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "John Manard · CC BY-SA 2.0",
+          "cardCredit": "John Manard · CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lolo_Pass_walking_trail.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/nepe/planyourvisit/visit-lolo-trail-and-pass.htm",
+              "title": "Visit Lolo Trail and Pass"
+            },
+            {
+              "url": "https://www.nps.gov/nepe/learn/historyculture/lolo-trail-and-pass-history.htm",
+              "title": "Lolo Trail and Pass History"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "lolo-trail-and-pass"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/mt-lolo-2017.jpg",
+          "cardAsset": "assets/profile-visuals/mt-lolo-2017-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 225403,
+              "sha256": "80e6cb8c88459884cce2e93277b5a6595e3496ebad61d867adb35b6da52f10a3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lolo_Pass_walking_trail.jpg/960px-Lolo_Pass_walking_trail.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 64864,
+              "sha256": "78a4374b72e0fa76c81f7307e57447783b11a4addfd649d4e19287ccc9e82880",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lolo_Pass_walking_trail.jpg/500px-Lolo_Pass_walking_trail.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:30;--profile-angle:-17deg;--profile-photo:url(\"../../assets/profile-visuals/mt-lolo-2017.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -78301,6 +80027,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:56;--profile-angle:62deg;--profile-photo:url(\"../../assets/profile-visuals/madeline-island-la-pointe-landscape.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "madison-buffalo-jump-state-park",
+      "name": "Madison Buffalo Jump State Park",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 62,
+      "angle": -23,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mt-mad-1993",
+          "title": "Madison Buffalo Jump near Logan",
+          "creator": "Naawada2016",
+          "date": "1993",
+          "alt": "The steep cliff at Madison Buffalo Jump overlooks the wide valley.",
+          "scope": "The rock face and open ground illustrate the setting of the Madison jump. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Naawada2016 · CC BY-SA 4.0",
+          "cardCredit": "Naawada2016 · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madison_Buffalo_Jump%2C_Logan%2C_Montana.jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/madison-buffalo-jump/",
+              "title": "Madison Buffalo Jump State Park"
+            },
+            {
+              "url": "https://montanastateparksfoundation.org/parks/madison-buffalo-jump-state-park/",
+              "title": "Madison Buffalo Jump State Park"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "madison-buffalo-jump-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/mt-mad-1993.jpg",
+          "cardAsset": "assets/profile-visuals/mt-mad-1993-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 680,
+              "bytes": 122991,
+              "sha256": "0d5fcf2a85678c9adb202292fd17b7bb9a10310e4d426e465b49b5902e533436",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Madison_Buffalo_Jump%2C_Logan%2C_Montana.jpg/960px-Madison_Buffalo_Jump%2C_Logan%2C_Montana.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 354,
+              "bytes": 42768,
+              "sha256": "e0a393c634120a0367f280abc9cb17c94cb352c4252987e1bc1533cb9c869b6b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Madison_Buffalo_Jump%2C_Logan%2C_Montana.jpg/500px-Madison_Buffalo_Jump%2C_Logan%2C_Montana.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:62;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/mt-mad-1993.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -82632,6 +84428,76 @@
         "used": 0
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:265;--profile-angle:33deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "medicine-rocks-state-park",
+      "name": "Medicine Rocks State Park",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 241,
+      "angle": 45,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mt-med-2008",
+          "title": "Sandstone at Medicine Rocks",
+          "creator": "J.B. Chandler",
+          "date": "2008-09-01",
+          "alt": "Pale sandstone formations with natural openings rising among scattered pines.",
+          "scope": "This view shows the landscape of the state park in southeastern Montana. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "J.B. Chandler · CC BY-SA 3.0",
+          "cardCredit": "J.B. Chandler · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medicine_Rocks_State_Park.jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/medicine-rocks",
+              "title": "Medicine Rocks State Park"
+            },
+            {
+              "url": "https://montanastateparksfoundation.org/parks/medicine-rocks-state-park/",
+              "title": "Medicine Rocks State Park"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "medicine-rocks-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-med-2008.jpg",
+          "cardAsset": "assets/profile-visuals/mt-med-2008-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 220384,
+              "sha256": "17a772979b196ac299104364257aa53c0b0342f90cdcb13803c15c6d3ec822e3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Medicine_Rocks_State_Park.jpg/960px-Medicine_Rocks_State_Park.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 63511,
+              "sha256": "9ce745b0ee4d0e38a34e8cde4c29ecf8b6315f7ae80ec83513b0428222097931",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Medicine_Rocks_State_Park.jpg/500px-Medicine_Rocks_State_Park.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:241;--profile-angle:45deg;--profile-photo:url(\"../../assets/profile-visuals/mt-med-2008.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -89898,6 +91764,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "museum-of-the-plains-indian",
+      "name": "Museum of the Plains Indian",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 345,
+      "angle": 13,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mt-mus-2026",
+          "title": "Museum of the Plains Indian in Browning",
+          "creator": "Travellers & Tinkers",
+          "date": "2026-08-26",
+          "alt": "The name of the museum appears in light lettering on the red brick exterior.",
+          "scope": "This photograph shows the museum building on the Blackfeet Reservation. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Travellers & Tinkers · CC BY-SA 4.0",
+          "cardCredit": "Travellers & Tinkers · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PlainsIndianMuseumBrowningMT.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.doi.gov/iacb/museum-plains-indian",
+              "title": "Museum of the Plains Indian"
+            },
+            {
+              "url": "https://www.doi.gov/iacb/museum-plains-indian-location",
+              "title": "Museum of the Plains Indian — Location"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "museum-of-the-plains-indian"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/mt-mus-2026.jpg",
+          "cardAsset": "assets/profile-visuals/mt-mus-2026-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 555,
+              "bytes": 145467,
+              "sha256": "91354e4a955ca68958ea16aa4612d90380f2f6f27a43f6d72d6c7cf1c662aaa7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/PlainsIndianMuseumBrowningMT.jpg/960px-PlainsIndianMuseumBrowningMT.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 289,
+              "bytes": 41711,
+              "sha256": "1798a7c65b45cde8201835073966859838a0dcac0fe6c8c1dbec6eb6412f8eed",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/PlainsIndianMuseumBrowningMT.jpg/500px-PlainsIndianMuseumBrowningMT.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:345;--profile-angle:13deg;--profile-photo:url(\"../../assets/profile-visuals/mt-mus-2026.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "museum-of-the-southeast-american-indian",
       "name": "Museum of the Southeast American Indian",
       "originalId": null,
@@ -93125,6 +95061,76 @@
         "used": 0
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:298;--profile-angle:-28deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "native-america-speaks",
+      "name": "Native America Speaks",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 309,
+      "angle": 33,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mt-nas-2015",
+          "title": "Running Eagle Falls in Glacier National Park",
+          "creator": "Jacob W. Frank, National Park Service",
+          "date": "2015-06-18",
+          "alt": "A waterfall drops between rock walls into a blue-green pool surrounded by evergreens.",
+          "scope": "Running Eagle Falls provides landscape context for the park where the program takes place. The photograph does not show a presentation. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Jacob W. Frank, National Park Service · Public domain, U.S. government work",
+          "cardCredit": "Jacob W. Frank, National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Running_Eagle_Falls_(19371748315).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/glac/planyourvisit/nas.htm",
+              "title": "Native America Speaks"
+            },
+            {
+              "url": "https://www.nps.gov/glac/planyourvisit/nas-presenters.htm",
+              "title": "Native America Speaks Presenters"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "native-america-speaks"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-nas-2015.jpg",
+          "cardAsset": "assets/profile-visuals/mt-nas-2015-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 306697,
+              "sha256": "b89ab845ca4ce55b0835b06b00eb9273fba5b03b7fc03f187609211556ad1a18",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Running_Eagle_Falls_%2819371748315%29.jpg/960px-Running_Eagle_Falls_%2819371748315%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 87430,
+              "sha256": "09e1b69e23aa8111be5980923b838a5149861e400ef8f107196231ae032bc443",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Running_Eagle_Falls_%2819371748315%29.jpg/500px-Running_Eagle_Falls_%2819371748315%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:309;--profile-angle:33deg;--profile-photo:url(\"../../assets/profile-visuals/mt-nas-2015.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -104675,6 +106681,52 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "mt-valley-2021",
+          "title": "The Big Hole Valley near the national battlefield",
+          "alt": "A broad valley with a winding watercourse, grassland and dark forested slopes.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The Nez Perce Tribe commemorates relatives at Big Hole. Its Tribal government is in Idaho. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4511319_se_12_060_20211002).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-valley-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-valley-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "nez-perce-tribe"
+          ],
+          "contextSources": [
+            {
+              "url": "https://nezperce.org/war-memorials/",
+              "title": "War Memorials"
+            },
+            {
+              "url": "https://www.nps.gov/articles/bighole.htm",
+              "title": "Montana — Big Hole National Battlefield"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 151629,
+              "sha256": "91b90d156b7217bf8c0f686641a8a7216841f6983d3fdb09f1bf0abdc515b906",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12656653,5718511,-12644845,5726383&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 26185,
+              "sha256": "cac5e2b480ad4d10ec561d7d71eb6765d1bf674bc094aa52b86c274674cc702e",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12656653,5718511,-12644845,5726383&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        },
+        {
           "id": "nez-perce-tribe-spalding-visitor-center-nps",
           "profileSlugs": [
             "nez-perce-tribe"
@@ -104722,10 +106774,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:33;--profile-angle:-1deg;--profile-photo:url(\"../../assets/profile-visuals/nez-perce-spalding-visitor-center-nps.jpg\")",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:33;--profile-angle:-1deg;--profile-photo:url(\"../../assets/profile-visuals/mt-valley-2021.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -107371,6 +109423,76 @@
         "used": 0
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:205;--profile-angle:35deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "north-american-indian-alliance",
+      "name": "North American Indian Alliance",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 243,
+      "angle": -45,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mt-butte-2021",
+          "title": "Butte, Montana",
+          "alt": "An aerial view of the streets of Butte with a large green lake to the east.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "This photograph shows Butte, where community members founded the Alliance in 1969. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4611260_se_12_060_20210628).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-butte-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-butte-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "north-american-indian-alliance"
+          ],
+          "contextSources": [
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            },
+            {
+              "url": "https://coloradosph.cuanschutz.edu/docs/librariesprovider205/journal_files/vol8/8_3_1999_13_barron.pdf#page=1",
+              "title": "Community Needs Assessment in Butte"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 250473,
+              "sha256": "0b07219cd7b4aaab9d209be320dd00dc984465c0ade3bc20bffb7a96e19dd54d",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12532529,5778332,-12522149,5785252&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 38104,
+              "sha256": "69d7815c58572edc1a70886f2f162a26784fb922ebbc7cde16be7459433a7339",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12532529,5778332,-12522149,5785252&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:243;--profile-angle:-45deg;--profile-photo:url(\"../../assets/profile-visuals/mt-butte-2021.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -118568,6 +120690,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "payne-family-native-american-center",
+      "name": "Payne Family Native American Center",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 108,
+      "angle": -12,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mt-payne-2013",
+          "title": "Payne Family Native American Center in Missoula",
+          "creator": "Djembayz",
+          "date": "2013-07-25",
+          "alt": "Tall windows and timber beams surrounding a circular opening in the center’s roof.",
+          "scope": "The photograph shows the interior of the center on the University of Montana campus. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Djembayz · CC BY-SA 3.0",
+          "cardCredit": "Djembayz · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payne_Family_Native_American_Center_-_University_of_Montana_Missoula_-_20130725_01.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.umt.edu/payne-family-native-american-center/",
+              "title": "Payne Family Native American Center"
+            },
+            {
+              "url": "https://www.umt.edu/payne-family-native-american-center/booking-visiting-pfnac/",
+              "title": "Visit the Payne Family Native American Center"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "payne-family-native-american-center"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-payne-2013.jpg",
+          "cardAsset": "assets/profile-visuals/mt-payne-2013-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 191858,
+              "sha256": "86ded062463e4f787ab9dca66ba927a94507da25d4e0cd61de26298fc943807e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Payne_Family_Native_American_Center_-_University_of_Montana_Missoula_-_20130725_01.JPG/960px-Payne_Family_Native_American_Center_-_University_of_Montana_Missoula_-_20130725_01.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 62234,
+              "sha256": "c953415f9cc22a58eaab945b7fac32ced09ed3f09f63433f0b9ee5d47a0fee60",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Payne_Family_Native_American_Center_-_University_of_Montana_Missoula_-_20130725_01.JPG/500px-Payne_Family_Native_American_Center_-_University_of_Montana_Missoula_-_20130725_01.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:108;--profile-angle:-12deg;--profile-photo:url(\"../../assets/profile-visuals/mt-payne-2013.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "pays-plat-first-nation",
       "name": "Pays Plat First Nation",
       "originalId": null,
@@ -121176,6 +123368,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "pictograph-cave-state-park",
+      "name": "Pictograph Cave State Park",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 39,
+      "angle": -61,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mt-pict-2011",
+          "title": "Pictograph Cave near Billings",
+          "creator": "Tbennert",
+          "date": "2011-08-13",
+          "alt": "A sheltered opening at the base of a sandstone cliff, with trees and shrubs in front.",
+          "scope": "An exterior view of the public park places the shelter in its landscape. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Tbennert · CC BY-SA 3.0",
+          "cardCredit": "Tbennert · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pictograph_Cave%2C_Billings%2C_Montana.jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/pictograph-cave/",
+              "title": "Pictograph Cave State Park"
+            },
+            {
+              "url": "https://montanastateparksfoundation.org/parks/pictograph-cave-state-park/",
+              "title": "Pictograph Cave State Park"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "pictograph-cave-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-pict-2011.jpg",
+          "cardAsset": "assets/profile-visuals/mt-pict-2011-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 238226,
+              "sha256": "225dea8811a3db8d56a7791c3be1cff14b5674843c119ad9040ef6b20091065a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pictograph_Cave%2C_Billings%2C_Montana.jpg/960px-Pictograph_Cave%2C_Billings%2C_Montana.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 73428,
+              "sha256": "badb1f28850599bc9eab9e8f53b5d1110db75508164de04c8ee8250a6a258f21",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pictograph_Cave%2C_Billings%2C_Montana.jpg/500px-Pictograph_Cave%2C_Billings%2C_Montana.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:39;--profile-angle:-61deg;--profile-photo:url(\"../../assets/profile-visuals/mt-pict-2011.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "pictou-landing-first-nation",
       "name": "Pictou Landing First Nation",
       "originalId": null,
@@ -123775,6 +126037,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:77;--profile-angle:-31deg;--profile-photo:url(\"../../assets/profile-visuals/ri-mount-hope-bay.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "pompeys-pillar-national-monument",
+      "name": "Pompeys Pillar National Monument",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 190,
+      "angle": 63,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mt-pomp-2012",
+          "title": "Pompeys Pillar",
+          "creator": "Bureau of Land Management",
+          "date": "2012-09-29",
+          "alt": "A broad sandstone outcrop rises above tawny grass and a line of trees.",
+          "scope": "The rock formation stands beside the Yellowstone River in traditional Crow territory. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Bureau of Land Management · CC BY 2.0",
+          "cardCredit": "Bureau of Land Management · CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pompeys_Pillar_NM_(9424545304).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.blm.gov/programs/national-conservation-lands/montana-dakotas/pompeys-pillar/american-indian-territory",
+              "title": "American Indian Territory at Pompeys Pillar"
+            },
+            {
+              "url": "https://www.blm.gov/visit/pompeys-pillar-national-monument",
+              "title": "Pompeys Pillar National Monument"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "pompeys-pillar-national-monument"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/mt-pomp-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mt-pomp-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 204750,
+              "sha256": "8be4d9bf31d69d63f597d5fe7bc851f6a010cdaffd6610905fde91e725dddcac",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pompeys_Pillar_NM_%289424545304%29.jpg/960px-Pompeys_Pillar_NM_%289424545304%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 56698,
+              "sha256": "dd2b57036001a2795dacccb5be2b3642333e49f45104876626110fa2c3b8e6bf",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pompeys_Pillar_NM_%289424545304%29.jpg/500px-Pompeys_Pillar_NM_%289424545304%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:190;--profile-angle:63deg;--profile-photo:url(\"../../assets/profile-visuals/mt-pomp-2012.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -129931,6 +132263,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "rosebud-battlefield-state-park",
+      "name": "Rosebud Battlefield State Park",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 65,
+      "angle": -7,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mt-pryor-0000",
+          "title": "Landscape at Rosebud Battlefield",
+          "creator": "National Park Service",
+          "date": "Undated",
+          "alt": "Low green hills and grassland edged by trees under a pale sky.",
+          "scope": "This view shows the landscape that Northern Cheyenne people remember as Where the Girl Saved Her Brother. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "National Park Service · Public domain, U.S. government work",
+          "cardCredit": "National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RosebudBattlefield.jpg",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/rosebud-battlefield/",
+              "title": "Rosebud Battlefield State Park"
+            },
+            {
+              "url": "https://montanastateparksfoundation.org/parks/rosebud-battlefield-state-park/",
+              "title": "Rosebud Battlefield"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "rosebud-battlefield-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mt-pryor-0000.jpg",
+          "cardAsset": "assets/profile-visuals/mt-pryor-0000-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 719,
+              "bytes": 138606,
+              "sha256": "48cefb200db3b29314ee2090f47737da9b05027888e208992f18f6075ef9d6c1",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/RosebudBattlefield.jpg/960px-RosebudBattlefield.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 48648,
+              "sha256": "200ac19da7306610ed162be0979656ce0241f0cc61c97173f3225304a864602f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/RosebudBattlefield.jpg/500px-RosebudBattlefield.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:65;--profile-angle:-7deg;--profile-photo:url(\"../../assets/profile-visuals/mt-pryor-0000.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "rosebud-sioux-tribe-of-the-rosebud-indian-reservation-south-dakota",
       "name": "Rosebud Sioux Tribe of the Rosebud Indian Reservation, South Dakota",
       "originalId": null,
@@ -132123,6 +134525,146 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:290;--profile-angle:-79deg;--profile-photo:url(\"../../assets/profile-visuals/salem-mission-tuscarawas-aerial.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "salish",
+      "name": "Salish",
+      "originalId": 329,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 201,
+      "angle": 20,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mt-salish-2005",
+          "title": "Stevensville and the Bitterroot Valley",
+          "creator": "Benjamin Courteau",
+          "date": "2005-07-23",
+          "alt": "A valley with streets and farm fields seen from a high wooded ridge.",
+          "scope": "Stevensville lies in the Bitterroot Valley, near the place the Séliš know as Wide Cottonwoods. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Benjamin Courteau · CC BY-SA 4.0",
+          "cardCredit": "Benjamin Courteau · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stevensvillemontana2005.JPG",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/fort-owen/",
+              "title": "Fort Owen State Park"
+            },
+            {
+              "url": "https://cskt.org/wp-content/uploads/2026/09/2022-Why-We-Are-Called-the-Selis-Qlispe-Culture-Committee-short-2.pdf#page=2",
+              "title": "Why We Are Called the Séliš-Ql̓ispé Culture Committee"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "salish"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/mt-salish-2005.jpg",
+          "cardAsset": "assets/profile-visuals/mt-salish-2005-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 209596,
+              "sha256": "ac0b0c053f5825f457d13aa780bfc6361fb6a4dc464d5c69998c8123fa984d10",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stevensvillemontana2005.JPG/960px-Stevensvillemontana2005.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 62193,
+              "sha256": "942aaa0925f0ae689667ccd3ce5aeb93c967311fc2ad7073fef534e6cebf514d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stevensvillemontana2005.JPG/500px-Stevensvillemontana2005.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:201;--profile-angle:20deg;--profile-photo:url(\"../../assets/profile-visuals/mt-salish-2005.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "salish-kootenai-college",
+      "name": "Salish Kootenai College",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 228,
+      "angle": -2,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mt-skc-2013",
+          "title": "Michel Building, Salish Kootenai College",
+          "creator": "Djembayz",
+          "date": "2013-07-23",
+          "alt": "A brown campus building among tall pines with mountains visible beyond a satellite dish.",
+          "scope": "The Michel Building is on the college campus in Pablo on the Flathead Reservation. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Djembayz · CC BY-SA 3.0",
+          "cardCredit": "Djembayz · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salish_Kootenai_College_-_Michel_Building_20130723.JPG",
+          "contextSources": [
+            {
+              "url": "https://education.skc.edu/wp-content/uploads/2024/04/CF-2023.pdf#page=3",
+              "title": "Education Division Conceptual Framework"
+            },
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "salish-kootenai-college"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-skc-2013.jpg",
+          "cardAsset": "assets/profile-visuals/mt-skc-2013-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 288440,
+              "sha256": "0a7519ea2ff893e42fc9554c36e8797b334f299e4af923db099586a04a15e07c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Salish_Kootenai_College_-_Michel_Building_20130723.JPG/960px-Salish_Kootenai_College_-_Michel_Building_20130723.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 83341,
+              "sha256": "c555d9acbffc4cd0a4cb79ad447d9620722d896056a76972f93217753059cd1e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Salish_Kootenai_College_-_Michel_Building_20130723.JPG/500px-Salish_Kootenai_College_-_Michel_Building_20130723.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:228;--profile-angle:-2deg;--profile-photo:url(\"../../assets/profile-visuals/mt-skc-2013.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -136044,6 +138586,76 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:230;--profile-angle:13deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-seldovia-satellite-2025.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "selis-ksanka-qlispe-dam",
+      "name": "Séliš Ksanka Ql̓ispé Dam",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 139,
+      "angle": 52,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mt-dam-2016",
+          "title": "Séliš Ksanka Ql̓ispé Dam near Polson",
+          "creator": "Martina Nolte",
+          "date": "2016-03-26",
+          "alt": "Water spills into a steep rocky gorge at the curved dam.",
+          "scope": "Energy Keepers operates this project on the Flathead River for the Confederated Salish and Kootenai Tribes. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Martina Nolte · CC BY-SA 3.0 DE",
+          "cardCredit": "Martina Nolte · CC BY-SA 3.0 DE",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A9li%C5%A1_Ksanka_Ql%E2%80%99isp%C3%A9_Dam_2017.JPG",
+          "contextSources": [
+            {
+              "url": "https://energykeepersinc.com/history/",
+              "title": "SKQ Dam History"
+            },
+            {
+              "url": "https://energykeepersinc.com/",
+              "title": "The Se̓liš Ksanka Qĺispe̓ Project"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "selis-ksanka-qlispe-dam"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0 DE",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+          "asset": "assets/profile-visuals/mt-dam-2016.jpg",
+          "cardAsset": "assets/profile-visuals/mt-dam-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 286,
+              "bytes": 113999,
+              "sha256": "3db3240bc510b204aefcb59d9808652e32a68ee04de65b9907f716dd10cbfeb6",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/S%C3%A9li%C5%A1_Ksanka_Ql%E2%80%99isp%C3%A9_Dam_2017.JPG/960px-S%C3%A9li%C5%A1_Ksanka_Ql%E2%80%99isp%C3%A9_Dam_2017.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 149,
+              "bytes": 34826,
+              "sha256": "208ce83ca4dbbbb1dabc02ca85c22beed3cac366b974e772dcbf0bc9f441adec",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/S%C3%A9li%C5%A1_Ksanka_Ql%E2%80%99isp%C3%A9_Dam_2017.JPG/500px-S%C3%A9li%C5%A1_Ksanka_Ql%E2%80%99isp%C3%A9_Dam_2017.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:139;--profile-angle:52deg;--profile-photo:url(\"../../assets/profile-visuals/mt-dam-2016.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -146074,6 +148686,76 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "stone-child-college",
+      "name": "Stone Child College",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 321,
+      "angle": -15,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mt-stone-2021",
+          "title": "The Stone Child College area",
+          "alt": "Campus buildings and neighboring houses along a road through rolling grassland.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The photograph shows the college area on Rocky Boy’s Reservation, near Box Elder. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4810942_sw_12_060_20210703).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-stone-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-stone-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "stone-child-college"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.stonechild.edu/page/about-scc",
+              "title": "About SCC"
+            },
+            {
+              "url": "https://tribalnations.mt.gov/directory/",
+              "title": "Montana Tribal Nations Directory"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 141533,
+              "sha256": "9214d13689fd836809d7aadd190bed42d3ad38e54cb6f6fb70c83f86c15c527a",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12231871,6154417,-12229411,6156057&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 26077,
+              "sha256": "f9acf70005b97a301c1db8aea0d27179f57e77139945074730443e2aa16861ca",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12231871,6154417,-12229411,6156057&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:321;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/mt-stone-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "stoney-knoll-first-nation",
@@ -156248,6 +158930,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "travelers-rest-state-park",
+      "name": "Travelers’ Rest State Park",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 75,
+      "angle": -16,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mt-trav-2011",
+          "title": "Travelers’ Rest State Park",
+          "creator": "Djembayz",
+          "date": "2011-12-28",
+          "alt": "Low winter clouds hang over hills beyond the snowy grounds of Travelers’ Rest.",
+          "scope": "The view shows the modern park at Lolo Creek, a meeting place on Indigenous travel routes. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Djembayz · CC BY-SA 3.0",
+          "cardCredit": "Djembayz · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traveler's_Rest_State_Park_view_of_mountains_1_20121228.JPG",
+          "contextSources": [
+            {
+              "url": "https://fwp.mt.gov/stateparks/travelers-rest",
+              "title": "Travelers’ Rest State Park"
+            },
+            {
+              "url": "https://www.nps.gov/places/travelers-rest-state-park.htm",
+              "title": "Travelers’ Rest State Park"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "travelers-rest-state-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-trav-2011.jpg",
+          "cardAsset": "assets/profile-visuals/mt-trav-2011-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 139849,
+              "sha256": "c0ae8bc579f976ade9777d62900de91874043ccc4179c21942bf06f5b6ef5d55",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Traveler%27s_Rest_State_Park_view_of_mountains_1_20121228.JPG/960px-Traveler%27s_Rest_State_Park_view_of_mountains_1_20121228.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 42573,
+              "sha256": "747f45b8052263e4473b1e4914ea413d984d31396423ff3983b1efa97415aac9",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Traveler%27s_Rest_State_Park_view_of_mountains_1_20121228.JPG/500px-Traveler%27s_Rest_State_Park_view_of_mountains_1_20121228.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:75;--profile-angle:-16deg;--profile-photo:url(\"../../assets/profile-visuals/mt-trav-2011.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "treaty-one-nations",
       "name": "Treaty One Nations",
       "originalId": null,
@@ -161943,6 +164695,76 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:318;--profile-angle:79deg;--profile-photo:url(\"../../assets/profile-visuals/bc-photo-upper-nicola.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "upper-pend-doreille",
+      "name": "Upper Pend d’Oreille",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 340,
+      "angle": -3,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mt-pend-2005",
+          "title": "Flathead Lake",
+          "creator": "Matthew MacManes",
+          "date": "2005",
+          "alt": "Flathead Lake and low clouds seen through trees on a hillside.",
+          "scope": "The culture committee describes Flathead Lake within Ql̓ispé homelands. Its highway guide includes a recording of the lake’s name. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Matthew MacManes · CC BY-SA 3.0",
+          "cardCredit": "Matthew MacManes · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flathead_Lake.jpeg",
+          "contextSources": [
+            {
+              "url": "https://cskt.org/wp-content/uploads/2026/09/2022-Why-We-Are-Called-the-Selis-Qlispe-Culture-Committee-short-2.pdf#page=2",
+              "title": "Why We Are Called the Séliš-Ql̓ispé Culture Committee"
+            },
+            {
+              "url": "https://cskt.org/sqcc/language/salish-books/salish-placenames/",
+              "title": "Salish and Pend d’Oreille Highway 93 Place Names"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "upper-pend-doreille"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mt-pend-2005.jpg",
+          "cardAsset": "assets/profile-visuals/mt-pend-2005-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 638,
+              "bytes": 116061,
+              "sha256": "9bee698d1ad49c642d6842a41f1d4ea60c3a1fc3a691c4428d96830fb80e6522",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Flathead_Lake.jpeg/960px-Flathead_Lake.jpeg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 332,
+              "bytes": 55994,
+              "sha256": "b81b3b907684cc0c1fa894350a2e64e424dc073c8070a93e2d3fc0b1735c1c2b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Flathead_Lake.jpeg/500px-Flathead_Lake.jpeg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:340;--profile-angle:-3deg;--profile-photo:url(\"../../assets/profile-visuals/mt-pend-2005.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -168701,6 +171523,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:332;--profile-angle:-19deg;--profile-photo:url(\"../../assets/profile-visuals/sk-sentinel-white-bear-first-nation.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "white-clay-immersion-school",
+      "name": "White Clay Immersion School",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 125,
+      "angle": -50,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mt-agency-2021",
+          "title": "River valley at Fort Belknap",
+          "alt": "The settlement at Fort Belknap Agency sits between grassland and a winding river.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2021",
+          "scope": "The view places the school in its wider community at Fort Belknap. It does not identify a school building or individual students. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4810834_ne_12_060_20210904).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/mt-agency-2021.jpg",
+          "cardAsset": "assets/profile-visuals/mt-agency-2021-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "white-clay-immersion-school"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.ancollege.edu/wcis",
+              "title": "White Clay Immersion School"
+            },
+            {
+              "url": "https://www.ancollege.edu/history",
+              "title": "History"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2021 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2021 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 173901,
+              "sha256": "51c290552fd5f28c2541263af1c666ae903a59b02e0cba1bbf63f4975a46ec83",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12110626,6185188,-12102922,6190324&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 31850,
+              "sha256": "f340f801a767db31cc8014566635751a2f917aea9a8f781a1628d3c4f3d72b0f",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12110626,6185188,-12102922,6190324&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:125;--profile-angle:-50deg;--profile-photo:url(\"../../assets/profile-visuals/mt-agency-2021.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
