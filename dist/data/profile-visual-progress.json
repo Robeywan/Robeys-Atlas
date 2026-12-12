@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2757,
+    "selectedProfiles": 2795,
     "existingApache": 1,
-    "newProfileTreatments": 2756,
-    "newTreatmentsWithPhotographs": 2586,
+    "newProfileTreatments": 2794,
+    "newTreatmentsWithPhotographs": 2624,
     "decorativeTreatmentsAwaitingPhotographs": 170,
     "autoEnrolledThisBuild": []
   },
@@ -12340,6 +12340,52 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "wy-valley-2016",
+          "title": "Bison and pronghorn in the Lamar Valley",
+          "creator": "Diane Renkin, National Park Service",
+          "date": "2016-05-31",
+          "alt": "Bison and a few pronghorn graze in a wide green valley between forested hills.",
+          "scope": "A present-day view of the Lamar country in Yellowstone crossed by the Bannock Trail. The photograph shows one part of a much larger travel network. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Diane Renkin, National Park Service · Public domain, U.S. government work",
+          "cardCredit": "Diane Renkin, National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bison_and_pronghorn_in_Lamar_Valley_(27426095772).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/yell/planyourvisit/towerrplan.htm",
+              "title": "Tower–Roosevelt and the Northeast — Glimpse the Bannock Trail"
+            },
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/wyoming-american-indian-geography-and-trails",
+              "title": "Before Wyoming — American Indian Geography and Trails"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "bannock"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wy-valley-2016.jpg",
+          "cardAsset": "assets/profile-visuals/wy-valley-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 542,
+              "bytes": 191675,
+              "sha256": "f31b4e1b26cfcb19e7dd188d5a3f255e5a1795ebf8a7a5d7ea5d0643b8627423",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bison_and_pronghorn_in_Lamar_Valley_%2827426095772%29.jpg/960px-Bison_and_pronghorn_in_Lamar_Valley_%2827426095772%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 282,
+              "bytes": 56727,
+              "sha256": "332347ef5ab977517e418134ca07f6bd18292371b13238ff48d9316b96106a98",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bison_and_pronghorn_in_Lamar_Valley_%2827426095772%29.jpg/500px-Bison_and_pronghorn_in_Lamar_Valley_%2827426095772%29.jpg"
+            }
+          }
+        },
+        {
           "id": "bannock-shoshone-salmon-bag",
           "profileSlugs": [
             "bannock"
@@ -12363,15 +12409,85 @@
       "eligibilityBasis": "Published developed profile",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:11;--profile-angle:61deg;--profile-photo:url(\"../../assets/profile-visuals/bannock-shoshone-salmon-bag.jpg\")",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:11;--profile-angle:61deg;--profile-photo:url(\"../../assets/profile-visuals/wy-valley-2016.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 13
+    },
+    {
+      "slug": "bannock-trail",
+      "name": "Bannock Trail",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 70,
+      "angle": 68,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-lamar-2007",
+          "title": "Looking east across the Lamar Valley",
+          "creator": "James Postema",
+          "date": "2007-05-30",
+          "alt": "Low evening clouds hang above a green valley running between two ridges.",
+          "scope": "The valley formed part of the larger Bannock Trail network. This modern landscape view does not trace a precise route. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "James Postema · CC BY 4.0",
+          "cardCredit": "James Postema · CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamar_Valley%2C_Wyoming%2C_2007%2C_looking_east.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/yell/planyourvisit/towerrplan.htm",
+              "title": "Tower–Roosevelt and the Northeast — Glimpse the Bannock Trail"
+            },
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/wyoming-american-indian-geography-and-trails",
+              "title": "Before Wyoming — American Indian Geography and Trails"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "bannock-trail"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/wy-lamar-2007.jpg",
+          "cardAsset": "assets/profile-visuals/wy-lamar-2007-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 555,
+              "bytes": 96706,
+              "sha256": "7f69adf8d46c0059a30a7358996ce504acec74f4ba3bfdb4cc61d5ae9d7c56c1",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Lamar_Valley%2C_Wyoming%2C_2007%2C_looking_east.jpg/960px-Lamar_Valley%2C_Wyoming%2C_2007%2C_looking_east.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 289,
+              "bytes": 30792,
+              "sha256": "9d1f4f6019f23751dabc3062344d60311d04493e899a83fd24f8b9fe7b838244",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Lamar_Valley%2C_Wyoming%2C_2007%2C_looking_east.jpg/500px-Lamar_Valley%2C_Wyoming%2C_2007%2C_looking_east.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:70;--profile-angle:68deg;--profile-photo:url(\"../../assets/profile-visuals/wy-lamar-2007.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "barranco-belize",
@@ -13290,6 +13406,76 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:62;--profile-angle:12deg;--profile-photo:url(\"../../assets/profile-visuals/sd-bear-2011.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "bear-lodge-devils-tower-national-monument",
+      "name": "Bear Lodge (Devils Tower National Monument)",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 158,
+      "angle": -76,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wy-tower-2010",
+          "title": "Bear Lodge in northeastern Wyoming",
+          "creator": "James St. John",
+          "date": "2010-08-16",
+          "alt": "Vertical columns of rock rise above a pine-covered slope against the blue sky.",
+          "scope": "An exterior landscape view of the monument. No ceremony or private cultural activity is shown. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "James St. John · CC BY 4.0",
+          "cardCredit": "James St. John · CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columnar-jointed_porphyritic_phonolite_(Eocene%2C_49_Ma%3B_Devils_Tower%2C_Wyoming%2C_USA)_48.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/deto/learn/historyculture/americanindians.htm",
+              "title": "American Indians and the Tower"
+            },
+            {
+              "url": "https://www.nps.gov/deto/learn/news/voluntary-climbing-closure-in-june.htm",
+              "title": "Voluntary Climbing Closure in June"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "bear-lodge-devils-tower-national-monument"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/wy-tower-2010.jpg",
+          "cardAsset": "assets/profile-visuals/wy-tower-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 634,
+              "bytes": 172147,
+              "sha256": "6e23da14e9d5ac60dee0efa98c8175847e006d4668febb65fe1726a8bfadb850",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Columnar-jointed_porphyritic_phonolite_%28Eocene%2C_49_Ma%3B_Devils_Tower%2C_Wyoming%2C_USA%29_48.jpg/960px-Columnar-jointed_porphyritic_phonolite_%28Eocene%2C_49_Ma%3B_Devils_Tower%2C_Wyoming%2C_USA%29_48.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 330,
+              "bytes": 50816,
+              "sha256": "4755af8f812197ecae22fda0c2bbd95cd4b915260ca022f8aa730c7897a1182c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Columnar-jointed_porphyritic_phonolite_%28Eocene%2C_49_Ma%3B_Devils_Tower%2C_Wyoming%2C_USA%29_48.jpg/500px-Columnar-jointed_porphyritic_phonolite_%28Eocene%2C_49_Ma%3B_Devils_Tower%2C_Wyoming%2C_USA%29_48.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:158;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/wy-tower-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -18046,6 +18232,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "bozeman-trail",
+      "name": "Bozeman Trail",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 204,
+      "angle": 70,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-powderland-2012",
+          "title": "Powder River in Johnson County, Wyoming",
+          "creator": "Whereisthygodnow",
+          "date": "2012-08-11",
+          "alt": "Trees line a bend of the Powder River beneath low, layered ridges.",
+          "scope": "A modern landscape in the Powder River country. The photograph gives regional context for the conflict over the trail. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Whereisthygodnow · CC BY-SA 3.0",
+          "cardCredit": "Whereisthygodnow · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Powder_River_in_Johnson_County%2C_Wyoming.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/brief-history-bozeman-trail",
+              "title": "A Brief History of the Bozeman Trail"
+            },
+            {
+              "url": "https://wyohistory.org/index.php/encyclopedia/red-clouds-war",
+              "title": "Red Cloud’s War"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "bozeman-trail"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/wy-powderland-2012.jpg",
+          "cardAsset": "assets/profile-visuals/wy-powderland-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 469,
+              "bytes": 98334,
+              "sha256": "dac4632c34e9a414e9c456e69b13fee36f84e4ed7d05da6de7fa4a33e339c852",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Powder_River_in_Johnson_County%2C_Wyoming.jpg/960px-The_Powder_River_in_Johnson_County%2C_Wyoming.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 244,
+              "bytes": 29096,
+              "sha256": "5b28a8cd8f6e21caeb6aabfd76b98dcd0b4a81113c4cb99eb44b38c45eb61d07",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Powder_River_in_Johnson_County%2C_Wyoming.jpg/500px-The_Powder_River_in_Johnson_County%2C_Wyoming.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:204;--profile-angle:70deg;--profile-photo:url(\"../../assets/profile-visuals/wy-powderland-2012.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "brandywine-indians",
       "name": "Brandywine Indians",
       "originalId": null,
@@ -19267,6 +19523,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:231;--profile-angle:-22deg;--profile-photo:url(\"../../assets/profile-visuals/nl-photo-burgeo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "burns-paiute-tribe",
+      "name": "Burns Paiute Tribe",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 211,
+      "angle": -24,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-burns-2022",
+          "title": "The Burns area of eastern Oregon",
+          "alt": "The town of Burns lies below a creek valley flanked by tan hills and patches of green.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The Oregon setting of the Burns Paiute Tribe. The aerial photograph does not mark the reservation boundary or depict Grand Teton. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4311932_ne_11_030_20220920).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-burns-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-burns-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "burns-paiute-tribe"
+          ],
+          "contextSources": [
+            {
+              "url": "https://burnspaiute-nsn.gov/about-bpt/",
+              "title": "About Our History"
+            },
+            {
+              "url": "https://burnspaiute-nsn.gov/tribal-council/",
+              "title": "Tribal Council"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 178429,
+              "sha256": "9b92b64f0359983f2e4321f518fff1471e52b006d8d59379abc45d3281908cfd",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-13261135,5399575.333333333,-13244927,5410380.666666667&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 31872,
+              "sha256": "25c2e427a375151a5489c9f273033b3c81e99c0fde96f1121967e1d4c66ba3aa",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-13261135,5399575.333333333,-13244927,5410380.666666667&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:211;--profile-angle:-24deg;--profile-photo:url(\"../../assets/profile-visuals/wy-burns-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -21122,6 +21448,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "castle-gardens-petroglyph-site",
+      "name": "Castle Gardens Petroglyph Site",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 287,
+      "angle": -5,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-gardens-2012",
+          "title": "Carved sandstone at Castle Gardens",
+          "creator": "Whirlofwit",
+          "date": "2012-05-06",
+          "alt": "Incised outlines extend across a cracked sandstone face in alternating light and shadow.",
+          "scope": "A detail from the publicly interpreted site. The photograph does not establish a maker or meaning for the images. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Whirlofwit · CC BY-SA 3.0",
+          "cardCredit": "Whirlofwit · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1205CastleGardens2.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.blm.gov/visit/castle-gardens-petroglyph-site",
+              "title": "Castle Gardens Petroglyph Site"
+            },
+            {
+              "url": "https://wyohistory.org/index.php/encyclopedia/pictures-rock-what-pictographs-and-petroglyphs-say-about-people-who-made-them",
+              "title": "Pictures on Rock — What Pictographs and Petroglyphs Say About the People Who Made Them"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "castle-gardens-petroglyph-site"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/wy-gardens-2012.jpg",
+          "cardAsset": "assets/profile-visuals/wy-gardens-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 638,
+              "bytes": 166128,
+              "sha256": "fe99b15669cc49c8f869752890ff2e924019c5f54c1f85dd977ebae7b3653d99",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/1205CastleGardens2.jpg/960px-1205CastleGardens2.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 332,
+              "bytes": 50138,
+              "sha256": "5d4bcc99127722e8755db8ec36cfc2f91f2429750620cd008538493b54bc6f0b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/1205CastleGardens2.jpg/500px-1205CastleGardens2.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:287;--profile-angle:-5deg;--profile-photo:url(\"../../assets/profile-visuals/wy-gardens-2012.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "cat-lake-first-nation",
       "name": "Cat Lake First Nation",
       "originalId": null,
@@ -21889,6 +22285,76 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:334;--profile-angle:6deg;--profile-photo:url(\"../../assets/profile-visuals/tx-austin-lady-bird-lake-mx.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "central-wyoming-college-institute-of-tribal-learning",
+      "name": "Central Wyoming College Institute of Tribal Learning",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 125,
+      "angle": -50,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wy-college-2016",
+          "title": "Central Wyoming College in Riverton",
+          "creator": "Chevsapher",
+          "date": "2016-02-29",
+          "alt": "Leafless trees frame the low brick walls and curved roof of an arts building on campus.",
+          "scope": "The Robert A. Peck Arts Center illustrates the Riverton campus where the college is based. It is a campus view, separate from the institute’s offices. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Chevsapher · CC0 1.0",
+          "cardCredit": "Chevsapher · CC0 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CWC_Arts_Center.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.cwc.edu/triballearning/",
+              "title": "Institute of Tribal Learning"
+            },
+            {
+              "url": "https://www.cwc.edu/windriver",
+              "title": "CWC Wind River"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "central-wyoming-college-institute-of-tribal-learning"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/wy-college-2016.jpg",
+          "cardAsset": "assets/profile-visuals/wy-college-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 617,
+              "bytes": 253204,
+              "sha256": "3e2c04a551f8cc0174f261571c1c5f4b3eeddce56bc16b9d2dee07eb3713f12f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/CWC_Arts_Center.JPG/960px-CWC_Arts_Center.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 321,
+              "bytes": 73542,
+              "sha256": "fc3b1cd4503e59d081b981b0c9f4e9c7883f9432f7ee033fb040af3743b27662",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/CWC_Arts_Center.JPG/500px-CWC_Arts_Center.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:125;--profile-angle:-50deg;--profile-photo:url(\"../../assets/profile-visuals/wy-college-2016.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -25845,6 +26311,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "chief-black-coal",
+      "name": "Chief Black Coal",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 56,
+      "angle": 37,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wy-blackcoal-1882",
+          "title": "Northern Arapaho leader Black Coal",
+          "creator": "John K. Hillers",
+          "date": "1882",
+          "alt": "Seated portrait of Black Coal with braided hair and a breastplate, looking toward the camera.",
+          "scope": "A historical portrait of the leader made several years after the Northern Arapaho arrival at Wind River. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "John K. Hillers · Public domain in the United States",
+          "cardCredit": "John K. Hillers · Public domain in the United States",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chief_Black_Coal_-_An_Arapaho_Chief.jpg",
+          "contextSources": [
+            {
+              "url": "https://wyohistory.org/encyclopedia/arapaho-arrive-two-nations-one-reservation",
+              "title": "The Arapaho Arrive — Two Nations on One Reservation"
+            },
+            {
+              "url": "https://www.wyohistory.org/education/toolkit/who-are-northern-arapaho-people",
+              "title": "Who Are the Northern Arapaho People?"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "chief-black-coal"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain in the United States",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wy-blackcoal-1882.jpg",
+          "cardAsset": "assets/profile-visuals/wy-blackcoal-1882-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1207,
+              "bytes": 113900,
+              "sha256": "b104321dad3a2633459a8b1dac08a120e02634985602ea355eeae83afb658e1f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Chief_Black_Coal_-_An_Arapaho_Chief.jpg/960px-Chief_Black_Coal_-_An_Arapaho_Chief.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 628,
+              "bytes": 51983,
+              "sha256": "f142877079298b4749c07dc2a13dbbe99dd4c56543425238d5550ae233ca0a01",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Chief_Black_Coal_-_An_Arapaho_Chief.jpg/500px-Chief_Black_Coal_-_An_Arapaho_Chief.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:56;--profile-angle:37deg;--profile-photo:url(\"../../assets/profile-visuals/wy-blackcoal-1882.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "chief-dull-knife-college",
       "name": "Chief Dull Knife College",
       "originalId": null,
@@ -26046,6 +26582,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:15;--profile-angle:-44deg;--profile-photo:url(\"../../assets/profile-visuals/ga-chief-vann-house-state-historic-site-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "chief-washakie",
+      "name": "Chief Washakie",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 252,
+      "angle": -54,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-washakie-0000",
+          "title": "Portrait of Chief Washakie",
+          "creator": "Baker and Johnston",
+          "date": "Undated",
+          "alt": "Washakie sits in a checked shirt with a feather headdress and a pipe, looking to one side.",
+          "scope": "The National Anthropological Archives identifies the sitter as Eastern Shoshone leader Washakie. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Baker and Johnston · Public domain in the United States",
+          "cardCredit": "Baker and Johnston · Public domain in the United States",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washakie.jpg",
+          "contextSources": [
+            {
+              "url": "https://easternshoshone.org/about/",
+              "title": "About the Shoshone Tribe"
+            },
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/coming-wind-river-eastern-shoshone-treaties-1863-and-1868",
+              "title": "Coming to Wind River — The Eastern Shoshone Treaties of 1863 and 1868"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "chief-washakie"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain in the United States",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wy-washakie-0000.jpg",
+          "cardAsset": "assets/profile-visuals/wy-washakie-0000-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1466,
+              "bytes": 435996,
+              "sha256": "aaa1618394c71ede63b5a221afebcf1ec616b9c94f55a9139ede35201622897b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Washakie.jpg/960px-Washakie.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 763,
+              "bytes": 300136,
+              "sha256": "f2e12c94a0611c43773783ae0e6449fb4c7473223a5ff32324cbae209b5344c0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Washakie.jpg/500px-Washakie.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:252;--profile-angle:-54deg;--profile-photo:url(\"../../assets/profile-visuals/wy-washakie-0000.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -29887,6 +30493,52 @@
       "composition": "arc",
       "images": [
         {
+          "id": "wy-coeur-2010",
+          "title": "Entering the Coeur d’Alene Reservation in Idaho",
+          "creator": "Federal Communications Commission",
+          "date": "2010-06-18",
+          "alt": "A green roadside sign at the Idaho state line marks entry to the Coeur d’Alene Reservation.",
+          "scope": "The sign identifies the Tribe’s reservation in Idaho. The Wyoming listings describe a separate connection to national parks. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Federal Communications Commission · Public domain, U.S. government work",
+          "cardCredit": "Federal Communications Commission · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coeur_d'Alene_Indian_Reservation_(4712251768).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.cdatribe-nsn.gov/our-tribe/history/",
+              "title": "History"
+            },
+            {
+              "url": "https://www.nps.gov/yell/learn/historyculture/associatedtribes.htm",
+              "title": "Associated Tribes of Yellowstone National Park"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "coeur-dalene-tribe"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wy-coeur-2010.jpg",
+          "cardAsset": "assets/profile-visuals/wy-coeur-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 718,
+              "bytes": 139890,
+              "sha256": "af1abbcdc84c79b3d267b320a84f31b0ed1ecdc73d7aec35ed28e637eb056716",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Coeur_d%27Alene_Indian_Reservation_%284712251768%29.jpg/960px-Coeur_d%27Alene_Indian_Reservation_%284712251768%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 374,
+              "bytes": 45872,
+              "sha256": "25ad2d0d23ee4c8a29f58a3789fa66a1d19047d6eca757d9b59bf84ea5680b9c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Coeur_d%27Alene_Indian_Reservation_%284712251768%29.jpg/500px-Coeur_d%27Alene_Indian_Reservation_%284712251768%29.jpg"
+            }
+          }
+        },
+        {
           "id": "coeur-dalene-tribe-seltice-warner-1891",
           "profileSlugs": [
             "coeur-dalene-tribe"
@@ -29944,10 +30596,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:172;--profile-angle:56deg;--profile-photo:url(\"../../assets/profile-visuals/coeur-dalene-seltice-warner-1891.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:172;--profile-angle:56deg;--profile-photo:url(\"../../assets/profile-visuals/wy-coeur-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -30378,6 +31030,76 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:35;--profile-angle:-71deg;--profile-photo:url(\"../../assets/profile-visuals/co-colm-2010.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "colter-bay-indigenous-arts-and-cultural-demonstration-program",
+      "name": "Colter Bay Indigenous Arts and Cultural Demonstration Program",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 242,
+      "angle": 0,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "wy-bay-2010",
+          "title": "Colter Bay on Jackson Lake",
+          "creator": "G. Edward Johnson (EnLorax)",
+          "date": "2010-08-22",
+          "alt": "Moored boats on Jackson Lake below trees and the peaks of the Teton Range.",
+          "scope": "The shoreline setting of the program at Colter Bay. The visitor center hosts the artists. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "G. Edward Johnson (EnLorax) · CC BY 3.0",
+          "cardCredit": "G. Edward Johnson (EnLorax) · CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colter_bay_boats_20100822_080110_1.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/grte/planyourvisit/cbvc.htm",
+              "title": "Colter Bay Visitor Center"
+            },
+            {
+              "url": "https://www.nps.gov/grte/planyourvisit/iacdp.htm",
+              "title": "Indigenous Arts and Cultural Demonstration Program"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "colter-bay-indigenous-arts-and-cultural-demonstration-program"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "asset": "assets/profile-visuals/wy-bay-2010.jpg",
+          "cardAsset": "assets/profile-visuals/wy-bay-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 638,
+              "bytes": 147806,
+              "sha256": "a9ac8292260117c1aaf68698161889008803026cab40938a9a07fbc25a29ea4d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Colter_bay_boats_20100822_080110_1.jpg/960px-Colter_bay_boats_20100822_080110_1.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 332,
+              "bytes": 45026,
+              "sha256": "5281f45d88b1213ad74c3f83158fb48820247cc7417c68c133f1a35c97486a36",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Colter_bay_boats_20100822_080110_1.jpg/500px-Colter_bay_boats_20100822_080110_1.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:242;--profile-angle:0deg;--profile-photo:url(\"../../assets/profile-visuals/wy-bay-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -31363,6 +32085,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:143;--profile-angle:22deg;--profile-photo:url(\"../../assets/profile-visuals/mt-cskt-2013.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "confederated-tribes-of-the-umatilla-indian-reservation",
+      "name": "Confederated Tribes of the Umatilla Indian Reservation",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 2,
+      "angle": -15,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-umatilla-2022",
+          "title": "The Umatilla River valley at Mission",
+          "alt": "A narrow green river corridor and cluster of buildings cut across golden fields in northeastern Oregon.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The present-day area of the Confederated Tribes’ headquarters in Oregon. The park connections are in Wyoming. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4511819_se_11_030_20220806).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-umatilla-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-umatilla-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "confederated-tribes-of-the-umatilla-indian-reservation"
+          ],
+          "contextSources": [
+            {
+              "url": "https://ctuir.org/media/sghg4cvu/ctuir-ceds-2023-2027_final-10_25.pdf#page=4",
+              "title": "Comprehensive Economic Development Strategy, 2023–2027 — Background"
+            },
+            {
+              "url": "https://www.bia.gov/regional-offices/northwest/umatilla-agency",
+              "title": "Umatilla Agency"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 159815,
+              "sha256": "7ce42c92bb3f4470bd678ba6dacadceddb4f28b52307d706367c49f95566553b",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-13220871,5718388.333333333,-13200811,5731761.666666667&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 27155,
+              "sha256": "bc57486b24bf3090c66484d9d7bfaab7227c5df5006b7c3a781b8020a3140b59",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-13220871,5718388.333333333,-13200811,5731761.666666667&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:2;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/wy-umatilla-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -39167,6 +39959,146 @@
       "substantiveInspectedSources": 3
     },
     {
+      "slug": "eastern-shoshone-education",
+      "name": "Eastern Shoshone Education",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 196,
+      "angle": -1,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wy-shoshone-2022",
+          "title": "The valley at Fort Washakie",
+          "alt": "A wooded river winds through pale hills and cultivated ground near Fort Washakie.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The wider setting of the Eastern Shoshone education office at Wind River. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4310857_se_12_060_20220712).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-shoshone-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-shoshone-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "eastern-shoshone-education"
+          ],
+          "contextSources": [
+            {
+              "url": "https://easternshoshone.org/contact/",
+              "title": "Tribal Department Directory"
+            },
+            {
+              "url": "https://easternshoshoneeducation.com/about-us",
+              "title": "About Us"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 161417,
+              "sha256": "902774136524c0abbf1699ad8ed9c148f998fb44522ae5021d8ca3db419071ce",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12132034,5310374,-12114910,5321790&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 30224,
+              "sha256": "2cae694573ba5dcd089578acc13f43912f4f71559189ad29f20d36fedb1753a4",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12132034,5310374,-12114910,5321790&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:196;--profile-angle:-1deg;--profile-photo:url(\"../../assets/profile-visuals/wy-shoshone-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "eastern-shoshone-tribal-cultural-center",
+      "name": "Eastern Shoshone Tribal Cultural Center",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 327,
+      "angle": 0,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wy-agency-2022",
+          "title": "Fort Washakie and the valley to the north",
+          "alt": "Fields and buildings along two roads below a green band of woodland.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The Fort Washakie community, home to the cultural center. This contextual view does not show the exhibits. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4310857_se_12_060_20220712).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-agency-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-agency-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "eastern-shoshone-tribal-cultural-center"
+          ],
+          "contextSources": [
+            {
+              "url": "https://easternshoshone.org/contact/",
+              "title": "Tribal Department Directory"
+            },
+            {
+              "url": "https://www.windriverreservation.com/eastern-shoshone-tribal-cultural-center",
+              "title": "Eastern Shoshone Tribal Cultural Center"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 179137,
+              "sha256": "d7041c9e543efcd0dab245f3d1584894ef38d8eff347f0eb05eb1152b7d0e05c",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12123159,5311695.333333333,-12118219,5314988.666666667&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 29783,
+              "sha256": "d3721ec7fec8d028eb9f0caad74ad22ab1fe7fadfc36c180467c9ee41408fe29",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12123159,5311695.333333333,-12118219,5314988.666666667&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:327;--profile-angle:0deg;--profile-photo:url(\"../../assets/profile-visuals/wy-agency-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "eastern-shoshone-tribe-of-the-wind-river-reservation-wyoming",
       "name": "Eastern Shoshone Tribe of the Wind River Reservation, Wyoming",
       "originalId": null,
@@ -44647,6 +45579,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "fort-bridger-state-historic-site",
+      "name": "Fort Bridger State Historic Site",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 138,
+      "angle": -18,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wy-bridge-2006",
+          "title": "Fort Bridger, Wyoming",
+          "creator": "Robert Corby",
+          "date": "2006",
+          "alt": "White buildings with dark red trim stand behind a low wall and picket fence.",
+          "scope": "Historic site buildings at Fort Bridger, photographed long after the negotiations of 1863 and 1868. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Robert Corby · CC BY-SA 3.0",
+          "cardCredit": "Robert Corby · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fortbridger.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/fort-bridger",
+              "title": "Fort Bridger"
+            },
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/coming-wind-river-eastern-shoshone-treaties-1863-and-1868",
+              "title": "Coming to Wind River — The Eastern Shoshone Treaties of 1863 and 1868"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fort-bridger-state-historic-site"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/wy-bridge-2006.jpg",
+          "cardAsset": "assets/profile-visuals/wy-bridge-2006-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 638,
+              "bytes": 148643,
+              "sha256": "8472ab891efac0a6115da8d0079260545fa2f463054387ec3817cd82b18143de",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Fortbridger.JPG/960px-Fortbridger.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 332,
+              "bytes": 44577,
+              "sha256": "8843af64ccdecb7dd886fdbb182a0e694e29113764ed167cc29eb6e5a5610e8b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Fortbridger.JPG/500px-Fortbridger.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:138;--profile-angle:-18deg;--profile-photo:url(\"../../assets/profile-visuals/wy-bridge-2006.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "fort-chambers",
       "name": "Fort Chambers",
       "originalId": null,
@@ -44874,6 +45876,76 @@
         "used": 0
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:228;--profile-angle:3deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fort-laramie-national-historic-site",
+      "name": "Fort Laramie National Historic Site",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 33,
+      "angle": -46,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-lara-2008",
+          "title": "Fort Laramie National Historic Site",
+          "creator": "Chris Light",
+          "date": "2008-07-18",
+          "alt": "A stone entrance marker stands in front of the open grounds and white buildings of Fort Laramie.",
+          "scope": "The modern Wyoming historic site, where the park interprets the 1868 treaty. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Chris Light · CC BY-SA 3.0",
+          "cardCredit": "Chris Light · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Laramie_NHS-Gate.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/places/1868-treaty-field-area.htm",
+              "title": "1868 Treaty Field Area"
+            },
+            {
+              "url": "https://www.nps.gov/fola/learn/management/foundation-document.htm",
+              "title": "Fort Laramie National Historic Site — Foundation Document"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fort-laramie-national-historic-site"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/wy-lara-2008.jpg",
+          "cardAsset": "assets/profile-visuals/wy-lara-2008-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 139012,
+              "sha256": "7eab73d29779ca41971cd9113bd78da8b0ccef3421c227b40b38c20c04d7a3e3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fort_Laramie_NHS-Gate.jpg/960px-Fort_Laramie_NHS-Gate.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 60350,
+              "sha256": "f6d33bc995de7397dcaaab26955842e1e351f7832f163b28c4798b81b4a58a6b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fort_Laramie_NHS-Gate.jpg/500px-Fort_Laramie_NHS-Gate.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:33;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/wy-lara-2008.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -45636,6 +46708,76 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:174;--profile-angle:11deg;--profile-photo:url(\"../../assets/profile-visuals/mt-fortpeck-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fort-phil-kearny-state-historic-site",
+      "name": "Fort Phil Kearny State Historic Site",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 125,
+      "angle": 45,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-kear-2007",
+          "title": "Fort Phil Kearny site in Wyoming",
+          "creator": "Gilles Coudert",
+          "date": "2007-07-25",
+          "alt": "A timber entrance and stockade on open ground below low clouds.",
+          "scope": "The present-day historic site near Story. The original post was abandoned in 1868. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Gilles Coudert · CC BY-SA 3.0",
+          "cardCredit": "Gilles Coudert · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Phil_Kearney.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.wyohistory.org/travel/historic-indian-wars-sites",
+              "title": "Historic Indian Wars Sites"
+            },
+            {
+              "url": "https://wyohistory.org/index.php/encyclopedia/red-clouds-war",
+              "title": "Red Cloud’s War"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fort-phil-kearny-state-historic-site"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/wy-kear-2007.jpg",
+          "cardAsset": "assets/profile-visuals/wy-kear-2007-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 719,
+              "bytes": 201720,
+              "sha256": "cdf2400648e19f6654f35c0f4460aae740e2ed661d1b15721b98e57b74428e5e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Fort_Phil_Kearney.JPG/960px-Fort_Phil_Kearney.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 374,
+              "bytes": 54159,
+              "sha256": "a7421355bd6a2ac2dfb354b68dd82e8316742d284082c4dc6626c85236af19b6",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Fort_Phil_Kearney.JPG/500px-Fort_Phil_Kearney.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:125;--profile-angle:45deg;--profile-photo:url(\"../../assets/profile-visuals/wy-kear-2007.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -46472,6 +47614,146 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "fort-washakie",
+      "name": "Fort Washakie",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 310,
+      "angle": 48,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-fort-2022",
+          "title": "Fort Washakie, Wyoming",
+          "alt": "Streets and buildings clustered between an oval track and a belt of trees along the water.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "A view of part of the present community on the Wind River Reservation. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4310857_se_12_060_20220712).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-fort-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-fort-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fort-washakie"
+          ],
+          "contextSources": [
+            {
+              "url": "https://easternshoshone.org/contact/",
+              "title": "Tribal Department Directory"
+            },
+            {
+              "url": "https://www.bia.gov/regional-offices/rocky-mountain/wind-river-agency",
+              "title": "Wind River Agency"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 181340,
+              "sha256": "6b8a4a68a0c01e30f01ec26e44059d7671ae8bb0ef25f72da45ab69d478ae5ee",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12122823,5311455,-12119445,5313707&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 34859,
+              "sha256": "5768b003e90dbbdd08003273fe7d06e4ed9808d5551274ef0a07b4ae121344b2",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12122823,5311455,-12119445,5313707&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:310;--profile-angle:48deg;--profile-photo:url(\"../../assets/profile-visuals/wy-fort-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fort-washakie-school",
+      "name": "Fort Washakie School",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 197,
+      "angle": 49,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-wash-2022",
+          "title": "Fields and community buildings at Fort Washakie",
+          "alt": "A wooded stream curves north of the town, with roads, fields and a track to the southeast.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The community setting for the school’s student interviews and storytelling. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4310857_se_12_060_20220712).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-wash-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-wash-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fort-washakie-school"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.fortwashakieschool.com/Indian-Education",
+              "title": "Indian Education"
+            },
+            {
+              "url": "https://www.fortwashakieschool.com/",
+              "title": "Fort Washakie School"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 171560,
+              "sha256": "c5e8a926350d93a4dfca178e729402ff54b8edd526756850d5a3b32cb3b95e51",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12124788,5309851.666666667,-12116144,5315614.333333333&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 32259,
+              "sha256": "4e86f1af6a2aaaee0644f31f8daeb2a53864185223a46fbf752993ad6a8fce68",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12124788,5309851.666666667,-12116144,5315614.333333333&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:197;--profile-angle:49deg;--profile-photo:url(\"../../assets/profile-visuals/wy-wash-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "fort-william-first-nation",
       "name": "Fort William First Nation",
       "originalId": null,
@@ -46539,6 +47821,76 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "fossil-butte-national-monument",
+      "name": "Fossil Butte National Monument",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 257,
+      "angle": -68,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-fossil-2021",
+          "title": "Fossil Butte National Monument",
+          "creator": "TigerScientist",
+          "date": "2021-06-27",
+          "alt": "A dark red entrance sign and an open stretch of grassland below Fossil Butte.",
+          "scope": "The monument near Kemmerer, Wyoming. The sign marks the public site and says nothing about the extent of traditional lands. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "TigerScientist · CC BY-SA 4.0",
+          "cardCredit": "TigerScientist · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil_Butte_National_Monument_entrance_sign.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/fobu/planyourvisit/basicinfo.htm",
+              "title": "Basic Information — Fossil Butte"
+            },
+            {
+              "url": "https://www.nps.gov/fobu/learn/management/upload/FOBU_FD_2017_508.pdf#page=41",
+              "title": "Fossil Butte Foundation Document — Appendix C"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "fossil-butte-national-monument"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wy-fossil-2021.jpg",
+          "cardAsset": "assets/profile-visuals/wy-fossil-2021-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 234444,
+              "sha256": "3363fa2d7e099d5cd5f2f0e2a9511acff60923f7bd6db00ae90bca574dd596f4",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Fossil_Butte_National_Monument_entrance_sign.jpg/960px-Fossil_Butte_National_Monument_entrance_sign.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 69015,
+              "sha256": "46f1fc842114ea8862f2055a498a97bddd4a781dbbde48f3b2ea5aa9024ddee5",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Fossil_Butte_National_Monument_entrance_sign.jpg/500px-Fossil_Butte_National_Monument_entrance_sign.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:257;--profile-angle:-68deg;--profile-photo:url(\"../../assets/profile-visuals/wy-fossil-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "four-directions-indigenous-peoples-and-allies",
@@ -50740,6 +52092,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:343;--profile-angle:-68deg;--profile-photo:url(\"../../assets/profile-visuals/on-gap-photo-grand-river-metis-council.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "grand-teton-national-park",
+      "name": "Grand Teton National Park",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 192,
+      "angle": 4,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wy-lake-2022",
+          "title": "Jenny Lake in Grand Teton National Park",
+          "creator": "Carsten Steger",
+          "date": "2022-08-10",
+          "alt": "A blue lake curves around the foot of steep gray peaks.",
+          "scope": "A view from the east across Jenny Lake in Jackson Hole, one part of the valley described in the park’s history. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Carsten Steger · CC BY-SA 4.0",
+          "cardCredit": "Carsten Steger · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Jenny_Lake_(view_from_the_east).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/grte/getinvolved/associated-tribes.htm",
+              "title": "The Associated Tribes of Grand Teton"
+            },
+            {
+              "url": "https://www.nps.gov/grte/learn/historyculture/ind.htm",
+              "title": "American Indians in Grand Teton"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "grand-teton-national-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wy-lake-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-lake-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 604,
+              "bytes": 171128,
+              "sha256": "aea7a10e8a724ffd90d70aad198daed080e4e4b853e075d140441ab5aa7782f5",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Aerial_image_of_Jenny_Lake_%28view_from_the_east%29.jpg/960px-Aerial_image_of_Jenny_Lake_%28view_from_the_east%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 315,
+              "bytes": 51566,
+              "sha256": "a849b93d41611e057fcdff73f950728de4681e3861deb82d09236371c3a5610f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Aerial_image_of_Jenny_Lake_%28view_from_the_east%29.jpg/500px-Aerial_image_of_Jenny_Lake_%28view_from_the_east%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:192;--profile-angle:4deg;--profile-photo:url(\"../../assets/profile-visuals/wy-lake-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -86467,6 +87889,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "medicine-lodge-state-archaeological-site",
+      "name": "Medicine Lodge State Archaeological Site",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 20,
+      "angle": -28,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-lodge-2021",
+          "title": "Medicine Lodge State Archaeological Site",
+          "creator": "25or6to4",
+          "date": "2021-06-09",
+          "alt": "A wide rock face rises at the edge of a grassy area and path below a low hill.",
+          "scope": "A view of the public site at the edge of the Bighorn Mountains. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "25or6to4 · CC BY-SA 4.0",
+          "cardCredit": "25or6to4 · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medicine_Lodge_Archaeological_Site_3.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/medicine-lodge",
+              "title": "Medicine Lodge Archaeological Site"
+            },
+            {
+              "url": "https://www.wyohistory.org/field-trips/medicine-lodge-archaeological-site",
+              "title": "Medicine Lodge Archaeological Site Field Trip"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "medicine-lodge-state-archaeological-site"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wy-lodge-2021.jpg",
+          "cardAsset": "assets/profile-visuals/wy-lodge-2021-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 189741,
+              "sha256": "898e714a58c4be7522ab3d4a13a5c7d60c9440e5a3a4f615819318229cf51865",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Medicine_Lodge_Archaeological_Site_3.jpg/960px-Medicine_Lodge_Archaeological_Site_3.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 52877,
+              "sha256": "5284040d7c2a7a707bc4a82b1be28d72d04a5b0b3eaf22876fcc84db2d93860e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Medicine_Lodge_Archaeological_Site_3.jpg/500px-Medicine_Lodge_Archaeological_Site_3.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:20;--profile-angle:-28deg;--profile-photo:url(\"../../assets/profile-visuals/wy-lodge-2021.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "medicine-rocks-state-park",
       "name": "Medicine Rocks State Park",
       "originalId": null,
@@ -86530,6 +88022,76 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:241;--profile-angle:45deg;--profile-photo:url(\"../../assets/profile-visuals/mt-med-2008.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "medicine-wheel-medicine-mountain-national-historic-landmark",
+      "name": "Medicine Wheel / Medicine Mountain National Historic Landmark",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 6,
+      "angle": -70,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wy-medicine-0000",
+          "title": "Medicine Wheel in the Bighorn Mountains",
+          "creator": "National Park Service",
+          "date": "Undated",
+          "alt": "A black-and-white photograph shows lines of stones extending across a mountain summit.",
+          "scope": "A published historical view of the landmark. Respect the privacy of people using the mountain today. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "National Park Service · Public domain, U.S. government work",
+          "cardCredit": "National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bighorn_medicine_wheel.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/medicine-wheel",
+              "title": "Medicine Wheel / Medicine Mountain — Celebrated and Controversial Landmark"
+            },
+            {
+              "url": "https://www.wyohistory.org/field-trips/medicine-wheel",
+              "title": "Medicine Wheel Field Trip"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "medicine-wheel-medicine-mountain-national-historic-landmark"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wy-medicine-0000.jpg",
+          "cardAsset": "assets/profile-visuals/wy-medicine-0000-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 641,
+              "bytes": 151493,
+              "sha256": "5219586a98b9515732d854408732a6bd529045e56ffb360076cb19e939584c0c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bighorn_medicine_wheel.jpg/960px-Bighorn_medicine_wheel.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 334,
+              "bytes": 55829,
+              "sha256": "09730dd73f8f6e62076069682cb3ea4d9c967673a651095f18dbb3663bea57d4",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bighorn_medicine_wheel.jpg/500px-Bighorn_medicine_wheel.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:6;--profile-angle:-70deg;--profile-photo:url(\"../../assets/profile-visuals/wy-medicine-0000.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -97163,6 +98725,76 @@
         "used": 0
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:298;--profile-angle:-28deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "national-historic-trails-interpretive-center",
+      "name": "National Historic Trails Interpretive Center",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 183,
+      "angle": 27,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wy-trails-2005",
+          "title": "National Historic Trails Interpretive Center in Casper",
+          "creator": "Henry Tom",
+          "date": "2005-06-08",
+          "alt": "Low angular and rounded buildings stand on a grassy slope under a clear sky.",
+          "scope": "The public interpretive center in Casper, photographed in 2005. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Henry Tom · CC BY 4.0",
+          "cardCredit": "Henry Tom · CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Historic_Trails_Interpretive_Center.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.blm.gov/visit/national-historic-trails-interpretive-center",
+              "title": "National Historic Trails Interpretive Center in Wyoming"
+            },
+            {
+              "url": "https://www.blm.gov/learn/interpretive-centers/national-historic-trails-interpretive-center",
+              "title": "National Historic Trails Interpretive Center"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "national-historic-trails-interpretive-center"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/wy-trails-2005.jpg",
+          "cardAsset": "assets/profile-visuals/wy-trails-2005-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 205672,
+              "sha256": "bca60689f0fc1af7dadc5044e5e42a94343c8b24dea613c6c240d9a2c2f28fbd",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/National_Historic_Trails_Interpretive_Center.jpg/960px-National_Historic_Trails_Interpretive_Center.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 58564,
+              "sha256": "bee88a11c9f102e12f1f015963fe2aa056bceb353d5a849490d1e0c93f184128",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/National_Historic_Trails_Interpretive_Center.jpg/500px-National_Historic_Trails_Interpretive_Center.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:183;--profile-angle:27deg;--profile-photo:url(\"../../assets/profile-visuals/wy-trails-2005.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -108913,6 +110545,76 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "nez-perce-national-historic-trail-in-yellowstone",
+      "name": "Nez Perce National Historic Trail in Yellowstone",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 92,
+      "angle": 21,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wy-hayden-1977",
+          "title": "Hayden Valley in Yellowstone",
+          "creator": "J. Schmidt, National Park Service",
+          "date": "1977",
+          "alt": "Sunlight catches three evergreens overlooking a broad valley and a winding river.",
+          "scope": "A view of Hayden Valley a century after Nez Perce families crossed it. The park’s archaeological history places the valley on the 1877 route. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "J. Schmidt, National Park Service · Public domain, U.S. government work",
+          "cardCredit": "J. Schmidt, National Park Service · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HaydenValley1977JSchmidt.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/articles/archeology-nez-perce-national-historic-trail.htm",
+              "title": "Archeology Along the Nez Perce National Historic Trail"
+            },
+            {
+              "url": "https://www.nps.gov/yell/learn/historyculture/flightnezperce.htm",
+              "title": "Flight of the Nez Perce"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "nez-perce-national-historic-trail-in-yellowstone"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wy-hayden-1977.jpg",
+          "cardAsset": "assets/profile-visuals/wy-hayden-1977-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 656,
+              "bytes": 202119,
+              "sha256": "8589102e85e0e8dc835e8491fb099137620449d7d9f8179c1f85f92ce6d062a0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/HaydenValley1977JSchmidt.jpg/960px-HaydenValley1977JSchmidt.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 342,
+              "bytes": 61795,
+              "sha256": "a8a06002588f7b2c8d53750e2f66662053ec2546f6fe90f417f5fc97d5bbe3dc",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/HaydenValley1977JSchmidt.jpg/500px-HaydenValley1977JSchmidt.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:92;--profile-angle:21deg;--profile-photo:url(\"../../assets/profile-visuals/wy-hayden-1977.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "nez-perce-tribe",
       "name": "Nez Perce Tribe",
       "originalId": null,
@@ -112849,6 +114551,146 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "northern-arapaho-experience-room",
+      "name": "Northern Arapaho Experience Room",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 291,
+      "angle": -14,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wy-martin-2022",
+          "title": "The Wind River area south of Riverton",
+          "alt": "Fields, roads and buildings between river bends near Riverton.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The area around the Wind River Hotel. See the host’s exhibit page for photographs of the room itself. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4210805_ne_12_060_20220626).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-martin-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-martin-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "northern-arapaho-experience-room"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.windriverhotelcasino.com/stay/northern-arapaho-experience-room/",
+              "title": "Northern Arapaho Experience Room"
+            },
+            {
+              "url": "https://travelwyoming.com/listing/northern-arapaho-experience-room/3312/",
+              "title": "Northern Arapaho Experience Room"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 194277,
+              "sha256": "d0f694a2561c3132fbfc6034fee43ac9c1c47c4147b3f960534ab43d221dc99e",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12073229,5308030,-12065513,5313174&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 35410,
+              "sha256": "4a461dd6738582354d04152e779112dc574aa2abbc363dfdef8a2b12b39b4c0d",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12073229,5308030,-12065513,5313174&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:291;--profile-angle:-14deg;--profile-photo:url(\"../../assets/profile-visuals/wy-martin-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "northern-arapaho-language-immersion",
+      "name": "Northern Arapaho Language Immersion",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 101,
+      "angle": 7,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wy-eth-2022",
+          "title": "The community of Ethete",
+          "alt": "A crossroads, fields and a tree-lined river at the edge of Ethete.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The community where the Tribe lists its language immersion program. This is a view of the town, without identifying learners. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4310858_se_12_060_20220717).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-eth-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-eth-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "northern-arapaho-language-immersion"
+          ],
+          "contextSources": [
+            {
+              "url": "https://northernarapaho.com/?listdom-listing=immersion-ethete",
+              "title": "Immersion — Ethete"
+            },
+            {
+              "url": "https://northernarapaho.com/",
+              "title": "Northern Arapaho Tribe"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 161660,
+              "sha256": "752eac1739dc9cffd36e62b9fef9462a5bafb0fb572b5574b23861c645fb5c8b",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12110420,5314760.666666667,-12106912,5317099.333333333&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 30524,
+              "sha256": "76504a765ecf7eda37a2a3dfc32002c8eed9aa31fad5217856203b378c76fb24",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12110420,5314760.666666667,-12106912,5317099.333333333&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:101;--profile-angle:7deg;--profile-photo:url(\"../../assets/profile-visuals/wy-eth-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "northern-arapaho-tribe-of-the-wind-river-reservation-wyoming",
       "name": "Northern Arapaho Tribe of the Wind River Reservation, Wyoming",
       "originalId": null,
@@ -115099,6 +116941,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:50;--profile-angle:71deg;--profile-photo:url(\"../../assets/profile-visuals/qc-photo-obedjiwan.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "obsidian-cliff",
+      "name": "Obsidian Cliff",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 323,
+      "angle": 40,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wy-obs-2010",
+          "title": "Obsidian Cliff, Yellowstone",
+          "creator": "Acroterion",
+          "date": "2010-09-17",
+          "alt": "A dark, steep rock face rises above evergreens and a strip of sunlit grass.",
+          "scope": "A landscape view of the cliff described by the National Park Service. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Acroterion · CC BY-SA 4.0",
+          "cardCredit": "Acroterion · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obsidian_Cliff_YNP1.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/yell/learn/historyculture/obsidiancliff.htm",
+              "title": "Obsidian Cliff"
+            },
+            {
+              "url": "https://www.nps.gov/yell/learn/historyculture/timeline.htm",
+              "title": "Timeline of Human History in Yellowstone"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "obsidian-cliff"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wy-obs-2010.jpg",
+          "cardAsset": "assets/profile-visuals/wy-obs-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 572,
+              "bytes": 261583,
+              "sha256": "eed7785f5dbf229dacfe33665a730ea5935348b954c13253e671fc2549bce561",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Obsidian_Cliff_YNP1.jpg/960px-Obsidian_Cliff_YNP1.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 298,
+              "bytes": 73013,
+              "sha256": "2c9b7451c4ff0c540688de2bf02a3559aae1a21c3a4664704173c1645a75a5b3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Obsidian_Cliff_YNP1.jpg/500px-Obsidian_Cliff_YNP1.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:323;--profile-angle:40deg;--profile-photo:url(\"../../assets/profile-visuals/wy-obs-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -127353,6 +129265,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:124;--profile-angle:0deg;--profile-photo:url(\"../../assets/profile-visuals/sk-poundmaker-1885-ob-buell.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "plains-indian-museum",
+      "name": "Plains Indian Museum",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 135,
+      "angle": -19,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wy-codywest-2014",
+          "title": "Buffalo Bill Center of the West, Cody",
+          "creator": "Paul Hermans",
+          "date": "2014-09-11",
+          "alt": "The center’s name appears above glass entrance doors in a gabled stone building.",
+          "scope": "The Plains Indian Museum is one of the museums inside this complex in Cody. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Paul Hermans · CC BY-SA 3.0",
+          "cardCredit": "Paul Hermans · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cody-Buffalo_Bill_Center_of_the_West_11-09-2014_17-51-32.JPG",
+          "contextSources": [
+            {
+              "url": "https://centerofthewest.org/explore/plains-indians/exhibits/",
+              "title": "Plains Indian Museum Exhibits"
+            },
+            {
+              "url": "https://centerofthewest.org/explore/plains-indians/f-a-q/",
+              "title": "Plains Indian Museum — Frequently Asked Questions"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "plains-indian-museum"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/wy-codywest-2014.jpg",
+          "cardAsset": "assets/profile-visuals/wy-codywest-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 540,
+              "bytes": 142689,
+              "sha256": "9b20cb8fe444ee3ec4c89bd7808152b11be5888d563b6e11b885f4214536d602",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cody-Buffalo_Bill_Center_of_the_West_11-09-2014_17-51-32.JPG/960px-Cody-Buffalo_Bill_Center_of_the_West_11-09-2014_17-51-32.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 281,
+              "bytes": 44387,
+              "sha256": "d1f972e7b28576eed72758fe215086e93173ad76266f58227a02588cdcb905e3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cody-Buffalo_Bill_Center_of_the_West_11-09-2014_17-51-32.JPG/500px-Cody-Buffalo_Bill_Center_of_the_West_11-09-2014_17-51-32.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:135;--profile-angle:-19deg;--profile-photo:url(\"../../assets/profile-visuals/wy-codywest-2014.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -150639,6 +152621,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "st-stephens-indian-school",
+      "name": "St. Stephens Indian School",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 224,
+      "angle": -72,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wy-saints-2022",
+          "title": "St. Stephens beside the river",
+          "alt": "A red running track and neighboring buildings sit above a series of river bends.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The St. Stephens area in Wyoming, home to the school community. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4210805_ne_12_060_20220626).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-saints-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-saints-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "st-stephens-indian-school"
+          ],
+          "contextSources": [
+            {
+              "url": "https://sts.bie.edu/our-school/overview",
+              "title": "School Overview"
+            },
+            {
+              "url": "https://sts.bie.edu/",
+              "title": "St. Stephens Indian School"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 178945,
+              "sha256": "c6e1875c20881b699a45a7da10a93fc220a603115426185600add650ffb7c930",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12071868,5307411.333333333,-12067318,5310444.666666667&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 34038,
+              "sha256": "80091e234a363228ac70e13f0f8c926924143178d0c6d5f047556418c5d49fc1",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12071868,5307411.333333333,-12067318,5310444.666666667&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:224;--profile-angle:-72deg;--profile-photo:url(\"../../assets/profile-visuals/wy-saints-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "st-teresas",
       "name": "St. Teresa’s",
       "originalId": null,
@@ -167561,6 +169613,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "university-of-wyoming-native-american-education-research-and-cultural-center",
+      "name": "University of Wyoming Native American Education, Research and Cultural Center",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 273,
+      "angle": 4,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wy-union-2009",
+          "title": "Wyoming Union at the University of Wyoming",
+          "creator": "Cqfx",
+          "date": "2009-10-07",
+          "alt": "The sandstone facade and arched front door of Wyoming Union in Laramie.",
+          "scope": "This view of Wyoming Union shows the wider Laramie campus. The Native American Education, Research & Cultural Center is a separate facility. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Cqfx · CC BY 3.0",
+          "cardCredit": "Cqfx · CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wyoming_Union_2009.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.uwyo.edu/naercc/",
+              "title": "Native American Education, Research & Cultural Center"
+            },
+            {
+              "url": "https://www.uwyo.edu/naercc/about.html",
+              "title": "About the Center"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "university-of-wyoming-native-american-education-research-and-cultural-center"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "asset": "assets/profile-visuals/wy-union-2009.jpg",
+          "cardAsset": "assets/profile-visuals/wy-union-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1434,
+              "bytes": 492270,
+              "sha256": "54e5b85f96c4d67418a94e7972cdf14ce5a03c121945894050d2a9f6268a0567",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Wyoming_Union_2009.jpg/960px-Wyoming_Union_2009.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 747,
+              "bytes": 151053,
+              "sha256": "23eb933626f53f4dd88ba9c32669d9e1672ba74f8442fad93e7b1f2cf383edc4",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Wyoming_Union_2009.jpg/500px-Wyoming_Union_2009.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:273;--profile-angle:4deg;--profile-photo:url(\"../../assets/profile-visuals/wy-union-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "unkechaug-nation",
       "name": "Unkechaug Nation",
       "originalId": null,
@@ -170522,6 +172644,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:165;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/ne-haymarket-2012.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "vore-buffalo-jump",
+      "name": "Vore Buffalo Jump",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 218,
+      "angle": -48,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "wy-vore-2009",
+          "title": "Vore Buffalo Jump in northeastern Wyoming",
+          "creator": "Jeff the quiet",
+          "date": "2009-08-12",
+          "alt": "A walkway follows the inside of a large grassland depression with shrubs on its lower slopes.",
+          "scope": "A modern view of the sinkhole and public interpretation area. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Jeff the quiet · CC0 1.0",
+          "cardCredit": "Jeff the quiet · CC0 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vore_Buffalo_Jump.jpg",
+          "contextSources": [
+            {
+              "url": "https://vorebuffalojump.org/about-the-jump/",
+              "title": "About the Jump"
+            },
+            {
+              "url": "https://www.wyohistory.org/encyclopedia/vore-buffalo-jump",
+              "title": "The Vore Buffalo Jump"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "vore-buffalo-jump"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/wy-vore-2009.jpg",
+          "cardAsset": "assets/profile-visuals/wy-vore-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 729,
+              "bytes": 303836,
+              "sha256": "64cb249466199eb1ce126be842111d4e8ab0cd11ce165e23fe2f681806dd3030",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Vore_Buffalo_Jump.jpg/960px-Vore_Buffalo_Jump.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 380,
+              "bytes": 84307,
+              "sha256": "4474376b0ecdc9adf05daeda07550028d928a8c6a25ba1a0d1a24a17b717e6c1",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Vore_Buffalo_Jump.jpg/500px-Vore_Buffalo_Jump.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:218;--profile-angle:-48deg;--profile-photo:url(\"../../assets/profile-visuals/wy-vore-2009.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -176755,6 +178947,356 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "wind-river-development-fund",
+      "name": "Wind River Development Fund",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 108,
+      "angle": 38,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-rivet-2020",
+          "title": "Main Street in Riverton",
+          "creator": "Vasiliymeshko",
+          "date": "2020-09-29",
+          "alt": "A view east down Main Street past businesses and signs in Riverton.",
+          "scope": "One of the commercial districts near Wind River. The streetscape gives regional context without identifying borrowers or projects. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Vasiliymeshko · CC BY-SA 4.0",
+          "cardCredit": "Vasiliymeshko · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riverton_WY.jpg",
+          "contextSources": [
+            {
+              "url": "https://wrdf.org/",
+              "title": "Wind River Development Fund"
+            },
+            {
+              "url": "https://wrdf.org/loans/",
+              "title": "Loans"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wind-river-development-fund"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wy-rivet-2020.jpg",
+          "cardAsset": "assets/profile-visuals/wy-rivet-2020-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 664,
+              "bytes": 157446,
+              "sha256": "1029183b00ac5f86b56677a553fb249c963b0b49408bf6ef6b6ea83590149fc2",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Riverton_WY.jpg/960px-Riverton_WY.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 346,
+              "bytes": 44478,
+              "sha256": "b0edecc6ef71a584fdbb68427cd02882f9c0f1b4ef38bd30c1be6b6aa744f0c2",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Riverton_WY.jpg/500px-Riverton_WY.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:108;--profile-angle:38deg;--profile-photo:url(\"../../assets/profile-visuals/wy-rivet-2020.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wind-river-indian-reservation",
+      "name": "Wind River Indian Reservation",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 71,
+      "angle": 28,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-walk-2017",
+          "title": "Spring on the Wind River Reservation",
+          "creator": "Angela Burgess, U.S. Fish and Wildlife Service",
+          "date": "2017-04-12",
+          "alt": "Open sagebrush country below snow-covered ridges on the Wind River Reservation.",
+          "scope": "A landscape on the reservation shared by the Eastern Shoshone and Northern Arapaho Tribes. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Angela Burgess, U.S. Fish and Wildlife Service · CC BY 2.0",
+          "cardCredit": "Angela Burgess, U.S. Fish and Wildlife Service · CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wind_river_reservation.jpg",
+          "contextSources": [
+            {
+              "url": "https://northernarapaho.com/",
+              "title": "Northern Arapaho Tribe"
+            },
+            {
+              "url": "https://www.bia.gov/regional-offices/rocky-mountain/wind-river-agency",
+              "title": "Wind River Agency"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wind-river-indian-reservation"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/wy-walk-2017.jpg",
+          "cardAsset": "assets/profile-visuals/wy-walk-2017-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 208911,
+              "sha256": "960c6adaf265c3664930fbcd2cbe9a1c249cd9794982c71d12c15ac21da3ca63",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wind_river_reservation.jpg/960px-Wind_river_reservation.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 65556,
+              "sha256": "24e15258be0b2cc7f3c81a2707724987f50f686dde27650f88c9aa0887f48444",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wind_river_reservation.jpg/500px-Wind_river_reservation.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:71;--profile-angle:28deg;--profile-photo:url(\"../../assets/profile-visuals/wy-walk-2017.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wind-river-office-of-the-tribal-water-engineer",
+      "name": "Wind River Office of the Tribal Water Engineer",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 284,
+      "angle": 40,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-river-2022",
+          "title": "River corridors near Riverton",
+          "alt": "Two bands of dark vegetation converge among fields and pale hills near Riverton.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The waterways and irrigated land illustrate the regional setting of water management at Wind River. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4310861_sw_12_060_20220710).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-river-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-river-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wind-river-office-of-the-tribal-water-engineer"
+          ],
+          "contextSources": [
+            {
+              "url": "https://wrir.wygisc.org/",
+              "title": "Office of the Tribal Water Engineer"
+            },
+            {
+              "url": "https://wrir.wygisc.org/about-us/",
+              "title": "About Us"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 193453,
+              "sha256": "f160159bed0e64ae8f66f038a6b6c85459ab7ee0492df2a6d5505a8060139c35",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12087300,5304568.333333333,-12062350,5321201.666666667&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 34479,
+              "sha256": "e6b1dc3d6d4fa4ed015b9bbcb671e04e682bcc15910127fe096d993328b8a0c4",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12087300,5304568.333333333,-12062350,5321201.666666667&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:284;--profile-angle:40deg;--profile-photo:url(\"../../assets/profile-visuals/wy-river-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wind-river-tribal-buffalo-initiative",
+      "name": "Wind River Tribal Buffalo Initiative",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 104,
+      "angle": -22,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wy-mtn-2022",
+          "title": "The Wind River foothills",
+          "alt": "A sweeping view of open country between foothills, farmland and the valley floor.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "Regional landscape in the Wind River area. This view does not identify buffalo pastures or the location of either herd. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4210802_se_12_060_20220717).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-mtn-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-mtn-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wind-river-tribal-buffalo-initiative"
+          ],
+          "contextSources": [
+            {
+              "url": "https://windriverbuffalo.org/",
+              "title": "Wind River Tribal Buffalo Initiative"
+            },
+            {
+              "url": "https://windriverbuffalo.org/explore/initiative/",
+              "title": "The Initiative"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 199300,
+              "sha256": "0d072fbd825e0e00f06ccb19cee3a7c4143b35dcb2765307d95473eb61e86b09",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12133034,5283967.666666667,-12090088,5312598.333333333&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 31232,
+              "sha256": "cd76b48f64437585c9deb8b49ba87852899b1f800633f7fecd8cdc9f8e8f218c",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12133034,5283967.666666667,-12090088,5312598.333333333&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:104;--profile-angle:-22deg;--profile-photo:url(\"../../assets/profile-visuals/wy-mtn-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wind-river-tribal-fish-and-game",
+      "name": "Wind River Tribal Fish and Game",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 17,
+      "angle": -3,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wy-wind-2022",
+          "title": "A landscape of the Wind River Reservation",
+          "alt": "Ribbons of green cross dry ridges and fields near a blue-green body of water.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "A portion of the reservation landscape that the department serves. This view does not define access areas. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4210803_nw_12_060_20220717).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-wind-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-wind-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wind-river-tribal-fish-and-game"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.windriverfishandgame.com/about/",
+              "title": "About Us"
+            },
+            {
+              "url": "https://www.windriverfishandgame.com/",
+              "title": "Wind River Tribal Fish and Game"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 180590,
+              "sha256": "54b7d5bf3a2525c4dc8ec4fe2ea19c7945007e90b87458ea97a3c02150bf88d4",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12124002,5296760.333333333,-12080194,5325965.666666667&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 28098,
+              "sha256": "340f66104908bdaba523a94d84f5fc9e4b097391923e41434f552994dd26eda1",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12124002,5296760.333333333,-12080194,5325965.666666667&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:17;--profile-angle:-3deg;--profile-photo:url(\"../../assets/profile-visuals/wy-wind-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "winnebago-tribe-of-nebraska",
       "name": "Winnebago Tribe of Nebraska",
       "originalId": null,
@@ -178602,6 +181144,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:170;--profile-angle:-14deg;--profile-photo:url(\"../../assets/profile-visuals/ok-wyandotte-museum-setting-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wyoming-indian-schools",
+      "name": "Wyoming Indian Schools",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 317,
+      "angle": 29,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-ethete-2022",
+          "title": "School and community landscape at Ethete",
+          "alt": "A road leads through the community between fields, a wooded river and an athletic field.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2022",
+          "scope": "The surrounding community of Wyoming Indian Schools in Ethete. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4310858_se_12_060_20220717).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/wy-ethete-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-ethete-2022-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wyoming-indian-schools"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.wyomingindianschools.com/page/culture-department",
+              "title": "Language and Culture Department"
+            },
+            {
+              "url": "https://www.wyomingindianschools.com/page/content-performance-standards",
+              "title": "Content and Performance Standards"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2022 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2022 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 179241,
+              "sha256": "7fe3110c697e98fb02901cd763ad40d8938ff4517f70fbd5aa2846c80f61b4ca",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12113197,5312531.333333333,-12103913,5318720.666666667&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 29371,
+              "sha256": "37152106e849252dfe8a6494514c52edd5d6ad2574db385c8dfd6553922d6115",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12113197,5312531.333333333,-12103913,5318720.666666667&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:317;--profile-angle:29deg;--profile-photo:url(\"../../assets/profile-visuals/wy-ethete-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -180592,6 +183204,146 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:241;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/nt-photo-dettah.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "yellowstone-national-park",
+      "name": "Yellowstone National Park",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 194,
+      "angle": -51,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wy-fall-2026",
+          "title": "Lower Falls of the Yellowstone River",
+          "creator": "Rhododendrites",
+          "date": "2026-07-19",
+          "alt": "The river drops steeply into a canyon flanked by pale stone and evergreen forest.",
+          "scope": "A Wyoming landscape within Yellowstone and the wider homelands of many peoples. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Rhododendrites · CC BY-SA 4.0",
+          "cardCredit": "Rhododendrites · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_Lower_Falls_(95819p).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/yell/learn/historyculture/associatedtribes.htm",
+              "title": "Associated Tribes of Yellowstone National Park"
+            },
+            {
+              "url": "https://www.nps.gov/yell/learn/management/tribal-affairs.htm",
+              "title": "Yellowstone Tribal Affairs and Partnerships"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "yellowstone-national-park"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wy-fall-2026.jpg",
+          "cardAsset": "assets/profile-visuals/wy-fall-2026-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1164,
+              "bytes": 439116,
+              "sha256": "693be3528710fa90b245f24bf15786eca25a1d996c51dda3a9d0740a5734f2ca",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Grand_Canyon_of_the_Yellowstone_Lower_Falls_%2895819p%29.jpg/960px-Grand_Canyon_of_the_Yellowstone_Lower_Falls_%2895819p%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 606,
+              "bytes": 126880,
+              "sha256": "e05a8af3f601b394aaf0f312c65c8c3aeb9ab505d1e7d22feebef7793aa9245e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Grand_Canyon_of_the_Yellowstone_Lower_Falls_%2895819p%29.jpg/500px-Grand_Canyon_of_the_Yellowstone_Lower_Falls_%2895819p%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:194;--profile-angle:-51deg;--profile-photo:url(\"../../assets/profile-visuals/wy-fall-2026.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "yellowstone-tribal-heritage-center",
+      "name": "Yellowstone Tribal Heritage Center",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 145,
+      "angle": 78,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wy-old-2022",
+          "title": "Old Faithful at Yellowstone",
+          "creator": "Dietmar Rabich / Wikimedia Commons",
+          "date": "2022-06-22",
+          "alt": "A white column of water rises from Old Faithful under a deep blue sky.",
+          "scope": "Old Faithful gives the geographic setting for the nearby heritage center. The image shows the geyser, without depicting a presenter or the center building. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0",
+          "cardCredit": "Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY%2C_USA)%2C_Old_Faithful_Geyser_--_2022_--_2599.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/places/000/yellowstone-tribal-heritage-center.htm",
+              "title": "Yellowstone Tribal Heritage Center"
+            },
+            {
+              "url": "https://www.yellowstone.org/yellowstone-tribal-heritage-center/",
+              "title": "Yellowstone Tribal Heritage Center — Presenters"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "yellowstone-tribal-heritage-center"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wy-old-2022.jpg",
+          "cardAsset": "assets/profile-visuals/wy-old-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 107138,
+              "sha256": "77cf654f2e2a402941065d06f219f9740aa060d5b2fdf4c33761ad397642a939",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Yellowstone_National_Park_%28WY%2C_USA%29%2C_Old_Faithful_Geyser_--_2022_--_2599.jpg/960px-Yellowstone_National_Park_%28WY%2C_USA%29%2C_Old_Faithful_Geyser_--_2022_--_2599.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 32696,
+              "sha256": "2ae3ac0a62781bd1864ebbbe439b932b4bba56eccccbc784a33aa6e8b206778d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Yellowstone_National_Park_%28WY%2C_USA%29%2C_Old_Faithful_Geyser_--_2022_--_2599.jpg/500px-Yellowstone_National_Park_%28WY%2C_USA%29%2C_Old_Faithful_Geyser_--_2022_--_2599.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:145;--profile-angle:78deg;--profile-photo:url(\"../../assets/profile-visuals/wy-old-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
