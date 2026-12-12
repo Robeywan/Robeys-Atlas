@@ -77,6 +77,8 @@ for (const g of guides) {
   const study = special.find(d=>d.key===src.key);
   for (const item of [...(doc?.links||[]),...(src.references||[]),...(study?.sources||[])]) {
     assert(links.has(item.url),g.title+' missing '+item.url);
+    const alternative=source.readingOptions?.[item.url];
+    if (alternative) assert(links.has(alternative.url) && !source.warnings[alternative.url],alternative.url);
     sources.add(item.url);
   }
   for(const p of Object.values(study?.artwork||{})) assert(links.has('../../'+p.asset),p.asset);

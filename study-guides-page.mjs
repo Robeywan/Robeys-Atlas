@@ -29,7 +29,7 @@ export function createStudyCollection({ lessons, readings, originals, special, c
       rightsLabel: image.rightsLabel, reproduction: image.reproduction
     };
     const references = [...(collection?.links || []), ...(lesson.references || [])].map(ref => ({
-      url: ref.url, title: lesson.referenceLabels?.[ref.url] || ref.title, status: lessons.warnings[ref.url]
+      url: ref.url, title: lesson.referenceLabels?.[ref.url] || ref.title, status: lessons.warnings[ref.url], alternative:lessons.readingOptions?.[ref.url]
     }));
     const related = (lesson.directory || []).map(id => {
       if (!names.has(id)) throw Error('Unknown directory entry ' + id);
@@ -137,6 +137,12 @@ function sources(g) {
   const more = g.study ? '<p><a href="#study-sources">Sources for the longer study →</a></p>' : g.references.length ? '<h2 id="reference-list">'+(g.numberedReferences?'Numbered sources for the longer study':'Further reading')+'</h2>'+
     '<p class="guide-note">These links come from the earlier collection and still need individual review. “Access unconfirmed” means the automated check was inconclusive. You may be able to open the source in a browser.</p>'+
     '<ol class="guide-references">'+g.references.map((r,i)=>{
+      if (r.alternative) {
+        const {category,title,note,url} = r.alternative;
+        return '<li id="reference-'+(i+1)+'"><small>'+esc(category)+'</small>'+link(url,title)+
+          '<div>'+esc(note)+'</div><small>Original reference · '+link(r.url,r.title)+
+          ' · <span>Returned 404 during the link check</span></small></li>';
+      }
       const notice = accessNotice(r.status);
       const host = new URL(r.url).hostname.replace(/^www\./,'');
       return '<li id="reference-'+(i+1)+'">'+link(r.url,r.title)+
@@ -160,6 +166,7 @@ function longReading(g) {
     if (!skipContents) blocks.push(b);
   }
   const urls = new Set(g.references.map(r=>r.url));
+  const replacements = new Map(g.references.flatMap((r,i)=>r.alternative?[[r.url,'#reference-'+(i+1)]]:[]));
   const anchors = new Map();
   const notes = new Map();
   if (g.numberedReferences) {
@@ -183,6 +190,7 @@ function longReading(g) {
       if (/^https?:\/\//.test(chunk)) {
         let url = chunk;
         while (!urls.has(url) && /[\].,;:’')]+$/.test(url)) url = url.slice(0,-1);
+        if (replacements.has(url)) return '<a href="'+replacements.get(url)+'">'+esc(url)+' (see reading options)</a>'+esc(chunk.slice(url.length));
         if (urls.has(url)) return link(url,url)+esc(chunk.slice(url.length));
       }
       return esc(chunk);
