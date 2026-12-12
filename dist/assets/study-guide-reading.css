@@ -1,0 +1,94 @@
+/* Study guide library and article layout. */
+.study-guides-page .page-hero { margin-bottom:1.5rem }
+.study-guides-page .page-hero p { font-size:1.05rem; line-height:1.6; margin-bottom:0 }
+.study-guides-page .guide-library { max-width:70rem; margin:auto; padding:clamp(1rem,3vw,2.35rem); background:#fff6e4 }
+.study-guides-page .guide-label, .guide-reader .guide-question h2 {
+  font:700 .8rem/1.4 var(--sans); text-transform:uppercase; letter-spacing:.12em; color:var(--rust);
+  margin:0; padding:0; border:0;
+}
+.guide-library [data-study-controls] { padding:1rem 0; border-block:1px solid var(--line); margin:0 0 .6rem }
+.guide-library [data-study-controls] input,.guide-library [data-study-controls] select {
+  background:var(--white); border:1px solid #829b8d; border-radius:.3rem; color:var(--ink);
+}
+.guide-library [data-study-pagination] button { background:var(--green); color:white; border:0; border-radius:.25rem }
+.guide-library [data-study-pagination] button:disabled { opacity:.75; background:#56685f }
+.guide-library [data-study-controls] [data-study-pagination] { margin:0 }
+.guide-library [data-study-status] { grid-column:2/-1; text-align:right; color:var(--muted); font-size:.92rem }
+.guide-row { display:grid; grid-template-columns:clamp(8rem,19%,12rem) minmax(0,1fr); gap:clamp(1rem,3vw,2rem); align-items:center; padding:1.5rem 0; border-bottom:1px solid var(--line) }
+.guide-row .guide-thumb { display:block; background:var(--wash); aspect-ratio:4/3; overflow:hidden; border-radius:.28rem }
+.guide-thumb img { width:100%; height:100%; object-fit:cover; display:block }
+.guide-library .guide-row h2 { margin:0; border:0; padding:0; font:normal clamp(1.45rem,2.5vw,1.94rem)/1.14 var(--serif); color:var(--green) }
+.guide-library .guide-row h2 a { color:inherit; text-decoration:none }
+.guide-library .guide-row h2 a:hover { text-decoration:underline }
+.guide-library .guide-row p { font:normal 1rem/1.55 var(--sans); margin:.5rem 0; max-width:70ch }
+.guide-links,.guide-end { display:flex; align-items:center; gap:.6rem 1.5rem; flex-wrap:wrap }
+.guide-library .guide-links a, .guide-reader .guide-links a, .guide-end a, .guide-heading > a {
+  font:600 .92rem/1.6 var(--sans); color:var(--green); text-decoration:underline; text-underline-offset:4px;
+}
+.guide-library .guide-links a:first-child,.guide-heading > a { color:var(--rust) }
+.guide-reader { padding:clamp(1rem,3vw,2.75rem); margin:1.6rem auto; max-width:70rem; border-top:5px solid #d8ad65; border-radius:.35rem; background:#fff8e9; font:1.05rem/1.78 var(--sans); overflow-wrap:anywhere }
+.guide-reader h1,.guide-reader h2,.guide-reader h3 { color:var(--green); font-family:var(--serif); font-weight:400; line-height:1.12; letter-spacing:normal }
+.guide-reader h1 { font-size:clamp(2.15rem,4.25vw,3.65rem); max-width:26ch; margin:.9rem 0 }
+.guide-reader h2 { font-size:clamp(1.9rem,3vw,2.75rem); margin:2.5rem 0 1rem }
+.guide-reader h3 { font-size:clamp(1.6rem,2.7vw,2.12rem); margin:2.4rem 0 1rem }
+.guide-reader h4,.guide-reader h5 { font:600 1.2rem/1.4 var(--sans); color:var(--ink); margin:1.8rem 0 .5rem }
+.guide-reader h5 { font-size:1.05rem }
+.guide-reader p { margin:0 0 1.05em }
+.guide-reader a { color:var(--green); text-decoration:underline; text-underline-offset:.18em; text-decoration-thickness:1px }
+.guide-reader a:hover, .guide-library a:hover { color:var(--rust) }
+.guide-heading > p { max-width:68ch; font-size:clamp(1.08rem,1.6vw,1.28rem); line-height:1.55; color:var(--muted) }
+.guide-reader .guide-links { border-block:1px solid var(--line); padding-block:.85rem }
+.guide-start { display:grid; grid-template-columns:1.12fr 1fr; gap:clamp(1.35rem,4vw,3rem); align-items:start; margin:2rem auto 1rem }
+.guide-start h2 { margin-top:0 }
+.guide-reader figure { margin:0; min-width:0 }
+.guide-reader img { display:block; width:100%; height:auto; max-height:32rem; object-fit:contain; background:#e1dfcc; border-radius:.25rem }
+.guide-reader figcaption { font-size:.92rem; line-height:1.55; padding:.7rem 0; color:var(--muted) }
+.guide-reader figcaption strong, .guide-reader figcaption span { display:block }
+.guide-reader figcaption strong { color:var(--ink) }
+.guide-credit { margin-top:.45rem; font-size:.82rem }
+.guide-reader .guide-cite { font-weight:700; color:var(--rust); white-space:nowrap }
+.guide-column { max-width:47rem; margin:1.5rem auto }
+.guide-question { border-left:4px solid var(--rust); background:#f5e5c6; padding:1.25rem clamp(1rem,3vw,2rem); margin:2rem auto }
+.guide-question p { margin:.4rem 0 0; font:normal 1.27rem/1.52 Georgia,serif }
+.guide-reader .guide-note { color:var(--muted); font-size:.96rem; line-height:1.6 }
+.guide-reader ul,.guide-reader ol { padding-left:1.4rem }
+.guide-reader li { padding-left:.3rem; margin:0 0 .8rem }
+.guide-reader .guide-toc { border-block:1px solid var(--line); padding:1rem 0; margin:1.5rem 0 2rem }
+.guide-reader .guide-toc h3 { margin:0 0 .85rem }
+.guide-toc ul { margin:0; columns:2 18rem; column-gap:2.5rem; font-size:.94rem; line-height:1.5 }
+.guide-toc li { break-inside:avoid }
+.guide-return,.guide-references small { display:block; font-size:.85rem; color:var(--muted) }
+.guide-references small span { color:var(--rust); font-weight:600 }
+.guide-references li { padding-bottom:.7rem; border-bottom:1px solid #c4b59180; font-size:1rem; line-height:1.55 }
+.guide-reader :is(li,p,h3,h4):target, .guide-library .guide-row:target { background:#f8e7bb; outline:4px solid #f8e7bb }
+.guide-table { overflow-x:auto; border:1px solid var(--line); margin:1.4rem 0 }
+.guide-table table { border-collapse:collapse; width:100%; color:var(--ink); background:var(--white); font-size:.95rem; line-height:1.5 }
+.guide-table th,.guide-table td { border:1px solid var(--line); text-align:left; vertical-align:top; padding:.6rem; min-width:8.5rem; overflow-wrap:break-word }
+.guide-table th { background:var(--green); color:var(--white) }
+.guide-table tr:nth-child(even) { background:#eee6ce }
+.guide-table td a { overflow-wrap:anywhere }
+.guide-end { margin:3rem auto 0; justify-content:space-between; border-top:1px solid var(--line); padding-top:1.25rem }
+.guide-reader .guide-top { display:block; margin:1rem 0 0 auto; width:max-content; border:1px solid #95aa9b; background:#f8f5e9; border-radius:.3rem; font-size:.85rem; padding:.35rem .65rem; z-index:2 }
+@media(max-width:48rem) {
+  .guide-start { grid-template-columns:minmax(0,1fr) }
+  .guide-reader { font-size:1rem; line-height:1.68 }
+  .guide-reader img { max-height:24rem }
+  .guide-library [data-study-controls] { grid-template-columns:minmax(0,1fr) }
+  .guide-library [data-study-status] { grid-column:auto; text-align:left }
+}
+@media(max-width:37rem) {
+  .guide-row { grid-template-columns:5.5rem minmax(0,1fr); gap:1rem; align-items:start }
+  .guide-row .guide-thumb { aspect-ratio:1 }
+  .guide-library .guide-row h2 { font-size:1.45rem; display:flex; align-items:center; min-height:5.5rem }
+  .guide-library .guide-row p, .guide-row .guide-links { margin-left:-6.5rem }
+  .guide-library .guide-row p { margin-top:1rem }
+  .guide-links { gap:.55rem 1.1rem }
+  .study-guides-page .guide-library { padding:1.15rem .9rem }
+  .guide-reader { padding:1rem; margin-top:.9rem }
+  .guide-reader .guide-links { column-gap:1rem }
+}
+@media print {
+  .guide-links,.guide-top,.guide-end,.guide-reader .guide-top,.guide-return { display:none }
+  .guide-table { overflow:visible }
+  .guide-table th, .guide-table td { min-width:0; padding:.2rem; overflow-wrap:anywhere }
+}

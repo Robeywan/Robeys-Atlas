@@ -6,7 +6,7 @@
   const initialized = new WeakSet();
 
   function foldTitle(value) {
-    return String(value == null ? "" : value).normalize("NFKC").toLocaleLowerCase("en-US");
+    return String(value == null ? "" : value).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("en-US");
   }
 
   function pageSize(value) {
@@ -33,7 +33,7 @@
         const compared = collator.compare(String(a.entry.title), String(b.entry.title));
         return (sort === "za" ? -compared : compared) || a.index - b.index;
       }).map((row) => row.entry);
-    const matches = ordered.filter((entry) => foldTitle(entry.title).includes(query));
+    const matches = ordered.filter((entry) => foldTitle(entry.title + " " + (entry.keywords || "")).includes(query));
     const totalPages = size === "all" ? 1 : Math.max(1, Math.ceil(matches.length / size));
     const requestedPage = Number.isFinite(Number(state.page)) ? Math.floor(Number(state.page)) : 1;
     const page = Math.max(1, Math.min(totalPages, requestedPage));
@@ -91,6 +91,7 @@
     const entries = elements.map((element, index) => ({
       key: index,
       title: element.getAttribute("data-study-title"),
+      keywords: element.getAttribute("data-study-keywords"),
       element: element
     }));
     const entryElements = new Set(elements);

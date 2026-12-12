@@ -8,7 +8,7 @@ import {buildDirectoryDesigns} from './directory-designs.mjs';
 import {buildProfileVisuals} from './profile-visuals.mjs';
 import {buildMap} from './map-build.mjs';
 import {buildHistoricalMaps} from './historical-maps-build.mjs';
-import {renderStudyGuidesPage,studyGuidesPageHead,researchStudyListing,renderResearchStudy} from './study-guides-page.mjs';
+import {createStudyCollection, studyDocument, studyIndexJSON} from './study-guides-page.mjs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const cwd=path.dirname(fileURLToPath(import.meta.url));
@@ -191,31 +191,16 @@ function sourceCard(s,{index=0,profile=false,base=''}={}){
 
 
 const ownerStudies=JSON.parse(fs.readFileSync(path.join(cwd,'data/owner-studies.json'),'utf8').replace(/^\uFEFF/,''));
-// Public release-copy metadata is optional; existing study downloads remain available.
-const studyGuideManifestPath=path.join(cwd,'data/study-guide-downloads.json');
-const studyGuideManifest=fs.existsSync(studyGuideManifestPath)?JSON.parse(fs.readFileSync(studyGuideManifestPath,'utf8').replace(/^\uFEFF/,'')):{schemaVersion:'1.0',guides:[]};
-if(studyGuideManifest.schemaVersion!=='1.0'||!Array.isArray(studyGuideManifest.guides))throw Error('Invalid study-guide download manifest');
-const studyGuideDownloads=new Map(ownerStudies.filter(d=>typeof d.download==='string'&&d.download.length>0).map(d=>[d.key,{key:d.key,title:d.title,download:d.download}]));
-const studyGuideEntries=new Map(leadCatalog.documents.map(d=>[d.key,{key:d.key,title:d.title,collection:d}]));
-const releaseGuideKeys=new Set();
-for(const d of studyGuideManifest.guides){
- if(!d||typeof d.key!=='string'||!d.key.trim()||releaseGuideKeys.has(d.key)||typeof d.title!=='string'||!d.title.trim()||typeof d.download!=='string'||!d.download.startsWith('assets/studies/')||d.download.includes('\\')||d.download.split('/').some(p=>!p||p==='.'||p==='..')||!/\.docx$/i.test(d.download)||!Number.isInteger(d.bytes)||d.bytes<=0||!/^[0-9a-f]{64}$/i.test(d.sha256))throw Error('Invalid public study-guide download record');
- releaseGuideKeys.add(d.key);studyGuideDownloads.set(d.key,d);studyGuideEntries.set(d.key,{...(studyGuideEntries.get(d.key)||{}),key:d.key,title:d.title});
+const studyData = name => JSON.parse(fs.readFileSync(path.join(cwd,'data',name+'.json'),'utf8'));
+const studyGuides = createStudyCollection({
+  lessons:studyData('study-lessons'), readings:studyData('study-readings'), originals:ownerStudies,
+  special:['haudenosaunee-study','thanksgiving-study'].map(studyData),
+  catalogue:leadCatalog.documents, photos:studyData('profile-visual-assets').images, profiles, slug
+});
+function studyLinks(key,base='../') {
+  const guide=studyGuides.find(g=>g.key===key);
+  return guide?'<p class="study-actions"><a href="'+base+'studies/'+guide.route+'/">Read the illustrated study guide →</a></p>':'';
 }
-// Link only exact URLs retained in the supplied catalogue; preserve all prose.
-function studyText(text,key){
- const urls=[...new Set((leadCatalog.documents.find(d=>d.key===key)?.links||[]).map(s=>s.url))].sort((a,b)=>b.length-a.length);
- let output='',position=0;
- while(position<text.length){
-  let hit=null;
-  for(const url of urls){const index=text.indexOf(url,position);if(index>=0&&(!hit||index<hit.index))hit={index,url};}
-  if(!hit){output+=e(text.slice(position));break;}
-  output+=e(text.slice(position,hit.index))+'<a href="'+e(hit.url)+'" target="_blank" rel="noopener noreferrer">'+e(hit.url)+'</a>';
-  position=hit.index+hit.url.length;
- }
- return output;
-}
-const studyLinks=(key,base='../')=>{const d=ownerStudies.find(x=>x.key===key);return d?'<p class="study-actions"><a href="'+base+'studies/'+slug(key)+'/">Read the full study →</a>'+((typeof d.download==='string'&&d.download.length>0)?' · <a href="'+base+e(d.download)+'" download>Download Word (.docx)</a>':'')+'</p>':'';};
 const leadURLKey=url=>{const u=new URL(url);u.hash='';u.hostname=u.hostname.replace(/^www\./,'');return u.href.replace(/\/$/,'');};
 function researchLeadSection(p){
  if(!p.researchLeads?.length)return '';
@@ -227,22 +212,7 @@ function researchLeadSection(p){
  return '<li><a href="'+e(idx<0?s.url:'#source-'+(idx+1))+'"'+(idx<0?' target="_blank" rel="noopener noreferrer"':'')+'>'+e(s.title)+'</a><span class="lead-status">'+e(status)+'</span><a class="source-url" href="'+e(s.url)+'" target="_blank" rel="noopener noreferrer">'+e(s.url)+'</a>'+(s.suppliedAnnotation?'<p class="lead-access"><strong>Supplied bibliography note:</strong> '+e(s.suppliedAnnotation)+'</p>':'')+(s.linkNote?'<p class="lead-access">'+e(s.linkNote)+'</p>':'')+'</li>';
  }).join('')+'</ul>'+((p.studyKeys||[]).includes(items[0].documentKey)?studyLinks(items[0].documentKey,'../../'):'')+'</details>').join('')+'<p><a href="../../reading-leads/">Browse all supplied reading collections →</a></p></section>';
 }
-function statewideFindingAidSection(d){
- return '<section id="'+e(d.key)+'" class="research-leads statewide-finding-aid"><h2>'+e(d.title)+'</h2><p>'+e(d.contextNote)+'</p>'+studyLinks(d.key)+'<details class="lead-group"><summary>Browse '+e(d.title)+' · '+d.links.length+' unverified links</summary><p class="lead-context">External references open in a new tab.</p><ul class="lead-list">'+d.links.map(s=>'<li><a href="'+e(s.url)+'" target="_blank" rel="noopener noreferrer">'+e(s.title)+'</a><span class="source-url">'+e(s.url)+'</span><span class="lead-status">'+e(s.reviewStatus)+'</span></li>').join('')+'</ul></details></section>';
-}
-function renderStudyGuideReferenceCollection(d){
- return d.collectionType==='unreviewed-statewide-finding-aid'?statewideFindingAidSection(d):'<section id="'+e(d.key)+'"><h2>'+e(d.title)+'</h2><p>'+e(d.contextNote)+'</p>'+studyLinks(d.key)+'<p>'+d.links.length+' links · '+[...(d.originalIds||[]).map(id=>byId.get(id)),...(d.profileSlugs||[]).map(s=>bySlug.get(s))].filter(Boolean).filter((p,i,a)=>a.findIndex(q=>q.slug===p.slug)===i).map(p=>'<a href="../nations/'+p.slug+'/#reading-leads">Open '+e(p.name)+'’s collection →</a>').join(' · ')+'</p></section>';
-}
-const studyGuideReferenceItems=[...studyGuideEntries.values()].map(g=>{
- let html=g.collection?renderStudyGuideReferenceCollection(g.collection):'<section id="'+e(g.key)+'"><h2>'+e(g.title)+'</h2>'+studyLinks(g.key)+'</section>';
- const download=studyGuideDownloads.get(g.key),href=download?'../'+e(download.download):null;
- if(href&&!html.includes('href="'+href+'"'))html+='<p class="study-actions"><a href="'+href+'" download>Download Word (.docx)</a></p>';
- return {key:g.key,title:g.title,html};
-});
-const researchStudies = ['thanksgiving-study.json', 'haudenosaunee-study.json'].map(file =>
-  JSON.parse(fs.readFileSync(path.join(cwd, 'data', file), 'utf8')));
-studyGuideReferenceItems.push(...researchStudies.map(researchStudyListing));
-const leadPage=document('Study guides','Study guides, Word downloads and reference lists for further research.',renderStudyGuidesPage(studyGuideReferenceItems),'../','study-guides').replace('</head>',studyGuidesPageHead('../')+'</head>');
+const leadPage=studyDocument(document,studyGuides);
 
 function identificationReferences(p){
  const refs=(p.identificationEvidence||[]).filter(ref=>{
@@ -285,10 +255,8 @@ write('contact/thanks/index.html',document('Thanks for writing','Confirmation fo
 write('index.html',document('Indigenous nations & peoples','Explore Indigenous nations and peoples of North America through cited profiles, naming notes, and annotated sources.',home));
 write('study-guides/index.html',leadPage);write('reading-leads/index.html',leadPage);write('data/owner-reading-leads.json',JSON.stringify(leadCatalog,null,2));
 write('sources/index.html',sourcePage);
-for (const study of researchStudies) {
-  write('studies/'+study.key+'/index.html',document(study.title,study.summary,renderResearchStudy(study),'../../','study-guides'));
-}
-for(const d of ownerStudies){const blocks=d.blocks.map(b=>b.type==='table'?'<div style="overflow:auto"><table>'+b.rows.map(row=>'<tr>'+row.map(c=>'<td>'+studyText(c,d.key)+'</td>').join('')+'</tr>').join('')+'</table></div>':(/^Heading[1-6]$/i.test(b.style)?'<h2>'+studyText(b.text,d.key)+'</h2>':'<p>'+studyText(b.text,d.key)+'</p>')).join('');write('studies/'+slug(d.key)+'/index.html',document(d.title,'Read the owner-supplied study and follow its original source links.','<main id="main" class="wrap"><article class="prose"><p><a href="../../study-guides/">← Study guides</a></p><h1>'+e(d.title)+'</h1><p>Owner-supplied research study. The study’s assertions and citations have not all been independently checked by the Atlas. This is supplementary reading, separate from the profile’s inspected-source collection.</p><p>'+((typeof d.download==='string'&&d.download.length>0)?'<a href="../../'+e(d.download)+'" download>Download Word (.docx)</a> · ':'')+'<a href="../../study-guides/#'+e(d.key)+'">Study source collection</a></p><details><summary>About this reading copy</summary><p>'+e(d.wordDownloadNote)+'</p></details>'+blocks+'</article></main>','../../','study-guides'));}
+for (const guide of studyGuides) write('studies/'+guide.route+'/index.html', studyDocument(document,studyGuides,guide));
+write('study-guides/guides.json', studyIndexJSON(studyGuides));
 write('about/index.html',about);write('language-map/index.html',document('North American language map','A zoomable Smithsonian PDF map of Native North American languages and language families, with a clear explanation of its approximate and non-synchronous first-contact scope.',languageMapPage,'../','directory'));
 for(const p of profiles)write('nations/'+p.slug+'/index.html',profilePage(p));
 write('data/directory-card-designs.json',JSON.stringify(directoryDesigns.catalogue,null,2));
