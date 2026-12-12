@@ -30,5 +30,53 @@
 .atlas-home-page .homepage-credit-register a{color:#ffdf9c;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 @media(max-width:780px){.atlas-home-page .map-toolbar{padding:18px 16px 23px}.atlas-home-page .map-sidebar{padding:24px 20px;background-size:cover,cover}.atlas-home-page .homepage-credit-register ul{grid-template-columns:1fr}}
 @media(max-width:480px){.atlas-home-page .map-toolbar>span{font-size:18px;flex-basis:100%}.atlas-home-page .map-zoom button{min-width:50px;min-height:50px}.atlas-home-page .map-sidebar>label,.atlas-home-page .map-sidebar>select{font-size:17px}.atlas-home-page .map-welcome h3{font-size:36px}}
+/* Keep the adjacent historical map’s aspect ratio from widening the page on tablets. */
+.atlas-home-page .homepage-catawba{max-width:100%}
+
+/* Page through a region inside the map panel. */
+.atlas-home-page #map-results{overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-top:62px;margin-top:14px}
+.atlas-home-page .map-result-heading .eyebrow{display:none}
+.atlas-home-page .map-result-heading h3{margin:4px 0}
+.atlas-home-page .map-result-heading>p,.atlas-home-page .map-result-heading .map-directory-link{margin:6px 0}
+.atlas-home-page .map-nations{margin:10px 0}
+.atlas-home-page .map-nations>li{padding:10px;margin-bottom:8px;overflow-wrap:anywhere}
+.atlas-home-page .map-nations>li>a{font-size:21px}
+.atlas-home-page .map-sidebar .map-association,.atlas-home-page .map-sidebar .map-evidence{margin-top:4px;line-height:1.4}
+@media(min-width:660px){
+  .atlas-home-page #map-results{flex:1 1 0px;height:0;max-height:none;min-height:0;margin-bottom:12px}
+}
+.atlas-home-page #map-results .map-pagination{
+  position:sticky;top:0;z-index:1;display:grid;grid-template-columns:auto 1fr auto;
+  gap:6px;align-items:center;padding:6px;background:#fff5dc;border:1px solid #c5b99f;
+  border-radius:5px;margin:12px 0;color:#214e44;text-align:center
+}
+.atlas-home-page .map-pagination button{
+  padding:6px 10px;font:600 14px/1.25 var(--sans);color:#fff9e9;
+  background:#214e44;border:1px solid #214e44;border-radius:4px;cursor:pointer
+}
+.atlas-home-page .map-pagination button:enabled:hover{background:#754530}
+.atlas-home-page .map-pagination button:disabled{background:#f2e6ce;color:#695e48;border-color:#c5b99f;cursor:default;opacity:1}
+.atlas-home-page .map-page-summary{font-size:14px;font-weight:600;line-height:1.3}
+@media(min-width:660px) and (max-width:780px){
+  .atlas-home-page .map-layout{grid-template-columns:minmax(0,1.25fr) minmax(258px,1fr)}
+  .atlas-home-page .map-sidebar{border-top:0;border-left:1px solid #bd9d67;padding:18px 14px}
+}
+@media(max-width:780px){
+  .atlas-home-page .map-pagination button{padding:6px;font-size:13px}
+  .atlas-home-page .map-page-summary{font-size:13px}
+  .atlas-home-page .map-nations>li>a{font-size:20px;overflow-wrap:anywhere}
+}
+@media(max-width:659px){
+  .atlas-home-page #map-results{max-height:clamp(260px,45vh,420px);margin-top:10px}
+  .atlas-home-page .map-sidebar{padding:16px 12px}
+  .atlas-home-page .map-result-heading h3{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .atlas-home-page .map-result-heading>p{font-size:13px}
+  .atlas-home-page .map-result-heading .map-directory-link{font-size:14px}
+  .atlas-home-page .map-sidebar>label{line-height:1.25;margin-bottom:6px;font-size:15px}
+  .atlas-home-page .map-sidebar>select{min-height:46px;padding:8px}
+  .atlas-home-page .map-legend{padding-block:6px}
+  .atlas-home-page .map-instructions{margin:5px 0}
+  .atlas-home-page .map-credit{padding-bottom:8px}
+}
 @media print{.atlas-home-page .map-sidebar,.atlas-home-page .map-toolbar{background:white;color:#111}.atlas-home-page .map-toolbar::after{display:none}.atlas-home-page .homepage-credit-register h2,.atlas-home-page .homepage-credit-register h3,.atlas-home-page .homepage-credit-register p,.atlas-home-page .homepage-credit-register a{color:#111}}
 @media print{.atlas-home-page footer.site-footer{display:block!important;background:white!important}.atlas-home-page footer.site-footer>.footer-top,.atlas-home-page footer.site-footer>.footer-note{display:none}.atlas-home-page .homepage-credit-register ul{grid-template-columns:1fr}}

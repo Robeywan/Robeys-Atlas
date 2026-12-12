@@ -3,6 +3,12 @@ import assert from 'node:assert/strict';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const boundaries=read('data/map-regions.geojson'),index=read('data/region-associations.json'),profiles=read('dist/data/profiles.json'),coverage=read('dist/data/map-coverage.json');
 const ids=boundaries.features.map(f=>f.id),idSet=new Set(ids),home=fs.readFileSync('dist/index.html','utf8');
+// The SVG is visible before the directory finishes downloading. A deferred
+// handler leaves the region links free to navigate away during that interval.
+const mapLoader=home.match(/<script\b[^>]*\bsrc="map\.js(?:\?[^"]*)?"[^>]*>/);
+assert(mapLoader && mapLoader.index<home.indexOf('data-map-region='),'Handle selections before the first region becomes clickable');
+assert.doesNotMatch(mapLoader[0],/\b(?:async|defer)\b|type="module"/,'Map selections must work during page load');
+assert.match(fs.readFileSync('dist/map.js','utf8'),/\bMAP_PAGE_SIZE\s*=\s*20\b/,'Map lists use 20 entries per page');
 assert.equal(idSet.size,ids.length,'Unique administrative region IDs');
 assert.equal(ids.filter(id=>id.startsWith('US-')).length,51,'50 U.S. states plus DC');
 assert.equal(ids.filter(id=>id.startsWith('CA-')).length,13,'13 Canadian provinces/territories');
