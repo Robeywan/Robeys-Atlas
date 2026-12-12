@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 2570,
+    "selectedProfiles": 2571,
     "existingApache": 1,
-    "newProfileTreatments": 2569,
-    "newTreatmentsWithPhotographs": 2396,
-    "decorativeTreatmentsAwaitingPhotographs": 173,
+    "newProfileTreatments": 2570,
+    "newTreatmentsWithPhotographs": 2398,
+    "decorativeTreatmentsAwaitingPhotographs": 172,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -8228,6 +8228,48 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "ok-cheyenne-arapaho-concho-naip",
+          "title": "Concho government complex area",
+          "alt": "Aerial view of the buildings and fields in the Red Moon Circle area at Concho",
+          "scope": "2021. The Cheyenne and Arapaho Tribes place their government complex on Red Moon Circle in Concho.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2021-05-29",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-11-30",
+          "profileSlugs": [
+            "cheyenne-and-arapaho-tribes-oklahoma",
+            "arapaho"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.998417%2C35.601727%2C-97.982417%2C35.611873&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151115%2C151398%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.998417%2C35.601727%2C-97.982417%2C35.611873&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151115%2C151398%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "The Cheyenne and Arapaho Tribes",
+              "url": "https://www.cheyenneandarapaho-nsn.gov/"
+            }
+          ],
+          "asset": "assets/profile-visuals/ok-cheyenne-arapaho-concho-naip.jpg",
+          "cardAsset": "assets/profile-visuals/ok-cheyenne-arapaho-concho-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 936,
+              "bytes": 238086,
+              "sha256": "e2f5ad7abfd5348fb48f6e462061fa7d9a0d539ac057a85fd528e630ba10dfc5"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 530,
+              "bytes": 86270,
+              "sha256": "2737583723745e7c18fef904dacae90856a2c84fcfdb94324cfb958c605adf14"
+            }
+          }
+        },
+        {
           "id": "arapaho-henderson-two-riders",
           "profileSlugs": [
             "arapaho"
@@ -8251,10 +8293,10 @@
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:15;--profile-angle:-9deg;--profile-photo:url(\"../../assets/profile-visuals/arapaho-henderson-two-riders.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:15;--profile-angle:-9deg;--profile-photo:url(\"../../assets/profile-visuals/ok-cheyenne-arapaho-concho-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -17818,6 +17860,48 @@
       "composition": "arc",
       "images": [
         {
+          "id": "ok-caddo-binger-offices-naip",
+          "title": "Binger, Oklahoma",
+          "alt": "Aerial view of Binger’s streets, buildings, and nearby fields",
+          "scope": "2021. The Caddo Nation identifies Binger as the location of its public offices.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2021-09-18",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-11-30",
+          "profileSlugs": [
+            "caddo-nation-of-oklahoma",
+            "caddo"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.351134%2C35.305395%2C-98.335134%2C35.315579&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151455%2C151457%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.351134%2C35.305395%2C-98.335134%2C35.315579&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151455%2C151457%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Caddo Nation of Oklahoma",
+              "url": "https://mycaddonation.com/"
+            }
+          ],
+          "asset": "assets/profile-visuals/ok-caddo-binger-offices-naip.jpg",
+          "cardAsset": "assets/profile-visuals/ok-caddo-binger-offices-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 936,
+              "bytes": 284339,
+              "sha256": "042d3141ff87bea82ad4d0e02edd2b9a8d4793203e4171aa538bcb78f42f2194"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 530,
+              "bytes": 107395,
+              "sha256": "f54b16159998948c0c0582a339cffff6f296d20a533f4fd476ff64b355eded64"
+            }
+          }
+        },
+        {
           "id": "caddo-catlin-cross-timbers-saam",
           "profileSlugs": [
             "caddo"
@@ -17850,10 +17934,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:306;--profile-angle:58deg;--profile-photo:url(\"../../assets/profile-visuals/caddo-catlin-cross-timbers-saam.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:306;--profile-angle:58deg;--profile-photo:url(\"../../assets/profile-visuals/ok-caddo-binger-offices-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -17882,7 +17966,8 @@
           "mediaType": "photograph",
           "reviewedAt": "2026-11-30",
           "profileSlugs": [
-            "caddo-nation-of-oklahoma"
+            "caddo-nation-of-oklahoma",
+            "caddo"
           ],
           "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.351134%2C35.305395%2C-98.335134%2C35.315579&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151455%2C151457%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
           "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-98.351134%2C35.305395%2C-98.335134%2C35.315579&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151455%2C151457%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
@@ -22792,7 +22877,8 @@
           "mediaType": "photograph",
           "reviewedAt": "2026-11-30",
           "profileSlugs": [
-            "cheyenne-and-arapaho-tribes-oklahoma"
+            "cheyenne-and-arapaho-tribes-oklahoma",
+            "arapaho"
           ],
           "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.998417%2C35.601727%2C-97.982417%2C35.611873&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151115%2C151398%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
           "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.998417%2C35.601727%2C-97.982417%2C35.611873&bboxSR=4326&imageSR=3857&size=1280%2C998&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B151115%2C151398%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
@@ -27953,6 +28039,43 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "comanche-nation-museum-lawton-2025",
+          "title": "Comanche National Museum and Cultural Center, Lawton",
+          "creator": "TulGuy",
+          "credit": "TulGuy / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lawton_Comanche_Museum_3-2025_Wikipedia.jpg",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "date": "March 2025",
+          "alt": "Entrance to the Comanche National Museum and Cultural Center beside shrubs and low plantings in Lawton, Oklahoma.",
+          "scope": "Photograph of the museum entrance in Lawton, Oklahoma, where the Comanche Nation’s museum presents Comanche history and culture.",
+          "profileSlugs": [
+            "comanche-nation-oklahoma",
+            "comanche"
+          ],
+          "asset": "assets/profile-visuals/comanche-nation-museum-lawton-2025.jpg",
+          "cardAsset": "assets/profile-visuals/comanche-nation-museum-lawton-2025.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lawton_Comanche_Museum_3-2025_Wikipedia.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+          "reviewedAt": "2026-11-20",
+          "mediaType": "photograph",
+          "cardCredit": "Photo: TulGuy / Wikimedia Commons",
+          "contextSources": [],
+          "derivatives": {
+            "asset": {
+              "width": 640,
+              "height": 480,
+              "bytes": 150844,
+              "sha256": "c266dd8c7e235d48cb54ff80867b6e892dacd202bbf9a141d55e50576bec1eb6"
+            },
+            "cardAsset": {
+              "width": 640,
+              "height": 480,
+              "bytes": 150844,
+              "sha256": "c266dd8c7e235d48cb54ff80867b6e892dacd202bbf9a141d55e50576bec1eb6"
+            }
+          }
+        },
+        {
           "id": "comanche-village-catlin-1834-1835",
           "profileSlugs": [
             "comanche"
@@ -27995,10 +28118,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:285;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/comanche-village-catlin-1834-1835.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:285;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/comanche-nation-museum-lawton-2025.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -28027,7 +28150,8 @@
           "alt": "Entrance to the Comanche National Museum and Cultural Center beside shrubs and low plantings in Lawton, Oklahoma.",
           "scope": "Photograph of the museum entrance in Lawton, Oklahoma, where the Comanche Nation’s museum presents Comanche history and culture.",
           "profileSlugs": [
-            "comanche-nation-oklahoma"
+            "comanche-nation-oklahoma",
+            "comanche"
           ],
           "asset": "assets/profile-visuals/comanche-nation-museum-lawton-2025.jpg",
           "cardAsset": "assets/profile-visuals/comanche-nation-museum-lawton-2025.jpg",
@@ -38630,7 +38754,8 @@
           ],
           "mediaType": "photograph",
           "profileSlugs": [
-            "etzanoa"
+            "etzanoa",
+            "wichita-and-affiliated-tribes"
           ],
           "reviewedAt": "2026-12-07",
           "rightsLabel": "CC0 1.0",
@@ -41926,6 +42051,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:247;--profile-angle:30deg;--profile-photo:url(\"../../assets/profile-visuals/la-four-winds-tribe-louisiana-cherokee-confederation-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fox-meskwaki",
+      "name": "Fox (Meskwaki)",
+      "originalId": 109,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 117,
+      "angle": -26,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mi-meskwaki-nation-powwow-tama-2014-context",
+          "profileSlugs": [
+            "meskwaki",
+            "fox-meskwaki"
+          ],
+          "title": "Meskwaki Nation’s 100th annual powwow near Tama, 2014",
+          "alt": "Dancers in feathered regalia take part in an outdoor powwow near Tama, Iowa.",
+          "creator": "Steve Zumwalt, FEMA, via the National Archives",
+          "credit": "Steve Zumwalt, FEMA, via the National Archives",
+          "cardCredit": "Photo: Steve Zumwalt, FEMA, via the National Archives",
+          "date": "2014-08-09",
+          "mediaType": "photograph",
+          "scope": "This 2014 FEMA photograph documents a Meskwaki Nation community celebration near Tama, Iowa. The view accompanies the broader Meskwaki reading guide.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tama%2C_IA_-_August_9%2C_2014_-_Members_of_the_Meskwaki_Nation_dance_at_the_Tribe_100th_Annual_Pow_Wow_which_took_place_at_an_alternate_location_due_to_flooding_at_the_historical_Pow_Wo_-_DPLA_-_417c894520173d5dd61af322188a3c45.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Tama%2C_IA_-_August_9%2C_2014_-_Members_of_the_Meskwaki_Nation_dance_at_the_Tribe_100th_Annual_Pow_Wow_which_took_place_at_an_alternate_location_due_to_flooding_at_the_historical_Pow_Wo_-_DPLA_-_417c894520173d5dd61af322188a3c45.jpg",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "rightsLabel": "Public domain in the United States",
+          "reviewedAt": "2026-11-21",
+          "contextSources": [
+            {
+              "title": "The Meskwaki Nation’s History",
+              "url": "https://www.meskwaki.org/history/"
+            },
+            {
+              "title": "About the Meskwaki Nation",
+              "url": "https://www.meskwaki.org/about-us/"
+            }
+          ],
+          "asset": "assets/profile-visuals/meskwaki-nation-powwow-tama-2014.jpg",
+          "cardAsset": "assets/profile-visuals/meskwaki-nation-powwow-tama-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1440,
+              "height": 960,
+              "bytes": 383182,
+              "sha256": "88418df4c931fd84df9547ded37a06d1ef6b128c004f4a82b17136064dd4836f"
+            },
+            "cardAsset": {
+              "width": 640,
+              "height": 427,
+              "bytes": 69650,
+              "sha256": "3475e1577dc54a54d20d4b4f4563691f06feb2e45b09201844cbf5ea4294fc1c"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:117;--profile-angle:-26deg;--profile-photo:url(\"../../assets/profile-visuals/meskwaki-nation-powwow-tama-2014.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -62753,6 +62948,51 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "ks-kickapoo-horton-area-naip",
+          "title": "Countryside west of Horton, Kansas",
+          "alt": "Aerial view of green fields, intersecting roads and wooded stream corridors west of Horton.",
+          "scope": "This 2023 aerial photograph shows the rural Brown County landscape near the Kickapoo Tribe in Kansas government office west of Horton.",
+          "creator": "USDA-NRCS, Kansas Data Access & Support Center",
+          "date": "2023",
+          "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/b86dcb01ea3845408933d7e2c1f98684/info/metadata/metadata.xml?format=default&output=html",
+          "credit": "USDA-NRCS · Kansas Data Access & Support Center · 2023 NAIP aerial imagery · CC0 1.0",
+          "contextSources": [
+            {
+              "title": "Kickapoo Tribe in Kansas government",
+              "url": "https://www.ktik-nsn.gov/government"
+            },
+            {
+              "title": "EPA Region 7 Tribal Grants Evaluation, Kansas Kickapoo profile",
+              "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-09/documents/r7-tribal-grants-eval-report.pdf#page=29"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "kickapoo-tribe-in-kansas",
+            "kickapoo"
+          ],
+          "reviewedAt": "2026-12-07",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "cardCredit": "USDA-NRCS · Kansas Data Access & Support Center · 2023 NAIP aerial imagery · CC0 1.0",
+          "asset": "assets/profile-visuals/ks-kickapoo-horton-area-naip.jpg",
+          "cardAsset": "assets/profile-visuals/ks-kickapoo-horton-area-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1050,
+              "height": 700,
+              "bytes": 122387,
+              "sha256": "abd190a8f0ecb740a36aaefa786d6b0a05e8a489d1e61e51d518f6e8adc72d30"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 512,
+              "bytes": 68511,
+              "sha256": "273e951ea89cca97b6d0e084f8ca74567b75dd22306658baa903ac5b2606010b"
+            }
+          }
+        },
+        {
           "id": "kickapoo-catlin-kee-an-ne-kuk-1830",
           "profileSlugs": [
             "kickapoo"
@@ -62778,10 +63018,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:244;--profile-angle:60deg;--profile-photo:url(\"../../assets/profile-visuals/kickapoo-catlin-kee-an-ne-kuk-1830.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:244;--profile-angle:60deg;--profile-photo:url(\"../../assets/profile-visuals/ks-kickapoo-horton-area-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -62962,7 +63202,8 @@
           ],
           "mediaType": "photograph",
           "profileSlugs": [
-            "kickapoo-tribe-in-kansas"
+            "kickapoo-tribe-in-kansas",
+            "kickapoo"
           ],
           "reviewedAt": "2026-12-07",
           "rightsLabel": "CC0 1.0",
@@ -64170,6 +64411,48 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "ks-larned-2014",
+          "title": "Fort Larned and the Pawnee River, Kansas",
+          "creator": "National Park Service",
+          "date": "2014-07-15",
+          "alt": "Aerial view of the fort buildings and a winding, tree-lined river surrounded by fields.",
+          "scope": "The National Park Service describes the agency that operated here from 1862 to 1868 and names Kiowa people among those assigned to it. The aerial view shows the site in 2014. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "National Park Service · U.S. public domain",
+          "cardCredit": "National Park Service · U.S. public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Larned_Aerial_View-26_(59e0ff46-bec5-cd38-3780-220cb66115e0).JPG",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/places/the-indian-agency-at-fort-larned.htm",
+              "title": "The Indian Agency at Fort Larned"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "kiowa"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "asset": "assets/profile-visuals/ks-larned-2014.jpg",
+          "cardAsset": "assets/profile-visuals/ks-larned-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 161200,
+              "sha256": "e4dfdc5d5d9a91c3f9b6f3289c1e908e1985d9e71e7fec0f9e76d09b15c112ac",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fort_Larned_Aerial_View-26_%2859e0ff46-bec5-cd38-3780-220cb66115e0%29.JPG/960px-Fort_Larned_Aerial_View-26_%2859e0ff46-bec5-cd38-3780-220cb66115e0%29.JPG"
+            },
+            "cardAsset": {
+              "width": 330,
+              "height": 220,
+              "bytes": 25489,
+              "sha256": "0ab50a69f4802343bbca7d3b494215867bb6133b4b9a4533ab1bf3126f7b5917",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fort_Larned_Aerial_View-26_%2859e0ff46-bec5-cd38-3780-220cb66115e0%29.JPG/330px-Fort_Larned_Aerial_View-26_%2859e0ff46-bec5-cd38-3780-220cb66115e0%29.JPG"
+            }
+          }
+        },
+        {
           "id": "kiowa-tohausen-catlin-1834",
           "profileSlugs": [
             "kiowa"
@@ -64212,10 +64495,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:114;--profile-angle:-11deg;--profile-photo:url(\"../../assets/profile-visuals/kiowa-tohausen-catlin-1834.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:114;--profile-angle:-11deg;--profile-photo:url(\"../../assets/profile-visuals/ks-larned-2014.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -70311,50 +70594,6 @@
       "composition": "arc",
       "images": [
         {
-          "id": "lenape-bodasin-catlin-1830",
-          "profileSlugs": [
-            "lenape",
-            "delaware-lenape"
-          ],
-          "mediaType": "painting",
-          "title": "Bód-a-sin, Chief of the Tribe, 1830",
-          "credit": "George Catlin, 1830. Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr., 1985.66.274. Public domain.",
-          "cardCredit": "George Catlin · Bód-a-sin · 1830",
-          "creator": "George Catlin",
-          "date": "1830",
-          "sourceUrl": "https://americanart.si.edu/artwork/bod-sin-chief-tribe-3931",
-          "sourceImageUrl": "https://ids.si.edu/ids/download?id=SAAM-1985.66.274_1",
-          "rightsLabel": "Public domain — SAAM item marked Free to use",
-          "rightsUrl": "https://americanart.si.edu/artwork/bod-sin-chief-tribe-3931",
-          "scope": "Smithsonian American Art Museum explicitly identifies Bód-a-sin as a Delaware/Lenape chief. George Catlin’s 1830 oil portrait is an outside artist’s historical portrayal of one named person, not a documentary photograph, Lenape-made art, a generic Native likeness, or an image of a present government. The museum says it was probably painted at Fort Leavenworth in today’s Kansas; that uncertainty is retained. This image does not establish a Texas connection, exact territorial boundaries, current clothing or cultural practice, descent to a particular government, or community endorsement. No meanings are assigned to the sitter’s clothing or ornaments. The museum’s paired Delaware/Lenape identification supports these two overlapping directory reading labels. They do not count as two distinct nations or imply one present government. Complete 2461x3000 museum-delivered source JPEG inspected and preserved. Web copy resized proportionally to 1477x1800 and recompressed at quality 88; no pixel crop, added detail, generated material, retouching or recoloring. Directory cards and opened-page backgrounds may use disclosed CSS crops/overlays. Preserve a full-frame route where possible. CSS crops/overlays apply to cards and backgrounds; the opened image preserves the complete delivered source frame.",
-          "reviewedAt": "2026-10-26",
-          "alt": "George Catlin’s painted portrait of Bód-a-sin, identified by the museum as a Delaware/Lenape chief, wearing a red headwrap and dark clothing against a plain background.",
-          "contextSources": [
-            {
-              "title": "Bód-a-sin, Chief of the Tribe — Smithsonian American Art Museum",
-              "url": "https://americanart.si.edu/artwork/bod-sin-chief-tribe-3931",
-              "inspectionScope": "Actual native item HTML, complete indexed museum body and item-specific API: title, named Delaware/Lenape sitter, painter, 1830 date, oil-on-canvas medium, gift credit, object number 1985.66.274, explicit Delaware subject, probable Fort Leavenworth context, item-specific public-domain status and returned original image URL. No broader Catlin book, exact village, reverse or physical painting inspected."
-            },
-            {
-              "title": "Lenape History — Delaware Tribe of Indians",
-              "url": "https://delawaretribe.org/cultural-education/culture-and-language/lenape-history/",
-              "inspectionScope": "Native HTML body inspected after web-tool timeout. The community page identifies its history as Lenape history beginning in the Delaware Valley and links separately titled publications. Linked PDFs were not inspected in this image check. This gives community-published naming context; it does not establish a present government’s descent from the portrait sitter."
-            }
-          ],
-          "asset": "assets/profile-visuals/lenape-bodasin-catlin-1830.jpg",
-          "cardAsset": "assets/profile-visuals/lenape-bodasin-catlin-1830.jpg",
-          "originalDimensions": [
-            2461,
-            3000
-          ],
-          "width": 1477,
-          "height": 1800,
-          "originalSha256": "3c7bb9261e99091c10959d541461c450c1b53b6f13ab5ee34788795ddb83c6ae",
-          "assetSha256": "9777d6ea975015948c6f33d785e89ba03f58dc8bf236899f7a2943db85403e56",
-          "reproductionNote": "Complete 2461x3000 museum-delivered source JPEG inspected and preserved. Web copy resized proportionally to 1477x1800 and recompressed at quality 88; no pixel crop, added detail, generated material, retouching or recoloring. Directory cards and opened-page backgrounds may use disclosed CSS crops/overlays. Preserve a full-frame route where possible.",
-          "researchSourceCountIncrement": 0
-        },
-        {
           "title": "Richard Calmit Adams, portrait published in 1899",
           "alt": "Black-and-white studio portrait of Richard Calmit Adams, wearing a dark suit and tie",
           "creator": "Unknown photographer",
@@ -70397,6 +70636,50 @@
           },
           "asset": "assets/profile-visuals/on-gap-photo-lenape.jpg",
           "cardAsset": "assets/profile-visuals/on-gap-photo-lenape-card.jpg"
+        },
+        {
+          "id": "lenape-bodasin-catlin-1830",
+          "profileSlugs": [
+            "lenape",
+            "delaware-lenape"
+          ],
+          "mediaType": "painting",
+          "title": "Bód-a-sin, Chief of the Tribe, 1830",
+          "credit": "George Catlin, 1830. Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr., 1985.66.274. Public domain.",
+          "cardCredit": "George Catlin · Bód-a-sin · 1830",
+          "creator": "George Catlin",
+          "date": "1830",
+          "sourceUrl": "https://americanart.si.edu/artwork/bod-sin-chief-tribe-3931",
+          "sourceImageUrl": "https://ids.si.edu/ids/download?id=SAAM-1985.66.274_1",
+          "rightsLabel": "Public domain — SAAM item marked Free to use",
+          "rightsUrl": "https://americanart.si.edu/artwork/bod-sin-chief-tribe-3931",
+          "scope": "Smithsonian American Art Museum explicitly identifies Bód-a-sin as a Delaware/Lenape chief. George Catlin’s 1830 oil portrait is an outside artist’s historical portrayal of one named person, not a documentary photograph, Lenape-made art, a generic Native likeness, or an image of a present government. The museum says it was probably painted at Fort Leavenworth in today’s Kansas; that uncertainty is retained. This image does not establish a Texas connection, exact territorial boundaries, current clothing or cultural practice, descent to a particular government, or community endorsement. No meanings are assigned to the sitter’s clothing or ornaments. The museum’s paired Delaware/Lenape identification supports these two overlapping directory reading labels. They do not count as two distinct nations or imply one present government. Complete 2461x3000 museum-delivered source JPEG inspected and preserved. Web copy resized proportionally to 1477x1800 and recompressed at quality 88; no pixel crop, added detail, generated material, retouching or recoloring. Directory cards and opened-page backgrounds may use disclosed CSS crops/overlays. Preserve a full-frame route where possible. CSS crops/overlays apply to cards and backgrounds; the opened image preserves the complete delivered source frame.",
+          "reviewedAt": "2026-10-26",
+          "alt": "George Catlin’s painted portrait of Bód-a-sin, identified by the museum as a Delaware/Lenape chief, wearing a red headwrap and dark clothing against a plain background.",
+          "contextSources": [
+            {
+              "title": "Bód-a-sin, Chief of the Tribe — Smithsonian American Art Museum",
+              "url": "https://americanart.si.edu/artwork/bod-sin-chief-tribe-3931",
+              "inspectionScope": "Actual native item HTML, complete indexed museum body and item-specific API: title, named Delaware/Lenape sitter, painter, 1830 date, oil-on-canvas medium, gift credit, object number 1985.66.274, explicit Delaware subject, probable Fort Leavenworth context, item-specific public-domain status and returned original image URL. No broader Catlin book, exact village, reverse or physical painting inspected."
+            },
+            {
+              "title": "Lenape History — Delaware Tribe of Indians",
+              "url": "https://delawaretribe.org/cultural-education/culture-and-language/lenape-history/",
+              "inspectionScope": "Native HTML body inspected after web-tool timeout. The community page identifies its history as Lenape history beginning in the Delaware Valley and links separately titled publications. Linked PDFs were not inspected in this image check. This gives community-published naming context; it does not establish a present government’s descent from the portrait sitter."
+            }
+          ],
+          "asset": "assets/profile-visuals/lenape-bodasin-catlin-1830.jpg",
+          "cardAsset": "assets/profile-visuals/lenape-bodasin-catlin-1830.jpg",
+          "originalDimensions": [
+            2461,
+            3000
+          ],
+          "width": 1477,
+          "height": 1800,
+          "originalSha256": "3c7bb9261e99091c10959d541461c450c1b53b6f13ab5ee34788795ddb83c6ae",
+          "assetSha256": "9777d6ea975015948c6f33d785e89ba03f58dc8bf236899f7a2943db85403e56",
+          "reproductionNote": "Complete 2461x3000 museum-delivered source JPEG inspected and preserved. Web copy resized proportionally to 1477x1800 and recompressed at quality 88; no pixel crop, added detail, generated material, retouching or recoloring. Directory cards and opened-page backgrounds may use disclosed CSS crops/overlays. Preserve a full-frame route where possible.",
+          "researchSourceCountIncrement": 0
         }
       ],
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
@@ -70405,7 +70688,7 @@
         "available": 2,
         "used": 2
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:216;--profile-angle:-8deg;--profile-photo:url(\"../../assets/profile-visuals/lenape-bodasin-catlin-1830.jpg\")",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:216;--profile-angle:-8deg;--profile-photo:url(\"../../assets/profile-visuals/on-gap-photo-lenape.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -79693,7 +79976,8 @@
         {
           "id": "mi-meskwaki-nation-powwow-tama-2014-context",
           "profileSlugs": [
-            "meskwaki"
+            "meskwaki",
+            "fox-meskwaki"
           ],
           "title": "Meskwaki Nation’s 100th annual powwow near Tama, 2014",
           "alt": "Dancers in feathered regalia take part in an outdoor powwow near Tama, Iowa.",
@@ -115256,6 +115540,48 @@
       "composition": "arc",
       "images": [
         {
+          "id": "ks-square-2018",
+          "title": "Park Square in Paola, Kansas",
+          "creator": "Paulmcdonald / Wikimedia Commons",
+          "date": "2018-06-23",
+          "alt": "A gazebo with brick steps and a white roof cupola in the shaded town square.",
+          "scope": "The City of Paola credits Baptiste Peoria with giving the square to its town company. This is a modern view of the park. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "Paulmcdonald / Wikimedia Commons · CC BY-SA 4.0",
+          "cardCredit": "Paulmcdonald / Wikimedia Commons · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paola_Town_Square.jpg",
+          "contextSources": [
+            {
+              "url": "https://cityofpaola.com/62/History-of-Paola",
+              "title": "History of Paola"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "peoria"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/ks-square-2018.jpg",
+          "cardAsset": "assets/profile-visuals/ks-square-2018-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 261811,
+              "sha256": "00c63326cec273241ad726fdb9060fb16d1e284820870dbda25e546997266fb9",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paola_Town_Square.jpg/960px-Paola_Town_Square.jpg"
+            },
+            "cardAsset": {
+              "width": 330,
+              "height": 247,
+              "bytes": 42596,
+              "sha256": "d0544ee2ded0ccd62dd6271da1e8744aaf9b89782d20d193266d4cf5e05fad1a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paola_Town_Square.jpg/330px-Paola_Town_Square.jpg"
+            }
+          }
+        },
+        {
           "mediaType": "painting",
           "title": "Pah-mee-ców-ee-tah, Man Who Tracks, a Chief, 1830",
           "creator": "George Catlin",
@@ -115305,10 +115631,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:301;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/c10-peoria-photo.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:301;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/ks-square-2018.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -125555,6 +125881,51 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "ks-sac-fox-reserve-naip",
+          "title": "Reserve, Kansas, from the air",
+          "alt": "Aerial view of the streets and buildings of Reserve, surrounded by green fields and trees.",
+          "scope": "This 2023 aerial photograph shows the town of Reserve, where the Nation locates its tribal museum. It gives the town setting.",
+          "creator": "USDA-NRCS, Kansas Data Access & Support Center",
+          "date": "2023",
+          "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/b86dcb01ea3845408933d7e2c1f98684/info/metadata/metadata.xml?format=default&output=html",
+          "credit": "USDA-NRCS · Kansas Data Access & Support Center · 2023 NAIP aerial imagery · CC0 1.0",
+          "contextSources": [
+            {
+              "title": "Sac and Fox Nation of Missouri in Kansas and Nebraska history and museum",
+              "url": "https://www.sacandfoxks.com/history/tribe"
+            },
+            {
+              "title": "Reserve, Kansas · U.S. Geological Survey",
+              "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/472784"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "sac-and-fox-nation-of-missouri-in-kansas-and-nebraska",
+            "sac-and-fox"
+          ],
+          "reviewedAt": "2026-12-07",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "cardCredit": "USDA-NRCS · Kansas Data Access & Support Center · 2023 NAIP aerial imagery · CC0 1.0",
+          "asset": "assets/profile-visuals/ks-sac-fox-reserve-naip.jpg",
+          "cardAsset": "assets/profile-visuals/ks-sac-fox-reserve-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1050,
+              "height": 700,
+              "bytes": 117265,
+              "sha256": "ab8f909c87813cd36bfd8b7c33cea1f4d189c1305028cba94fbeb3fffbc22940"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 512,
+              "bytes": 65411,
+              "sha256": "95c06e0ae38f9a6750de5bda3cf4383c3a40cc4ef2c2009532e03805164243f1"
+            }
+          }
+        },
+        {
           "mediaType": "painting",
           "title": "Múk-a-tah-mish-o-káh-kaik, Black Hawk, Prominent Sac Chief, 1832",
           "creator": "George Catlin",
@@ -125604,10 +125975,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:350;--profile-angle:-2deg;--profile-photo:url(\"../../assets/profile-visuals/c10-sac-and-fox-photo.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:350;--profile-angle:-2deg;--profile-photo:url(\"../../assets/profile-visuals/ks-sac-fox-reserve-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -125645,7 +126016,8 @@
           ],
           "mediaType": "photograph",
           "profileSlugs": [
-            "sac-and-fox-nation-of-missouri-in-kansas-and-nebraska"
+            "sac-and-fox-nation-of-missouri-in-kansas-and-nebraska",
+            "sac-and-fox"
           ],
           "reviewedAt": "2026-12-07",
           "rightsLabel": "CC0 1.0",
@@ -160249,14 +160621,61 @@
       "hue": 328,
       "angle": 11,
       "composition": "fold",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "ks-paola-2013",
+          "title": "Paola, Kansas, from the air",
+          "creator": "Ichabod / Wikimedia Commons",
+          "date": "2013-09-04",
+          "alt": "An aerial view of downtown Paola with streets and trees surrounding the courthouse.",
+          "scope": "The city’s history records the forced resettlement of Wea people in this area. The photograph shows the modern town. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "Ichabod / Wikimedia Commons · CC BY-SA 3.0",
+          "cardCredit": "Ichabod / Wikimedia Commons · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Paola,_Kansas_9-4-2013.JPG",
+          "contextSources": [
+            {
+              "url": "https://cityofpaola.com/62/History-of-Paola",
+              "title": "History of Paola"
+            },
+            {
+              "url": "https://www.peoriatribe.gov/204/History",
+              "title": "History"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wea"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/ks-paola-2013.jpg",
+          "cardAsset": "assets/profile-visuals/ks-paola-2013-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 636,
+              "bytes": 177930,
+              "sha256": "fdaecfbc60c055e8cf6accdb448dc0c7f21baba3e8e9682d46252040872cb2f9",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Aerial_view_of_Paola%2C_Kansas_9-4-2013.JPG/960px-Aerial_view_of_Paola%2C_Kansas_9-4-2013.JPG"
+            },
+            "cardAsset": {
+              "width": 330,
+              "height": 219,
+              "bytes": 30775,
+              "sha256": "7167061c3c50a41edc2443ff33ef3e7f936bc39a27c0b60ce5d45c1c354b8a2a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Aerial_view_of_Paola%2C_Kansas_9-4-2013.JPG/330px-Aerial_view_of_Paola%2C_Kansas_9-4-2013.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:328;--profile-angle:11deg;--profile-photo:none",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:328;--profile-angle:11deg;--profile-photo:url(\"../../assets/profile-visuals/ks-paola-2013.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -162555,6 +162974,48 @@
       "composition": "wash",
       "images": [
         {
+          "id": "ks-lodge-1885",
+          "title": "Wichita grass house near Anadarko, Indian Territory",
+          "creator": "Thomas Croft / DeGolyer Library, Southern Methodist University",
+          "date": "1885–1900 (approximate)",
+          "alt": "A historical photograph of a rounded grass house with a projecting entrance and poles at the top.",
+          "scope": "The DeGolyer Library identifies this as a Wichita grass house near Anadarko in present-day Oklahoma. The image documents a particular building outside Kansas. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "Thomas Croft / DeGolyer Library, Southern Methodist University · No known copyright restrictions",
+          "cardCredit": "Thomas Croft / DeGolyer Library, Southern Methodist University · No known copyright restrictions",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wichita_Indian,_Grass_House._Near_Anadarko,_I.T._(4876744423).jpg",
+          "contextSources": [
+            {
+              "url": "https://wichitatribe.com/culture/history/days-of-darkness-1820-1934/",
+              "title": "Days of Darkness: 1820–1934"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wichita"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "No known copyright restrictions",
+          "rightsUrl": "https://www.flickr.com/commons/usage/",
+          "asset": "assets/profile-visuals/ks-lodge-1885.jpg",
+          "cardAsset": "assets/profile-visuals/ks-lodge-1885-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 634,
+              "bytes": 148473,
+              "sha256": "cc732033ae5128a8904328b58a8dc9788974ea6ce73f28123ab3bfafa287929b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wichita_Indian%2C_Grass_House._Near_Anadarko%2C_I.T._%284876744423%29.jpg/960px-Wichita_Indian%2C_Grass_House._Near_Anadarko%2C_I.T._%284876744423%29.jpg"
+            },
+            "cardAsset": {
+              "width": 330,
+              "height": 218,
+              "bytes": 24905,
+              "sha256": "b46c6a7b218668e13b700b32f67c49f0e0669cd06bac1a9caf089e287019809d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wichita_Indian%2C_Grass_House._Near_Anadarko%2C_I.T._%284876744423%29.jpg/330px-Wichita_Indian%2C_Grass_House._Near_Anadarko%2C_I.T._%284876744423%29.jpg"
+            }
+          }
+        },
+        {
           "id": "wichita-lodge-catlin-saam",
           "profileSlugs": [
             "wichita"
@@ -162589,10 +163050,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:278;--profile-angle:-61deg;--profile-photo:url(\"../../assets/profile-visuals/wichita-lodge-catlin-saam.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:278;--profile-angle:-61deg;--profile-photo:url(\"../../assets/profile-visuals/ks-lodge-1885.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -162609,6 +163070,51 @@
       "angle": 17,
       "composition": "arc",
       "images": [
+        {
+          "id": "ks-etzanoa-arkansas-city-context",
+          "title": "Present-day Arkansas City, Kansas",
+          "alt": "Aerial view of the street grid and trees of modern Arkansas City with green fields to the east.",
+          "scope": "This 2023 aerial photograph gives modern geographic context for Arkansas City, the area where Wichita State University places Etzanoa.",
+          "creator": "USDA-NRCS, Kansas Data Access & Support Center",
+          "date": "2023",
+          "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/b86dcb01ea3845408933d7e2c1f98684/info/metadata/metadata.xml?format=default&output=html",
+          "credit": "USDA-NRCS · Kansas Data Access & Support Center · 2023 NAIP aerial imagery · CC0 1.0",
+          "contextSources": [
+            {
+              "title": "Etzanoa Archaeological Field School",
+              "url": "https://www.wichita.edu/academics/fairmount_las/anthropology/archaeology/etzanoa_field-school.php"
+            },
+            {
+              "title": "Arkansas City, Kansas · U.S. Census Bureau",
+              "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_incplace_ks.html"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "etzanoa",
+            "wichita-and-affiliated-tribes"
+          ],
+          "reviewedAt": "2026-12-07",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "cardCredit": "USDA-NRCS · Kansas Data Access & Support Center · 2023 NAIP aerial imagery · CC0 1.0",
+          "asset": "assets/profile-visuals/ks-etzanoa-arkansas-city-context.jpg",
+          "cardAsset": "assets/profile-visuals/ks-etzanoa-arkansas-city-context-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1140,
+              "height": 760,
+              "bytes": 220681,
+              "sha256": "7e04a9775b4eebb440d5a1a0f896fdb48a5ed602b54a5a75bd3be97ba0dfde00"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 512,
+              "bytes": 108621,
+              "sha256": "f5bd409b43ed20a537bcc8501c9332d179523132a04150608763ee3c518495af"
+            }
+          }
+        },
         {
           "id": "wichita-government-historical-lodge-context",
           "profileSlugs": [
@@ -162651,10 +163157,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:182;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/wichita-lodge-catlin-saam.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:182;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/ks-etzanoa-arkansas-city-context.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -164489,6 +164995,48 @@
       "composition": "fold",
       "images": [
         {
+          "id": "ks-kawpoint-2023",
+          "title": "The Kansas and Missouri rivers at Kaw Point",
+          "creator": "Smuckola / Wikimedia Commons",
+          "date": "2023-01-01",
+          "alt": "Birds fly above the confluence as the Kansas City skyline reflects in the water.",
+          "scope": "A present-day view from Kansas City, Kansas, of the river junction described in the Wyandotte Nation’s account of the 1843 journey. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "Smuckola / Wikimedia Commons · CC BY-SA 4.0",
+          "cardCredit": "Smuckola / Wikimedia Commons · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaw_Point_overlook_toward_KCMO.jpg",
+          "contextSources": [
+            {
+              "url": "https://wyandotte-nation.org/wp-content/uploads/2025/05/WyandotteNation-MAY25-Web.pdf#page=3",
+              "title": "From the Chief, May 2025, p. 3"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wyandot"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/ks-kawpoint-2023.jpg",
+          "cardAsset": "assets/profile-visuals/ks-kawpoint-2023-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 617,
+              "bytes": 150282,
+              "sha256": "6a665272d0b8285bd6d097d4e0ee73d7361d3413ff82f59bbc882c658afb16e3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kaw_Point_overlook_toward_KCMO.jpg/960px-Kaw_Point_overlook_toward_KCMO.jpg"
+            },
+            "cardAsset": {
+              "width": 330,
+              "height": 212,
+              "bytes": 19723,
+              "sha256": "9158b6d69e8f690ea6fc397987f685318c9944946b28d52b3b12f50ba8bb5e2c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kaw_Point_overlook_toward_KCMO.jpg/330px-Kaw_Point_overlook_toward_KCMO.jpg"
+            }
+          }
+        },
+        {
           "id": "wyandot-related-ohio-bowl-met-1700",
           "profileSlugs": [
             "wyandot"
@@ -164518,10 +165066,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:61;--profile-angle:42deg;--profile-photo:url(\"../../assets/profile-visuals/wyandot-related-ohio-bowl-met.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:61;--profile-angle:42deg;--profile-photo:url(\"../../assets/profile-visuals/ks-kawpoint-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,

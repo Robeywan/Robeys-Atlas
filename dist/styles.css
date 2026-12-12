@@ -181,3 +181,10 @@ p:has(> a[download][href$="data/owner-map-links.json"]) { display:none !importan
 .profile-photo-viewer figcaption{margin-top:.65rem;line-height:1.45}.profile-photo-viewer figcaption span{display:block}
 .profile-photo-controls{display:flex;justify-content:space-between;gap:1rem}
 @media print{.profile-photo-open > span,.profile-photo-viewer[open]{display:none}}
+
+/* Sourced regional listings use the same images as their directory cards. */
+.map-result-heading .map-directory-link{display:inline-block;margin:.35rem 0 .65rem;font-weight:700}
+.map-nations>li>a.map-card-link{display:grid;grid-template-columns:clamp(46px,12vw,64px) minmax(0,1fr) auto;gap:10px;align-items:start;overflow-wrap:anywhere}
+.map-card-link img{width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;border-radius:4px;border:1px solid #a3af94}
+.map-card-link small{display:block;margin-top:.3rem;font:500 .8rem/1.35 system-ui,sans-serif;color:#465c50}
+@media(max-width:420px){.atlas-home-page .map-nations>li>a.map-card-link,.region-page .map-nations>li>a.map-card-link{font-size:1.18rem;gap:8px}}

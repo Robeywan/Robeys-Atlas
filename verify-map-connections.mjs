@@ -68,6 +68,23 @@ if (process.argv.includes('--fixtures-only')) {
     assert.notEqual(template, undefined, 'Template exists for '+region.id);
     assert.deepEqual(listSlugs(template,''),slugs,'Selection-template destinations match canonical connections for '+region.id);
     assert.deepEqual(listSlugs(page,'../../'),slugs,'Static-region destinations match canonical connections for '+region.id);
+    if (index.directoryRegionIds?.includes(region.id)) {
+      const filtered=profiles.filter(p=>p.regionGroups.includes(region.name)).map(p=>p.slug).sort();
+      assert.deepEqual(filtered,slugs,'Directory filter includes exactly the map entries for '+region.id);
+      assert(home.includes('data-map-directory value="'+encode(region.name)+'"'),'Selectable directory region '+region.id);
+      const cards=read('dist/data/directory-card-designs.json').designs;
+      for (const profile of rows) {
+        const card=cards.find(c=>c.slug===profile.slug);
+        assert(profile.sources.length && card?.image && card.credit && card.source && card.rightsUrl,'Sources and credited card for '+profile.slug);
+        for (const [html,base] of [[template,''],[page,'../../']]) {
+          const link='<a href="'+base+'nations/'+profile.slug+'/" class="map-card-link">';
+          const start=html.indexOf(link);
+          const item=html.slice(start,html.indexOf('</li>',start));
+          assert(start>=0 && item.includes('src="'+base+encode(card.image)+'"'),'Matching map image for '+profile.slug);
+          assert(item.includes('<small>'+profile.sources.length+' source') && item.includes('class="map-evidence"'),'Map source count and evidence for '+profile.slug);
+        }
+      }
+    }
     const svg = home.match(new RegExp('<a\\b[^>]*data-map-region="'+escRE(region.id)+'"[^>]*>([\\s\\S]*?)</a>'))?.[1];
     assert.notEqual(svg,undefined,'SVG navigation target exists for '+region.id);
     const actualTitle = decode(svg.match(/<title>([\s\S]*?)<\/title>/)?.[1] || '');
