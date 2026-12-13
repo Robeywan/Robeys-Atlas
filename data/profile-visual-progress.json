@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 3440,
+    "selectedProfiles": 3463,
     "existingApache": 1,
-    "newProfileTreatments": 3439,
-    "newTreatmentsWithPhotographs": 3269,
+    "newProfileTreatments": 3462,
+    "newTreatmentsWithPhotographs": 3292,
     "decorativeTreatmentsAwaitingPhotographs": 170,
     "autoEnrolledThisBuild": []
   },
@@ -9471,6 +9471,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "anisininew-okimawin",
+      "name": "Anisininew Okimawin",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 138,
+      "angle": 42,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mb-anisininew-okimawin-p2037-2008",
+          "title": "Garden Hill in the Island Lake region",
+          "creator": "Timkal",
+          "date": "2008",
+          "alt": "Aerial view across trees and buildings toward islands in Island Lake",
+          "scope": "Garden Hill is one of four communities introduced in the Island Lake area guide. The Atlas crops the photograph to fit the card.",
+          "credit": "Timkal · CC BY-SA 3.0",
+          "cardCredit": "Timkal · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garden_Hill_First_Nations.JPG",
+          "contextSources": [
+            {
+              "url": "https://mb.211.ca/detail/52160323/",
+              "title": "Anisininew Okimawin and Island Lake Tribal Council"
+            },
+            {
+              "url": "https://fourarrowsrha.org/",
+              "title": "Four Arrows Regional Health Authority"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "anisininew-okimawin"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-anisininew-okimawin-p2037-2008.jpg",
+          "cardAsset": "assets/profile-visuals/mb-anisininew-okimawin-p2037-2008-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 254270,
+              "sha256": "e090f1fddbeadd9955dc6c4fb42f0271da94f89cae7ea85320291a658d167256",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Garden_Hill_First_Nations.JPG/960px-Garden_Hill_First_Nations.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 70681,
+              "sha256": "a135d96e06955399539a913f05da907a09250e5e8beac68d9dd5641ebfa5ae8d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Garden_Hill_First_Nations.JPG/500px-Garden_Hill_First_Nations.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:138;--profile-angle:42deg;--profile-photo:url(\"../../assets/profile-visuals/mb-anisininew-okimawin-p2037-2008.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "annapolis-valley-first-nation",
       "name": "Annapolis Valley First Nation",
       "originalId": null,
@@ -15292,47 +15362,48 @@
       "composition": "wash",
       "images": [
         {
-          "id": "mb-sentinel-barren-lands-first-nation",
+          "id": "mb-barren-lands-first-nation-p4-2026",
+          "title": "Reindeer Lake and Deep Bay, Saskatchewan",
+          "creator": "FiveXdollars",
+          "date": "2026",
+          "alt": "Aerial view of wooded shores, islands and coves on Reindeer Lake",
+          "scope": "This view shows the Saskatchewan side of Reindeer Lake. Brochet, home of Barren Lands First Nation, sits at the lake’s northeastern end in Manitoba. The Atlas crops the photograph to fit the card.",
+          "credit": "FiveXdollars · CC0 1.0",
+          "cardCredit": "FiveXdollars · CC0 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reindeer_Lake%2C_Saskatchewan.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.blfn.ca/",
+              "title": "Home | BARRENSLAND"
+            },
+            {
+              "url": "https://www.sac-isc.gc.ca/eng/1100100020576/1616073943706",
+              "title": "First Nations and treaty areas in Manitoba"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "barren-lands-first-nation"
           ],
-          "title": "Satellite photograph of Brochet",
-          "alt": "Roads and buildings on the shore at Brochet, with a runway to the northwest.",
-          "creator": "Copernicus Sentinel-2",
-          "credit": "Contains modified Copernicus Sentinel data 2025",
-          "cardCredit": "Contains modified Copernicus Sentinel data 2025",
-          "date": "2025-07-30",
-          "mediaType": "photograph",
-          "scope": "Satellite view of the Barren Lands First Nation community at Brochet in Manitoba. Cropped and compressed for the Atlas.",
-          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_14VLK_20250730_0_L2A",
-          "sourceImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/V/LK/2025/7/S2B_14VLK_20250730_0_L2A/TCI.tif",
-          "rightsLabel": "Copernicus Sentinel data licence",
-          "rightsUrl": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "Indigenous Services Canada — First Nation geographic locations",
-              "url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Premiere_Nation_First_Nation/MapServer/0"
-            },
-            {
-              "title": "Brochet — Geographical Names Board of Canada",
-              "url": "https://geogratis.gc.ca/services/geoname/en/geonames/GADRG"
-            }
-          ],
-          "asset": "assets/profile-visuals/mb-sentinel-barren-lands-first-nation.jpg",
-          "cardAsset": "assets/profile-visuals/mb-sentinel-barren-lands-first-nation-card.jpg",
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/mb-barren-lands-first-nation-p4-2026.jpg",
+          "cardAsset": "assets/profile-visuals/mb-barren-lands-first-nation-p4-2026-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 42310,
-              "sha256": "450bed95af70d495c61ba20fde30f2fa69013330f219695d47aa6d7dec3cbc4f"
+              "width": 960,
+              "height": 1004,
+              "bytes": 129275,
+              "sha256": "5726b2790cd84c62b03b2f06860040ed3da0c530a8fd9728226ca910b4569e3c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Reindeer_Lake%2C_Saskatchewan.jpg/960px-Reindeer_Lake%2C_Saskatchewan.jpg"
             },
             "cardAsset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 26555,
-              "sha256": "75389cdc947e648287f8a2996ce9def21cf4568f6ca3ddf5cfb30514651a4203"
+              "width": 500,
+              "height": 523,
+              "bytes": 40380,
+              "sha256": "ae293b17d5115b77841739dc022bd476daa97399c079522cc187cfe9be005109",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Reindeer_Lake%2C_Saskatchewan.jpg/500px-Reindeer_Lake%2C_Saskatchewan.jpg"
             }
           }
         }
@@ -15343,7 +15414,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:249;--profile-angle:56deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-barren-lands-first-nation.jpg\")",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:249;--profile-angle:56deg;--profile-photo:url(\"../../assets/profile-visuals/mb-barren-lands-first-nation-p4-2026.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -20004,47 +20075,48 @@
       "composition": "sweep",
       "images": [
         {
-          "id": "mb-sentinel-birdtail-sioux-dakota-nation",
+          "id": "mb-birdtail-sioux-dakota-nation-p6-2024",
+          "title": "Main Street in Birtle, Manitoba",
+          "creator": "Words in the Wind",
+          "date": "2024",
+          "alt": "Tree-lined street with brick and stucco buildings in downtown Birtle",
+          "scope": "Birtle is a nearby town on Birdtail Creek in the wider region around Birdtail Sioux Dakota Nation. The Atlas crops the photograph to fit the card.",
+          "credit": "Words in the Wind · CC BY 4.0",
+          "cardCredit": "Words in the Wind · CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birtle_Main_Street.jpg",
+          "contextSources": [
+            {
+              "url": "https://birdtailsioux.ca/",
+              "title": "Birdtail Sioux – Dakoṭa Wicọḣ’aŋ (WEE-CHO-HA) The Dakota Way of Li"
+            },
+            {
+              "url": "https://scoinc.mb.ca/sco-first-nations/",
+              "title": "Southern Chiefs’ Organization member Nations"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "birdtail-sioux-dakota-nation"
           ],
-          "title": "Satellite photograph of Birdtail Sioux Dakota Nation",
-          "alt": "A cluster of buildings along rural roads, surrounded by fields and patches of woodland.",
-          "creator": "Copernicus Sentinel-2",
-          "credit": "Contains modified Copernicus Sentinel data 2025",
-          "cardCredit": "Contains modified Copernicus Sentinel data 2025",
-          "date": "2025-08-27",
-          "mediaType": "photograph",
-          "scope": "Satellite view of the Birdtail Sioux Dakota Nation area in Manitoba. Cropped and compressed for the Atlas.",
-          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_13UGR_20250827_0_L2A",
-          "sourceImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/U/GR/2025/8/S2A_13UGR_20250827_0_L2A/TCI.tif",
-          "rightsLabel": "Copernicus Sentinel data licence",
-          "rightsUrl": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "Indigenous Services Canada — First Nation geographic locations",
-              "url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Premiere_Nation_First_Nation/MapServer/0"
-            },
-            {
-              "title": "Birdtail Sioux — Geographical Names Board of Canada",
-              "url": "https://geogratis.gc.ca/services/geoname/en/geonames/GBEYU"
-            }
-          ],
-          "asset": "assets/profile-visuals/mb-sentinel-birdtail-sioux-dakota-nation.jpg",
-          "cardAsset": "assets/profile-visuals/mb-sentinel-birdtail-sioux-dakota-nation-card.jpg",
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/mb-birdtail-sioux-dakota-nation-p6-2024.jpg",
+          "cardAsset": "assets/profile-visuals/mb-birdtail-sioux-dakota-nation-p6-2024-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 46891,
-              "sha256": "80c5fd9942d9ef88547ff6c714255e60b19f66a6564b58549e168c5f0499c1d4"
+              "width": 960,
+              "height": 640,
+              "bytes": 174489,
+              "sha256": "579fd3c606115d54a7de62c274881aabb73c450000b7709e4232ed09f812a79a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Birtle_Main_Street.jpg/960px-Birtle_Main_Street.jpg"
             },
             "cardAsset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 29491,
-              "sha256": "d3c089f945b6a311f11a6915768da9aa9421d76b65dd64e2eead3d5c4a4a3b30"
+              "width": 500,
+              "height": 333,
+              "bytes": 51637,
+              "sha256": "43d5e2912ed1baaa6741daa272a8a4ba80bedad754d354935ce0ed9084fddc3d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Birtle_Main_Street.jpg/500px-Birtle_Main_Street.jpg"
             }
           }
         }
@@ -20055,7 +20127,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:310;--profile-angle:28deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-birdtail-sioux-dakota-nation.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:310;--profile-angle:28deg;--profile-photo:url(\"../../assets/profile-visuals/mb-birdtail-sioux-dakota-nation-p6-2024.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -26098,47 +26170,48 @@
       "composition": "arc",
       "images": [
         {
-          "id": "mb-sentinel-canupawakpa-dakota-nation",
+          "id": "mb-canupawakpa-dakota-nation-p12-2024",
+          "title": "Pipestone, Manitoba",
+          "creator": "Masterhatch",
+          "date": "2024",
+          "alt": "Road and low buildings beside an open field in Pipestone",
+          "scope": "Pipestone is a nearby town in southwestern Manitoba. The guide links to the Nation’s own account of its home community. The Atlas crops the photograph to fit the card.",
+          "credit": "Masterhatch · CC0 1.0",
+          "cardCredit": "Masterhatch · CC0 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pipestone_Mb.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.mhs.mb.ca/docs/virtualmanitoba/Places/C/canupawakpa.html",
+              "title": "Canupawakpa Dakota community history"
+            },
+            {
+              "url": "https://scoinc.mb.ca/sco-first-nations/",
+              "title": "Southern Chiefs’ Organization member Nations"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "canupawakpa-dakota-nation"
           ],
-          "title": "Satellite photograph of Canupawakpa Dakota Nation",
-          "alt": "A cluster of buildings between farm fields and a wooded valley.",
-          "creator": "Copernicus Sentinel-2",
-          "credit": "Contains modified Copernicus Sentinel data 2025",
-          "cardCredit": "Contains modified Copernicus Sentinel data 2025",
-          "date": "2025-08-27",
-          "mediaType": "photograph",
-          "scope": "Satellite view of the Canupawakpa Dakota Nation area in Manitoba. Cropped and compressed for the Atlas.",
-          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_13UGR_20250827_0_L2A",
-          "sourceImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/U/GR/2025/8/S2A_13UGR_20250827_0_L2A/TCI.tif",
-          "rightsLabel": "Copernicus Sentinel data licence",
-          "rightsUrl": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "Indigenous Services Canada — First Nation geographic locations",
-              "url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Premiere_Nation_First_Nation/MapServer/0"
-            },
-            {
-              "title": "Canupawakpa Dakota First Nation — Geographical Names Board of Canada",
-              "url": "https://geogratis.gc.ca/services/geoname/en/geonames/GBPJE"
-            }
-          ],
-          "asset": "assets/profile-visuals/mb-sentinel-canupawakpa-dakota-nation.jpg",
-          "cardAsset": "assets/profile-visuals/mb-sentinel-canupawakpa-dakota-nation-card.jpg",
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/mb-canupawakpa-dakota-nation-p12-2024.jpg",
+          "cardAsset": "assets/profile-visuals/mb-canupawakpa-dakota-nation-p12-2024-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 42952,
-              "sha256": "625581f42b0cda63b4165e62640f1bf2d189ce0505173c5e99a7ec9b80a191d0"
+              "width": 960,
+              "height": 720,
+              "bytes": 147526,
+              "sha256": "fc0778d6fb8bc5b856701d8883b115f9d16e3eb6b3720626dacc4835ee389a93",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pipestone_Mb.jpg/960px-Pipestone_Mb.jpg"
             },
             "cardAsset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 26803,
-              "sha256": "4872c2738ca478dc4d953d7b9ae636cbdb4542738557f4ead7e3354344ff964c"
+              "width": 500,
+              "height": 375,
+              "bytes": 37945,
+              "sha256": "0507967fb0b130f4661cc596cc8454ace5b71df16b7f3dfd5eddf7a5392f926e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pipestone_Mb.jpg/500px-Pipestone_Mb.jpg"
             }
           }
         }
@@ -26149,7 +26222,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:80;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-canupawakpa-dakota-nation.jpg\")",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:80;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/mb-canupawakpa-dakota-nation-p12-2024.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -46419,6 +46492,76 @@
       "substantiveInspectedSources": 13
     },
     {
+      "slug": "dakota-ojibway-tribal-council",
+      "name": "Dakota Ojibway Tribal Council",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 144,
+      "angle": 13,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mb-dakota-ojibway-tribal-council-p3096-2010",
+          "title": "Portage la Prairie, Manitoba",
+          "creator": "Shahnoor Habib Munmun",
+          "date": "Uploaded 2010",
+          "alt": "Rocks and trees beside a pond in Portage la Prairie",
+          "scope": "Portage la Prairie is the location listed for the Dakota Ojibway Tribal Council’s administrative office. The Atlas crops the photograph to fit the card.",
+          "credit": "Shahnoor Habib Munmun · CC BY 3.0",
+          "cardCredit": "Shahnoor Habib Munmun · CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portage_La_Prairie_Manitoba_Canada_(12).JPG",
+          "contextSources": [
+            {
+              "url": "https://dotc.mb.ca/",
+              "title": "Dakota Ojibway Tribal Council"
+            },
+            {
+              "url": "https://www.dotc.mb.ca/about",
+              "title": "About Dakota Ojibway Tribal Council"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "dakota-ojibway-tribal-council"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "asset": "assets/profile-visuals/mb-dakota-ojibway-tribal-council-p3096-2010.jpg",
+          "cardAsset": "assets/profile-visuals/mb-dakota-ojibway-tribal-council-p3096-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1280,
+              "bytes": 558722,
+              "sha256": "8b693b597ae89693f7d06fa3b7c1e361ed752c0e05f17ae5b52f149171d7c156",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Portage_La_Prairie_Manitoba_Canada_%2812%29.JPG/960px-Portage_La_Prairie_Manitoba_Canada_%2812%29.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 667,
+              "bytes": 161489,
+              "sha256": "db8a7293ea32e3158d8d1033baa8ae788996879ec96b3ea252fd8b97ece66ba4",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Portage_La_Prairie_Manitoba_Canada_%2812%29.JPG/500px-Portage_La_Prairie_Manitoba_Canada_%2812%29.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:144;--profile-angle:13deg;--profile-photo:url(\"../../assets/profile-visuals/mb-dakota-ojibway-tribal-council-p3096-2010.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "dakota-plains-wahpeton-nation",
       "name": "Dakota Plains Wahpeton Nation",
       "originalId": null,
@@ -62780,51 +62923,48 @@
       "composition": "ribbon",
       "images": [
         {
-          "id": "mb-sentinel-fox-lake-cree-nation",
+          "id": "mb-fox-lake-cree-nation-p2070-2012",
+          "title": "Welcome sign in Gillam, Manitoba",
+          "creator": "Jasonbook99",
+          "date": "2012",
+          "alt": "A painted Gillam welcome sign against snow",
+          "scope": "Gillam is one of the places named in Fox Lake Cree Nation’s regional community records. The Atlas crops the photograph to fit the card.",
+          "credit": "Jasonbook99 · CC BY-SA 3.0",
+          "cardCredit": "Jasonbook99 · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Welcome-Sign-Gillam-Manitoba.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.ktc.ca/fox-lake-cree-nation",
+              "title": "Fox Lake Cree Nation"
+            },
+            {
+              "url": "https://www.sac-isc.gc.ca/eng/1100100020576/1616073943706",
+              "title": "First Nations and treaty areas in Manitoba"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "fox-lake-cree-nation"
           ],
-          "title": "Satellite photograph of Bird",
-          "alt": "Roads and clearings at Bird, with a river and wooded land around them.",
-          "creator": "Copernicus Sentinel-2",
-          "credit": "Contains modified Copernicus Sentinel data 2025",
-          "cardCredit": "Contains modified Copernicus Sentinel data 2025",
-          "date": "2025-08-30",
-          "mediaType": "photograph",
-          "scope": "Satellite view of the Fox Lake Cree Nation community at Bird in Manitoba. Cropped and compressed for the Atlas.",
-          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_15VVC_20250830_0_L2A",
-          "sourceImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/V/VC/2025/8/S2B_15VVC_20250830_0_L2A/TCI.tif",
-          "rightsLabel": "Copernicus Sentinel data licence",
-          "rightsUrl": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "Indigenous Services Canada — First Nation geographic locations",
-              "url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Premiere_Nation_First_Nation/MapServer/0"
-            },
-            {
-              "title": "Bird — Geographical Names Board of Canada",
-              "url": "https://geogratis.gc.ca/services/geoname/en/geonames/GACUK"
-            },
-            {
-              "title": "Keewatin Tribal Council — Fox Lake Cree Nation",
-              "url": "https://www.ktc.ca/fox-lake-cree-nation"
-            }
-          ],
-          "asset": "assets/profile-visuals/mb-sentinel-fox-lake-cree-nation.jpg",
-          "cardAsset": "assets/profile-visuals/mb-sentinel-fox-lake-cree-nation-card.jpg",
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-fox-lake-cree-nation-p2070-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mb-fox-lake-cree-nation-p2070-2012-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 45366,
-              "sha256": "b046e629954e2c523181ff541a3317212cf85bb7afbc438b76631fb8ec82fc7b"
+              "width": 960,
+              "height": 781,
+              "bytes": 127389,
+              "sha256": "2b7b0dbb670c0ed37416b560ef371bba9cf818853be04ae9eeccb67f0acdb93b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Welcome-Sign-Gillam-Manitoba.JPG/960px-Welcome-Sign-Gillam-Manitoba.JPG"
             },
             "cardAsset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 28347,
-              "sha256": "0e2e09ad84c891776caf579c19f6f8b2d7358a58bf69ae9ade9c96fda8907991"
+              "width": 500,
+              "height": 407,
+              "bytes": 59080,
+              "sha256": "9f275547d95294cb24a0dbc0945cf1d1e112e97746a6f002cf9081ff5b0c6b2d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Welcome-Sign-Gillam-Manitoba.JPG/500px-Welcome-Sign-Gillam-Manitoba.JPG"
             }
           }
         }
@@ -62835,7 +62975,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:166;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-fox-lake-cree-nation.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:166;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/mb-fox-lake-cree-nation-p2070-2012.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -63836,43 +63976,48 @@
       "composition": "orbit",
       "images": [
         {
-          "id": "mbp-garden-hill-island-lake",
+          "id": "mb-garden-hill-first-nation-p25-2008",
+          "title": "Garden Hill on Island Lake",
+          "creator": "Timkal",
+          "date": "2008",
+          "alt": "Buildings and roads above the wooded shore of Island Lake in Garden Hill",
+          "scope": "The photograph shows Garden Hill. The linked local sources explain the community’s own name and its place in the Island Lake area. The Atlas crops the photograph to fit the card.",
+          "credit": "Timkal · CC BY-SA 3.0",
+          "cardCredit": "Timkal · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garden_Hill.JPG",
+          "contextSources": [
+            {
+              "url": "https://fourarrowsrha.org/garden-hill-anishininew-nation/",
+              "title": "Garden Hill Anishininew Nation"
+            },
+            {
+              "url": "https://www.gardenhillhighschool.ca/about",
+              "title": "About the Garden Hill high school"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "garden-hill-first-nation"
           ],
-          "title": "Garden Hill on Island Lake",
-          "alt": "An aerial view of Garden Hill, with homes and roads along the wooded shore of Island Lake.",
-          "creator": "Timkal",
-          "credit": "Timkal",
-          "cardCredit": "Photo: Timkal",
-          "date": "2003-08-14",
-          "mediaType": "photograph",
-          "scope": "The photographer identifies this as a view of Island Lake and Garden Hill from the east. Atlas copies resized from the source.",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_Lake_First_Nations_Community.jpg",
-          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Island_Lake_First_Nations_Community.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "reviewedAt": "2026-12-12",
           "rightsLabel": "CC BY-SA 3.0",
-          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "First Nations and Treaty Areas in Manitoba",
-              "url": "https://www.isc.gc.ca/eng/1100100020576/1616073943706"
-            }
-          ],
-          "asset": "assets/profile-visuals/mbp-garden-hill-island-lake.jpg",
-          "cardAsset": "assets/profile-visuals/mbp-garden-hill-island-lake-card.jpg",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-garden-hill-first-nation-p25-2008.jpg",
+          "cardAsset": "assets/profile-visuals/mb-garden-hill-first-nation-p25-2008-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 1440,
-              "height": 1080,
-              "bytes": 337427,
-              "sha256": "7ebe15054b3ec43c7147480d55b1f8a91c98b5d5e5129881fd46194d5e62f70d"
+              "width": 960,
+              "height": 720,
+              "bytes": 239069,
+              "sha256": "417c3d7472c7ae7b23b38e4e20210bc898bf19ba502c5468cb7c447222afa50e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Garden_Hill.JPG/960px-Garden_Hill.JPG"
             },
             "cardAsset": {
-              "width": 640,
-              "height": 480,
-              "bytes": 61147,
-              "sha256": "a6e4a98873db3aa404056a6d043cd8bf3245e39fdcec8a824083363fe0ab3a02"
+              "width": 500,
+              "height": 375,
+              "bytes": 65962,
+              "sha256": "75116335763e1479b71671cdc663ac95f3e282c201acc194d1161ed3ec0323ab",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Garden_Hill.JPG/500px-Garden_Hill.JPG"
             }
           }
         }
@@ -63883,7 +64028,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:33;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/mbp-garden-hill-island-lake.jpg\")",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:33;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/mb-garden-hill-first-nation-p25-2008.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -79931,6 +80076,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "interlake-reserves-tribal-council",
+      "name": "Interlake Reserves Tribal Council",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 161,
+      "angle": 20,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mb-interlake-reserves-tribal-council-p97-2011",
+          "title": "Fairford River control structure",
+          "creator": "Classenc",
+          "date": "2011",
+          "alt": "Rapids and low banks below the Fairford River control structure",
+          "scope": "The photograph shows the Fairford River at its control structure. The Council’s own directory introduces its member Nations in the region. The Atlas crops the photograph to fit the card.",
+          "credit": "Classenc · CC BY-SA 3.0",
+          "cardCredit": "Classenc · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairford_River_Water_Control_Structure.jpg",
+          "contextSources": [
+            {
+              "url": "https://irtc.ca/",
+              "title": "Interlake Reserves Tribal Council"
+            },
+            {
+              "url": "https://irtc.ca/dauphin-river-first-nation/",
+              "title": "Dauphin River First Nation"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "interlake-reserves-tribal-council"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-interlake-reserves-tribal-council-p97-2011.jpg",
+          "cardAsset": "assets/profile-visuals/mb-interlake-reserves-tribal-council-p97-2011-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 199824,
+              "sha256": "8e36b62647f6a7e5238d41733c9ae50cff2569adc3318c21478401b9c25159c2",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fairford_River_Water_Control_Structure.jpg/960px-Fairford_River_Water_Control_Structure.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 58065,
+              "sha256": "b0e8d3aa5c9c966f14d9ad44abc1b241a8f7a8cc46637c8045ab0d8130b2ccfe",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fairford_River_Water_Control_Structure.jpg/500px-Fairford_River_Water_Control_Structure.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:161;--profile-angle:20deg;--profile-photo:url(\"../../assets/profile-visuals/mb-interlake-reserves-tribal-council-p97-2011.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "intertribal-community-council-of-texas",
       "name": "Intertribal Community Council of Texas",
       "originalId": null,
@@ -88484,6 +88699,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:325;--profile-angle:-75deg;--profile-photo:url(\"../../assets/profile-visuals/mbp-keeseekoowenin-clear-lake.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "keewatin-tribal-council",
+      "name": "Keewatin Tribal Council",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 188,
+      "angle": 3,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mb-keewatin-tribal-council-p99-2008",
+          "title": "Aerial view over central Thompson",
+          "creator": "Timkal",
+          "date": "2008",
+          "alt": "Buildings and streets across Thompson with a wing edge in the foreground",
+          "scope": "Thompson is a regional centre for Keewatin Tribal Council. The Council’s profiles describe routes to its member communities. The Atlas crops the photograph to fit the card.",
+          "credit": "Timkal · CC BY-SA 3.0",
+          "cardCredit": "Timkal · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_of_Thompson_3.JPG",
+          "contextSources": [
+            {
+              "url": "https://ktc.ca/",
+              "title": "Keewatin Tribal Council"
+            },
+            {
+              "url": "https://www.ktc.ca/northlands-denesuline-first-nation",
+              "title": "Northlands Denesuline First Nation"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "keewatin-tribal-council"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-keewatin-tribal-council-p99-2008.jpg",
+          "cardAsset": "assets/profile-visuals/mb-keewatin-tribal-council-p99-2008-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 291306,
+              "sha256": "a0b4c0351d211a3c831f5b3c4a4ec740f013a49e0689a7d31ca37d328d4be1ef",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/City_of_Thompson_3.JPG/960px-City_of_Thompson_3.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 87604,
+              "sha256": "e4277bb2d4afd7fec51ca122db5ace212bf9abf62c3e75df92c084b87d5035b3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/City_of_Thompson_3.JPG/500px-City_of_Thompson_3.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:188;--profile-angle:3deg;--profile-photo:url(\"../../assets/profile-visuals/mb-keewatin-tribal-council-p99-2008.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -98976,6 +99261,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "le-musee-de-saintboniface-museum",
+      "name": "Le Musée de Saint-Boniface Museum",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 48,
+      "angle": 26,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mb-le-musee-de-saintboniface-museum-p3088-2006",
+          "title": "Chapel at Le Musée de Saint-Boniface",
+          "creator": "Cayla",
+          "date": "Uploaded 2006",
+          "alt": "Interior of a chapel with hanging lamps, a white altar and an arched ceiling",
+          "scope": "The photograph shows the chapel inside the former Grey Nuns’ convent. The museum’s current website lists visits and programming. The Atlas crops the photograph to fit the card.",
+          "credit": "Cayla · Public domain",
+          "cardCredit": "Cayla · Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stbonifacemus.jpg",
+          "contextSources": [
+            {
+              "url": "https://msbm.mb.ca/",
+              "title": "Le Musée de Saint-Boniface Museum"
+            },
+            {
+              "url": "https://www.louisrielinstitute.ca/research-archives",
+              "title": "Archives and special collections"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "le-musee-de-saintboniface-museum"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mb-le-musee-de-saintboniface-museum-p3088-2006.jpg",
+          "cardAsset": "assets/profile-visuals/mb-le-musee-de-saintboniface-museum-p3088-2006-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1279,
+              "bytes": 143714,
+              "sha256": "f6ac353f7fd20d5555ff2e50f22468779cf0ad9d077a51997b2d9398aa21109b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Stbonifacemus.jpg/960px-Stbonifacemus.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 666,
+              "bytes": 52175,
+              "sha256": "afaac15c30caeec670dc7de37cb1de32ac533c03f34d78957603e100167d0be0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Stbonifacemus.jpg/500px-Stbonifacemus.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:48;--profile-angle:26deg;--profile-photo:url(\"../../assets/profile-visuals/mb-le-musee-de-saintboniface-museum-p3088-2006.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "leading-tickles",
       "name": "Leading Tickles",
       "originalId": null,
@@ -102965,6 +103320,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "louis-riel-institute",
+      "name": "Louis Riel Institute",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 196,
+      "angle": 79,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mb-louis-riel-institute-p93-1822",
+          "title": "The Red River near Fort Douglas in 1822",
+          "creator": "Peter Rindisbacher, Library and Archives Canada",
+          "date": "1822",
+          "alt": "Historic artwork showing trees, buildings and people on the bank of the Red River",
+          "scope": "Rindisbacher’s artwork records a scene near Fort Douglas. The Institute’s archives provide further material on Red River Métis history and family research. The Atlas uses a cropped detail for the card.",
+          "credit": "Peter Rindisbacher, Library and Archives Canada · Public domain",
+          "cardCredit": "Peter Rindisbacher, Library and Archives Canada · Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_River_summer_view_1822.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.louisrielinstitute.ca/research-archives",
+              "title": "Archives and special collections"
+            },
+            {
+              "url": "https://www.louisrielinstitute.ca/",
+              "title": "Louis Riel Institute"
+            }
+          ],
+          "mediaType": "artwork",
+          "profileSlugs": [
+            "louis-riel-institute"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mb-louis-riel-institute-p93-1822.jpg",
+          "cardAsset": "assets/profile-visuals/mb-louis-riel-institute-p93-1822-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 624,
+              "bytes": 153883,
+              "sha256": "22c2561c948fd9c6c1e7fe45227447d0b9720c1ab99c966450ba7b92c209f49a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Red_River_summer_view_1822.jpg/960px-Red_River_summer_view_1822.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 325,
+              "bytes": 65332,
+              "sha256": "acfb9a92042c8bf12394ba196292583c299b18df3a23ee8519ddfa4727c1591e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Red_River_summer_view_1822.jpg/500px-Red_River_summer_view_1822.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:196;--profile-angle:79deg;--profile-photo:url(\"../../assets/profile-visuals/mb-louis-riel-institute-p93-1822.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "louisiana-band-of-choctaw",
       "name": "Louisiana Band of Choctaw",
       "originalId": null,
@@ -106806,6 +107231,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "manitoba-inuit-association",
+      "name": "Manitoba Inuit Association",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 150,
+      "angle": -27,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "mb-manitoba-inuit-association-p73-2025",
+          "title": "Winnipeg skyline from a distance",
+          "creator": "Quintin Soloviev",
+          "date": "2025",
+          "alt": "Winnipeg’s downtown buildings beyond wooded neighbourhoods",
+          "scope": "Winnipeg is the location of the Manitoba Inuit Association’s listed community services. The Atlas crops the photograph to fit the card.",
+          "credit": "Quintin Soloviev · CC0 1.0",
+          "cardCredit": "Quintin Soloviev · CC0 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winnipeg_skyline_(2025).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.manitobainuit.ca/manitoba-inuit-association",
+              "title": "Who we are"
+            },
+            {
+              "url": "https://www.manitobainuit.ca/",
+              "title": "Manitoba Inuit Association"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-inuit-association"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-inuit-association-p73-2025.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-inuit-association-p73-2025-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 584,
+              "bytes": 149818,
+              "sha256": "4f8c8f38a932aa5abc27727da3686fd09589b936311698614060f1343cfd55f7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Winnipeg_skyline_%282025%29.jpg/960px-Winnipeg_skyline_%282025%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 304,
+              "bytes": 42202,
+              "sha256": "5a2dcdb9346b290b2ad0a0b0dc78894df57b8e17392f53cf198638bec9a2cbc7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Winnipeg_skyline_%282025%29.jpg/500px-Winnipeg_skyline_%282025%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:150;--profile-angle:-27deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-inuit-association-p73-2025.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "manitoba-keewatinowi-okimakanak",
       "name": "Manitoba Keewatinowi Okimakanak",
       "originalId": null,
@@ -106929,6 +107424,496 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:65;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/mb-metis-federation-riel-house.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "manitoba-metis-federation-interlake-region",
+      "name": "Manitoba Métis Federation Interlake Region",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 92,
+      "angle": -24,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mb-manitoba-metis-federation-interlake-regio-p3079-2011",
+          "title": "Lake Manitoba Narrows",
+          "creator": "Classenc",
+          "date": "2011",
+          "alt": "Lake Manitoba with low green shoreline under a blue sky",
+          "scope": "The Narrows is farther north on Lake Manitoba than St. Laurent. The Federation’s map shows how Locals are distributed through the Interlake. The Atlas crops the photograph to fit the card.",
+          "credit": "Classenc · CC BY-SA 3.0",
+          "cardCredit": "Classenc · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LMNarrows.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.mmf.mb.ca/regions",
+              "title": "Regions and regional corporations"
+            },
+            {
+              "url": "https://www.mmf.mb.ca/wcm-docs/docs/trad.ec/mmf_fmp_20_year_final_report_2023.10.12docx_88_.pdf#page=6",
+              "title": "Map of the seven Regions and Locals (PDF page 6)"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-metis-federation-interlake-region"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-metis-federation-interlake-regio-p3079-2011.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-metis-federation-interlake-regio-p3079-2011-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 160837,
+              "sha256": "6df28b81c81a040bd1b95e69d650b6920ccc4a5284c6b7faee9bb181d7e5c7e8",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/LMNarrows.JPG/960px-LMNarrows.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 46398,
+              "sha256": "da3d74691c1962215b4ac71821aaf161b393c6f1da0570b07ac04705fdfe6039",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/LMNarrows.JPG/500px-LMNarrows.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:92;--profile-angle:-24deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-metis-federation-interlake-regio-p3079-2011.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "manitoba-metis-federation-northwest-region",
+      "name": "Manitoba Métis Federation Northwest Region",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 39,
+      "angle": 69,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mb-manitoba-metis-federation-northwest-regio-p80-2020",
+          "title": "Dauphin Railway Station",
+          "creator": "Krazytea",
+          "date": "2020",
+          "alt": "Historic brick railway station with a broad roof in Dauphin",
+          "scope": "Dauphin is the city listed for the Manitoba Métis Federation’s Northwest regional office. The Atlas crops the photograph to fit the card.",
+          "credit": "Krazytea · CC BY-SA 4.0",
+          "cardCredit": "Krazytea · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dauphin_Railway_Station.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.mmf.mb.ca/regions",
+              "title": "Regions and regional corporations"
+            },
+            {
+              "url": "https://www.mmf.mb.ca/wcm-docs/docs/trad.ec/mmf_fmp_20_year_final_report_2023.10.12docx_88_.pdf#page=6",
+              "title": "Map of the seven Regions and Locals (PDF page 6)"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-metis-federation-northwest-region"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-metis-federation-northwest-regio-p80-2020.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-metis-federation-northwest-regio-p80-2020-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 127397,
+              "sha256": "2dbf83f58e074b7ed28304dad19c24554f13409ac2817ae113b876cb75702c84",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Dauphin_Railway_Station.jpg/960px-Dauphin_Railway_Station.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 39856,
+              "sha256": "5a225166287b4f9833b66c734d18c84c635bbb6401464d73260c454c0e71fbf6",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Dauphin_Railway_Station.jpg/500px-Dauphin_Railway_Station.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:39;--profile-angle:69deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-metis-federation-northwest-regio-p80-2020.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "manitoba-metis-federation-southeast-region",
+      "name": "Manitoba Métis Federation Southeast Region",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 259,
+      "angle": -53,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mb-manitoba-metis-federation-southeast-regio-p82-2017",
+          "title": "Grand Marais lagoon channel",
+          "creator": "Felspar13",
+          "date": "2017",
+          "alt": "Aerial view of sand and weathered pilings at the Grand Marais lagoon channel",
+          "scope": "Grand Marais is on Lake Winnipeg. The Southeast Region’s directory and map identify the communities and Locals it serves. The Atlas crops the photograph to fit the card.",
+          "credit": "Felspar13 · CC BY-SA 4.0",
+          "cardCredit": "Felspar13 · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:April_at_the_edge_of_the_channel_from_the_Grand_Marais_lagoon_to_Lake_Winnipeg.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.mmf.mb.ca/regions",
+              "title": "Regions and regional corporations"
+            },
+            {
+              "url": "https://www.mmf.mb.ca/mmf-spotlight/7-fun-facts-about-the-southeast-region",
+              "title": "Community history in the Southeast Region"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-metis-federation-southeast-region"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-metis-federation-southeast-regio-p82-2017.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-metis-federation-southeast-regio-p82-2017-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 143967,
+              "sha256": "0ee34c2776e9d0e0d2005ebe525b9858e4d526d81aca9815e813686fe2e7c184",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/April_at_the_edge_of_the_channel_from_the_Grand_Marais_lagoon_to_Lake_Winnipeg.jpg/960px-April_at_the_edge_of_the_channel_from_the_Grand_Marais_lagoon_to_Lake_Winnipeg.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 43646,
+              "sha256": "f9955b545496eddc8ec960903bbc332e2b6ed236c6ef0725884cba90d479f1fc",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/April_at_the_edge_of_the_channel_from_the_Grand_Marais_lagoon_to_Lake_Winnipeg.jpg/500px-April_at_the_edge_of_the_channel_from_the_Grand_Marais_lagoon_to_Lake_Winnipeg.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:259;--profile-angle:-53deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-metis-federation-southeast-regio-p82-2017.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "manitoba-metis-federation-southwest-region",
+      "name": "Manitoba Métis Federation Southwest Region",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 73,
+      "angle": 74,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mb-manitoba-metis-federation-southwest-regio-p83-2026",
+          "title": "Brandon skyline",
+          "creator": "MBBrdn",
+          "date": "2026",
+          "alt": "Buildings of downtown Brandon beyond a belt of trees",
+          "scope": "Brandon is the city listed for the Manitoba Métis Federation’s Southwest regional office. The Atlas crops the photograph to fit the card.",
+          "credit": "MBBrdn · CC0 1.0",
+          "cardCredit": "MBBrdn · CC0 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandon_MB_Skyline_2026_Full.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.mmf.mb.ca/regions",
+              "title": "Regions and regional corporations"
+            },
+            {
+              "url": "https://www.southwestmmf.ca/",
+              "title": "Southwest regional pages"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-metis-federation-southwest-region"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-metis-federation-southwest-regio-p83-2026.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-metis-federation-southwest-regio-p83-2026-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 454,
+              "bytes": 145272,
+              "sha256": "dc62143d36e43d8c9abbc3dfb1806bf3d4df4ac7322cb8f086f28109634b9c18",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Brandon_MB_Skyline_2026_Full.jpg/960px-Brandon_MB_Skyline_2026_Full.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 236,
+              "bytes": 43943,
+              "sha256": "49b582846b7dc8615871eb044dcf4e7b53a32c93b7d8e0b65e4014bd5c91b393",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Brandon_MB_Skyline_2026_Full.jpg/500px-Brandon_MB_Skyline_2026_Full.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:73;--profile-angle:74deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-metis-federation-southwest-regio-p83-2026.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "manitoba-metis-federation-the-pas-region",
+      "name": "Manitoba Métis Federation The Pas Region",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 153,
+      "angle": 29,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mb-manitoba-metis-federation-the-pas-region-p81-2025",
+          "title": "Fischer Avenue in The Pas",
+          "creator": "Quintin Soloviev",
+          "date": "2025",
+          "alt": "Red car and storefronts along Fischer Avenue in The Pas",
+          "scope": "The Federation’s directory lists a Fischer Avenue address for The Pas regional office. The Atlas crops the photograph to fit the card.",
+          "credit": "Quintin Soloviev · CC BY 4.0",
+          "cardCredit": "Quintin Soloviev · CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fischer_Avenue_(The_Pas%2C_Manitoba).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.mmf.mb.ca/regions",
+              "title": "Regions and regional corporations"
+            },
+            {
+              "url": "https://www.mmf.mb.ca/wcm-docs/docs/trad.ec/mmf_fmp_20_year_final_report_2023.10.12docx_88_.pdf#page=6",
+              "title": "Map of the seven Regions and Locals (PDF page 6)"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-metis-federation-the-pas-region"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-metis-federation-the-pas-region-p81-2025.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-metis-federation-the-pas-region-p81-2025-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 686,
+              "bytes": 265079,
+              "sha256": "1d6add92651392c128f06df90b52b748ed53b7a2707102db6f0b112554242f85",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Fischer_Avenue_%28The_Pas%2C_Manitoba%29.jpg/960px-Fischer_Avenue_%28The_Pas%2C_Manitoba%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 357,
+              "bytes": 72519,
+              "sha256": "d03b18b54294eb9d253eb220550f7a10776ac319f891b18523a72f2103d6ad01",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Fischer_Avenue_%28The_Pas%2C_Manitoba%29.jpg/500px-Fischer_Avenue_%28The_Pas%2C_Manitoba%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:153;--profile-angle:29deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-metis-federation-the-pas-region-p81-2025.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "manitoba-metis-federation-thompson-region",
+      "name": "Manitoba Métis Federation Thompson Region",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 51,
+      "angle": -29,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mb-manitoba-metis-federation-thompson-region-p84-2008",
+          "title": "Aerial view of Thompson, Manitoba",
+          "creator": "Timkal",
+          "date": "2008",
+          "alt": "Residential streets, clearings and surrounding forest in Thompson",
+          "scope": "The Federation’s Thompson regional office is in this northern Manitoba city. The Atlas crops the photograph to fit the card.",
+          "credit": "Timkal · CC BY-SA 3.0",
+          "cardCredit": "Timkal · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_of_Thompson.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.mmf.mb.ca/regions",
+              "title": "Regions and regional corporations"
+            },
+            {
+              "url": "https://www.mmf.mb.ca/wcm-docs/docs/trad.ec/mmf_fmp_20_year_final_report_2023.10.12docx_88_.pdf#page=6",
+              "title": "Map of the seven Regions and Locals (PDF page 6)"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-metis-federation-thompson-region"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-metis-federation-thompson-region-p84-2008.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-metis-federation-thompson-region-p84-2008-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 271513,
+              "sha256": "8cc457578fedc566622ef32adc06c94aeee380a0a364d2873ea50c3d77c963a3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/City_of_Thompson.JPG/960px-City_of_Thompson.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 79376,
+              "sha256": "622432d98d1e2d61aaceded073f98bee4e9c163c4cf3d98a2f537d36a340764d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/City_of_Thompson.JPG/500px-City_of_Thompson.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:51;--profile-angle:-29deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-metis-federation-thompson-region-p84-2008.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "manitoba-metis-federation-winnipeg-region",
+      "name": "Manitoba Métis Federation Winnipeg Region",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 140,
+      "angle": -48,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mb-manitoba-metis-federation-winnipeg-region-p85-2017",
+          "title": "Esplanade Riel footbridge, Winnipeg",
+          "creator": "David Stanley",
+          "date": "2017",
+          "alt": "White cable-stayed footbridge crossing the Red River toward Saint-Boniface",
+          "scope": "The bridge connects downtown Winnipeg and Saint-Boniface across the Red River. The Atlas crops the photograph to fit the card.",
+          "credit": "David Stanley · CC BY 2.0",
+          "cardCredit": "David Stanley · CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esplanade_Riel_Footbridge_(38395565385).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.mmf.mb.ca/regions",
+              "title": "Regions and regional corporations"
+            },
+            {
+              "url": "https://www.mmf.mb.ca/wcm-docs/docs/trad.ec/mmf_fmp_20_year_final_report_2023.10.12docx_88_.pdf#page=6",
+              "title": "Map of the seven Regions and Locals (PDF page 6)"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "manitoba-metis-federation-winnipeg-region"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/mb-manitoba-metis-federation-winnipeg-region-p85-2017.jpg",
+          "cardAsset": "assets/profile-visuals/mb-manitoba-metis-federation-winnipeg-region-p85-2017-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 126123,
+              "sha256": "49f9ce0a9980c29622abb78335287200976d051b48378653b81b5884b17b3807",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Esplanade_Riel_Footbridge_%2838395565385%29.jpg/960px-Esplanade_Riel_Footbridge_%2838395565385%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 47842,
+              "sha256": "b568fbc659f85bc31a5ef1a087c22f6524c17c3fa91d59a80a16c335ecde5a7e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Esplanade_Riel_Footbridge_%2838395565385%29.jpg/500px-Esplanade_Riel_Footbridge_%2838395565385%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:140;--profile-angle:-48deg;--profile-photo:url(\"../../assets/profile-visuals/mb-manitoba-metis-federation-winnipeg-region-p85-2017.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -115424,43 +116409,48 @@
       "composition": "arc",
       "images": [
         {
-          "id": "mbp-misipawistik-saskatchewan-river",
+          "id": "mb-misipawistik-cree-nation-p42-1921",
+          "title": "Grand Rapids on the Saskatchewan River in 1921",
+          "creator": "Société historique de Saint-Boniface, Collection générale",
+          "date": "1921",
+          "alt": "Black-and-white view of white water along the forested Saskatchewan River",
+          "scope": "This archival view shows the rapids at Grand Rapids decades before the hydroelectric dam. Compare the waterway with Misipawistik Cree Nation’s account. The Atlas crops the photograph to fit the card.",
+          "credit": "Société historique de Saint-Boniface, Collection générale · Public domain",
+          "cardCredit": "Société historique de Saint-Boniface, Collection générale · Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Rapids%2C_Manitoba_in_1921.jpg",
+          "contextSources": [
+            {
+              "url": "https://misipawistik.com/",
+              "title": "Misipawistik Cree Nation"
+            },
+            {
+              "url": "https://www.sac-isc.gc.ca/eng/1100100020576/1616073943706",
+              "title": "First Nations and treaty areas in Manitoba"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "misipawistik-cree-nation"
           ],
-          "title": "Saskatchewan River at Grand Rapids",
-          "alt": "A road bridge crosses the Saskatchewan River at Grand Rapids in Manitoba.",
-          "creator": "Bobak Ha'Eri",
-          "credit": "Bobak Ha'Eri",
-          "cardCredit": "Photo: Bobak Ha'Eri",
-          "date": "2009-05-19",
-          "mediaType": "photograph",
-          "scope": "The Highway 6 bridge at Grand Rapids shows the river setting near Misipawistik Cree Nation at the mouth of the Saskatchewan River. Atlas copies resized from the source.",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-0519-CDNtrip-005-GrandRapidsMB.jpg",
-          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2009-0519-CDNtrip-005-GrandRapidsMB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "rightsLabel": "CC BY 3.0",
-          "rightsUrl": "https://creativecommons.org/licenses/by/3.0",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "Misipawistik Cree Nation — Lake Winnipeg Indigenous Collective",
-              "url": "https://www.lwic.org/misipawistik"
-            }
-          ],
-          "asset": "assets/profile-visuals/mbp-misipawistik-saskatchewan-river.jpg",
-          "cardAsset": "assets/profile-visuals/mbp-misipawistik-saskatchewan-river-card.jpg",
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mb-misipawistik-cree-nation-p42-1921.jpg",
+          "cardAsset": "assets/profile-visuals/mb-misipawistik-cree-nation-p42-1921-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 1440,
-              "height": 923,
-              "bytes": 214372,
-              "sha256": "2495e9e159d3b5d2fb1251418034712a4899bdcb27ae1a12bdd004d8e89cb700"
+              "width": 960,
+              "height": 622,
+              "bytes": 112635,
+              "sha256": "b583ea85cfdbcff1988d4d3b21deee01503d05d112c92e073fe32d992d33db2e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Grand_Rapids%2C_Manitoba_in_1921.jpg/960px-Grand_Rapids%2C_Manitoba_in_1921.jpg"
             },
             "cardAsset": {
-              "width": 640,
-              "height": 410,
-              "bytes": 39287,
-              "sha256": "969407f7db1f9520d6eddb405a86e48b8536205dbbd2d9ebea3e2adcb2a243eb"
+              "width": 500,
+              "height": 324,
+              "bytes": 49703,
+              "sha256": "2a11b65eebe904f04c1a95217bda56ea85ab519002fb0b561bbc1eacbe73e97a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Grand_Rapids%2C_Manitoba_in_1921.jpg/500px-Grand_Rapids%2C_Manitoba_in_1921.jpg"
             }
           }
         }
@@ -115471,7 +116461,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:103;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/mbp-misipawistik-saskatchewan-river.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:103;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/mb-misipawistik-cree-nation-p42-1921.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -124522,6 +125512,76 @@
         "used": 0
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:298;--profile-angle:-28deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "national-centre-for-truth-and-reconciliation",
+      "name": "National Centre for Truth and Reconciliation",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 119,
+      "angle": 24,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mb-national-centre-for-truth-and-reconciliat-p90-2005",
+          "title": "University of Manitoba campus, Winnipeg",
+          "creator": "James Teterenko",
+          "date": "2005",
+          "alt": "Administration Building with a stone portico and a lawn in front",
+          "scope": "The photograph shows the Administration Building on the university’s Fort Garry campus. The university hosts the National Centre for Truth and Reconciliation. The Atlas crops the photograph to fit the card.",
+          "credit": "James Teterenko · CC BY-SA 3.0",
+          "cardCredit": "James Teterenko · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:UniversityOfManitobaAdministrationBuilding.jpg",
+          "contextSources": [
+            {
+              "url": "https://nctr.ca/about/",
+              "title": "About the National Centre for Truth and Reconciliation"
+            },
+            {
+              "url": "https://nctr.ca/",
+              "title": "National Centre for Truth and Reconciliation"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "national-centre-for-truth-and-reconciliation"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-national-centre-for-truth-and-reconciliat-p90-2005.jpg",
+          "cardAsset": "assets/profile-visuals/mb-national-centre-for-truth-and-reconciliat-p90-2005-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 195876,
+              "sha256": "d7dbda8f2a45ef47ea36f264221eca4ba4afac8c22f53da4943dc7e54edc2f1f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/UniversityOfManitobaAdministrationBuilding.jpg/960px-UniversityOfManitobaAdministrationBuilding.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 61248,
+              "sha256": "344edaa1a6229665b7078b2435313eee2ab494756dce959b805d23503269a8d8",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/UniversityOfManitobaAdministrationBuilding.jpg/500px-UniversityOfManitobaAdministrationBuilding.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:119;--profile-angle:24deg;--profile-photo:url(\"../../assets/profile-visuals/mb-national-centre-for-truth-and-reconciliat-p90-2005.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -158437,6 +159497,76 @@
       "substantiveInspectedSources": 3
     },
     {
+      "slug": "pimachiowin-aki",
+      "name": "Pimachiowin Aki",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 169,
+      "angle": -64,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mb-pimachiowin-aki-p32-2014",
+          "title": "Woodland Caribou Provincial Park",
+          "creator": "Kate Ming-Sun",
+          "date": "2014",
+          "alt": "Rock wall, conifers and reeds reflected in a calm lake",
+          "scope": "Woodland Caribou Provincial Park is in the Ontario portion of the Pimachiowin Aki World Heritage Site. The Atlas crops the photograph to fit the card.",
+          "credit": "Kate Ming-Sun · CC BY 2.0",
+          "cardCredit": "Kate Ming-Sun · CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woodland_Caribou_Provincial_Park.jpg",
+          "contextSources": [
+            {
+              "url": "https://pimaki.ca/about-us/",
+              "title": "About Pimachiowin Aki"
+            },
+            {
+              "url": "https://whc.unesco.org/en/list/1415/",
+              "title": "Pimachiowin Aki world heritage listing"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "pimachiowin-aki"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/mb-pimachiowin-aki-p32-2014.jpg",
+          "cardAsset": "assets/profile-visuals/mb-pimachiowin-aki-p32-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 618,
+              "bytes": 233446,
+              "sha256": "219f73170783d5ad2ce29373311e5428c6da887538862172296d866efdd4dd2d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Woodland_Caribou_Provincial_Park.jpg/960px-Woodland_Caribou_Provincial_Park.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 322,
+              "bytes": 69770,
+              "sha256": "4c20adac0e1ae91b64b0371c75741969e16fd352b6d30b53af5ed076bed08854",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Woodland_Caribou_Provincial_Park.jpg/500px-Woodland_Caribou_Provincial_Park.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:169;--profile-angle:-64deg;--profile-photo:url(\"../../assets/profile-visuals/mb-pimachiowin-aki-p32-2014.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "pimicikamak-cree-nation",
       "name": "Pimicikamak Cree Nation",
       "originalId": null,
@@ -158512,47 +159642,48 @@
       "composition": "wash",
       "images": [
         {
-          "id": "mb-sentinel-pinaymootang-first-nation",
+          "id": "mb-pinaymootang-first-nation-p54-2011",
+          "title": "Fairford River looking east",
+          "creator": "Classenc",
+          "date": "2011",
+          "alt": "Fast-moving water below the Fairford River control structure",
+          "scope": "The photograph shows the Fairford River at the water control structure. The guide’s community sources describe Pinaymootang’s location in the Interlake. The Atlas crops the photograph to fit the card.",
+          "credit": "Classenc · CC BY-SA 3.0",
+          "cardCredit": "Classenc · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairford_River_looking_east_from_the_control_structure.jpg",
+          "contextSources": [
+            {
+              "url": "https://irtc.ca/pinaymootang-first-nation/",
+              "title": "Pinaymootang First Nation"
+            },
+            {
+              "url": "https://www.pfnhealth.com/copy-of-new-initiatives",
+              "title": "Pinaymootang First Nation"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "pinaymootang-first-nation"
           ],
-          "title": "Satellite photograph of Pinaymootang First Nation near Fairford",
-          "alt": "Buildings and branching roads along a diagonal road through the Fairford area.",
-          "creator": "Copernicus Sentinel-2",
-          "credit": "Contains modified Copernicus Sentinel data 2025",
-          "cardCredit": "Contains modified Copernicus Sentinel data 2025",
-          "date": "2025-07-26",
-          "mediaType": "photograph",
-          "scope": "Satellite view of the Pinaymootang First Nation area in Manitoba. Cropped and compressed for the Atlas.",
-          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_14UNC_20250726_0_L2A",
-          "sourceImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/U/NC/2025/7/S2C_14UNC_20250726_0_L2A/TCI.tif",
-          "rightsLabel": "Copernicus Sentinel data licence",
-          "rightsUrl": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "Indigenous Services Canada — First Nation geographic locations",
-              "url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Premiere_Nation_First_Nation/MapServer/0"
-            },
-            {
-              "title": "Fairford — Geographical Names Board of Canada",
-              "url": "https://geogratis.gc.ca/services/geoname/en/geonames/GAHYA"
-            }
-          ],
-          "asset": "assets/profile-visuals/mb-sentinel-pinaymootang-first-nation.jpg",
-          "cardAsset": "assets/profile-visuals/mb-sentinel-pinaymootang-first-nation-card.jpg",
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-pinaymootang-first-nation-p54-2011.jpg",
+          "cardAsset": "assets/profile-visuals/mb-pinaymootang-first-nation-p54-2011-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 58949,
-              "sha256": "f0315de90812b2d74864cd7ba5ef3061e00a89d803814c3f9e7d70d074f04d05"
+              "width": 960,
+              "height": 720,
+              "bytes": 186746,
+              "sha256": "72c701a8165746dcd9090237eb3c37005fddd93ee8a10c0db3b4fe2f82d21ab3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Fairford_River_looking_east_from_the_control_structure.jpg/960px-Fairford_River_looking_east_from_the_control_structure.jpg"
             },
             "cardAsset": {
-              "width": 470,
-              "height": 320,
-              "bytes": 37499,
-              "sha256": "ee7a0db17b9fc71f54244a644aba692b9c3a456ce7f7a519069201f1d017f12b"
+              "width": 500,
+              "height": 375,
+              "bytes": 56466,
+              "sha256": "353f2d1566ce3ccbda822047a8d5ccc43b24a49948495001d75bfe99e3384986",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Fairford_River_looking_east_from_the_control_structure.jpg/500px-Fairford_River_looking_east_from_the_control_structure.jpg"
             }
           }
         }
@@ -158563,7 +159694,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:208;--profile-angle:1deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-pinaymootang-first-nation.jpg\")",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:208;--profile-angle:1deg;--profile-photo:url(\"../../assets/profile-visuals/mb-pinaymootang-first-nation-p54-2011.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -167657,6 +168788,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "red-river-resistance",
+      "name": "Red River Resistance",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 159,
+      "angle": 74,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mb-red-river-resistance-p94-1883",
+          "title": "Archival portrait of Louis Riel",
+          "creator": "Library and Archives Canada, PA-139073",
+          "date": "Circa 1883",
+          "alt": "Black-and-white studio portrait of Louis Riel seated and turned slightly to the right",
+          "scope": "Riel helped lead the provisional government during the Red River Resistance. This portrait was made later, around 1883. The Atlas crops the photograph to fit the card.",
+          "credit": "Library and Archives Canada, PA-139073 · Public domain",
+          "cardCredit": "Library and Archives Canada, PA-139073 · Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LouisRielPortrait2.jpg",
+          "contextSources": [
+            {
+              "url": "https://parks.canada.ca/lhn-nhs/mb/riel/culture/resistance",
+              "title": "The Red River Resistance at Riel House"
+            },
+            {
+              "url": "https://parks.canada.ca/lhn-nhs/mb/riel/culture/hist",
+              "title": "Historic themes at Riel House"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "red-river-resistance"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/mb-red-river-resistance-p94-1883.jpg",
+          "cardAsset": "assets/profile-visuals/mb-red-river-resistance-p94-1883-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1387,
+              "bytes": 197243,
+              "sha256": "14ce2e602804c07b4971cf577c51950c916beae28a272e8e456abb0d6d695559",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/LouisRielPortrait2.jpg/960px-LouisRielPortrait2.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 722,
+              "bytes": 74602,
+              "sha256": "0a434d4f955c9b9401b849b57c48645c26f2d0f340b9c30563e663bffd3452b1",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/LouisRielPortrait2.jpg/500px-LouisRielPortrait2.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:159;--profile-angle:74deg;--profile-photo:url(\"../../assets/profile-visuals/mb-red-river-resistance-p94-1883.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "red-rock-canyon-national-conservation-area",
       "name": "Red Rock Canyon National Conservation Area",
       "originalId": null,
@@ -168350,6 +169551,76 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:179;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/ri-indian-council-broad-street.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "riel-house-national-historic-site",
+      "name": "Riel House National Historic Site",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 323,
+      "angle": 35,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mb-riel-house-national-historic-site-p87-2010",
+          "title": "Riel House National Historic Site",
+          "creator": "2sirius",
+          "date": "2010",
+          "alt": "White two-storey house with dark shutters and a lower addition",
+          "scope": "This is Riel House in the Winnipeg neighbourhood of St. Vital. Parks Canada’s site account explains the house’s significance to the Riel family. The Atlas crops the photograph to fit the card.",
+          "credit": "2sirius · CC BY-SA 2.0",
+          "cardCredit": "2sirius · CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maison_Riel_-_2010.jpg",
+          "contextSources": [
+            {
+              "url": "https://parks.canada.ca/lhn-nhs/mb/riel/culture/hist",
+              "title": "Historic themes at Riel House"
+            },
+            {
+              "url": "https://parks.canada.ca/lhn-nhs/mb/riel/culture",
+              "title": "Culture and history at Riel House"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "riel-house-national-historic-site"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/mb-riel-house-national-historic-site-p87-2010.jpg",
+          "cardAsset": "assets/profile-visuals/mb-riel-house-national-historic-site-p87-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 256508,
+              "sha256": "5cf1e2b3809f09dbde1bc3e0e59f6e2664f7db1a6a3097620f15ac11a7aee6d6",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Maison_Riel_-_2010.jpg/960px-Maison_Riel_-_2010.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 71573,
+              "sha256": "41384e9bf80982e0895aeef0c3205bd5fd919c9fde93a0e71cc108e3dd29b234",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Maison_Riel_-_2010.jpg/500px-Maison_Riel_-_2010.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:323;--profile-angle:35deg;--profile-photo:url(\"../../assets/profile-visuals/mb-riel-house-national-historic-site-p87-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -184002,47 +185273,48 @@
       "composition": "wash",
       "images": [
         {
-          "id": "mb-sentinel-skownan-first-nation",
+          "id": "mb-skownan-first-nation-p66-2014",
+          "title": "Waterhen River, Manitoba",
+          "creator": "Classenc",
+          "date": "2014",
+          "alt": "Grassy bank and leafy trees beside the Waterhen River",
+          "scope": "The Waterhen River connects lakes in the region around Skownan First Nation, which is near Waterhen Lake. The Atlas crops the photograph to fit the card.",
+          "credit": "Classenc · CC BY-SA 3.0",
+          "cardCredit": "Classenc · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:WaterhenRiver2.JPG",
+          "contextSources": [
+            {
+              "url": "https://treaty2.ca/skownan/",
+              "title": "Skownan"
+            },
+            {
+              "url": "https://www.sac-isc.gc.ca/eng/1100100020576/1616073943706",
+              "title": "First Nations and treaty areas in Manitoba"
+            }
+          ],
+          "mediaType": "photograph",
           "profileSlugs": [
             "skownan-first-nation"
           ],
-          "title": "Satellite photograph of Skownan First Nation",
-          "alt": "A long road with buildings and clearings on a wooded strip beside the lake.",
-          "creator": "Copernicus Sentinel-2",
-          "credit": "Contains modified Copernicus Sentinel data 2025",
-          "cardCredit": "Contains modified Copernicus Sentinel data 2025",
-          "date": "2025-09-09",
-          "mediaType": "photograph",
-          "scope": "Satellite view of the Skownan First Nation area in Manitoba. Cropped and compressed for the Atlas.",
-          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_14UMC_20250909_0_L2A",
-          "sourceImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/U/MC/2025/9/S2B_14UMC_20250909_0_L2A/TCI.tif",
-          "rightsLabel": "Copernicus Sentinel data licence",
-          "rightsUrl": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
-          "reviewedAt": "2026-11-21",
-          "contextSources": [
-            {
-              "title": "Indigenous Services Canada — First Nation geographic locations",
-              "url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Premiere_Nation_First_Nation/MapServer/0"
-            },
-            {
-              "title": "Skownan — Geographical Names Board of Canada",
-              "url": "https://geogratis.gc.ca/services/geoname/en/geonames/GAZLS"
-            }
-          ],
-          "asset": "assets/profile-visuals/mb-sentinel-skownan-first-nation.jpg",
-          "cardAsset": "assets/profile-visuals/mb-sentinel-skownan-first-nation-card.jpg",
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-skownan-first-nation-p66-2014.jpg",
+          "cardAsset": "assets/profile-visuals/mb-skownan-first-nation-p66-2014-card.jpg",
           "derivatives": {
             "asset": {
-              "width": 532,
-              "height": 380,
-              "bytes": 58295,
-              "sha256": "fc52a24de15ff94cbcdd570ec3e67fe2a73c0cdd2c15a98d7e5032f085209fb1"
+              "width": 960,
+              "height": 720,
+              "bytes": 283497,
+              "sha256": "bb3f578a2a4cf36b5797ad5e2115b36496a4f20f2372c121c571d22871f017e3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/WaterhenRiver2.JPG/960px-WaterhenRiver2.JPG"
             },
             "cardAsset": {
-              "width": 532,
-              "height": 380,
-              "bytes": 36264,
-              "sha256": "403d8df919f45c4ea1919e4a043dcb01311dfd7f2f9e2793c9c8c89cd11aca6e"
+              "width": 500,
+              "height": 375,
+              "bytes": 79744,
+              "sha256": "9aca911ea9d2dd937b52ed0e92180b4f87efed96aba20e59ae394f2cb3f6a912",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/WaterhenRiver2.JPG/500px-WaterhenRiver2.JPG"
             }
           }
         }
@@ -184053,7 +185325,7 @@
         "available": 1,
         "used": 1
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:299;--profile-angle:67deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-skownan-first-nation.jpg\")",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:299;--profile-angle:67deg;--profile-photo:url(\"../../assets/profile-visuals/mb-skownan-first-nation-p66-2014.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -186322,6 +187594,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:5;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/tx-northern-san-antonio-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "southeast-resource-development-council",
+      "name": "Southeast Resource Development Council",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 68,
+      "angle": -62,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "mb-southeast-resource-development-council-p100-2012",
+          "title": "Sunrise over Lake Winnipeg",
+          "creator": "Vince pahkala",
+          "date": "2012",
+          "alt": "Pier silhouetted against yellow light over Lake Winnipeg",
+          "scope": "Lake Winnipeg gives geographic context for part of the area served by Southeast Resource Development Council. The Atlas crops the photograph to fit the card.",
+          "credit": "Vince pahkala · CC BY-SA 3.0",
+          "cardCredit": "Vince pahkala · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_winnipeg_in_july.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.serdc.mb.ca/",
+              "title": "Southeast Resource Development Council"
+            },
+            {
+              "url": "https://health.serdc.mb.ca/communities",
+              "title": "Southeast community directory"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "southeast-resource-development-council"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-southeast-resource-development-council-p100-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mb-southeast-resource-development-council-p100-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 638,
+              "bytes": 185404,
+              "sha256": "a3e8f3d75e8e84c608dd63a0c157da81826b64f1b0e4811191cfad504a7eaf22",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_winnipeg_in_july.jpg/960px-Lake_winnipeg_in_july.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 332,
+              "bytes": 58852,
+              "sha256": "23b2a1bc1fe87ff0b24a07bd389041b5ff5822f173de5bd134ce43edf6624e74",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_winnipeg_in_july.jpg/500px-Lake_winnipeg_in_july.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:68;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/mb-southeast-resource-development-council-p100-2012.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -188860,6 +190202,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:276;--profile-angle:59deg;--profile-photo:url(\"../../assets/profile-visuals/sk-photo-st-isadore-de-belleville-metis-settlement.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "st-laurent-metis-community-in-manitoba",
+      "name": "St. Laurent Métis community in Manitoba",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 309,
+      "angle": -37,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "mb-st-laurent-metis-community-in-manitoba-p89-2010",
+          "title": "Twin Lakes Beach near St. Laurent",
+          "creator": "Classenc",
+          "date": "2010",
+          "alt": "Sandy lakeshore with driftwood below a line of trees",
+          "scope": "Twin Lakes Beach is on Lake Manitoba near St. Laurent, the historic Red River Métis community covered in this guide. The Atlas crops the photograph to fit the card.",
+          "credit": "Classenc · CC BY-SA 3.0",
+          "cardCredit": "Classenc · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twin_Lakes_Beach_in_Manitoba%2C_2010.jpg",
+          "contextSources": [
+            {
+              "url": "https://rmstlaurent.com/history",
+              "title": "History of St. Laurent, Manitoba"
+            },
+            {
+              "url": "https://ambm.ca/en/municipality/saint-laurent/",
+              "title": "Saint-Laurent community profile"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "st-laurent-metis-community-in-manitoba"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/mb-st-laurent-metis-community-in-manitoba-p89-2010.jpg",
+          "cardAsset": "assets/profile-visuals/mb-st-laurent-metis-community-in-manitoba-p89-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 161898,
+              "sha256": "d4f7ea5c48d696dbbab24d9754f267517e2b02f8df9f947d78e44f1ea46c014c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Twin_Lakes_Beach_in_Manitoba%2C_2010.jpg/960px-Twin_Lakes_Beach_in_Manitoba%2C_2010.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 47839,
+              "sha256": "d14c1fb27b5a288a478d8d706807beac04ce4279a116734469f1c6e26266d10d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Twin_Lakes_Beach_in_Manitoba%2C_2010.jpg/500px-Twin_Lakes_Beach_in_Manitoba%2C_2010.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:309;--profile-angle:-37deg;--profile-photo:url(\"../../assets/profile-visuals/mb-st-laurent-metis-community-in-manitoba-p89-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -192698,6 +194110,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:311;--profile-angle:-52deg;--profile-photo:url(\"../../assets/profile-visuals/nv-sut-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "swampy-cree-tribal-council",
+      "name": "Swampy Cree Tribal Council",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 115,
+      "angle": -11,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "mb-swampy-cree-tribal-council-p98-2009",
+          "title": "Bridge over the Saskatchewan River at The Pas",
+          "creator": "Bobak Ha'Eri",
+          "date": "2009",
+          "alt": "Low truss bridge spanning the Saskatchewan River beside a muddy shore",
+          "scope": "The Pas is listed as the administrative location of Swampy Cree Tribal Council. The bridge crosses the Saskatchewan River there. The Atlas crops the photograph to fit the card.",
+          "credit": "Bobak Ha'Eri · CC BY 3.0",
+          "cardCredit": "Bobak Ha'Eri · CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-0520-ThePas-bridge.jpg",
+          "contextSources": [
+            {
+              "url": "https://swampycree.com/",
+              "title": "Swampy Cree Tribal Council and member Nations"
+            },
+            {
+              "url": "https://swampycree.com/marcel-colomb-first-nation/",
+              "title": "Marcel Colomb First Nation"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "swampy-cree-tribal-council"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "asset": "assets/profile-visuals/mb-swampy-cree-tribal-council-p98-2009.jpg",
+          "cardAsset": "assets/profile-visuals/mb-swampy-cree-tribal-council-p98-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 422,
+              "bytes": 106255,
+              "sha256": "f458dd6c3a3c946718689186a268dca96ad5a830e46cc853b911153c322967c7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2009-0520-ThePas-bridge.jpg/960px-2009-0520-ThePas-bridge.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 220,
+              "bytes": 30837,
+              "sha256": "dee7be822ca28667baa37e8f9ea9484d18be70aba5bcb77b6225dffe995c44a7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2009-0520-ThePas-bridge.jpg/500px-2009-0520-ThePas-bridge.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:115;--profile-angle:-11deg;--profile-photo:url(\"../../assets/profile-visuals/mb-swampy-cree-tribal-council-p98-2009.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -198404,6 +199886,76 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "the-forks-national-historic-site",
+      "name": "The Forks National Historic Site",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 27,
+      "angle": -62,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "mb-the-forks-national-historic-site-p92-2026",
+          "title": "The Forks and Red River at dusk",
+          "creator": "Ethan Sahagun",
+          "date": "2026",
+          "alt": "Docks and a rail bridge along the Red River at dusk under dark clouds",
+          "scope": "This photograph shows the Red River shoreline at The Forks, near its confluence with the Assiniboine River. The Atlas crops the photograph to fit the card.",
+          "credit": "Ethan Sahagun · CC BY 4.0",
+          "cardCredit": "Ethan Sahagun · CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Forks_at_dusk%2C_Winnipeg%2C_Manitoba%2C_Canada.jpg",
+          "contextSources": [
+            {
+              "url": "https://parks.canada.ca/lhn-nhs/mb/forks/culture/histoire-history",
+              "title": "History of The Forks"
+            },
+            {
+              "url": "https://parks.canada.ca/lhn-nhs/mb/forks",
+              "title": "The Forks National Historic Site"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "the-forks-national-historic-site"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/mb-the-forks-national-historic-site-p92-2026.jpg",
+          "cardAsset": "assets/profile-visuals/mb-the-forks-national-historic-site-p92-2026-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 512,
+              "bytes": 108479,
+              "sha256": "a70fb65a24b6e70264b037ba1e04acec1e15a9b6d488c81b28c21abbe4226e21",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Forks_at_dusk%2C_Winnipeg%2C_Manitoba%2C_Canada.jpg/960px-The_Forks_at_dusk%2C_Winnipeg%2C_Manitoba%2C_Canada.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 267,
+              "bytes": 34960,
+              "sha256": "2d23d21aa94af940a54169d5350ffad4a1ca5eb0c37749a3fe50a7b366e64b59",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Forks_at_dusk%2C_Winnipeg%2C_Manitoba%2C_Canada.jpg/500px-The_Forks_at_dusk%2C_Winnipeg%2C_Manitoba%2C_Canada.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:27;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/mb-the-forks-national-historic-site-p92-2026.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "the-key-first-nation",
       "name": "The Key First Nation",
       "originalId": null,
@@ -203997,6 +205549,76 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:338;--profile-angle:-78deg;--profile-photo:url(\"../../assets/profile-visuals/mb-treaty-one-lower-fort-garry.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "treaty-relations-commission-of-manitoba",
+      "name": "Treaty Relations Commission of Manitoba",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 270,
+      "angle": -57,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "mb-treaty-relations-commission-of-manitoba-p91-2012",
+          "title": "Lower Fort Garry bastion",
+          "creator": "eileenmak",
+          "date": "2012",
+          "alt": "Stone walls and round-roofed bastion at Lower Fort Garry",
+          "scope": "Treaty 1 was made at Lower Fort Garry in 1871. The Commission’s own materials explain its present-day treaty education work. The Atlas crops the photograph to fit the card.",
+          "credit": "eileenmak · CC BY 2.0",
+          "cardCredit": "eileenmak · CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bastion_at_Lower_Fort_Garry.jpg",
+          "contextSources": [
+            {
+              "url": "https://trcm.ca/",
+              "title": "Treaty Relations Commission of Manitoba"
+            },
+            {
+              "url": "https://trcm.ca/lets-talk-treaties/treaties-with-the-crown/",
+              "title": "Numbered Treaties"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "treaty-relations-commission-of-manitoba"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/mb-treaty-relations-commission-of-manitoba-p91-2012.jpg",
+          "cardAsset": "assets/profile-visuals/mb-treaty-relations-commission-of-manitoba-p91-2012-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 214936,
+              "sha256": "8f880dcd8d59be34492f082366893247fd49e06808fe4871fe32aa5b3649e8b8",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bastion_at_Lower_Fort_Garry.jpg/960px-Bastion_at_Lower_Fort_Garry.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 58375,
+              "sha256": "a09973a901010a51efed7f3caa4701919cf03b950c54233f7d27f8d1d89f30f0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bastion_at_Lower_Fort_Garry.jpg/500px-Bastion_at_Lower_Fort_Garry.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:270;--profile-angle:-57deg;--profile-photo:url(\"../../assets/profile-visuals/mb-treaty-relations-commission-of-manitoba-p91-2012.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
