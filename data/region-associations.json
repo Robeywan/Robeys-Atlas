@@ -2399,11 +2399,23 @@
       "regionId": "US-VT",
       "originalId": 1,
       "name": "Abenaki",
-      "associationType": "Historical ancestral-territory connection",
-      "period": "Before European colonization; continuing homeland relationship",
-      "sourceUrl": "https://gcnwa.com/histoire-de-la-nation/",
-      "evidenceNote": "Nation history explicitly includes Vermont in Ndakina. Historical territory does not authenticate present state-recognized identity claims; no whole-state polygon inferred.",
-      "reviewDate": "2026-10-21"
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://gcnwa.com/en/history-of-the-nation/",
+      "sourceTitle": "History of the Nation",
+      "sourcePublisher": "Grand Conseil de la Nation Waban-Aki",
+      "supportingSourceUrls": [
+        "https://gcnwa.com/histoire-de-la-nation/",
+        "https://gcnwa.com/en/ndakina-office/",
+        "https://abenakiheritage.org/",
+        "https://www.lcmm.org/clean-water-act/a-brief-history/"
+      ],
+      "evidenceNote": "Vermont lies within the wider W8banaki homeland described by the councils of Odanak and Wôlinak. Histories of Lake Champlain and the Connecticut River connect places on both sides of modern borders.",
+      "reviewedScope": "Read the W8banaki account of settlements, rivers, displacement and continuity across today’s Vermont and Québec border.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
     },
     {
       "regionId": "US-NH",
@@ -19889,34 +19901,46 @@
       "countsTowardMinimum": false
     },
     {
-      "name": "Elnu Abenaki Tribe",
       "regionId": "US-VT",
-      "associationType": "Displayed regional setting — identity-only navigation",
-      "period": "Undated institutional homepage description; present contact/base accuracy unverified",
-      "sourceUrl": "https://elnuabenakitribe.org/",
-      "sourceTitle": "Elnu Abenaki Tribe — selected institutional name and Vermont setting",
-      "publisher": "Elnu Abenaki Tribe (displayed institutional label)",
-      "evidenceNote": "The institutional homepage repeats the Elnu Abenaki Tribe name and describes a southern Vermont setting. Only a coarse Vermont navigation connection is selected. This is not a present institutional base/contact-accuracy, all members’ geography, homeland, territorial/jurisdictional boundary, recognition/legal/government, ancestry or affiliation finding.",
-      "reviewedScope": "Only names10/11prefix/68 and the words southern Vermont in11, stopping before along. All river wordforms and later recognition/homeland claims, precise contacts, history, programs, curriculum/teachings and media are excluded.",
-      "reviewDate": "2026-11-06",
-      "identityOnly": true,
-      "countsTowardMinimum": false,
-      "inspectionNote": "Narrow retained-original identity/navigation comparison only; no new request, linked-source/media inspection, substantive reading credit or current public route. Footer dates and rights wording do not supply a first-publication date or reuse grant."
+      "name": "Elnu Abenaki Tribe",
+      "associationType": "Vermont state-recognized Abenaki organization",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://elnuabenakitribe.org/tribal-headquarters/",
+      "sourceTitle": "Tribal Headquarters",
+      "sourcePublisher": "Elnu Abenaki Tribe",
+      "supportingSourceUrls": [
+        "https://elnuabenakitribe.org/",
+        "https://legislature.vermont.gov/bill/status/2012/H.86",
+        "https://www.abenakialliance.org/about",
+        "https://www.atowi.org/blog/vermont-land-trust-abenaki-land-access-agreement"
+      ],
+      "evidenceNote": "Vermont recognized the Elnu Abenaki Tribe in 2011. The group publishes a headquarters in Brattleboro and describes work in arts, education and public history.",
+      "reviewedScope": "Use the group’s public Brattleboro headquarters listing for geographic context.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
     },
     {
-      "name": "Nulhegan Abenaki Band of the Coosuk Abenaki Nation",
       "regionId": "US-VT",
-      "associationType": "Displayed homepage state token — identity-only navigation",
-      "period": "Undated institutional homepage description; present base/contact accuracy unverified",
-      "sourceUrl": "https://abenakitribe.org/",
-      "sourceTitle": "Nulhegan Abenaki Band of the Coosuk Abenaki Nation — selected institutional name and Vermont token",
-      "publisher": "Nulhegan Abenaki Band of the Coosuk Abenaki Nation (displayed institutional label)",
-      "evidenceNote": "Only the displayed VT token is selected from the homepage description. It supports coarse Vermont navigation; the precise setting, current headquarters/base and contact accuracy are unverified. This is not all members’ geography, a homeland/territory/jurisdiction, recognition/legal/government status, ancestry or affiliation finding.",
-      "reviewedScope": "Header/footer exact name0/83 and only VT token42. No shortened-label alias, named town, wordforms, range/homeland, comparison/existence, ancestry/territory/government/recognition/current services or media adoption.",
-      "reviewDate": "2026-11-06",
-      "identityOnly": true,
-      "countsTowardMinimum": false,
-      "inspectionNote": "Narrow retained-original identity/navigation comparison only; no new request, linked-source/media inspection, substantive reading credit or current public route. Footer/event/design dates and rights wording do not establish prose publication or a reuse grant."
+      "name": "Nulhegan Abenaki Band of the Coosuk Abenaki Nation",
+      "associationType": "Vermont state-recognized Abenaki organization",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://abenakitribe.org/resources/nulhegan-land/",
+      "sourceTitle": "Nulhegan Land",
+      "sourcePublisher": "Nulhegan Band of the Coosuk Abenaki Nation",
+      "supportingSourceUrls": [
+        "https://abenakitribe.org/",
+        "https://legislature.vermont.gov/bill/status/2012/H.85",
+        "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant",
+        "https://agriculture.vermont.gov/covenant-hills-land-restored-nulhegan-abenaki"
+      ],
+      "evidenceNote": "Vermont recognized the Nulhegan Band of the Coosuk Abenaki Nation in 2011. Its public land records describe stewardship at Barton, Wheelock and the former Covenant Hills camp in Cabot and Peacham.",
+      "reviewedScope": "Compare the group’s own descriptions of its Barton, Wheelock and Cabot–Peacham properties and their dates.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
     },
     {
       "regionId": "US-NH",
@@ -57990,17 +58014,20 @@
     {
       "regionId": "US-VT",
       "name": "Abenaki Nation of Missisquoi",
-      "associationType": "Abenaki community with a documented Swanton location",
-      "period": "Contemporary community listed in Vermont’s legislative record",
+      "associationType": "Vermont state-recognized Abenaki organization",
+      "period": "Historical and present-day connections",
       "sourceUrl": "https://abenakination.com/",
       "sourceTitle": "Abenaki Nation of Missisquoi",
       "sourcePublisher": "Abenaki Nation of Missisquoi",
       "supportingSourceUrls": [
         "https://abenakination.com/our-mission",
-        "https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/hj250513.pdf#page=2"
+        "https://legislature.vermont.gov/bill/status/2012/S.128",
+        "https://abenakination.com/missisquoi-history",
+        "https://abenakination.com/food-pantry"
       ],
-      "evidenceNote": "The Nation’s published information locates its tribal office in Swanton. The Vermont House Journal documents Vermont state recognition.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "The Abenaki Nation of Missisquoi is based in Swanton. Vermont recognized the group in 2012 under the name Missisquoi, St. Francis–Sokoki Band.",
+      "reviewedScope": "Use the organization’s own site for its public activities in Swanton.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58008,17 +58035,20 @@
     {
       "regionId": "US-VT",
       "name": "Koasek Traditional Band of the Koas Abenaki Nation",
-      "associationType": "Abenaki community with a documented West Braintree connection",
-      "period": "Contemporary community listed in Vermont’s legislative record",
+      "associationType": "Vermont state-recognized Abenaki organization",
+      "period": "Historical and present-day connections",
       "sourceUrl": "https://koasek.org/",
       "sourceTitle": "Koasek Traditional Band of the Koas Abenaki Nation",
       "sourcePublisher": "Koasek Traditional Band of the Koas Abenaki Nation",
       "supportingSourceUrls": [
+        "https://legislature.vermont.gov/bill/status/2012/S.129",
         "https://grassrootsfund.org/groups/koasek-traditional-band-of-the-koas-abenaki-nation",
-        "https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/hj250513.pdf#page=2"
+        "https://www.abenakialliance.org/about",
+        "https://collections.dartmouth.edu/archive/text/occom/ctx/placeography/place0044.ocp.html"
       ],
-      "evidenceNote": "The Band’s website and the Grassroots Fund directory identify the same named organization in West Braintree, Vermont.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "Vermont recognized the Koasek Abenaki of the Koas in 2012. The group’s own public site gives a West Braintree contact, and its regional history materials also discuss the upper Connecticut River.",
+      "reviewedScope": "Read the organization’s public identification and West Braintree contact information.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58026,16 +58056,19 @@
     {
       "regionId": "US-VT",
       "name": "Alnôbaiwi",
-      "associationType": "Intertribal Abenaki cultural group with educational programs in Burlington",
-      "period": "Burlington museum partnership documented since 2018",
+      "associationType": "Cultural and education organization",
+      "period": "Present-day connection",
       "sourceUrl": "https://www.alnobaiwi.org/",
       "sourceTitle": "Alnôbaiwi",
       "sourcePublisher": "Alnôbaiwi",
       "supportingSourceUrls": [
-        "https://ethanallenhomestead.org/history/abenaki-heritage/"
+        "https://ethanallenhomestead.org/history/abenaki-heritage/",
+        "https://www.alnobaiwi.org/blog/ke6fylrzd6q19g9j49mfz8fg4pp8h6",
+        "https://www.intervalecommunityfarm.com/blog/abenaki-land-link-project"
       ],
-      "evidenceNote": "Alnôbaiwi lists Burlington, and the museum documents the intertribal organization’s programs at the Burlington Intervale site.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "Alnôbaiwi is a cultural nonprofit that works in the Burlington Intervale and presents public education programs with the Ethan Allen Homestead Museum.",
+      "reviewedScope": "Read how the organization describes its public cultural and education work.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58043,16 +58076,20 @@
     {
       "regionId": "US-VT",
       "name": "Vermont Abenaki Artists Association",
-      "associationType": "Abenaki artists association with documented public programs in Vermont",
-      "period": "Documented in Vermont heritage programming",
-      "sourceUrl": "https://abenakiart.org/",
-      "sourceTitle": "Vermont Abenaki Artists Association",
-      "sourcePublisher": "Vermont Abenaki Artists Association",
+      "associationType": "Arts and cultural education association",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.lcmm.org/event/abenaki-heritage-weekend-061326/",
+      "sourceTitle": "Abenaki Heritage Weekend, June 2026",
+      "sourcePublisher": "Lake Champlain Maritime Museum",
       "supportingSourceUrls": [
-        "https://www.lcmm.org/wp-content/uploads/2024/06/Abenaki-Heritage-Weekend-at-Lake-Champlain-Maritime-Museum-June-29-30-Press-Release-2024.pdf#page=1"
+        "https://abenakiart.org/",
+        "https://abenakiart.org/category/abenaki-artists/",
+        "https://abenakiart.org/category/basketmaking/",
+        "https://abenakiart.org/event/abenaki-heritage-weekend-2026/"
       ],
-      "evidenceNote": "The association organizes Vermont arts programs. A joint announcement names the association as organizer of Abenaki Heritage Weekend at Lake Champlain Maritime Museum in Vermont.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "The Vermont Abenaki Artists Association publishes artist profiles, educational resources and public event programs. It helps present the Abenaki Heritage Weekend at Lake Champlain Maritime Museum.",
+      "reviewedScope": "Use the host museum’s listing to identify the Basin Harbor event and co-presenting organizations.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58060,16 +58097,20 @@
     {
       "regionId": "US-VT",
       "name": "Abenaki Helping Abenaki",
-      "associationType": "Indigenous nonprofit with food access and community forest work in Vermont",
-      "period": "Documented Vermont food access and forest projects",
+      "associationType": "Food access and land stewardship nonprofit",
+      "period": "Present-day connection",
       "sourceUrl": "https://www.vtfoodbank.org/wp-content/uploads/2024/02/20240201_final2023CompCapFundGrantsSummary.pdf#page=6",
-      "sourceTitle": "2023 Community Capacity Fund Grants Summary",
+      "sourceTitle": "2023 Capacity Building Grants Summary",
       "sourcePublisher": "Vermont Foodbank",
       "supportingSourceUrls": [
-        "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60"
+        "https://www.abenakihelpingabenaki.com/",
+        "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60",
+        "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant",
+        "https://www.neumc.org/newsdetail/covenant-hills-camp-property-restored-to-abenaki-nation-19893362"
       ],
-      "evidenceNote": "The Vermont Foodbank lists the nonprofit’s food access work in four Vermont counties. A conservation handbook identifies its role in the Barton community forest project.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "Abenaki Helping Abenaki is a nonprofit associated with the Nulhegan Band. Its Vermont work includes food access and the care of land, alongside a separate New Hampshire program.",
+      "reviewedScope": "Read the dated grant entry for Abenaki Helping Abenaki and the Vermont counties it lists.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58077,16 +58118,20 @@
     {
       "regionId": "US-VT",
       "name": "Abenaki Alliance",
-      "associationType": "Vermont-based intertribal coalition",
-      "period": "Contemporary organizational connection",
+      "associationType": "Coalition of Vermont state-recognized groups",
+      "period": "Present-day connection",
       "sourceUrl": "https://www.abenakialliance.org/",
       "sourceTitle": "Abenaki Alliance",
       "sourcePublisher": "Abenaki Alliance",
       "supportingSourceUrls": [
-        "https://www.abenakialliance.org/community"
+        "https://www.abenakialliance.org/about",
+        "https://www.abenakialliance.org/community",
+        "https://legislature.vermont.gov/statutes/fullchapter/01/023",
+        "https://abenakiheritage.org/"
       ],
-      "evidenceNote": "The Alliance describes its work with Vermont’s four state-recognized Abenaki groups and documents a public program at the Vermont State House.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "The Abenaki Alliance is a coalition of the four groups Vermont recognizes as Abenaki tribes under state law. It publishes information on their programs and positions.",
+      "reviewedScope": "Read how the four Vermont-recognized groups describe their coalition, programs and public aims.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58094,16 +58139,19 @@
     {
       "regionId": "US-VT",
       "name": "Atowi Project",
-      "associationType": "Abenaki community initiative with a documented Vermont project",
-      "period": "Contemporary project connection",
+      "associationType": "Place-based community and stewardship project",
+      "period": "Present-day connection",
       "sourceUrl": "https://www.retreatfarm.org/whats-new/creativeplacemaking",
       "sourceTitle": "Creative Placemaking",
       "sourcePublisher": "Retreat Farm",
       "supportingSourceUrls": [
-        "https://www.atowi.org/"
+        "https://www.atowi.org/",
+        "https://www.atowi.org/blog/vermont-land-trust-abenaki-land-access-agreement",
+        "https://brattleborowords.org/abenaki/"
       ],
-      "evidenceNote": "Retreat Farm identifies the Atowi Project as a contributor to the West River Meadows Trail project in Brattleboro. Atowi’s website describes its broader community mission.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "Atowi is a community initiative in the Brattleboro area. Its public materials include place-based education, relationships with the West River and collaboration with Retreat Farm.",
+      "reviewedScope": "Read the farm’s description of its collaboration with Atowi and its public art and interpretation program.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58111,14 +58159,20 @@
     {
       "regionId": "US-VT",
       "name": "Odanak",
-      "associationType": "Nation-published ancestral homeland connection",
-      "period": "Ancestral homeland as described by W8banaki",
-      "sourceUrl": "https://gcnwa.com/histoire-de-la-nation/",
-      "sourceTitle": "Histoire de la Nation",
-      "sourcePublisher": "W8banaki",
-      "supportingSourceUrls": [],
-      "evidenceNote": "The W8banaki Nation’s history identifies present-day Vermont as part of ancestral Ndakina and locates the contemporary community of Odanak in Québec.",
-      "reviewDate": "2026-12-04",
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://gcnwa.com/en/history-of-the-nation/",
+      "sourceTitle": "History of the Nation",
+      "sourcePublisher": "Grand Conseil de la Nation Waban-Aki",
+      "supportingSourceUrls": [
+        "https://gcnwa.com/en/our-mission/",
+        "https://gcnwa.com/en/ndakina-office/",
+        "https://museeabenakis.ca/en/about-the-museum/",
+        "https://museeabenakis.ca/les-abenakis-dodanak-un-voyage-archeologique/"
+      ],
+      "evidenceNote": "Odanak is a W8banaki First Nation community in Québec. Its connections to Vermont concern its wider ancestral homeland and the First Nation’s work on representation and heritage.",
+      "reviewedScope": "Read the W8banaki account of settlements, rivers, displacement and continuity across today’s Vermont and Québec border.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58126,29 +58180,41 @@
     {
       "regionId": "US-VT",
       "name": "Wôlinak",
-      "associationType": "Nation-published ancestral homeland connection",
-      "period": "Ancestral homeland as described by W8banaki",
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
       "sourceUrl": "https://gcnwa.com/histoire-de-la-nation/",
       "sourceTitle": "Histoire de la Nation",
-      "sourcePublisher": "W8banaki",
-      "supportingSourceUrls": [],
-      "evidenceNote": "The W8banaki Nation’s history identifies present-day Vermont as part of ancestral Ndakina and locates the contemporary community of Wôlinak on the Bécancour River in Québec.",
-      "reviewDate": "2026-12-04",
+      "sourcePublisher": "Grand Conseil de la Nation Waban-Aki",
+      "supportingSourceUrls": [
+        "https://cawolinak.com/",
+        "https://gcnwa.com/en/our-mission/",
+        "https://gcnwa.com/en/ndakina-office/",
+        "https://abenakiheritage.org/"
+      ],
+      "evidenceNote": "Wôlinak is a W8banaki First Nation community in Québec, with continuing relationships to the wider Ndakina homeland that includes Vermont.",
+      "reviewedScope": "Compare the French-language account and names used for Sokoki people, Coos and other historic communities.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
     },
     {
       "regionId": "US-VT",
+      "originalId": 223,
       "name": "Mohican",
-      "associationType": "Documented historical homeland connection",
-      "period": "Historical Mohican homeland",
-      "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2186219?filename=SARA_Victory+Woods_CLI+Update+Park+Report_2026.pdf#page=43",
-      "sourceTitle": "Victory Woods Cultural Landscapes Inventory",
-      "sourcePublisher": "National Park Service",
-      "supportingSourceUrls": [],
-      "evidenceNote": "The National Park Service’s Victory Woods inventory describes Mohican territory as extending into present-day Vermont in its account of the Lake Champlain and Hudson River region.",
-      "reviewDate": "2026-12-04",
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://ces.williams.edu/files/2022/01/Showcasing-Pownal-Final-Report-1.pdf#page=14",
+      "sourceTitle": "Showcasing Pownal",
+      "sourcePublisher": "Williams College Center for Environmental Studies",
+      "supportingSourceUrls": [
+        "https://www.mohican.com/mohican-miles/",
+        "https://mohican-nsn.gov/wp-content/uploads/2025/07/the-stockbridge-munsee-community-band-of-mohicans-in-williamstown-1.pdf#page=5",
+        "https://www.poultneyhistoricalsociety.org/b"
+      ],
+      "evidenceNote": "Local histories in southwestern Vermont discuss Mohican relationships to the Hudson and Hoosic river country. The Stockbridge-Munsee Community provides its own broader account of its ancestral homelands.",
+      "reviewedScope": "Read the local historical interpretation and the limits the authors place on evidence of permanent settlement at Pownal.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58156,16 +58222,19 @@
     {
       "regionId": "US-VT",
       "name": "Abenaki Circle of Courage, Inc.",
-      "associationType": "Abenaki youth education program",
-      "period": "Contemporary program described by the community",
+      "associationType": "Youth arts and education program",
+      "period": "Present-day connection",
       "sourceUrl": "https://abenakination.com/abenaki-circle-of-courage",
       "sourceTitle": "Abenaki Circle of Courage, Inc.",
       "sourcePublisher": "Abenaki Nation of Missisquoi",
       "supportingSourceUrls": [
-        "https://www.abenakialliance.org/community"
+        "https://abenakination.com/our-mission",
+        "https://www.abenakialliance.org/community",
+        "https://abenakination.com/"
       ],
-      "evidenceNote": "The Abenaki Nation of Missisquoi describes the program’s work with families in northwestern Vermont and names Highgate, Swanton, Saint Albans, and Alburgh schools.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "Abenaki Circle of Courage is a youth education program described by the Vermont state-recognized Abenaki Nation of Missisquoi in Swanton.",
+      "reviewedScope": "Read the host site’s account of the youth program and the arts, language and activities it describes.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -58173,16 +58242,20 @@
     {
       "regionId": "US-VT",
       "name": "Sokoki",
-      "associationType": "Documented historical homeland connection",
-      "period": "Seventeenth-century historical context",
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
       "sourceUrl": "https://www.westfield.ma.edu/historical-journal/wp-content/uploads/2018/06/Bruchac-and-Thomas-winter-2006-combined.pdf#page=3",
-      "sourceTitle": "Locating “Wissatinnewag”",
-      "sourcePublisher": "Historical Journal of Massachusetts",
+      "sourceTitle": "Locating ‘Wissatinnewag’ in John Pynchon’s Letter of 1663",
+      "sourcePublisher": "Margaret M. Bruchac and Peter A. Thomas, Historical Journal of Massachusetts",
       "supportingSourceUrls": [
-        "https://gcnwa.com/histoire-de-la-nation/"
+        "https://gcnwa.com/histoire-de-la-nation/",
+        "https://gcnwa.com/en/history-of-the-nation/",
+        "https://brattleborowords.org/brattleboro-words-news/2019/07/words-on-the-water-stories-of-wantastegok-the-west-river-and-abenaki-presence/",
+        "https://bhs802.org/brattleboros-beginnings/"
       ],
-      "evidenceNote": "Bruchac and Thomas place the historical Sokoki in parts of present-day southern Vermont. The research leaves the northern extent of the territory uncertain.",
-      "reviewDate": "2026-12-04",
+      "evidenceNote": "Sokoki is a name used in historical accounts of Abenaki communities connected with the Connecticut River valley in present-day Vermont and Massachusetts.",
+      "reviewedScope": "Read the article’s approach to names, documentary records and places in the Connecticut River valley.",
+      "reviewDate": "2026-12-13",
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
@@ -84837,6 +84910,563 @@
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Vermont Abenaki State Recognition",
+      "associationType": "State law and public records on recognition",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://legislature.vermont.gov/statutes/fullchapter/01/023",
+      "sourceTitle": "Title 1, Chapter 23: Native American Indian People",
+      "sourcePublisher": "Vermont General Assembly",
+      "supportingSourceUrls": [
+        "https://legislature.vermont.gov/bill/status/2010/S.222",
+        "https://legislature.vermont.gov/bill/status/2012/H.85",
+        "https://legislature.vermont.gov/bill/status/2012/H.86",
+        "https://legislature.vermont.gov/bill/status/2012/S.128"
+      ],
+      "evidenceNote": "Vermont created its current recognition process in 2010 and enacted individual recognition laws for four groups in 2011 and 2012.",
+      "reviewedScope": "Read the statutory commission duties, recognition process and individual state recognitions.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Vermont Commission on Native American Affairs",
+      "associationType": "Vermont state commission",
+      "period": "Present-day connection",
+      "sourceUrl": "https://legislature.vermont.gov/statutes/fullchapter/01/023",
+      "sourceTitle": "Title 1, Chapter 23: Native American Indian People",
+      "sourcePublisher": "Vermont General Assembly",
+      "supportingSourceUrls": [
+        "https://vcnaa.vermont.gov/",
+        "https://vcnaa.vermont.gov/content/recognition",
+        "https://vcnaa.vermont.gov/statute",
+        "https://abenakiheritage.org/"
+      ],
+      "evidenceNote": "The Vermont Commission on Native American Affairs has duties in cultural education, advice to state government and the state process for considering recognition petitions.",
+      "reviewedScope": "Read the statutory commission duties, recognition process and individual state recognitions.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Missisquoi River and Bay",
+      "associationType": "Cross-border watershed and Abenaki history",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://www.lcbp.org/our-goals/clean-water/nutrients-and-cyanobacteria/missisquoi-bay-agreement/",
+      "sourceTitle": "Missisquoi Bay Agreement",
+      "sourcePublisher": "Lake Champlain Basin Program",
+      "supportingSourceUrls": [
+        "https://gcnwa.com/en/history-of-the-nation/",
+        "https://abenakination.com/missisquoi-history",
+        "https://www.fws.gov/refuge/missisquoi",
+        "https://www.swantonvt.gov/about/overview"
+      ],
+      "evidenceNote": "The Missisquoi River and Bay connect Vermont and Québec and drain into Lake Champlain. The river and its floodplain appear in accounts of Abenaki life in the region.",
+      "reviewedScope": "Use the program’s summary of cross-border cooperation on the bay and its watershed.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Missisquoi National Wildlife Refuge",
+      "associationType": "Wetlands and public river interpretation",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.fws.gov/refuge/missisquoi",
+      "sourceTitle": "Missisquoi National Wildlife Refuge",
+      "sourcePublisher": "U.S. Fish and Wildlife Service",
+      "supportingSourceUrls": [
+        "https://www.fws.gov/locations/missisquoi-national-wildlife-refuge/about-us",
+        "https://abenakination.com/missisquoi-history",
+        "https://gcnwa.com/en/history-of-the-nation/",
+        "https://www.lcbp.org/our-goals/clean-water/nutrients-and-cyanobacteria/missisquoi-bay-agreement/"
+      ],
+      "evidenceNote": "Missisquoi National Wildlife Refuge protects areas of the lower Missisquoi River and its delta near Lake Champlain. The broader river landscape is part of Abenaki histories.",
+      "reviewedScope": "Use the refuge overview to learn about the delta, river habitats and current public interpretation.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Upper Missisquoi and Trout Rivers",
+      "associationType": "Waterway history and river conservation",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.umatrvt.org/",
+      "sourceTitle": "Upper Missisquoi and Trout Rivers",
+      "sourcePublisher": "Upper Missisquoi and Trout Rivers Wild and Scenic Committee",
+      "supportingSourceUrls": [
+        "https://www.umatrvt.org/the-study",
+        "https://rivers.gov/rivers/rivers/sites/rivers/files/documents/plans/missisquoi-trout-plan.pdf#page=17",
+        "https://gcnwa.com/en/history-of-the-nation/",
+        "https://www.lcbp.org/our-goals/clean-water/nutrients-and-cyanobacteria/missisquoi-bay-agreement/"
+      ],
+      "evidenceNote": "Selected stretches of Vermont’s upper Missisquoi and Trout rivers have a federal Wild and Scenic Rivers designation. They are upstream of the lower Missisquoi delta and bay.",
+      "reviewedScope": "Use the committee’s overview to distinguish the upland protected river segments and its locally managed partnership.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Lake Champlain (Bitawbagok)",
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://www.lcmm.org/clean-water-act/a-brief-history/",
+      "sourceTitle": "How We Got Here: A Brief History of People and Water",
+      "sourcePublisher": "Lake Champlain Maritime Museum",
+      "supportingSourceUrls": [
+        "https://gcnwa.com/en/history-of-the-nation/",
+        "https://gcnwa.com/en/ndakina-office/",
+        "https://www.lakechamplaincommittee.org/learn/news/winter-2024-enews/paddlers-trail-guidebook-now-includes-western-abenaki-place-names-and-better-maps",
+        "https://www.lcmm.org/explore/lake-champlain-history/native-american-occupation-prehistoric-1609/"
+      ],
+      "evidenceNote": "The Lake Champlain Maritime Museum uses Bitawbagok in one account of Lake Champlain, which lies between present-day Vermont, New York and Québec. The lake and its tributaries connect Abenaki places and stories.",
+      "reviewedScope": "Read the sources credited for this account of water, human history and the lake name Bitawbagok.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Western Abenaki Place Names at Lake Champlain",
+      "associationType": "Place names and public interpretation",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://www.lakechamplaincommittee.org/learn/news/winter-2024-enews/paddlers-trail-guidebook-now-includes-western-abenaki-place-names-and-better-maps",
+      "sourceTitle": "Paddlers’ Trail Guidebook Includes Western Abenaki Place Names",
+      "sourcePublisher": "Lake Champlain Committee",
+      "supportingSourceUrls": [
+        "https://legislature.vermont.gov/bill/status/2020/H.880",
+        "https://www.vermontpublic.org/programs/2021-02-11/an-interactive-guide-to-pronouncing-vermont-abenaki-place-names",
+        "https://www.lcmm.org/clean-water-act/a-brief-history/",
+        "https://gcnwa.com/histoire-de-la-nation/"
+      ],
+      "evidenceNote": "The Lake Champlain Committee began adding Western Abenaki names to its paddling guide and online map in 2024. A Vermont law from 2020 addresses Abenaki names on new state park signs.",
+      "reviewedScope": "Read which contributors worked on the 2024 name project and how names appear on the map and in the guidebook.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Traditional Watercraft on Lake Champlain",
+      "associationType": "Watercraft history and regional education",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://www.lcmm.org/wp-content/uploads/2018/03/5-QuadCurriculum_FirstNav.pdf#page=32",
+      "sourceTitle": "First Navigators: Traditional Watercraft",
+      "sourcePublisher": "Lake Champlain Maritime Museum",
+      "supportingSourceUrls": [
+        "https://www.lcmm.org/explore/lake-champlain-history/native-american-occupation-prehistoric-1609/",
+        "https://www.lcmm.org/clean-water-act/a-brief-history/",
+        "https://gcnwa.com/en/history-of-the-nation/",
+        "https://www.lcmm.org/about/"
+      ],
+      "evidenceNote": "Lake Champlain’s public history includes the use of Indigenous watercraft such as birchbark canoes and dugouts. The Lake Champlain Maritime Museum’s First Navigators curriculum offers a starting point for studying them.",
+      "reviewedScope": "Use this educational chapter for its comparison of traditional watercraft and its historical source prompts.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Lake Champlain Maritime Museum",
+      "associationType": "Museum, maritime archaeology and public education",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.lcmm.org/about/",
+      "sourceTitle": "About Lake Champlain Maritime Museum",
+      "sourcePublisher": "Lake Champlain Maritime Museum",
+      "supportingSourceUrls": [
+        "https://www.lcmm.org/our-commitment-to-abenaki-neighbors/",
+        "https://www.lcmm.org/practicing-allyship/",
+        "https://www.lcmm.org/event/abenaki-heritage-weekend-061326/",
+        "https://www.lcmm.org/clean-water-act/a-brief-history/"
+      ],
+      "evidenceNote": "Lake Champlain Maritime Museum near Basin Harbor presents the history and ecology of the lake. Its public educational material includes Indigenous watercraft and Abenaki perspectives on the region.",
+      "reviewedScope": "Read the museum’s public mission and its location on the Vermont shore near Basin Harbor.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Abenaki Heritage Weekend at Lake Champlain",
+      "associationType": "Public arts and education event",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.lcmm.org/event/abenaki-heritage-weekend-061326/",
+      "sourceTitle": "Abenaki Heritage Weekend, June 2026",
+      "sourcePublisher": "Lake Champlain Maritime Museum",
+      "supportingSourceUrls": [
+        "https://abenakiart.org/event/abenaki-heritage-weekend-2026/",
+        "https://www.lcmm.org/event/abenaki-heritage-weekend-2025/",
+        "https://abenakiart.org/category/abenaki-artists/",
+        "https://www.lcmm.org/our-commitment-to-abenaki-neighbors/"
+      ],
+      "evidenceNote": "Abenaki Heritage Weekend is a public program hosted by Lake Champlain Maritime Museum. The 2026 event was held June 13–14 and involved several Vermont Abenaki organizations.",
+      "reviewedScope": "Use the host museum’s listing to identify the Basin Harbor event and co-presenting organizations.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Chimney Point",
+      "associationType": "historical-site",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://historicsites.vermont.gov/chimney-point/exhibits",
+      "sourceTitle": "Chimney Point Exhibits",
+      "sourcePublisher": "Vermont State Historic Sites",
+      "supportingSourceUrls": [
+        "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/HP/Resources_Rules/Digging_Into_Archaeology/Lake_Champlain_Voyages_of_Discovery.pdf#page=11",
+        "https://www.lcmm.org/explore/lake-champlain-history/native-american-occupation-prehistoric-1609/",
+        "https://www.lcmm.org/clean-water-act/a-brief-history/"
+      ],
+      "evidenceNote": "Chimney Point is a Vermont historic site at a narrow part of Lake Champlain across from present-day Crown Point, New York. Its exhibits include Indigenous history alongside later French and other settlement histories.",
+      "reviewedScope": "Use the site’s exhibit guide to see how Indigenous history and later settlement are presented.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Winooski River and Burlington Intervale",
+      "associationType": "Abenaki river history and contemporary stewardship",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://www.winooskivt.gov/1646/Abenaki-Land-Acknowledgement",
+      "sourceTitle": "Abenaki Land Acknowledgement and Land Use Rights",
+      "sourcePublisher": "City of Winooski",
+      "supportingSourceUrls": [
+        "https://winooskiriver.org/human-history",
+        "https://www.winooskinrcd.org/watershed",
+        "https://ethanallenhomestead.org/history/abenaki-heritage/",
+        "https://gcnwa.com/en/history-of-the-nation/"
+      ],
+      "evidenceNote": "The Winooski River and Burlington Intervale connect floodplain farms, present-day cities and Lake Champlain. Local publications describe longstanding Abenaki relationships with these places.",
+      "reviewedScope": "Read the city’s own account of its acknowledgment and the scope of the municipal measure.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Abenaki Heritage at the Ethan Allen Homestead",
+      "associationType": "Burlington museum partnership and public history",
+      "period": "Present-day connection",
+      "sourceUrl": "https://ethanallenhomestead.org/history/abenaki-heritage/",
+      "sourceTitle": "Abenaki Heritage",
+      "sourcePublisher": "Ethan Allen Homestead Museum",
+      "supportingSourceUrls": [
+        "https://www.alnobaiwi.org/",
+        "https://www.alnobaiwi.org/blog/ke6fylrzd6q19g9j49mfz8fg4pp8h6",
+        "https://winooskiriver.org/human-history"
+      ],
+      "evidenceNote": "The Ethan Allen Homestead Museum in Burlington hosts cultural education with Alnôbaiwi. The groups describe exhibits and demonstrations in the Burlington Intervale.",
+      "reviewedScope": "Read the museum’s account of its partnership with Alnôbaiwi and the educational programs in Burlington.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Abenaki Land Link Project",
+      "associationType": "Food access and grower partnership",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.intervalecommunityfarm.com/blog/abenaki-land-link-project",
+      "sourceTitle": "Abenaki Land Link Project",
+      "sourcePublisher": "Intervale Community Farm",
+      "supportingSourceUrls": [
+        "https://www.nofavt.org/about/blog/processing-2022-harvest-abenaki-land-link-project",
+        "https://www.nofavt.org/events/abenaki-land-link-harvest-celebration",
+        "https://www.abenakihelpingabenaki.com/",
+        "https://www.alnobaiwi.org/"
+      ],
+      "evidenceNote": "The Vermont Abenaki Land Link Project connects growers and volunteers with food programs associated with Abenaki Helping Abenaki and partner organizations.",
+      "reviewedScope": "Read a participating farm’s account of the project, its partners and distribution plans.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Barton Community Forest",
+      "associationType": "Community land conservation and stewardship",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant",
+      "sourceTitle": "Nulhegan Abenaki Attain First Tribal Community Forest With OSI Grant",
+      "sourcePublisher": "Open Space Institute",
+      "supportingSourceUrls": [
+        "https://abenakitribe.org/resources/nulhegan-land/",
+        "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60",
+        "https://www.abenakihelpingabenaki.com/"
+      ],
+      "evidenceNote": "The Nulhegan Band and its partners established a 65-acre community forest in Barton in 2012. It is among the Vermont properties associated with Abenaki Helping Abenaki.",
+      "reviewedScope": "Read the December 2012 account of the 65-acre Barton project and the partners who supported it.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Wheelock Forest Stewardship",
+      "associationType": "Vermont woodland transfer and community stewardship",
+      "period": "Present-day connection",
+      "sourceUrl": "https://abenakitribe.org/resources/nulhegan-land/",
+      "sourceTitle": "Nulhegan Land",
+      "sourcePublisher": "Nulhegan Band of the Coosuk Abenaki Nation",
+      "supportingSourceUrls": [
+        "https://www.abenakihelpingabenaki.com/",
+        "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant"
+      ],
+      "evidenceNote": "The Nulhegan Band’s land page records an October 2023 gift of 354 wooded acres in Wheelock. It lists a separate acquisition history for the forest at Barton.",
+      "reviewedScope": "Compare the group’s own descriptions of its Barton, Wheelock and Cabot–Peacham properties and their dates.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Covenant Hills Land Return",
+      "associationType": "Vermont land transfer and stewardship",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.neumc.org/newsdetail/covenant-hills-camp-property-restored-to-abenaki-nation-19893362",
+      "sourceTitle": "Covenant Hills Camp Property Restored to Abenaki Nation",
+      "sourcePublisher": "New England Conference of the United Methodist Church",
+      "supportingSourceUrls": [
+        "https://abenakitribe.org/resources/nulhegan-land/",
+        "https://agriculture.vermont.gov/covenant-hills-land-restored-nulhegan-abenaki",
+        "https://www.abenakihelpingabenaki.com/"
+      ],
+      "evidenceNote": "In June 2026 the New England Conference of the United Methodist Church conveyed 270.5 acres of the former Covenant Hills camp in Cabot and Peacham to Abenaki Helping Abenaki.",
+      "reviewedScope": "Read the transferring organization’s June 2026 account of the deed to Abenaki Helping Abenaki and the following gathering.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Abenaki Land Access in Vermont",
+      "associationType": "Published land-use policies and stewardship",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.atowi.org/blog/vermont-land-trust-abenaki-land-access-agreement",
+      "sourceTitle": "Vermont Land Trust Abenaki Land Access Agreement",
+      "sourcePublisher": "Atowi Project",
+      "supportingSourceUrls": [
+        "https://www.winooskivt.gov/1646/Abenaki-Land-Acknowledgement",
+        "https://www.retreatfarm.org/whats-new/creativeplacemaking",
+        "https://elnuabenakitribe.org/"
+      ],
+      "evidenceNote": "Atowi publishes a Vermont Land Trust land-use statement concerning Abenaki cultural access. The City of Winooski has its own public record about land use on city property.",
+      "reviewedScope": "Read the public statement on access and stewardship as presented by Atowi and check its stated scope.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Wantastegok (West River)",
+      "associationType": "historical-site",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://brattleborowords.org/brattleboro-words-news/2019/07/words-on-the-water-stories-of-wantastegok-the-west-river-and-abenaki-presence/",
+      "sourceTitle": "Words on the Water: Stories of Wantastegok, the West River and Abenaki Presence",
+      "sourcePublisher": "Brattleboro Words Project",
+      "supportingSourceUrls": [
+        "https://brattleborowords.org/abenaki/",
+        "https://www.atowi.org/",
+        "https://www.retreatfarm.org/whats-new/creativeplacemaking",
+        "https://www.westfield.ma.edu/historical-journal/wp-content/uploads/2018/06/Bruchac-and-Thomas-winter-2006-combined.pdf#page=3"
+      ],
+      "evidenceNote": "Wantastegok is used in Brattleboro public history for the West River area, where the river meets the Connecticut River. The archives share attributed accounts of Abenaki relationships with these waters.",
+      "reviewedScope": "Read the 2019 program notice for the named contributors and their public interpretation of the river.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Fort Dummer",
+      "associationType": "historical-site",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://fpr.vermont.gov/fort-dummer-state-park",
+      "sourceTitle": "Fort Dummer State Park",
+      "sourcePublisher": "Vermont Department of Forests, Parks and Recreation",
+      "supportingSourceUrls": [
+        "https://bhs802.org/brattleboros-beginnings/",
+        "https://www.westfield.ma.edu/historical-journal/wp-content/uploads/2018/06/Bruchac-and-Thomas-winter-2006-combined.pdf#page=3",
+        "https://brattleborowords.org/brattleboro-words-news/2019/07/words-on-the-water-stories-of-wantastegok-the-west-river-and-abenaki-presence/"
+      ],
+      "evidenceNote": "Fort Dummer was an eighteenth-century colonial fort along the Connecticut River near present-day Brattleboro. Vermont’s state park bearing its name is a separate public site.",
+      "reviewedScope": "Distinguish the present state park from the historic fort for which it is named.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Lake Memphremagog",
+      "associationType": "Cross-border lake and Abenaki public history",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://www.ijc.org/en/watersheds/memphremagog",
+      "sourceTitle": "Lake Memphremagog",
+      "sourcePublisher": "International Joint Commission",
+      "supportingSourceUrls": [
+        "https://abenaki-edu.org/nebi-lake-memphremagog/",
+        "https://www.newportvthistory.org/new-page-4",
+        "https://gcnwa.com/en/history-of-the-nation/"
+      ],
+      "evidenceNote": "Lake Memphremagog crosses the Vermont–Québec border near Newport. It is linked in public education sources to Abenaki relationships with water and the wider homeland.",
+      "reviewedScope": "Use the binational commission’s map and overview for the lake and drainage shared by Vermont and Québec.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Mohican Homelands in Southwestern Vermont",
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://ces.williams.edu/files/2022/01/Showcasing-Pownal-Final-Report-1.pdf#page=14",
+      "sourceTitle": "Showcasing Pownal",
+      "sourcePublisher": "Williams College Center for Environmental Studies",
+      "supportingSourceUrls": [
+        "https://www.mohican.com/mohican-miles/",
+        "https://mohican-nsn.gov/wp-content/uploads/2025/07/the-stockbridge-munsee-community-band-of-mohicans-in-williamstown-1.pdf#page=5",
+        "https://www.poultneyhistoricalsociety.org/b"
+      ],
+      "evidenceNote": "The Hoosic and upper Hudson river country provides context for reading Mohican history near present-day southwestern Vermont. Local public histories discuss these relationships in places such as Pownal and Poultney.",
+      "reviewedScope": "Read the local historical interpretation and the limits the authors place on evidence of permanent settlement at Pownal.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Freedom and Unity: Abenaki Traditions",
+      "associationType": "Vermont History Museum exhibition and teaching resources",
+      "period": "Present-day connection",
+      "sourceUrl": "https://vermonthistory.org/freedom-unity-abenaki-traditions",
+      "sourceTitle": "Freedom and Unity: Abenaki Traditions",
+      "sourcePublisher": "Vermont Historical Society",
+      "supportingSourceUrls": [
+        "https://vermonthistory.org/freedom-unity-first-people",
+        "https://vermonthistory.org/history-kit-abenaki",
+        "https://abenakiart.org/category/abenaki-artists/",
+        "https://gcnwa.com/en/history-of-the-nation/"
+      ],
+      "evidenceNote": "The Freedom and Unity exhibition at the Vermont History Museum in Montpelier includes material on Abenaki traditions and early history in the region.",
+      "reviewedScope": "Read the museum’s exhibit notes on historical and continuing practices, with attention to named people and materials.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Abenaki Learning Resources in Vermont",
+      "associationType": "Curriculum, museums and primary sources",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.abenakieducationvt.org/before-you-start/",
+      "sourceTitle": "Before You Begin",
+      "sourcePublisher": "American Abenaki Curriculum",
+      "supportingSourceUrls": [
+        "https://www.abenakieducationvt.org/front-matter/illustrated-resources/",
+        "https://www.abenakieducationvt.org/front-matter/resources-by-keyword-and-grade/",
+        "https://abenaki-edu.org/about/",
+        "https://vermonthistory.org/history-kit-abenaki"
+      ],
+      "evidenceNote": "Teachers and independent readers can find Vermont Abenaki curriculum materials, museum resources and W8banaki-authored readings about the wider homeland.",
+      "reviewedScope": "Read the authors’ framing and audience guidance before choosing classroom material.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Vermont Eugenics Survey and State Apology",
+      "associationType": "Historical records and public accountability",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://legislature.vermont.gov/bill/status/2022/J.R.H.2",
+      "sourceTitle": "Joint Resolution J.R.H.2: Apology for Vermont’s Eugenics Movement",
+      "sourcePublisher": "Vermont General Assembly",
+      "supportingSourceUrls": [
+        "https://libraries.uvm.edu/research-guides/eugenics-vermont/primary_sources",
+        "https://www.uvm.edu/~eugenics/",
+        "https://www.vermontpublic.org/local-news/2023-02-09/uvm-officials-apologize-to-vt-state-recognized-tribes-while-odanak-reps-continue-to-denounce-them",
+        "https://abenakiheritage.org/"
+      ],
+      "evidenceNote": "Historical records and a 2021 legislative apology document Vermont’s support for eugenics, which harmed people classified by state and university institutions, including people identified as Indigenous.",
+      "reviewedScope": "Read the resolution, its scope and the date in the legislative history.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Vermont Truth and Reconciliation Commission",
+      "associationType": "State truth commission and public draft report",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://legislature.vermont.gov/bill/status/2022/H.96",
+      "sourceTitle": "H.96, Act 128: Vermont Truth and Reconciliation Commission",
+      "sourcePublisher": "Vermont General Assembly",
+      "supportingSourceUrls": [
+        "https://vtrc.vermont.gov/draft-report",
+        "https://vtrc.vermont.gov/truth-telling",
+        "https://vtdigger.org/2026/12/06/truth-and-reconciliation-report-captures-picture-of-atrocities-in-vermonts-history/",
+        "https://legislature.vermont.gov/bill/status/2022/J.R.H.2"
+      ],
+      "evidenceNote": "The Vermont Truth and Reconciliation Commission examines harms associated with state laws, policies and practices. Its work covers multiple affected groups and includes testimony connected with the state’s eugenics history.",
+      "reviewedScope": "Use the legislative record for the commission’s creation and scope.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-VT",
+      "name": "Coos on the Connecticut River",
+      "associationType": "historical-homeland",
+      "period": "Historical and present-day connections",
+      "sourceUrl": "https://gcnwa.com/en/history-of-the-nation/",
+      "sourceTitle": "History of the Nation",
+      "sourcePublisher": "Grand Conseil de la Nation Waban-Aki",
+      "supportingSourceUrls": [
+        "https://gcnwa.com/histoire-de-la-nation/",
+        "https://collections.dartmouth.edu/archive/text/occom/ctx/placeography/place0044.ocp.html",
+        "https://gcnwa.com/en/ndakina-office/",
+        "https://koasek.org/"
+      ],
+      "evidenceNote": "Across the Connecticut River from Haverhill, the Newbury area is associated with the historic W8banaki place name Coos.",
+      "reviewedScope": "Read the W8banaki account of settlements, rivers, displacement and continuity across today’s Vermont and Québec border.",
+      "reviewDate": "2026-12-13",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
     }
   ],
   "directoryRegionIds": [
@@ -84872,6 +85502,7 @@
     "CA-NS",
     "CA-NB",
     "US-ME",
-    "US-NH"
+    "US-NH",
+    "US-VT"
   ]
 }

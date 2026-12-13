@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 3649,
+    "selectedProfiles": 3675,
     "existingApache": 1,
-    "newProfileTreatments": 3648,
-    "newTreatmentsWithPhotographs": 3557,
+    "newProfileTreatments": 3674,
+    "newTreatmentsWithPhotographs": 3583,
     "decorativeTreatmentsAwaitingPhotographs": 91,
     "autoEnrolledThisBuild": []
   },
@@ -888,6 +888,61 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "vt-lake-champlain-bitawbagok-sentinel-2025-09-16",
+          "title": "Lake Champlain between Vermont and New York",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "An overhead view of Lake Champlain and its wooded shores",
+          "scope": "The central lake and shorelines in present-day Vermont and New York. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.lcmm.org/clean-water-act/a-brief-history/",
+              "title": "How We Got Here: A Brief History of People and Water"
+            },
+            {
+              "url": "https://gcnwa.com/en/history-of-the-nation/",
+              "title": "History of the Nation"
+            },
+            {
+              "url": "https://gcnwa.com/en/ndakina-office/",
+              "title": "Ndakina Office"
+            },
+            {
+              "url": "https://gcnwa.com/histoire-de-la-nation/",
+              "title": "Histoire de la Nation"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "lake-champlain-bitawbagok",
+            "abenaki"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-lake-champlain-bitawbagok-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-lake-champlain-bitawbagok-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 128036,
+              "sha256": "ec4b7037fc6a618680a7ec857d81148db57d1619737bc947bffab8b54d63d06c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 32333,
+              "sha256": "cf04adc170f3bfeab511f1e722b488f8e60ac708751ef4df60bd50c1f34abf63",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "nh-abenaki-indian-shop-and-camp-p1-2016",
           "title": "Historic Abenaki Indian Shop and Camp in Intervale",
           "creator": "Magicpiano",
@@ -991,11 +1046,11 @@
       ],
       "eligibilityBasis": "Published developed profile",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 2,
-        "used": 2
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:304;--profile-angle:-12deg;--profile-photo:url(\"../../assets/profile-visuals/nh-abenaki-indian-shop-and-camp-p1-2016.jpg\")",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:304;--profile-angle:-12deg;--profile-photo:url(\"../../assets/profile-visuals/vt-lake-champlain-bitawbagok-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -1018,7 +1073,8 @@
           "alt": "A gold-domed stone building with a columned entrance and snow on the lawn.",
           "scope": "The Vermont State House in Montpelier, where the Alliance lists a public program in April 2025.",
           "profileSlugs": [
-            "abenaki-alliance"
+            "abenaki-alliance",
+            "vermont-commission-on-native-american-affairs"
           ],
           "mediaType": "photograph",
           "rightsLabel": "CC BY 2.0",
@@ -1034,6 +1090,10 @@
             {
               "title": "Abenaki Alliance",
               "url": "https://www.abenakialliance.org/"
+            },
+            {
+              "url": "https://legislature.vermont.gov/statutes/fullchapter/01/023",
+              "title": "Title 1, Chapter 23: Native American Indian People"
             }
           ],
           "asset": "assets/profile-visuals/vt-montpelier-state-house-2009.jpg",
@@ -1084,7 +1144,8 @@
           "scope": "The Cranberry wetland at Missisquoi National Wildlife Refuge, shown as landscape context for the Swanton area.",
           "profileSlugs": [
             "abenaki-nation-of-missisquoi",
-            "abenaki-circle-of-courage-inc"
+            "abenaki-circle-of-courage-inc",
+            "missisquoi-national-wildlife-refuge"
           ],
           "mediaType": "photograph",
           "rightsLabel": "Public domain",
@@ -1100,6 +1161,10 @@
             {
               "title": "Abenaki Nation of Missisquoi",
               "url": "https://abenakination.com/"
+            },
+            {
+              "url": "https://www.fws.gov/refuge/missisquoi",
+              "title": "Missisquoi National Wildlife Refuge"
             }
           ],
           "asset": "assets/profile-visuals/vt-missisquoi-cranberry-wetland.jpg",
@@ -1223,13 +1288,69 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "vt-barton-community-forest-sentinel-2025-09-30",
+          "title": "Barton and Crystal Lake",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-30",
+          "alt": "A wide overhead view of Barton, Crystal Lake and the surrounding forested hills",
+          "scope": "The Barton landscape around Crystal Lake, providing context for the community forest described in the guide. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TYQ_20250930_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant",
+              "title": "Nulhegan Abenaki Attain First Tribal Community Forest With OSI Grant"
+            },
+            {
+              "url": "https://abenakitribe.org/resources/nulhegan-land/",
+              "title": "Nulhegan Land"
+            },
+            {
+              "url": "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60",
+              "title": "Handbook for Vermont Conservation Commissions"
+            },
+            {
+              "url": "https://www.abenakihelpingabenaki.com/",
+              "title": "Abenaki Helping Abenaki"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "barton-community-forest",
+            "abenaki-helping-abenaki"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-barton-community-forest-sentinel-2025-09-30.jpg",
+          "cardAsset": "assets/profile-visuals/vt-barton-community-forest-sentinel-2025-09-30-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 203896,
+              "sha256": "5423db36d31f3899fd0f6e95a239265d0ea211f162b934827a70b815af8837f7",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 51880,
+              "sha256": "224f7869504e75b454e19e8b12cc020b1d6f925ef4af165ac51a10c68b7df1f8",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "vt-barton-crystal-lake",
           "title": "Crystal Lake in Barton",
           "alt": "A wooded hillside across Crystal Lake under an overcast sky.",
           "scope": "Crystal Lake in Barton, Vermont, shown as town context for the documented Nulhegan community forest project.",
           "profileSlugs": [
             "nulhegan-abenaki-band-of-the-coosuk-abenaki-nation",
-            "abenaki-helping-abenaki"
+            "abenaki-helping-abenaki",
+            "barton-community-forest"
           ],
           "mediaType": "photograph",
           "rightsLabel": "CC BY 2.0",
@@ -1249,6 +1370,10 @@
             {
               "title": "Conservation Commission Handbook: Nulheganaki Tribal Forest",
               "url": "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60"
+            },
+            {
+              "url": "https://abenakitribe.org/resources/nulhegan-land/",
+              "title": "Nulhegan Land"
             }
           ],
           "asset": "assets/profile-visuals/vt-barton-crystal-lake.jpg",
@@ -1317,11 +1442,215 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:246;--profile-angle:70deg;--profile-photo:url(\"../../assets/profile-visuals/vt-barton-community-forest-sentinel-2025-09-30.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "abenaki-heritage-at-the-ethan-allen-homestead",
+      "name": "Abenaki Heritage at the Ethan Allen Homestead",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 109,
+      "angle": -22,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-abenaki-heritage-at-the-ethan-allen-homes-p9-2009",
+          "title": "Ethan Allen Homestead Museum in Burlington",
+          "creator": "Mfwills, crop by Beyond My Ken",
+          "date": "2009",
+          "alt": "A red wooden homestead and wagon beside a lawn and trees",
+          "scope": "The museum’s homestead building in Burlington. The linked guides describe the museum’s Abenaki heritage programs. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Mfwills, crop by Beyond My Ken · CC BY-SA 3.0",
+          "cardCredit": "Mfwills, crop by Beyond My Ken · CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:EthanAllenHomestead_crop.JPG",
+          "contextSources": [
+            {
+              "url": "https://ethanallenhomestead.org/history/abenaki-heritage/",
+              "title": "Abenaki Heritage"
+            },
+            {
+              "url": "https://www.alnobaiwi.org/",
+              "title": "Alnôbaiwi"
+            },
+            {
+              "url": "https://www.alnobaiwi.org/blog/ke6fylrzd6q19g9j49mfz8fg4pp8h6",
+              "title": "Abenaki: The First People Exhibition Opening"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "abenaki-heritage-at-the-ethan-allen-homestead"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/vt-abenaki-heritage-at-the-ethan-allen-homes-p9-2009.jpg",
+          "cardAsset": "assets/profile-visuals/vt-abenaki-heritage-at-the-ethan-allen-homes-p9-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 609,
+              "bytes": 269441,
+              "sha256": "fbba9e62bc2f8c915f1da9724366f78fea65b3bc9ac3f4db8f03453d91754736",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/EthanAllenHomestead_crop.JPG/960px-EthanAllenHomestead_crop.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 317,
+              "bytes": 74932,
+              "sha256": "b0187e2bc5b883d5b20ddb85fd0fc9b3d39192261094b839479843fc77c6211d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/EthanAllenHomestead_crop.JPG/500px-EthanAllenHomestead_crop.JPG"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
         "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:109;--profile-angle:-22deg;--profile-photo:url(\"../../assets/profile-visuals/vt-abenaki-heritage-at-the-ethan-allen-homes-p9-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "abenaki-heritage-weekend-at-lake-champlain",
+      "name": "Abenaki Heritage Weekend at Lake Champlain",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 14,
+      "angle": 41,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "vt-lake-champlain-maritime-museum-sentinel-2025-08-21",
+          "title": "Basin Harbor on Lake Champlain",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-21",
+          "alt": "A satellite view of Lake Champlain’s shore near Basin Harbor, with farms and wooded bays",
+          "scope": "The Basin Harbor area on the Vermont shore of the lake, where the Maritime Museum is based. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TXP_20250821_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.lcmm.org/about/",
+              "title": "About Lake Champlain Maritime Museum"
+            },
+            {
+              "url": "https://www.lcmm.org/our-commitment-to-abenaki-neighbors/",
+              "title": "Our Commitment to Our Abenaki Neighbors"
+            },
+            {
+              "url": "https://www.lcmm.org/practicing-allyship/",
+              "title": "Practicing Allyship with Abenaki Communities"
+            },
+            {
+              "url": "https://abenakiart.org/event/abenaki-heritage-weekend-2026/",
+              "title": "Abenaki Heritage Weekend 2026"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "lake-champlain-maritime-museum",
+            "abenaki-heritage-weekend-at-lake-champlain"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-lake-champlain-maritime-museum-sentinel-2025-08-21.jpg",
+          "cardAsset": "assets/profile-visuals/vt-lake-champlain-maritime-museum-sentinel-2025-08-21-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 164844,
+              "sha256": "bfe89daa449af6b5f84925597d1405b8058782c7a93554c0c3100c3a333f2e5b",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XP/2025/8/S2A_18TXP_20250821_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 45093,
+              "sha256": "378fc11ddc33e4d81322e205e31a01f0e761518832b287da92f09543b89713ef",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XP/2025/8/S2A_18TXP_20250821_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
+          "id": "vt-basin-harbor-museum-area",
+          "title": "Lake Champlain Maritime Museum area",
+          "alt": "Aerial view of farm fields, trees, buildings, and part of the Lake Champlain shore around Basin Harbor Road.",
+          "scope": "The area around Lake Champlain Maritime Museum, a venue for Abenaki Heritage Weekend. USDA aerial photography from 2023.",
+          "profileSlugs": [
+            "vermont-abenaki-artists-association",
+            "lake-champlain-maritime-museum",
+            "abenaki-heritage-weekend-at-lake-champlain"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-73.361517%2C44.193614%2C-73.351917%2C44.199814&bboxSR=4326&imageSR=3857&size=1340%2C1220&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B203892%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "creator": "USDA National Agriculture Imagery Program / USGS National Map",
+          "date": "2023",
+          "reviewedAt": "2026-12-04",
+          "credit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "Abenaki Heritage Weekend at Lake Champlain Maritime Museum",
+              "url": "https://www.lcmm.org/wp-content/uploads/2024/06/Abenaki-Heritage-Weekend-at-Lake-Champlain-Maritime-Museum-June-29-30-Press-Release-2024.pdf#page=1"
+            },
+            {
+              "url": "https://www.lcmm.org/about/",
+              "title": "About Lake Champlain Maritime Museum"
+            },
+            {
+              "url": "https://abenakiart.org/event/abenaki-heritage-weekend-2026/",
+              "title": "Abenaki Heritage Weekend 2026"
+            }
+          ],
+          "asset": "assets/profile-visuals/vt-basin-harbor-museum-area.jpg",
+          "cardAsset": "assets/profile-visuals/vt-basin-harbor-museum-area-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 1202,
+              "bytes": 382071,
+              "sha256": "1d9850b0856d37686b4a162e176d34525b8fd3dc1e5238df160560f5b978b82d"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 619,
+              "bytes": 107205,
+              "sha256": "19a15acf759f795cfa0c3b43d5198f706add82e52c9720da60c642d298b7643c"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
         "available": 2,
         "used": 2
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:246;--profile-angle:70deg;--profile-photo:url(\"../../assets/profile-visuals/vt-barton-crystal-lake.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:14;--profile-angle:41deg;--profile-photo:url(\"../../assets/profile-visuals/vt-lake-champlain-maritime-museum-sentinel-2025-08-21.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -1406,6 +1735,233 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:275;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/nh-abenaki-indian-shop-and-camp-p1-2016.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "abenaki-land-access-in-vermont",
+      "name": "Abenaki Land Access in Vermont",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 135,
+      "angle": -19,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16",
+          "title": "The Winooski River and Lake Champlain",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "An overhead view of the river entering Lake Champlain through the land north of Burlington",
+          "scope": "The lower Winooski River, its outlet and the Lake Champlain shoreline. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.winooskivt.gov/1646/Abenaki-Land-Acknowledgement",
+              "title": "Abenaki Land Acknowledgement and Land Use Rights"
+            },
+            {
+              "url": "https://winooskiriver.org/human-history",
+              "title": "Human History"
+            },
+            {
+              "url": "https://www.winooskinrcd.org/watershed",
+              "title": "Watershed"
+            },
+            {
+              "url": "https://www.atowi.org/blog/vermont-land-trust-abenaki-land-access-agreement",
+              "title": "Vermont Land Trust Abenaki Land Access Agreement"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "winooski-river-and-burlington-intervale",
+            "abenaki-land-access-in-vermont"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 146456,
+              "sha256": "134f1b62109df6442df6d1780b99aff84a8539daf7a641b78b3a8bee3496d025",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 40562,
+              "sha256": "794655351a563f8b6378eb11d98785212fd4cac0761d0251e760ccac5c8ea2c1",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:135;--profile-angle:-19deg;--profile-photo:url(\"../../assets/profile-visuals/vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "abenaki-land-link-project",
+      "name": "Abenaki Land Link Project",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 337,
+      "angle": 32,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "vt-abenaki-land-link-project-sentinel-2025-09-16",
+          "title": "Burlington’s Intervale and the Winooski River",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "An overhead view of green fields and river bends beside Burlington neighborhoods",
+          "scope": "Burlington’s Intervale. Intervale Community Farm is one of the growers whose account appears in the guide. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.intervalecommunityfarm.com/blog/abenaki-land-link-project",
+              "title": "Abenaki Land Link Project"
+            },
+            {
+              "url": "https://www.nofavt.org/about/blog/processing-2022-harvest-abenaki-land-link-project",
+              "title": "Processing the 2022 Harvest for the Abenaki Land Link Project"
+            },
+            {
+              "url": "https://www.nofavt.org/events/abenaki-land-link-harvest-celebration",
+              "title": "Abenaki Land Link Harvest Celebration"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "abenaki-land-link-project"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-abenaki-land-link-project-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-abenaki-land-link-project-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 204965,
+              "sha256": "1127e1643e80b47be3a74f204b62abd40c19cee0860812ca8d0ffa964b5a7f80",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 61030,
+              "sha256": "063666cd959df1ea6ad40ca867e995a988ce27df9c95d08c33c0220c0df60c23",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:337;--profile-angle:32deg;--profile-photo:url(\"../../assets/profile-visuals/vt-abenaki-land-link-project-sentinel-2025-09-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "abenaki-learning-resources-in-vermont",
+      "name": "Abenaki Learning Resources in Vermont",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 169,
+      "angle": -59,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "vt-abenaki-learning-resources-in-vermont-sentinel-2025-09-16",
+          "title": "Montpelier and the Winooski River",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "A satellite view of Montpelier’s buildings and streets around the river",
+          "scope": "Montpelier, the city where the Vermont History Museum presents Freedom and Unity. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.abenakieducationvt.org/before-you-start/",
+              "title": "Before You Begin"
+            },
+            {
+              "url": "https://www.abenakieducationvt.org/front-matter/illustrated-resources/",
+              "title": "Illustrated Resources by Type"
+            },
+            {
+              "url": "https://www.abenakieducationvt.org/front-matter/resources-by-keyword-and-grade/",
+              "title": "Resources by Subject Area with Grade Levels"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "abenaki-learning-resources-in-vermont"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-abenaki-learning-resources-in-vermont-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-abenaki-learning-resources-in-vermont-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 172841,
+              "sha256": "b116a8a59c8879eb10eb6fb65ca32f5ab50c821a7887b5057121bcfd0cd3bcb4",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 46746,
+              "sha256": "c7a91d9bdc429414ccc9e39cae053dee10ed6c2884abe19e9045733d20aaf95c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:169;--profile-angle:-59deg;--profile-photo:url(\"../../assets/profile-visuals/vt-abenaki-learning-resources-in-vermont-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -1498,13 +2054,69 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "vt-missisquoi-river-and-bay-sentinel-2025-09-16",
+          "title": "Missisquoi Bay and the lower river",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "A satellite view of the Missisquoi delta, fields and wooded shores around the bay",
+          "scope": "The river, delta and bay near the present Vermont–Québec border. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://gcnwa.com/en/history-of-the-nation/",
+              "title": "History of the Nation"
+            },
+            {
+              "url": "https://abenakination.com/missisquoi-history",
+              "title": "Missisquoi History"
+            },
+            {
+              "url": "https://www.fws.gov/refuge/missisquoi",
+              "title": "Missisquoi National Wildlife Refuge"
+            },
+            {
+              "url": "https://abenakination.com/",
+              "title": "Abenaki Nation of Missisquoi"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "missisquoi-river-and-bay",
+            "abenaki-nation-of-missisquoi"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-missisquoi-river-and-bay-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-missisquoi-river-and-bay-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 165855,
+              "sha256": "1017ebf8b70c8443a280f6d41712bb4ebda797b868f8190ac7cad147faed1625",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 43938,
+              "sha256": "3049d5803b2c917877f5b1c4e3759396a8103baf613a8ad9f63c4c9052b2a294",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "vt-missisquoi-cranberry-wetland",
           "title": "Missisquoi National Wildlife Refuge",
           "alt": "A wetland bordered by trees in fall color.",
           "scope": "The Cranberry wetland at Missisquoi National Wildlife Refuge, shown as landscape context for the Swanton area.",
           "profileSlugs": [
             "abenaki-nation-of-missisquoi",
-            "abenaki-circle-of-courage-inc"
+            "abenaki-circle-of-courage-inc",
+            "missisquoi-national-wildlife-refuge"
           ],
           "mediaType": "photograph",
           "rightsLabel": "Public domain",
@@ -1520,6 +2132,10 @@
             {
               "title": "Abenaki Nation of Missisquoi",
               "url": "https://abenakination.com/"
+            },
+            {
+              "url": "https://www.fws.gov/refuge/missisquoi",
+              "title": "Missisquoi National Wildlife Refuge"
             }
           ],
           "asset": "assets/profile-visuals/vt-missisquoi-cranberry-wetland.jpg",
@@ -1542,11 +2158,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:187;--profile-angle:-12deg;--profile-photo:url(\"../../assets/profile-visuals/vt-missisquoi-cranberry-wetland.jpg\")",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:187;--profile-angle:-12deg;--profile-photo:url(\"../../assets/profile-visuals/vt-missisquoi-river-and-bay-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -17488,6 +18104,136 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:215;--profile-angle:-9deg;--profile-photo:url(\"../../assets/profile-visuals/on-gap-photo-barrie-southsimcoe-metis-council.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "barton-community-forest",
+      "name": "Barton Community Forest",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 271,
+      "angle": 63,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "vt-barton-community-forest-sentinel-2025-09-30",
+          "title": "Barton and Crystal Lake",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-30",
+          "alt": "A wide overhead view of Barton, Crystal Lake and the surrounding forested hills",
+          "scope": "The Barton landscape around Crystal Lake, providing context for the community forest described in the guide. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TYQ_20250930_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant",
+              "title": "Nulhegan Abenaki Attain First Tribal Community Forest With OSI Grant"
+            },
+            {
+              "url": "https://abenakitribe.org/resources/nulhegan-land/",
+              "title": "Nulhegan Land"
+            },
+            {
+              "url": "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60",
+              "title": "Handbook for Vermont Conservation Commissions"
+            },
+            {
+              "url": "https://www.abenakihelpingabenaki.com/",
+              "title": "Abenaki Helping Abenaki"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "barton-community-forest",
+            "abenaki-helping-abenaki"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-barton-community-forest-sentinel-2025-09-30.jpg",
+          "cardAsset": "assets/profile-visuals/vt-barton-community-forest-sentinel-2025-09-30-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 203896,
+              "sha256": "5423db36d31f3899fd0f6e95a239265d0ea211f162b934827a70b815af8837f7",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 51880,
+              "sha256": "224f7869504e75b454e19e8b12cc020b1d6f925ef4af165ac51a10c68b7df1f8",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
+          "id": "vt-barton-crystal-lake",
+          "title": "Crystal Lake in Barton",
+          "alt": "A wooded hillside across Crystal Lake under an overcast sky.",
+          "scope": "Crystal Lake in Barton, Vermont, shown as town context for the documented Nulhegan community forest project.",
+          "profileSlugs": [
+            "nulhegan-abenaki-band-of-the-coosuk-abenaki-nation",
+            "abenaki-helping-abenaki",
+            "barton-community-forest"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crystal_Lake,_Vermont,_August_2010.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Crystal_Lake%2C_Vermont%2C_August_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Kim Woodbridge",
+          "date": "2010-08-23",
+          "reviewedAt": "2026-12-04",
+          "credit": "Kim Woodbridge / Wikimedia Commons · CC BY 2.0 (resized)",
+          "cardCredit": "Kim Woodbridge / Wikimedia Commons · CC BY 2.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Nulhegan Abenaki Attain First Tribal Community Forest With OSI Grant",
+              "url": "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant"
+            },
+            {
+              "title": "Conservation Commission Handbook: Nulheganaki Tribal Forest",
+              "url": "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60"
+            },
+            {
+              "url": "https://abenakitribe.org/resources/nulhegan-land/",
+              "title": "Nulhegan Land"
+            }
+          ],
+          "asset": "assets/profile-visuals/vt-barton-crystal-lake.jpg",
+          "cardAsset": "assets/profile-visuals/vt-barton-crystal-lake-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 990,
+              "bytes": 274918,
+              "sha256": "6f29d1ead7dbc5e05ac954cf6575099f27336367fb52f4ce646b385f1c4c4878"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 74118,
+              "sha256": "c3268148904506709677d0112056bc7f99d3768aaba11c05f41647ea09e11f0c"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:271;--profile-angle:63deg;--profile-photo:url(\"../../assets/profile-visuals/vt-barton-community-forest-sentinel-2025-09-30.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -38246,6 +38992,130 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "chimney-point",
+      "name": "Chimney Point",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 275,
+      "angle": 24,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "vt-chimney-point-p6-2014",
+          "title": "Chimney Point State Historic Site and the lake",
+          "creator": "Zeph77",
+          "date": "2014",
+          "alt": "A green lawn and the lakeshore with the Chimney Point buildings and Lake Champlain Bridge",
+          "scope": "The present-day historic site and bridge crossing at Chimney Point. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Zeph77 · CC BY-SA 4.0",
+          "cardCredit": "Zeph77 · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimney_Point%2C_Vermont.JPG",
+          "contextSources": [
+            {
+              "url": "https://historicsites.vermont.gov/chimney-point/exhibits",
+              "title": "Chimney Point Exhibits"
+            },
+            {
+              "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/HP/Resources_Rules/Digging_Into_Archaeology/Lake_Champlain_Voyages_of_Discovery.pdf#page=11",
+              "title": "Lake Champlain: Voyages of Discovery"
+            },
+            {
+              "url": "https://www.lcmm.org/explore/lake-champlain-history/native-american-occupation-prehistoric-1609/",
+              "title": "Native American Occupation Before 1609"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "chimney-point"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/vt-chimney-point-p6-2014.jpg",
+          "cardAsset": "assets/profile-visuals/vt-chimney-point-p6-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 213511,
+              "sha256": "ebafd4006b386cb0a2c966bee2af4f4d34e6b7b7e982afc7706c1d5167a443ea",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chimney_Point%2C_Vermont.JPG/960px-Chimney_Point%2C_Vermont.JPG"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 56373,
+              "sha256": "b9183b15fa855a60669244fd6b01914e71f2653dab872edb8bd841a0db80e7d7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chimney_Point%2C_Vermont.JPG/500px-Chimney_Point%2C_Vermont.JPG"
+            }
+          }
+        },
+        {
+          "id": "vt-chimney-point-sentinel-2025-08-21",
+          "title": "Lake Champlain at Chimney Point",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-21",
+          "alt": "An overhead view of a narrows between the Vermont and New York shorelines",
+          "scope": "The lake near Chimney Point, with present-day New York across the water. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TXP_20250821_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://historicsites.vermont.gov/chimney-point/exhibits",
+              "title": "Chimney Point Exhibits"
+            },
+            {
+              "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/HP/Resources_Rules/Digging_Into_Archaeology/Lake_Champlain_Voyages_of_Discovery.pdf#page=11",
+              "title": "Lake Champlain: Voyages of Discovery"
+            },
+            {
+              "url": "https://www.lcmm.org/explore/lake-champlain-history/native-american-occupation-prehistoric-1609/",
+              "title": "Native American Occupation Before 1609"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "chimney-point"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-chimney-point-sentinel-2025-08-21.jpg",
+          "cardAsset": "assets/profile-visuals/vt-chimney-point-sentinel-2025-08-21-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 160604,
+              "sha256": "ef6395346ffdb1b0c767079a210731dc96ab28cc4b939e4e73454b328e829a88",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XP/2025/8/S2A_18TXP_20250821_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 46070,
+              "sha256": "8ec6d472fba1e53a2f11cef0458a4bd7108c446febdd660a825e0152b85e826e",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XP/2025/8/S2A_18TXP_20250821_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:275;--profile-angle:24deg;--profile-photo:url(\"../../assets/profile-visuals/vt-chimney-point-p6-2014.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "chimney-rock-national-monument",
       "name": "Chimney Rock National Monument",
       "originalId": null,
@@ -45831,6 +46701,56 @@
       "composition": "wash",
       "images": [
         {
+          "id": "vt-coos-on-the-connecticut-river-sentinel-2025-08-21",
+          "title": "The Connecticut River near Newbury",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-21",
+          "alt": "An overhead view of the Connecticut River curving through fields and woods near Newbury",
+          "scope": "The Connecticut River between the Newbury, Vermont, and Haverhill, New Hampshire, areas. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TYP_20250821_1_L2A",
+          "contextSources": [
+            {
+              "url": "https://gcnwa.com/en/history-of-the-nation/",
+              "title": "History of the Nation"
+            },
+            {
+              "url": "https://gcnwa.com/histoire-de-la-nation/",
+              "title": "Histoire de la Nation"
+            },
+            {
+              "url": "https://collections.dartmouth.edu/archive/text/occom/ctx/placeography/place0044.ocp.html",
+              "title": "Coos"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "coos-on-the-connecticut-river"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-coos-on-the-connecticut-river-sentinel-2025-08-21.jpg",
+          "cardAsset": "assets/profile-visuals/vt-coos-on-the-connecticut-river-sentinel-2025-08-21-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 192570,
+              "sha256": "f1cd4fe97f6655888eedcfa3f7ce491ae61ed18ee36be2eb8f90c72fe9344baf",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YP/2025/8/S2A_18TYP_20250821_1_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 49065,
+              "sha256": "4dd06f504bbec4e1b40df9e6d39a23254402d837284caa888be7b7718f192541",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YP/2025/8/S2A_18TYP_20250821_1_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "nh-coos-on-the-connecticut-river-sentinel-2025-08-21",
           "title": "The Connecticut River near Haverhill and Newbury",
           "creator": "Contains modified Copernicus Sentinel data 2025",
@@ -45884,10 +46804,10 @@
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:134;--profile-angle:-69deg;--profile-photo:url(\"../../assets/profile-visuals/nh-coos-on-the-connecticut-river-sentinel-2025-08-21.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:134;--profile-angle:-69deg;--profile-photo:url(\"../../assets/profile-visuals/vt-coos-on-the-connecticut-river-sentinel-2025-08-21.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -47224,6 +48144,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:146;--profile-angle:13deg;--profile-photo:url(\"../../assets/profile-visuals/la-coushatta-tribe-of-louisiana-aerial.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "covenant-hills-land-return",
+      "name": "Covenant Hills Land Return",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 135,
+      "angle": -4,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "vt-covenant-hills-land-return-sentinel-2025-09-30",
+          "title": "Cabot and Peacham hill country",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-30",
+          "alt": "A wide overhead view of wooded hills, ponds and fields in central Vermont",
+          "scope": "A regional view of the wooded Cabot and Peacham area. The image shows the surrounding landscape. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TYQ_20250930_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.neumc.org/newsdetail/covenant-hills-camp-property-restored-to-abenaki-nation-19893362",
+              "title": "Covenant Hills Camp Property Restored to Abenaki Nation"
+            },
+            {
+              "url": "https://abenakitribe.org/resources/nulhegan-land/",
+              "title": "Nulhegan Land"
+            },
+            {
+              "url": "https://agriculture.vermont.gov/covenant-hills-land-restored-nulhegan-abenaki",
+              "title": "Covenant Hills Land Restored to the Nulhegan Abenaki"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "covenant-hills-land-return"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-covenant-hills-land-return-sentinel-2025-09-30.jpg",
+          "cardAsset": "assets/profile-visuals/vt-covenant-hills-land-return-sentinel-2025-09-30-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 228731,
+              "sha256": "9750fcb2bc274f7458ff54d0825ab9103100404ec0b98e4408207a4bb576a723",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 56454,
+              "sha256": "7c79e18cc603ad96c6383434e53534fcf8b9be0df1af8b145135d384385439c0",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:135;--profile-angle:-4deg;--profile-photo:url(\"../../assets/profile-visuals/vt-covenant-hills-land-return-sentinel-2025-09-30.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -63358,6 +64352,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "fort-dummer",
+      "name": "Fort Dummer",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 289,
+      "angle": -69,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "vt-fort-dummer-sentinel-2025-09-28",
+          "title": "Connecticut River south of Brattleboro",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-28",
+          "alt": "A satellite view of the river, surrounding woods and developed land south of Brattleboro",
+          "scope": "The regional Connecticut River landscape around the present Fort Dummer State Park. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TXN_20250928_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://fpr.vermont.gov/fort-dummer-state-park",
+              "title": "Fort Dummer State Park"
+            },
+            {
+              "url": "https://bhs802.org/brattleboros-beginnings/",
+              "title": "Brattleboro’s Beginnings"
+            },
+            {
+              "url": "https://www.westfield.ma.edu/historical-journal/wp-content/uploads/2018/06/Bruchac-and-Thomas-winter-2006-combined.pdf#page=3",
+              "title": "Locating ‘Wissatinnewag’ in John Pynchon’s Letter of 1663"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "fort-dummer"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-fort-dummer-sentinel-2025-09-28.jpg",
+          "cardAsset": "assets/profile-visuals/vt-fort-dummer-sentinel-2025-09-28-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 187969,
+              "sha256": "bbc57e0f188739dcd9b2476feb65a7d90d3e8213f83c799868bd4621e0fe3ee5",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250928_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 49498,
+              "sha256": "38bc2d52f18d86a7cd3273c80bead1f37cc8abf1383fdc29abac9feead42a9b2",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250928_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:289;--profile-angle:-69deg;--profile-photo:url(\"../../assets/profile-visuals/vt-fort-dummer-sentinel-2025-09-28.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "fort-edmonton-metis-district",
       "name": "Fort Edmonton Métis District",
       "originalId": null,
@@ -66904,6 +67972,80 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:163;--profile-angle:-20deg;--profile-photo:url(\"../../assets/profile-visuals/bc-fraser-valley-metis-association-p38-2010.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "freedom-and-unity-abenaki-traditions",
+      "name": "Freedom and Unity: Abenaki Traditions",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 19,
+      "angle": 47,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "vt-freedom-and-unity-abenaki-traditions-p19-2022",
+          "title": "The Pavilion in Montpelier",
+          "creator": "Farragutful",
+          "date": "2022",
+          "alt": "The Vermont History Museum’s ornate Pavilion building on State Street",
+          "scope": "The Pavilion in Montpelier houses the Vermont History Museum, where Freedom and Unity is presented. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Farragutful · CC BY-SA 4.0",
+          "cardCredit": "Farragutful · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pavilion_01.jpg",
+          "contextSources": [
+            {
+              "url": "https://vermonthistory.org/freedom-unity-abenaki-traditions",
+              "title": "Freedom and Unity: Abenaki Traditions"
+            },
+            {
+              "url": "https://vermonthistory.org/freedom-unity-first-people",
+              "title": "Freedom and Unity: First People"
+            },
+            {
+              "url": "https://vermonthistory.org/history-kit-abenaki",
+              "title": "History Kit: Abenaki in Vermont"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "freedom-and-unity-abenaki-traditions"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/vt-freedom-and-unity-abenaki-traditions-p19-2022.jpg",
+          "cardAsset": "assets/profile-visuals/vt-freedom-and-unity-abenaki-traditions-p19-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 214757,
+              "sha256": "f5fe3d38b2f25faac662b7a1b49bab666816987ef96db3681ab8b1210d85a452",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Pavilion_01.jpg/960px-The_Pavilion_01.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 64257,
+              "sha256": "c4525434f82c2c793a159838dd6fe8bcc9c2f0130a2a207bf0ab2b99db3d6a38",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Pavilion_01.jpg/500px-The_Pavilion_01.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:19;--profile-angle:47deg;--profile-photo:url(\"../../assets/profile-visuals/vt-freedom-and-unity-abenaki-traditions-p19-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -105375,6 +106517,265 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "lake-champlain-bitawbagok",
+      "name": "Lake Champlain (Bitawbagok)",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 158,
+      "angle": -16,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "vt-lake-champlain-bitawbagok-p12-2022",
+          "title": "Lake Champlain from Burlington",
+          "creator": "Farragutful",
+          "date": "2022",
+          "alt": "Lake Champlain beneath broken clouds with the Adirondack Mountains on the horizon",
+          "scope": "A view across Lake Champlain from Burlington toward the Adirondacks. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Farragutful · CC BY-SA 4.0",
+          "cardCredit": "Farragutful · CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Champlain_from_Burlington%2C_Vermont.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.lcmm.org/clean-water-act/a-brief-history/",
+              "title": "How We Got Here: A Brief History of People and Water"
+            },
+            {
+              "url": "https://gcnwa.com/en/history-of-the-nation/",
+              "title": "History of the Nation"
+            },
+            {
+              "url": "https://gcnwa.com/en/ndakina-office/",
+              "title": "Ndakina Office"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "lake-champlain-bitawbagok"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/vt-lake-champlain-bitawbagok-p12-2022.jpg",
+          "cardAsset": "assets/profile-visuals/vt-lake-champlain-bitawbagok-p12-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 195028,
+              "sha256": "fe25e322d2bcab96620e88a20ff46776e2beb137c3fc6611a777f7e344bee1b6",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lake_Champlain_from_Burlington%2C_Vermont.jpg/960px-Lake_Champlain_from_Burlington%2C_Vermont.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 55657,
+              "sha256": "88cc78a62785d3a27c6867a62ebe4d5ce278b032a8653edd9539b3f9a9f51cff",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lake_Champlain_from_Burlington%2C_Vermont.jpg/500px-Lake_Champlain_from_Burlington%2C_Vermont.jpg"
+            }
+          }
+        },
+        {
+          "id": "vt-lake-champlain-bitawbagok-sentinel-2025-09-16",
+          "title": "Lake Champlain between Vermont and New York",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "An overhead view of Lake Champlain and its wooded shores",
+          "scope": "The central lake and shorelines in present-day Vermont and New York. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.lcmm.org/clean-water-act/a-brief-history/",
+              "title": "How We Got Here: A Brief History of People and Water"
+            },
+            {
+              "url": "https://gcnwa.com/en/history-of-the-nation/",
+              "title": "History of the Nation"
+            },
+            {
+              "url": "https://gcnwa.com/en/ndakina-office/",
+              "title": "Ndakina Office"
+            },
+            {
+              "url": "https://gcnwa.com/histoire-de-la-nation/",
+              "title": "Histoire de la Nation"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "lake-champlain-bitawbagok",
+            "abenaki"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-lake-champlain-bitawbagok-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-lake-champlain-bitawbagok-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 128036,
+              "sha256": "ec4b7037fc6a618680a7ec857d81148db57d1619737bc947bffab8b54d63d06c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 32333,
+              "sha256": "cf04adc170f3bfeab511f1e722b488f8e60ac708751ef4df60bd50c1f34abf63",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:158;--profile-angle:-16deg;--profile-photo:url(\"../../assets/profile-visuals/vt-lake-champlain-bitawbagok-p12-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "lake-champlain-maritime-museum",
+      "name": "Lake Champlain Maritime Museum",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 92,
+      "angle": 21,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "vt-lake-champlain-maritime-museum-sentinel-2025-08-21",
+          "title": "Basin Harbor on Lake Champlain",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-21",
+          "alt": "A satellite view of Lake Champlain’s shore near Basin Harbor, with farms and wooded bays",
+          "scope": "The Basin Harbor area on the Vermont shore of the lake, where the Maritime Museum is based. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TXP_20250821_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.lcmm.org/about/",
+              "title": "About Lake Champlain Maritime Museum"
+            },
+            {
+              "url": "https://www.lcmm.org/our-commitment-to-abenaki-neighbors/",
+              "title": "Our Commitment to Our Abenaki Neighbors"
+            },
+            {
+              "url": "https://www.lcmm.org/practicing-allyship/",
+              "title": "Practicing Allyship with Abenaki Communities"
+            },
+            {
+              "url": "https://abenakiart.org/event/abenaki-heritage-weekend-2026/",
+              "title": "Abenaki Heritage Weekend 2026"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "lake-champlain-maritime-museum",
+            "abenaki-heritage-weekend-at-lake-champlain"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-lake-champlain-maritime-museum-sentinel-2025-08-21.jpg",
+          "cardAsset": "assets/profile-visuals/vt-lake-champlain-maritime-museum-sentinel-2025-08-21-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 164844,
+              "sha256": "bfe89daa449af6b5f84925597d1405b8058782c7a93554c0c3100c3a333f2e5b",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XP/2025/8/S2A_18TXP_20250821_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 45093,
+              "sha256": "378fc11ddc33e4d81322e205e31a01f0e761518832b287da92f09543b89713ef",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XP/2025/8/S2A_18TXP_20250821_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
+          "id": "vt-basin-harbor-museum-area",
+          "title": "Lake Champlain Maritime Museum area",
+          "alt": "Aerial view of farm fields, trees, buildings, and part of the Lake Champlain shore around Basin Harbor Road.",
+          "scope": "The area around Lake Champlain Maritime Museum, a venue for Abenaki Heritage Weekend. USDA aerial photography from 2023.",
+          "profileSlugs": [
+            "vermont-abenaki-artists-association",
+            "lake-champlain-maritime-museum",
+            "abenaki-heritage-weekend-at-lake-champlain"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain (U.S.)",
+          "rightsUrl": "https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-73.361517%2C44.193614%2C-73.351917%2C44.199814&bboxSR=4326&imageSR=3857&size=1340%2C1220&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B203892%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "creator": "USDA National Agriculture Imagery Program / USGS National Map",
+          "date": "2023",
+          "reviewedAt": "2026-12-04",
+          "credit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS National Map · Public domain (U.S.) (resized)",
+          "contextSources": [
+            {
+              "title": "Abenaki Heritage Weekend at Lake Champlain Maritime Museum",
+              "url": "https://www.lcmm.org/wp-content/uploads/2024/06/Abenaki-Heritage-Weekend-at-Lake-Champlain-Maritime-Museum-June-29-30-Press-Release-2024.pdf#page=1"
+            },
+            {
+              "url": "https://www.lcmm.org/about/",
+              "title": "About Lake Champlain Maritime Museum"
+            },
+            {
+              "url": "https://abenakiart.org/event/abenaki-heritage-weekend-2026/",
+              "title": "Abenaki Heritage Weekend 2026"
+            }
+          ],
+          "asset": "assets/profile-visuals/vt-basin-harbor-museum-area.jpg",
+          "cardAsset": "assets/profile-visuals/vt-basin-harbor-museum-area-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 1202,
+              "bytes": 382071,
+              "sha256": "1d9850b0856d37686b4a162e176d34525b8fd3dc1e5238df160560f5b978b82d"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 619,
+              "bytes": 107205,
+              "sha256": "19a15acf759f795cfa0c3b43d5198f706add82e52c9720da60c642d298b7643c"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:92;--profile-angle:21deg;--profile-photo:url(\"../../assets/profile-visuals/vt-lake-champlain-maritime-museum-sentinel-2025-08-21.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "lake-erie-native-american-council",
       "name": "Lake Erie Native American Council",
       "originalId": null,
@@ -105566,6 +106967,130 @@
         "used": 1
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:112;--profile-angle:39deg;--profile-photo:url(\"../../assets/profile-visuals/nv-mead-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "lake-memphremagog",
+      "name": "Lake Memphremagog",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 44,
+      "angle": 35,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-lake-memphremagog-p14-2010",
+          "title": "Lake Memphremagog from Eagle Point",
+          "creator": "Tom Geser, U.S. Fish and Wildlife Service",
+          "date": "2010",
+          "alt": "A calm lake reflecting clouds and the wooded shoreline",
+          "scope": "Lake Memphremagog from the Eagle Point area near the Vermont–Québec border. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Tom Geser, U.S. Fish and Wildlife Service · CC BY 2.0",
+          "cardCredit": "Tom Geser, U.S. Fish and Wildlife Service · CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_the_Week_-_Eagle_Point_Wildlife_Management_Area%2C_Vermont_(5251298545).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.ijc.org/en/watersheds/memphremagog",
+              "title": "Lake Memphremagog"
+            },
+            {
+              "url": "https://abenaki-edu.org/nebi-lake-memphremagog/",
+              "title": "Nebi: Lake Memphremagog"
+            },
+            {
+              "url": "https://www.newportvthistory.org/new-page-4",
+              "title": "Virtual Walking Tour of Newport’s History"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "lake-memphremagog"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/vt-lake-memphremagog-p14-2010.jpg",
+          "cardAsset": "assets/profile-visuals/vt-lake-memphremagog-p14-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 125876,
+              "sha256": "8b75af814c110d1c3b015ebfa3e28a94cb9430953e5b3d35adc96dbd96573362",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Photo_of_the_Week_-_Eagle_Point_Wildlife_Management_Area%2C_Vermont_%285251298545%29.jpg/960px-Photo_of_the_Week_-_Eagle_Point_Wildlife_Management_Area%2C_Vermont_%285251298545%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 41788,
+              "sha256": "44d9721e23ce2fbdc7287bb06fe5fc8407818f53d689f3cde0721c657e6d1791",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Photo_of_the_Week_-_Eagle_Point_Wildlife_Management_Area%2C_Vermont_%285251298545%29.jpg/500px-Photo_of_the_Week_-_Eagle_Point_Wildlife_Management_Area%2C_Vermont_%285251298545%29.jpg"
+            }
+          }
+        },
+        {
+          "id": "vt-lake-memphremagog-sentinel-2025-09-30",
+          "title": "Newport and the south end of Lake Memphremagog",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-30",
+          "alt": "An overhead view of Newport, the southern lake and the surrounding woods",
+          "scope": "Newport and the southern end of the cross-border lake. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TYQ_20250930_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.ijc.org/en/watersheds/memphremagog",
+              "title": "Lake Memphremagog"
+            },
+            {
+              "url": "https://abenaki-edu.org/nebi-lake-memphremagog/",
+              "title": "Nebi: Lake Memphremagog"
+            },
+            {
+              "url": "https://www.newportvthistory.org/new-page-4",
+              "title": "Virtual Walking Tour of Newport’s History"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "lake-memphremagog"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-lake-memphremagog-sentinel-2025-09-30.jpg",
+          "cardAsset": "assets/profile-visuals/vt-lake-memphremagog-sentinel-2025-09-30-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 234130,
+              "sha256": "274a32bcd6e4abd8e79ccbd77231341dd62b8db5ad1701a862a3d95b1d6cc0ed",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 59233,
+              "sha256": "290ec3c12177cae7e04cb16e0e862768f2e9b60d5521eddea4f1360e4bc6a32f",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:44;--profile-angle:35deg;--profile-photo:url(\"../../assets/profile-visuals/vt-lake-memphremagog-p14-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -127450,6 +128975,206 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "missisquoi-national-wildlife-refuge",
+      "name": "Missisquoi National Wildlife Refuge",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 192,
+      "angle": -31,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-missisquoi-national-wildlife-refuge-sentinel-2025-09-16",
+          "title": "Lower Missisquoi River near Swanton and Highgate",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "A satellite view of a winding river between farms, woods and the town of Swanton",
+          "scope": "The broad lower Missisquoi landscape near Swanton and Highgate. The refuge’s public maps show the lands the agency manages. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.fws.gov/refuge/missisquoi",
+              "title": "Missisquoi National Wildlife Refuge"
+            },
+            {
+              "url": "https://www.fws.gov/locations/missisquoi-national-wildlife-refuge/about-us",
+              "title": "About Missisquoi National Wildlife Refuge"
+            },
+            {
+              "url": "https://abenakination.com/missisquoi-history",
+              "title": "Missisquoi History"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "missisquoi-national-wildlife-refuge"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-missisquoi-national-wildlife-refuge-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-missisquoi-national-wildlife-refuge-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 193123,
+              "sha256": "d05dfe284bd28eccb1a57cecfbbecbd69c3a02a16b1583ebe296d847f3ee43bb",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 52925,
+              "sha256": "8f99dedc255ff0a3df9da5143183effcd23bed5f06ab420f7d005bbb8de40830",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
+          "id": "vt-missisquoi-cranberry-wetland",
+          "title": "Missisquoi National Wildlife Refuge",
+          "alt": "A wetland bordered by trees in fall color.",
+          "scope": "The Cranberry wetland at Missisquoi National Wildlife Refuge, shown as landscape context for the Swanton area.",
+          "profileSlugs": [
+            "abenaki-nation-of-missisquoi",
+            "abenaki-circle-of-courage-inc",
+            "missisquoi-national-wildlife-refuge"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cranberry_pool_2011_(1)_(6537929519).jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cranberry_pool_2011_(1)_(6537929519).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cranberry_pool_2011_%281%29_%286537929519%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "U. S. Fish and Wildlife Service - Northeast Region",
+          "date": "2011-09-26",
+          "reviewedAt": "2026-12-04",
+          "credit": "U. S. Fish and Wildlife Service - Northeast Region / Wikimedia Commons · Public domain (resized)",
+          "cardCredit": "U. S. Fish and Wildlife Service - Northeast Region / Wikimedia Commons · Public domain (resized)",
+          "contextSources": [
+            {
+              "title": "Abenaki Nation of Missisquoi",
+              "url": "https://abenakination.com/"
+            },
+            {
+              "url": "https://www.fws.gov/refuge/missisquoi",
+              "title": "Missisquoi National Wildlife Refuge"
+            }
+          ],
+          "asset": "assets/profile-visuals/vt-missisquoi-cranberry-wetland.jpg",
+          "cardAsset": "assets/profile-visuals/vt-missisquoi-cranberry-wetland-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 880,
+              "bytes": 308953,
+              "sha256": "5ee9e25f96a5f4ad98c6bead6f7e058c7f918698acbe41a97c9227c700557a21"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 453,
+              "bytes": 79034,
+              "sha256": "0d4875f29dce06296c1b844fe4c708f11f4eabed07e7cd70bfc841487a2bfe52"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:192;--profile-angle:-31deg;--profile-photo:url(\"../../assets/profile-visuals/vt-missisquoi-national-wildlife-refuge-sentinel-2025-09-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "missisquoi-river-and-bay",
+      "name": "Missisquoi River and Bay",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 333,
+      "angle": 51,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-missisquoi-river-and-bay-sentinel-2025-09-16",
+          "title": "Missisquoi Bay and the lower river",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "A satellite view of the Missisquoi delta, fields and wooded shores around the bay",
+          "scope": "The river, delta and bay near the present Vermont–Québec border. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://gcnwa.com/en/history-of-the-nation/",
+              "title": "History of the Nation"
+            },
+            {
+              "url": "https://abenakination.com/missisquoi-history",
+              "title": "Missisquoi History"
+            },
+            {
+              "url": "https://www.fws.gov/refuge/missisquoi",
+              "title": "Missisquoi National Wildlife Refuge"
+            },
+            {
+              "url": "https://abenakination.com/",
+              "title": "Abenaki Nation of Missisquoi"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "missisquoi-river-and-bay",
+            "abenaki-nation-of-missisquoi"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-missisquoi-river-and-bay-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-missisquoi-river-and-bay-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 165855,
+              "sha256": "1017ebf8b70c8443a280f6d41712bb4ebda797b868f8190ac7cad147faed1625",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 43938,
+              "sha256": "3049d5803b2c917877f5b1c4e3759396a8103baf613a8ad9f63c4c9052b2a294",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:333;--profile-angle:51deg;--profile-photo:url(\"../../assets/profile-visuals/vt-missisquoi-river-and-bay-sentinel-2025-09-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "mississauga-8-first-nation",
       "name": "Mississauga #8 First Nation",
       "originalId": null,
@@ -129124,6 +130849,57 @@
       "composition": "fold",
       "images": [
         {
+          "id": "vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11",
+          "title": "Hoosic watershed near Pownal",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-11",
+          "alt": "A wide overhead image of wooded Taconic slopes and the Hoosic River valley near Pownal",
+          "scope": "The Hoosic watershed in southwestern Vermont near Pownal, an area discussed in the guide’s local sources. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TXN_20250911_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.mohican.com/mohican-miles/",
+              "title": "Mohican Miles"
+            },
+            {
+              "url": "https://mohican-nsn.gov/wp-content/uploads/2025/07/the-stockbridge-munsee-community-band-of-mohicans-in-williamstown-1.pdf#page=5",
+              "title": "The Stockbridge-Munsee Community Band of Mohicans in Williamstown"
+            },
+            {
+              "url": "https://ces.williams.edu/files/2022/01/Showcasing-Pownal-Final-Report-1.pdf#page=14",
+              "title": "Showcasing Pownal"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "mohican-homelands-in-southwestern-vermont",
+            "mohican"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11.jpg",
+          "cardAsset": "assets/profile-visuals/vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 153332,
+              "sha256": "6be72a1c6bde9fc5cfe5d4151bbda4103b26965e70cd5666cee67acb29f630da",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250911_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 37840,
+              "sha256": "98fe9f35fc9afe83d4c3852ed4f9ef351cb55af3ae9a6ddb29b7a6f3c19f590b",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250911_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "c6-mohican-mission-house",
           "profileSlugs": [
             "mohican"
@@ -129170,16 +130946,91 @@
       ],
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:80;--profile-angle:-70deg;--profile-photo:url(\"../../assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg\")",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:80;--profile-angle:-70deg;--profile-photo:url(\"../../assets/profile-visuals/vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "mohican-homelands-in-southwestern-vermont",
+      "name": "Mohican Homelands in Southwestern Vermont",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 190,
+      "angle": 8,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11",
+          "title": "Hoosic watershed near Pownal",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-11",
+          "alt": "A wide overhead image of wooded Taconic slopes and the Hoosic River valley near Pownal",
+          "scope": "The Hoosic watershed in southwestern Vermont near Pownal, an area discussed in the guide’s local sources. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TXN_20250911_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.mohican.com/mohican-miles/",
+              "title": "Mohican Miles"
+            },
+            {
+              "url": "https://mohican-nsn.gov/wp-content/uploads/2025/07/the-stockbridge-munsee-community-band-of-mohicans-in-williamstown-1.pdf#page=5",
+              "title": "The Stockbridge-Munsee Community Band of Mohicans in Williamstown"
+            },
+            {
+              "url": "https://ces.williams.edu/files/2022/01/Showcasing-Pownal-Final-Report-1.pdf#page=14",
+              "title": "Showcasing Pownal"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "mohican-homelands-in-southwestern-vermont",
+            "mohican"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11.jpg",
+          "cardAsset": "assets/profile-visuals/vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 153332,
+              "sha256": "6be72a1c6bde9fc5cfe5d4151bbda4103b26965e70cd5666cee67acb29f630da",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250911_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 37840,
+              "sha256": "98fe9f35fc9afe83d4c3852ed4f9ef351cb55af3ae9a6ddb29b7a6f3c19f590b",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250911_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:190;--profile-angle:8deg;--profile-photo:url(\"../../assets/profile-visuals/vt-mohican-homelands-in-southwestern-vermont-sentinel-2025-09-11.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "mojave",
@@ -156663,7 +158514,8 @@
           "scope": "Crystal Lake in Barton, Vermont, shown as town context for the documented Nulhegan community forest project.",
           "profileSlugs": [
             "nulhegan-abenaki-band-of-the-coosuk-abenaki-nation",
-            "abenaki-helping-abenaki"
+            "abenaki-helping-abenaki",
+            "barton-community-forest"
           ],
           "mediaType": "photograph",
           "rightsLabel": "CC BY 2.0",
@@ -156683,6 +158535,10 @@
             {
               "title": "Conservation Commission Handbook: Nulheganaki Tribal Forest",
               "url": "https://vtconservation.org/wp-content/uploads/2021/10/AVCC-Handbook-2021-Final-V3.pdf#page=60"
+            },
+            {
+              "url": "https://abenakitribe.org/resources/nulhegan-land/",
+              "title": "Nulhegan Land"
             }
           ],
           "asset": "assets/profile-visuals/vt-barton-crystal-lake.jpg",
@@ -222135,6 +223991,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "traditional-watercraft-on-lake-champlain",
+      "name": "Traditional Watercraft on Lake Champlain",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 118,
+      "angle": 44,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "vt-traditional-watercraft-on-lake-champlain-p2-2016",
+          "title": "Burlington Bay on Lake Champlain",
+          "creator": "Tony Webster",
+          "date": "2016",
+          "alt": "A rocky shoreline and waves beneath clouds at sunset on Burlington Bay",
+          "scope": "Lake Champlain at Burlington Bay, a shoreline view of the lake whose watercraft histories are discussed in the guide. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Tony Webster · CC BY-SA 2.0",
+          "cardCredit": "Tony Webster · CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burlington_Bay%2C_Lake_Champlain%2C_Vermont_(30012082460).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.lcmm.org/wp-content/uploads/2018/03/5-QuadCurriculum_FirstNav.pdf#page=32",
+              "title": "First Navigators: Traditional Watercraft"
+            },
+            {
+              "url": "https://www.lcmm.org/explore/lake-champlain-history/native-american-occupation-prehistoric-1609/",
+              "title": "Native American Occupation Before 1609"
+            },
+            {
+              "url": "https://www.lcmm.org/clean-water-act/a-brief-history/",
+              "title": "How We Got Here: A Brief History of People and Water"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "traditional-watercraft-on-lake-champlain"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/vt-traditional-watercraft-on-lake-champlain-p2-2016.jpg",
+          "cardAsset": "assets/profile-visuals/vt-traditional-watercraft-on-lake-champlain-p2-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 619,
+              "bytes": 159756,
+              "sha256": "2405f0d88bd31e7137e4f996292cf39756bebbb951548c16e34051306b2e322c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Burlington_Bay%2C_Lake_Champlain%2C_Vermont_%2830012082460%29.jpg/960px-Burlington_Bay%2C_Lake_Champlain%2C_Vermont_%2830012082460%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 323,
+              "bytes": 49218,
+              "sha256": "ccb4afba24ea20f266e6c9271605754bbd3ce5fe99aeeaffc575bc9272baeca2",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Burlington_Bay%2C_Lake_Champlain%2C_Vermont_%2830012082460%29.jpg/500px-Burlington_Bay%2C_Lake_Champlain%2C_Vermont_%2830012082460%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:118;--profile-angle:44deg;--profile-photo:url(\"../../assets/profile-visuals/vt-traditional-watercraft-on-lake-champlain-p2-2016.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "trail-of-tears-commemorative-park-hopkinsville",
       "name": "Trail of Tears Commemorative Park (Hopkinsville)",
       "originalId": null,
@@ -229813,6 +231743,80 @@
       "substantiveInspectedSources": 6
     },
     {
+      "slug": "upper-missisquoi-and-trout-rivers",
+      "name": "Upper Missisquoi and Trout Rivers",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 61,
+      "angle": 52,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "vt-upper-missisquoi-and-trout-rivers-sentinel-2025-09-16",
+          "title": "Upper Missisquoi River country near the border",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "A satellite view of the forested upper Missisquoi valley and adjoining hills",
+          "scope": "A wide view of part of the upper Missisquoi river country near the Vermont–Québec border. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.umatrvt.org/",
+              "title": "Upper Missisquoi and Trout Rivers"
+            },
+            {
+              "url": "https://www.umatrvt.org/the-study",
+              "title": "The Study"
+            },
+            {
+              "url": "https://rivers.gov/rivers/rivers/sites/rivers/files/documents/plans/missisquoi-trout-plan.pdf#page=17",
+              "title": "Upper Missisquoi and Trout Rivers Management Plan"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "upper-missisquoi-and-trout-rivers"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-upper-missisquoi-and-trout-rivers-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-upper-missisquoi-and-trout-rivers-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 131952,
+              "sha256": "36c66d3f62a43d4c603289571b2deb1fe797c659c932408fe91f64eacae35d84",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 30712,
+              "sha256": "594c01306ab43da4831466d9bedb250cf66d6907ba09700e770f6e8720bfa5e6",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:61;--profile-angle:52deg;--profile-photo:url(\"../../assets/profile-visuals/vt-upper-missisquoi-and-trout-rivers-sentinel-2025-09-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "upper-nicola",
       "name": "Upper Nicola",
       "originalId": null,
@@ -232170,7 +234174,9 @@
           "alt": "Aerial view of farm fields, trees, buildings, and part of the Lake Champlain shore around Basin Harbor Road.",
           "scope": "The area around Lake Champlain Maritime Museum, a venue for Abenaki Heritage Weekend. USDA aerial photography from 2023.",
           "profileSlugs": [
-            "vermont-abenaki-artists-association"
+            "vermont-abenaki-artists-association",
+            "lake-champlain-maritime-museum",
+            "abenaki-heritage-weekend-at-lake-champlain"
           ],
           "mediaType": "photograph",
           "rightsLabel": "Public domain (U.S.)",
@@ -232186,6 +234192,14 @@
             {
               "title": "Abenaki Heritage Weekend at Lake Champlain Maritime Museum",
               "url": "https://www.lcmm.org/wp-content/uploads/2024/06/Abenaki-Heritage-Weekend-at-Lake-Champlain-Maritime-Museum-June-29-30-Press-Release-2024.pdf#page=1"
+            },
+            {
+              "url": "https://www.lcmm.org/about/",
+              "title": "About Lake Champlain Maritime Museum"
+            },
+            {
+              "url": "https://abenakiart.org/event/abenaki-heritage-weekend-2026/",
+              "title": "Abenaki Heritage Weekend 2026"
             }
           ],
           "asset": "assets/profile-visuals/vt-basin-harbor-museum-area.jpg",
@@ -232213,6 +234227,308 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:205;--profile-angle:20deg;--profile-photo:url(\"../../assets/profile-visuals/vt-basin-harbor-museum-area.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "vermont-abenaki-state-recognition",
+      "name": "Vermont Abenaki State Recognition",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 136,
+      "angle": 17,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "vt-vermont-abenaki-state-recognition-p5-2016",
+          "title": "Vermont State House dome in Montpelier",
+          "creator": "Tony Webster",
+          "date": "2016",
+          "alt": "The gilded dome of the Vermont State House against blue sky and wooded hills",
+          "scope": "The Vermont State House in Montpelier, where the legislation discussed in the guide was enacted. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Tony Webster · CC BY-SA 2.0",
+          "cardCredit": "Tony Webster · CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vermont_State_House%2C_Montpelier_(29774236474).jpg",
+          "contextSources": [
+            {
+              "url": "https://legislature.vermont.gov/statutes/fullchapter/01/023",
+              "title": "Title 1, Chapter 23: Native American Indian People"
+            },
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2010/S.222",
+              "title": "S.222, Act 107 of 2010"
+            },
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2012/H.85",
+              "title": "H.85, Act 8: Recognition of the Nulhegan Band"
+            },
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2022/H.96",
+              "title": "H.96, Act 128: Vermont Truth and Reconciliation Commission"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "vermont-abenaki-state-recognition",
+            "vermont-truth-and-reconciliation-commission"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/vt-vermont-abenaki-state-recognition-p5-2016.jpg",
+          "cardAsset": "assets/profile-visuals/vt-vermont-abenaki-state-recognition-p5-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 147857,
+              "sha256": "14be1aafec5a24d2b4e5054789eae963c3ed2bea0550ca97bb3fb1a5a3a37de5",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg/960px-Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 44245,
+              "sha256": "a58aeff4fea5d5c086f101fd52865a445146f0552807a7548ad2e5bee735eff3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg/500px-Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:136;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/vt-vermont-abenaki-state-recognition-p5-2016.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "vermont-commission-on-native-american-affairs",
+      "name": "Vermont Commission on Native American Affairs",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 186,
+      "angle": -17,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "vt-montpelier-state-house-2009",
+          "title": "Vermont State House in Montpelier",
+          "alt": "A gold-domed stone building with a columned entrance and snow on the lawn.",
+          "scope": "The Vermont State House in Montpelier, where the Alliance lists a public program in April 2025.",
+          "profileSlugs": [
+            "abenaki-alliance",
+            "vermont-commission-on-native-american-affairs"
+          ],
+          "mediaType": "photograph",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vermont_Statehouse.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Vermont_Statehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Tony",
+          "date": "2009-03-14",
+          "reviewedAt": "2026-12-04",
+          "credit": "Tony · Wikimedia Commons · CC BY 2.0 (resized)",
+          "cardCredit": "Tony · Wikimedia Commons · CC BY 2.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Abenaki Alliance",
+              "url": "https://www.abenakialliance.org/"
+            },
+            {
+              "url": "https://legislature.vermont.gov/statutes/fullchapter/01/023",
+              "title": "Title 1, Chapter 23: Native American Indian People"
+            }
+          ],
+          "asset": "assets/profile-visuals/vt-montpelier-state-house-2009.jpg",
+          "cardAsset": "assets/profile-visuals/vt-montpelier-state-house-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 949,
+              "bytes": 273034,
+              "sha256": "f50a17603e105061d741c3a792898d817819e5f14589a7d9ee5f5ab6186aa6eb"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 552,
+              "bytes": 81005,
+              "sha256": "6fa5f587439823c3c04b1f5da74488e63dc6085cd32b5c070db03f718ef34d30"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:186;--profile-angle:-17deg;--profile-photo:url(\"../../assets/profile-visuals/vt-montpelier-state-house-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "vermont-eugenics-survey-and-state-apology",
+      "name": "Vermont Eugenics Survey and State Apology",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 237,
+      "angle": -71,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "vt-vermont-eugenics-survey-and-state-apology-p4-2024",
+          "title": "Old Mill at the University of Vermont",
+          "creator": "HeyTomek",
+          "date": "2024",
+          "alt": "A brick building and its central spire seen from the university green",
+          "scope": "The University of Vermont campus in Burlington. UVM Libraries holds and provides access to historical material about the Eugenics Survey. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "HeyTomek · CC0 1.0",
+          "cardCredit": "HeyTomek · CC0 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:University_of_Vermont_Old_Mill.jpg",
+          "contextSources": [
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2022/J.R.H.2",
+              "title": "Joint Resolution J.R.H.2: Apology for Vermont’s Eugenics Movement"
+            },
+            {
+              "url": "https://libraries.uvm.edu/research-guides/eugenics-vermont/primary_sources",
+              "title": "Eugenics in Vermont: Primary Sources"
+            },
+            {
+              "url": "https://www.uvm.edu/~eugenics/",
+              "title": "Vermont Eugenics: A Documentary History"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "vermont-eugenics-survey-and-state-apology"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC0 1.0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/vt-vermont-eugenics-survey-and-state-apology-p4-2024.jpg",
+          "cardAsset": "assets/profile-visuals/vt-vermont-eugenics-survey-and-state-apology-p4-2024-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 768,
+              "bytes": 265569,
+              "sha256": "bbfad18bc00644319837b10accc0473dcbf97e059d36de70ec62c5eb278ffd8f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/University_of_Vermont_Old_Mill.jpg/960px-University_of_Vermont_Old_Mill.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 400,
+              "bytes": 72957,
+              "sha256": "549dfffd9bffc84186fe9b30533a3a5969519c92905fbfa964d28230bc45652d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/University_of_Vermont_Old_Mill.jpg/500px-University_of_Vermont_Old_Mill.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:237;--profile-angle:-71deg;--profile-photo:url(\"../../assets/profile-visuals/vt-vermont-eugenics-survey-and-state-apology-p4-2024.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "vermont-truth-and-reconciliation-commission",
+      "name": "Vermont Truth and Reconciliation Commission",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 304,
+      "angle": 58,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "vt-vermont-abenaki-state-recognition-p5-2016",
+          "title": "Vermont State House dome in Montpelier",
+          "creator": "Tony Webster",
+          "date": "2016",
+          "alt": "The gilded dome of the Vermont State House against blue sky and wooded hills",
+          "scope": "The Vermont State House in Montpelier, where the legislation discussed in the guide was enacted. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Tony Webster · CC BY-SA 2.0",
+          "cardCredit": "Tony Webster · CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vermont_State_House%2C_Montpelier_(29774236474).jpg",
+          "contextSources": [
+            {
+              "url": "https://legislature.vermont.gov/statutes/fullchapter/01/023",
+              "title": "Title 1, Chapter 23: Native American Indian People"
+            },
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2010/S.222",
+              "title": "S.222, Act 107 of 2010"
+            },
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2012/H.85",
+              "title": "H.85, Act 8: Recognition of the Nulhegan Band"
+            },
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2022/H.96",
+              "title": "H.96, Act 128: Vermont Truth and Reconciliation Commission"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "vermont-abenaki-state-recognition",
+            "vermont-truth-and-reconciliation-commission"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/vt-vermont-abenaki-state-recognition-p5-2016.jpg",
+          "cardAsset": "assets/profile-visuals/vt-vermont-abenaki-state-recognition-p5-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 147857,
+              "sha256": "14be1aafec5a24d2b4e5054789eae963c3ed2bea0550ca97bb3fb1a5a3a37de5",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg/960px-Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 44245,
+              "sha256": "a58aeff4fea5d5c086f101fd52865a445146f0552807a7548ad2e5bee735eff3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg/500px-Vermont_State_House%2C_Montpelier_%2829774236474%29.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:304;--profile-angle:58deg;--profile-photo:url(\"../../assets/profile-visuals/vt-vermont-abenaki-state-recognition-p5-2016.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -236123,6 +238439,130 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "wantastegok-west-river",
+      "name": "Wantastegok (West River)",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 170,
+      "angle": 21,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "vt-wantastegok-west-river-p8-2009",
+          "title": "West River near its mouth at Brattleboro",
+          "creator": "Putneypics",
+          "date": "2009",
+          "alt": "A red railway bridge reflected in the river against a wooded hillside",
+          "scope": "The West River near its confluence with the Connecticut River in Brattleboro. The bridge is later infrastructure in the landscape described by the public history sources. The Atlas uses resized copies and crops the image to fit the card.",
+          "credit": "Putneypics · CC BY 2.0",
+          "cardCredit": "Putneypics · CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_River_railroad_bridge_in_Brattleboro%2C_Vermont.jpg",
+          "contextSources": [
+            {
+              "url": "https://brattleborowords.org/brattleboro-words-news/2019/07/words-on-the-water-stories-of-wantastegok-the-west-river-and-abenaki-presence/",
+              "title": "Words on the Water: Stories of Wantastegok, the West River and Abenaki Presence"
+            },
+            {
+              "url": "https://brattleborowords.org/abenaki/",
+              "title": "Abenaki Names and Presence"
+            },
+            {
+              "url": "https://www.atowi.org/",
+              "title": "Atowi"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "wantastegok-west-river"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/vt-wantastegok-west-river-p8-2009.jpg",
+          "cardAsset": "assets/profile-visuals/vt-wantastegok-west-river-p8-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 676,
+              "bytes": 200231,
+              "sha256": "97a63880db484b4cb1c3b321bd70bf3bbb7c509b9110cf82da6a209493dd6915",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/West_River_railroad_bridge_in_Brattleboro%2C_Vermont.jpg/960px-West_River_railroad_bridge_in_Brattleboro%2C_Vermont.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 352,
+              "bytes": 59842,
+              "sha256": "dc2d3a3f6c8daea2430fcaac16eafb84a371a230ab2add678c57e802d34c1cd3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/West_River_railroad_bridge_in_Brattleboro%2C_Vermont.jpg/500px-West_River_railroad_bridge_in_Brattleboro%2C_Vermont.jpg"
+            }
+          }
+        },
+        {
+          "id": "vt-wantastegok-west-river-sentinel-2025-09-28",
+          "title": "The Connecticut and West rivers at Brattleboro",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-28",
+          "alt": "A satellite view of the river junction, adjacent town and forested banks",
+          "scope": "The Connecticut River and West River landscape near Brattleboro. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TXN_20250928_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://brattleborowords.org/brattleboro-words-news/2019/07/words-on-the-water-stories-of-wantastegok-the-west-river-and-abenaki-presence/",
+              "title": "Words on the Water: Stories of Wantastegok, the West River and Abenaki Presence"
+            },
+            {
+              "url": "https://brattleborowords.org/abenaki/",
+              "title": "Abenaki Names and Presence"
+            },
+            {
+              "url": "https://www.atowi.org/",
+              "title": "Atowi"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "wantastegok-west-river"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-wantastegok-west-river-sentinel-2025-09-28.jpg",
+          "cardAsset": "assets/profile-visuals/vt-wantastegok-west-river-sentinel-2025-09-28-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 204207,
+              "sha256": "30ef351f6ec8873f707de974b9d574b83e6f543cd4a31b69502d72f067ccc681",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250928_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 51411,
+              "sha256": "070da7000fa83f88958902b80d399b7011429266152a481a9043eced8cf70e47",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XN/2025/9/S2C_18TXN_20250928_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:170;--profile-angle:21deg;--profile-photo:url(\"../../assets/profile-visuals/vt-wantastegok-west-river-p8-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "wanuskewin-heritage-park",
       "name": "Wanuskewin Heritage Park",
       "originalId": null,
@@ -239433,6 +241873,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "western-abenaki-place-names-at-lake-champlain",
+      "name": "Western Abenaki Place Names at Lake Champlain",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 124,
+      "angle": 25,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-western-abenaki-place-names-at-lake-champ-sentinel-2025-09-16",
+          "title": "Lake Champlain near Kill Kare and St. Albans Bay",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "A wide overhead view of bays and peninsulas around the Vermont lakeshore at St. Albans",
+          "scope": "The Vermont shore near St. Albans Bay and Kill Kare, one of the places discussed by the Lake Champlain Committee. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.lakechamplaincommittee.org/learn/news/winter-2024-enews/paddlers-trail-guidebook-now-includes-western-abenaki-place-names-and-better-maps",
+              "title": "Paddlers’ Trail Guidebook Includes Western Abenaki Place Names"
+            },
+            {
+              "url": "https://legislature.vermont.gov/bill/status/2020/H.880",
+              "title": "H.880, Act 174: Abenaki Place Names on State Park Signs"
+            },
+            {
+              "url": "https://www.vermontpublic.org/programs/2021-02-11/an-interactive-guide-to-pronouncing-vermont-abenaki-place-names",
+              "title": "An Interactive Guide to Pronouncing Vermont and Abenaki Place Names"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "western-abenaki-place-names-at-lake-champlain"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-western-abenaki-place-names-at-lake-champ-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-western-abenaki-place-names-at-lake-champ-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 85945,
+              "sha256": "4edd7b1a1524737061ff87c767d5145ad83ae05e8f582f53187d140b27e58794",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 23304,
+              "sha256": "f76f6ca27731bb2de669fe6cfbe407d2cedab7009335c9edc7fb15af34a91529",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:124;--profile-angle:25deg;--profile-photo:url(\"../../assets/profile-visuals/vt-western-abenaki-place-names-at-lake-champ-sentinel-2025-09-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "western-shoshone",
       "name": "Western Shoshone",
       "originalId": null,
@@ -239898,6 +242412,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:165;--profile-angle:-20deg;--profile-photo:url(\"../../assets/profile-visuals/qc-photo-whapmagoostui.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wheelock-forest-stewardship",
+      "name": "Wheelock Forest Stewardship",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 148,
+      "angle": 33,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "vt-wheelock-forest-stewardship-sentinel-2025-09-30",
+          "title": "The forested landscape around Wheelock",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-30",
+          "alt": "A satellite view of wooded ridges, open fields and rural roads in Caledonia County",
+          "scope": "The wider Wheelock area in Caledonia County. The caption describes the landscape around the land project. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TYQ_20250930_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://abenakitribe.org/resources/nulhegan-land/",
+              "title": "Nulhegan Land"
+            },
+            {
+              "url": "https://www.abenakihelpingabenaki.com/",
+              "title": "Abenaki Helping Abenaki"
+            },
+            {
+              "url": "https://www.openspaceinstitute.org/news/nulhegan-abenaki-attain-first-tribal-community-forest-with-osi-grant",
+              "title": "Nulhegan Abenaki Attain First Tribal Community Forest With OSI Grant"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "wheelock-forest-stewardship"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-wheelock-forest-stewardship-sentinel-2025-09-30.jpg",
+          "cardAsset": "assets/profile-visuals/vt-wheelock-forest-stewardship-sentinel-2025-09-30-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 222171,
+              "sha256": "2a27358d65554ac9a9f5513269dcc2a390cdf3a374dc47b4b7b3793b72631155",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53353,
+              "sha256": "bcde73cc3617811b8897b3e455fda6ebf47bcaf8f1ac729dfbaff406e66fa737",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/YQ/2025/9/S2A_18TYQ_20250930_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:148;--profile-angle:33deg;--profile-photo:url(\"../../assets/profile-visuals/vt-wheelock-forest-stewardship-sentinel-2025-09-30.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -242645,6 +245233,85 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:319;--profile-angle:-51deg;--profile-photo:url(\"../../assets/profile-visuals/qc-photo-winneway.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "winooski-river-and-burlington-intervale",
+      "name": "Winooski River and Burlington Intervale",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 97,
+      "angle": -53,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16",
+          "title": "The Winooski River and Lake Champlain",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "alt": "An overhead view of the river entering Lake Champlain through the land north of Burlington",
+          "scope": "The lower Winooski River, its outlet and the Lake Champlain shoreline. This true-colour satellite image was cropped and resized for the Atlas.",
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.winooskivt.gov/1646/Abenaki-Land-Acknowledgement",
+              "title": "Abenaki Land Acknowledgement and Land Use Rights"
+            },
+            {
+              "url": "https://winooskiriver.org/human-history",
+              "title": "Human History"
+            },
+            {
+              "url": "https://www.winooskinrcd.org/watershed",
+              "title": "Watershed"
+            },
+            {
+              "url": "https://www.atowi.org/blog/vermont-land-trust-abenaki-land-access-agreement",
+              "title": "Vermont Land Trust Abenaki Land Access Agreement"
+            }
+          ],
+          "mediaType": "satellite image",
+          "profileSlugs": [
+            "winooski-river-and-burlington-intervale",
+            "abenaki-land-access-in-vermont"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 146456,
+              "sha256": "134f1b62109df6442df6d1780b99aff84a8539daf7a641b78b3a8bee3496d025",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 40562,
+              "sha256": "794655351a563f8b6378eb11d98785212fd4cac0761d0251e760ccac5c8ea2c1",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:97;--profile-angle:-53deg;--profile-photo:url(\"../../assets/profile-visuals/vt-winooski-river-and-burlington-intervale-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
