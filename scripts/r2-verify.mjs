@@ -1,0 +1,81 @@
+// Validate the actual Pages folder, including embedded data, CSS and offline backups.
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { resolve, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
+
+assert(process.argv[2], 'Pass the package output directory');
+const root = resolve(process.argv[2]);
+const pages = join(root, 'pages');
+const original = fileURLToPath(new URL('../dist/', import.meta.url));
+const load = name => JSON.parse(readFileSync(join(root, name + '.json'), 'utf8'));
+const info = load('summary'), items = load('items'), changes = load('changed');
+const moved = new Map(items.map(m => [m.name, m]));
+const urls = new Map(items.map(m => [m.url, m]));
+const seen = new Set(), files = new Set();
+let bytes = 0, pictures = 0, refs = 0;
+assert.equal(moved.size, info.objects);
+assert.equal(urls.size, items.length);
+assert(info.local ? !items.length : items.length > 0);
+for (const m of items) {
+  const source = readFileSync(join(original, m.name));
+  assert.equal(source.length, m.bytes);
+  assert.equal(createHash('sha256').update(source).digest('hex'), m.sha256);
+  assert.equal(m.url, info.origin + '/photos/' + m.sha256.slice(0,16) + '/' + m.name.split('/').pop());
+  assert(!existsSync(join(pages, m.name)));
+  assert(statSync(join(pages, m.card)).size > 0, m.card);
+}
+function check(folder = '') {
+  for (const f of readdirSync(join(pages, folder), {withFileTypes: true})) {
+    const name = folder + f.name;
+    if (f.isDirectory()) { check(name + '/'); continue; }
+    assert(f.isFile() && !moved.has(name), name);
+    const file = join(pages, name);
+    files.add(name);
+    bytes += statSync(file).size;
+    if (info.local) {
+      assert(readFileSync(file).equals(readFileSync(join(original, name))), name);
+      continue;
+    }
+    if (!/\.(?:html|css|js|json|svg|webmanifest)$/.test(name)) continue;
+    const text = readFileSync(file, 'utf8');
+    if (name.endsWith('.json')) JSON.parse(text);
+    for (const [,path] of text.matchAll(/(?:assets\/)?(profile-visuals\/[\w.-]+\.jpe?g)\b/gi)) {
+      assert(!moved.has('assets/' + path), 'Local reference to moved image ' + path + ' in ' + name);
+    }
+    const used = new Set();
+    for (const match of text.matchAll(/https:\/\/media\.robeys-atlas\.workers\.dev\/photos\/[a-f0-9]+\/[\w.-]+/g)) {
+      const image = urls.get(match[0]);
+      assert(image, 'Unexpected URL in ' + name + ' ' + match[0]);
+      used.add(image.name);
+      if (name.endsWith('.html')) seen.add(image.name);
+      refs++;
+    }
+    assert.deepEqual(used, new Set(changes[name] || []), name);
+    if (name.endsWith('.html')) {
+      for (const [,json] of text.matchAll(/<script type="application\/ld\+json">([^]*?)<\/script>/gi)) JSON.parse(json);
+      for (const [,src, attrs] of text.matchAll(/<img\b[^>]*?\bsrc="([^"]+)"([^>]*)>/gi)) {
+        if (!src.startsWith(info.origin)) continue;
+        assert(attrs.includes('data-atlas-preview="/' + urls.get(src).card + '"'), name);
+        pictures++;
+      }
+    }
+    if (name.endsWith('.css')) {
+      for (const [,path] of text.matchAll(/url\(\s*["']?([^"')\s]+)["']?\s*\)/g)) {
+        if (/^(?:https?:|data:|#)/.test(path)) continue;
+        const target = new URL(path, 'https://preview.invalid/' + name).pathname.slice(1);
+        assert(existsSync(join(pages, target)), 'Missing CSS file ' + target + ' in ' + name);
+      }
+    }
+  }
+}
+check();
+const cards = JSON.parse(readFileSync(join(pages, 'data/directory-card-designs.json'))).designs;
+for (const {image} of cards) if (image?.startsWith('assets/')) assert(files.has(image), image);
+assert.equal(files.size, info.files);
+assert.equal(bytes, info.after);
+assert.equal(seen.size, moved.size, 'Every remote image must have a published page');
+assert.equal(info.headroom, 1_000_000_000 - bytes);
+assert(info.headroom >= 0);
+console.log({ pagesBytes: bytes, files: files.size, photos: moved.size, pictureBackups: pictures, remoteReferences: refs });
