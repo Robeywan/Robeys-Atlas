@@ -1,5 +1,14 @@
 (()=>{'use strict';
 const MAP_PAGE_SIZE=20;
+// The home map runs in the head, before the directory is parsed. Keep off-screen
+// card backgrounds out of the download queue until the deferred directory script
+// has hidden the rows outside its first page. Map thumbnails load independently.
+if(document.readyState==='loading' && !document.body){
+ const pending=document.createElement('style');
+ pending.textContent='#nation-results .directory-card-art{background-image:none!important}';
+ document.head.append(pending);
+ document.addEventListener('DOMContentLoaded',()=>pending.remove(),{once:true});
+}
 function mountMapPagination({container,list,items,label,inPanel,announce,focusTarget}){
  const state={page:1,previous:null,next:null,summary:null};
  function render(requested,{focus=false}={}){
