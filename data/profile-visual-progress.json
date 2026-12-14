@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 3801,
+    "selectedProfiles": 3819,
     "existingApache": 1,
-    "newProfileTreatments": 3800,
-    "newTreatmentsWithPhotographs": 3711,
+    "newProfileTreatments": 3818,
+    "newTreatmentsWithPhotographs": 3729,
     "decorativeTreatmentsAwaitingPhotographs": 89,
     "autoEnrolledThisBuild": []
   },
@@ -2788,6 +2788,61 @@
       "composition": "fold",
       "images": [
         {
+          "id": "pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03",
+          "title": "Pittsburgh and the confluence of three rivers",
+          "alt": "A satellite view of the Allegheny, Monongahela and Ohio with streets and the Point between them.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.cotraic.org/native-american-community",
+              "title": "Native American community"
+            },
+            {
+              "url": "https://www.cotraic.org/pow-wow",
+              "title": "Pow wow"
+            },
+            {
+              "url": "https://www.cotraic.org/s/2022-Annual-Report.pdf",
+              "title": "2022 annual report"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The view shows the region for which the Pittsburgh-area intertribal organization is named. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "council-of-three-rivers-american-indian-center",
+            "mingo",
+            "shawnee",
+            "shawnee-tribe",
+            "eastern-shawnee-tribe-of-oklahoma",
+            "absentee-shawnee-tribe-of-indians-of-oklahoma"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 308751,
+              "sha256": "6ac5e107265689c6e15b1590337cebc9fcfc3e15e6ae7879302a40f92147b17c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 81362,
+              "sha256": "7c4f7efd26049717caa0304c8218d41eb11232230f7b8b82540b75de113de773",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "ok-shawnee-tribal-complex-naip",
           "title": "Shawnee-area landscape",
           "alt": "Aerial view of fields, trees, and development in the Shawnee area",
@@ -2831,11 +2886,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:261;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/ok-shawnee-tribal-complex-naip.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:261;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -30870,6 +30925,156 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "carlisle-federal-indian-boarding-school",
+      "name": "Carlisle Federal Indian Boarding School",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 30,
+      "angle": 3,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "pax-carlisle-federal-indian-boarding-school-p12-2019",
+          "title": "Historic Quarters 2 at Carlisle Barracks",
+          "alt": "The historic Quarters 2 building with its grounds at Carlisle Barracks.",
+          "creator": "Carol M. Highsmith, Library of Congress, LC-DIG-highsm-58153",
+          "date": "2019",
+          "sourceUrl": "https://www.loc.gov/item/2019690577/",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/cibs/index.htm",
+              "title": "Carlisle Federal Indian Boarding School National Monument"
+            },
+            {
+              "url": "https://www.nps.gov/cibs/learn/historyculture/index.htm",
+              "title": "Carlisle history and culture"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/DCPD-202401061/html/DCPD-202401061.htm",
+              "title": "Proclamation establishing the Carlisle national monument"
+            }
+          ],
+          "credit": "Carol M. Highsmith, Library of Congress, LC-DIG-highsm-58153 · Public domain",
+          "cardCredit": "Carol M. Highsmith, Library of Congress, LC-DIG-highsm-58153 · Public domain",
+          "mediaType": "photograph",
+          "scope": "The former Carlisle school grounds retain historic buildings. The photograph provides present-day site context for the school and monument. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "carlisle-federal-indian-boarding-school",
+            "carlisle-repatriation-and-tribal-records"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://wwws.loc.gov/rr/print/res/482_high.html",
+          "asset": "assets/profile-visuals/pax-carlisle-federal-indian-boarding-school-p12-2019.jpg",
+          "cardAsset": "assets/profile-visuals/pax-carlisle-federal-indian-boarding-school-p12-2019-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 649,
+              "bytes": 309567,
+              "sha256": "1005f02b8445c58c1f8f582f6ab6c7184f030b6dd31dd8a289bd23faf53ff144",
+              "url": "https://cdn.loc.gov/service/pnp/highsm/58100/58153v.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 338,
+              "bytes": 95514,
+              "sha256": "0498e56949ec5518af211b598f25b0ce3babee62d2fe60c87c3c8d7e21b5a3f0",
+              "url": "https://cdn.loc.gov/service/pnp/highsm/58100/58153v.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:30;--profile-angle:3deg;--profile-photo:url(\"../../assets/profile-visuals/pax-carlisle-federal-indian-boarding-school-p12-2019.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "carlisle-repatriation-and-tribal-records",
+      "name": "Carlisle Repatriation and Tribal Records",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 57,
+      "angle": 32,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "pax-carlisle-federal-indian-boarding-school-p12-2019",
+          "title": "Historic Quarters 2 at Carlisle Barracks",
+          "alt": "The historic Quarters 2 building with its grounds at Carlisle Barracks.",
+          "creator": "Carol M. Highsmith, Library of Congress, LC-DIG-highsm-58153",
+          "date": "2019",
+          "sourceUrl": "https://www.loc.gov/item/2019690577/",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/cibs/index.htm",
+              "title": "Carlisle Federal Indian Boarding School National Monument"
+            },
+            {
+              "url": "https://www.nps.gov/cibs/learn/historyculture/index.htm",
+              "title": "Carlisle history and culture"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/DCPD-202401061/html/DCPD-202401061.htm",
+              "title": "Proclamation establishing the Carlisle national monument"
+            }
+          ],
+          "credit": "Carol M. Highsmith, Library of Congress, LC-DIG-highsm-58153 · Public domain",
+          "cardCredit": "Carol M. Highsmith, Library of Congress, LC-DIG-highsm-58153 · Public domain",
+          "mediaType": "photograph",
+          "scope": "The former Carlisle school grounds retain historic buildings. The photograph provides present-day site context for the school and monument. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "carlisle-federal-indian-boarding-school",
+            "carlisle-repatriation-and-tribal-records"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://wwws.loc.gov/rr/print/res/482_high.html",
+          "asset": "assets/profile-visuals/pax-carlisle-federal-indian-boarding-school-p12-2019.jpg",
+          "cardAsset": "assets/profile-visuals/pax-carlisle-federal-indian-boarding-school-p12-2019-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 649,
+              "bytes": 309567,
+              "sha256": "1005f02b8445c58c1f8f582f6ab6c7184f030b6dd31dd8a289bd23faf53ff144",
+              "url": "https://cdn.loc.gov/service/pnp/highsm/58100/58153v.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 338,
+              "bytes": 95514,
+              "sha256": "0498e56949ec5518af211b598f25b0ce3babee62d2fe60c87c3c8d7e21b5a3f0",
+              "url": "https://cdn.loc.gov/service/pnp/highsm/58100/58153v.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:57;--profile-angle:32deg;--profile-photo:url(\"../../assets/profile-visuals/pax-carlisle-federal-indian-boarding-school-p12-2019.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "carlsbad-caverns-national-park",
       "name": "Carlsbad Caverns National Park",
       "originalId": null,
@@ -40397,6 +40602,56 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "pax-chinklacamoose-sentinel-2025-08-10",
+          "title": "West Branch Susquehanna near Clearfield",
+          "alt": "A winding river, woodland and a developed area around Clearfield.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TTL_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://moraviansoundscapes.music.fsu.edu/clearfield-chinklacamoose",
+              "title": "Clearfield and Chinklacamoose"
+            },
+            {
+              "url": "https://www.hmdb.org/m.asp?m=251188",
+              "title": "Chinklacamoose historical marker"
+            },
+            {
+              "url": "https://moraviansoundscapes.music.fsu.edu/about-the-project",
+              "title": "About the project"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern West Branch landscape gives context for the historical travel records. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "chinklacamoose"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-chinklacamoose-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/pax-chinklacamoose-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 204943,
+              "sha256": "16eca9e18bf3e2f302dc458ca03f0c88d7c189a83639b0c1da4dc6d6c6e6b3b4",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/TL/2025/8/S2B_18TTL_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 56209,
+              "sha256": "e8d4b26a9136980d67a778fe9a17a608b13afea0ac3c2daeaeddc05077c9224d",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/TL/2025/8/S2B_18TTL_20250810_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-chinklacamoose-clearfield-naip",
           "title": "Clearfield and the West Branch Susquehanna River",
           "alt": "Aerial photograph of the West Branch Susquehanna River beside modern Clearfield",
@@ -40440,11 +40695,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:130;--profile-angle:-34deg;--profile-photo:url(\"../../assets/profile-visuals/pa-chinklacamoose-clearfield-naip.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:130;--profile-angle:-34deg;--profile-photo:url(\"../../assets/profile-visuals/pax-chinklacamoose-sentinel-2025-08-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -42370,6 +42625,59 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "pax-lancaster-treaty-of-1744-sentinel-2025-08-22",
+          "title": "Lancaster and the surrounding countryside",
+          "alt": "The streets of Lancaster give way to fields and roads in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://exploreoneida.com/wp-content/uploads/2026/08/1744-Courthouse-town-of-Lancaster-Treaty.pdf",
+              "title": "Lancaster, Pennsylvania and the 1744 Treaty"
+            },
+            {
+              "url": "https://www.loc.gov/item/22007828/",
+              "title": "Treaty held at Lancaster with the Six Nations, June 1744"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-of-lancaster-1744-21777",
+              "title": "Treaty of Lancaster, 1744"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern landscape provides geographic context for the city that hosted the 1744 treaty council. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "lancaster-treaty-of-1744",
+            "circle-legacy-center",
+            "coalition-of-natives-and-allies",
+            "haudenosaunee"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 285192,
+              "sha256": "a259d663ff53023fefcec05bc5cdf4c817446641d3909d29e6ce96bbde7a7ff9",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 76831,
+              "sha256": "6a0e540ce3afed1243c9375232aa2dedbb032fccc73070f2d2fed53dfa7eb2ca",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-mennonite-life-1719-museum-naip",
           "title": "Lancaster County landscape around the 1719 Museum",
           "alt": "Aerial view of fields and buildings around the 1719 Museum grounds near Willow Street.",
@@ -42381,7 +42689,8 @@
           "mediaType": "photograph",
           "reviewedAt": "2026-11-30",
           "profileSlugs": [
-            "circle-legacy-center"
+            "circle-legacy-center",
+            "longhouse-at-the-1719-museum"
           ],
           "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-76.26872%2C39.97512%2C-76.25552%2C39.98372&bboxSR=4326&imageSR=3857&size=1280%2C1088&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B161443%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
           "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-76.26872%2C39.97512%2C-76.25552%2C39.98372&bboxSR=4326&imageSR=3857&size=1280%2C1088&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B161443%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
@@ -42417,11 +42726,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:183;--profile-angle:37deg;--profile-photo:url(\"../../assets/profile-visuals/pa-mennonite-life-1719-museum-naip.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:183;--profile-angle:37deg;--profile-photo:url(\"../../assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -43741,6 +44050,59 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "pax-lancaster-treaty-of-1744-sentinel-2025-08-22",
+          "title": "Lancaster and the surrounding countryside",
+          "alt": "The streets of Lancaster give way to fields and roads in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://exploreoneida.com/wp-content/uploads/2026/08/1744-Courthouse-town-of-Lancaster-Treaty.pdf",
+              "title": "Lancaster, Pennsylvania and the 1744 Treaty"
+            },
+            {
+              "url": "https://www.loc.gov/item/22007828/",
+              "title": "Treaty held at Lancaster with the Six Nations, June 1744"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-of-lancaster-1744-21777",
+              "title": "Treaty of Lancaster, 1744"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern landscape provides geographic context for the city that hosted the 1744 treaty council. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "lancaster-treaty-of-1744",
+            "circle-legacy-center",
+            "coalition-of-natives-and-allies",
+            "haudenosaunee"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 285192,
+              "sha256": "a259d663ff53023fefcec05bc5cdf4c817446641d3909d29e6ce96bbde7a7ff9",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 76831,
+              "sha256": "6a0e540ce3afed1243c9375232aa2dedbb032fccc73070f2d2fed53dfa7eb2ca",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-coalition-york-naip",
           "title": "Central York, Pennsylvania",
           "alt": "Aerial photograph of the street grid and buildings in downtown York",
@@ -43784,11 +44146,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:211;--profile-angle:-34deg;--profile-photo:url(\"../../assets/profile-visuals/pa-coalition-york-naip.jpg\")",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:211;--profile-angle:-34deg;--profile-photo:url(\"../../assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -46361,6 +46723,83 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "conestoga-indiantown-and-digital-paxton",
+      "name": "Conestoga Indiantown and Digital Paxton",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 168,
+      "angle": -39,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22",
+          "title": "Lower Susquehanna near Wrightsville and Columbia",
+          "alt": "A broad river valley with wooded shores and farmland in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/cajo/planyourvisit/native-lands-park.htm",
+              "title": "Native Lands County Park"
+            },
+            {
+              "url": "https://susqnha.org/explore/zimmerman-center/",
+              "title": "Zimmerman Center for Heritage"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/susquehannock-state-park/history",
+              "title": "History of Susquehannock State Park"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The broad river landscape helps set Native Lands County Park within the lower Susquehanna Valley. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "native-lands-county-park-and-the-susquehanna",
+            "susquehannock",
+            "conestoga-indiantown-and-digital-paxton",
+            "the-conestogasusquehannock-tribe"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 190111,
+              "sha256": "d5aab7f346e8257c0a6565a0f64a81b57dd559c0e4ab20aeee000a69c9822c36",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53701,
+              "sha256": "2c2e9c498691c84f500cfdbc46ffd7e31c7cc0ecb43062d89f7533097be56ca3",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:168;--profile-angle:-39deg;--profile-photo:url(\"../../assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "confederacy-of-mainland-mikmaq",
       "name": "Confederacy of Mainland Mi’kmaq",
       "originalId": null,
@@ -47673,6 +48112,56 @@
       "composition": "wash",
       "images": [
         {
+          "id": "pax-conoy-indian-town-sentinel-2025-08-10",
+          "title": "Susquehanna River near Bainbridge",
+          "alt": "The wide Susquehanna beside a patchwork of fields and stretches of woodland.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TUK_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://digitalprojects.scranton.edu/s/native-history-wyoming-valley/page/conoy",
+              "title": "Conoy"
+            },
+            {
+              "url": "https://www.hmdb.org/m.asp?m=5759",
+              "title": "Conoy Indian Town historical marker"
+            },
+            {
+              "url": "https://trails.dcnr.pa.gov/trails/trail/trailview?trailkey=600",
+              "title": "Northwest Lancaster County River Trail"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "Bainbridge lies in this part of the lower river corridor, where historical accounts place a Conoy community. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "conoy-indian-town"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-conoy-indian-town-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/pax-conoy-indian-town-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 201415,
+              "sha256": "4f3d872a7cafa3f8a01fc9eab552c91fff05e7f71d59377b00e663cde328bbd8",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2B_18TUK_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 57524,
+              "sha256": "0aa136e7bd7ed716c27302c48320278b248a450929278d61c0b759ed1c98d573",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2B_18TUK_20250810_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-conoy-bainbridge-naip",
           "title": "Susquehanna River at Bainbridge, Pennsylvania",
           "alt": "Aerial photograph of the Susquehanna River beside modern Bainbridge",
@@ -47716,11 +48205,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:308;--profile-angle:-47deg;--profile-photo:url(\"../../assets/profile-visuals/pa-conoy-bainbridge-naip.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:308;--profile-angle:-47deg;--profile-photo:url(\"../../assets/profile-visuals/pax-conoy-indian-town-sentinel-2025-08-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -49351,6 +49840,61 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03",
+          "title": "Pittsburgh and the confluence of three rivers",
+          "alt": "A satellite view of the Allegheny, Monongahela and Ohio with streets and the Point between them.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.cotraic.org/native-american-community",
+              "title": "Native American community"
+            },
+            {
+              "url": "https://www.cotraic.org/pow-wow",
+              "title": "Pow wow"
+            },
+            {
+              "url": "https://www.cotraic.org/s/2022-Annual-Report.pdf",
+              "title": "2022 annual report"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The view shows the region for which the Pittsburgh-area intertribal organization is named. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "council-of-three-rivers-american-indian-center",
+            "mingo",
+            "shawnee",
+            "shawnee-tribe",
+            "eastern-shawnee-tribe-of-oklahoma",
+            "absentee-shawnee-tribe-of-indians-of-oklahoma"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 308751,
+              "sha256": "6ac5e107265689c6e15b1590337cebc9fcfc3e15e6ae7879302a40f92147b17c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 81362,
+              "sha256": "7c4f7efd26049717caa0304c8218d41eb11232230f7b8b82540b75de113de773",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-dorseyville-cotraic-center-naip",
           "title": "Dorseyville area around the Council of Three Rivers center",
           "alt": "Aerial view of wooded hills, streets, and buildings around the Council of Three Rivers American Indian Center’s publicly listed location.",
@@ -49398,11 +49942,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:232;--profile-angle:-26deg;--profile-photo:url(\"../../assets/profile-visuals/pa-dorseyville-cotraic-center-naip.jpg\")",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:232;--profile-angle:-26deg;--profile-photo:url(\"../../assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -58124,6 +58668,61 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03",
+          "title": "Pittsburgh and the confluence of three rivers",
+          "alt": "A satellite view of the Allegheny, Monongahela and Ohio with streets and the Point between them.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.cotraic.org/native-american-community",
+              "title": "Native American community"
+            },
+            {
+              "url": "https://www.cotraic.org/pow-wow",
+              "title": "Pow wow"
+            },
+            {
+              "url": "https://www.cotraic.org/s/2022-Annual-Report.pdf",
+              "title": "2022 annual report"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The view shows the region for which the Pittsburgh-area intertribal organization is named. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "council-of-three-rivers-american-indian-center",
+            "mingo",
+            "shawnee",
+            "shawnee-tribe",
+            "eastern-shawnee-tribe-of-oklahoma",
+            "absentee-shawnee-tribe-of-indians-of-oklahoma"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 308751,
+              "sha256": "6ac5e107265689c6e15b1590337cebc9fcfc3e15e6ae7879302a40f92147b17c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 81362,
+              "sha256": "7c4f7efd26049717caa0304c8218d41eb11232230f7b8b82540b75de113de773",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "eastern-shawnee-upstream-spring-river-2006",
           "profileSlugs": [
             "eastern-shawnee-tribe-of-oklahoma"
@@ -58173,11 +58772,11 @@
       ],
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:301;--profile-angle:-18deg;--profile-photo:url(\"../../assets/profile-visuals/eastern-shawnee-upstream-spring-river-2006.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:301;--profile-angle:-18deg;--profile-photo:url(\"../../assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -61575,7 +62174,8 @@
             }
           ],
           "profileSlugs": [
-            "erie"
+            "erie",
+            "presque-isle-and-erie-homelands"
           ],
           "asset": "assets/profile-visuals/erie-presque-isle-bay-iss-2017.jpg",
           "cardAsset": "assets/profile-visuals/erie-presque-isle-bay-iss-2017.jpg",
@@ -67763,6 +68363,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "fort-mcintosh-and-the-1785-treaty",
+      "name": "Fort McIntosh and the 1785 Treaty",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 120,
+      "angle": -20,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "pax-fort-mcintosh-and-the-1785-treaty-p6-2009-04-01",
+          "title": "Fort McIntosh site in Beaver",
+          "alt": "Low stone wall remains and a lawn at the public site of Fort McIntosh.",
+          "creator": "Nyttend",
+          "date": "2009-04-01",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_McIntosh_Site.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/places/fort-mcintosh.htm",
+              "title": "Fort McIntosh"
+            },
+            {
+              "url": "https://digitreaties.org/treaties/treaty/170281456/",
+              "title": "Treaty at Fort McIntosh, 1785"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg16.pdf",
+              "title": "Treaty with the Wyandots and others, 1785"
+            }
+          ],
+          "credit": "Nyttend · Public domain",
+          "cardCredit": "Nyttend · Public domain",
+          "mediaType": "photograph",
+          "scope": "The public site marks where Fort McIntosh once stood above the Ohio River. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "fort-mcintosh-and-the-1785-treaty"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/pax-fort-mcintosh-and-the-1785-treaty-p6-2009-04-01.jpg",
+          "cardAsset": "assets/profile-visuals/pax-fort-mcintosh-and-the-1785-treaty-p6-2009-04-01-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 263551,
+              "sha256": "6e96f13e0ed4ec6f887fe7003b0f68718625e223fea637dbc7f814d4fee5a61f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Fort_McIntosh_Site.jpg/960px-Fort_McIntosh_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 75464,
+              "sha256": "9b114148199eb6e1184fe9fb224ca0fc442e10c0cec3403ab1129050488ea17e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Fort_McIntosh_Site.jpg/500px-Fort_McIntosh_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:120;--profile-angle:-20deg;--profile-photo:url(\"../../assets/profile-visuals/pax-fort-mcintosh-and-the-1785-treaty-p6-2009-04-01.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "fort-mckay-first-nation",
       "name": "Fort McKay First Nation",
       "originalId": null,
@@ -68512,6 +69186,81 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:4;--profile-angle:0deg;--profile-photo:url(\"../../assets/profile-visuals/fl-fort-pierce-reservation-aerial.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fort-pitt-museum-and-native-nations",
+      "name": "Fort Pitt Museum and Native Nations",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 136,
+      "angle": 57,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "pax-fort-pitt-museum-and-native-nations-p5-2014-10-11",
+          "title": "Fort Pitt Blockhouse at Point State Park",
+          "alt": "A low stone and brick building stands near a flagpole at the Point in Pittsburgh.",
+          "creator": "Photojunkie",
+          "date": "2014-10-11",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Pitt_Blockhouse%2C_11_October_2014.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/exhibits/past-exhibits/homelands-native-nations-of-allegheny/",
+              "title": "Homelands: Native Nations of Allegheny"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/visit/fort-pitt/",
+              "title": "Fort Pitt Museum"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/fort-pitt/exhibits/pittsburghs-revolution/",
+              "title": "Pittsburgh’s Revolution"
+            }
+          ],
+          "credit": "Photojunkie · Public domain",
+          "cardCredit": "Photojunkie · Public domain",
+          "mediaType": "photograph",
+          "scope": "The surviving blockhouse provides present-day context for the historical fort and the surrounding park where the museum interprets regional histories. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "fort-pitt-museum-and-native-nations",
+            "treaty-of-fort-pitt-1778"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/pax-fort-pitt-museum-and-native-nations-p5-2014-10-11.jpg",
+          "cardAsset": "assets/profile-visuals/pax-fort-pitt-museum-and-native-nations-p5-2014-10-11-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 616,
+              "bytes": 188910,
+              "sha256": "4bfc227f02957b94d260b8c2fa3abbea7817b1a8646bdffbd96093979d394914",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fort_Pitt_Blockhouse%2C_11_October_2014.jpg/960px-Fort_Pitt_Blockhouse%2C_11_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 321,
+              "bytes": 55439,
+              "sha256": "222d320c49a9231c55f64e1b840a41cd18e7096f106f03905c5d64bde2494623",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fort_Pitt_Blockhouse%2C_11_October_2014.jpg/500px-Fort_Pitt_Blockhouse%2C_11_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:136;--profile-angle:57deg;--profile-photo:url(\"../../assets/profile-visuals/pax-fort-pitt-museum-and-native-nations-p5-2014-10-11.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -80449,6 +81198,59 @@
       "composition": "arc",
       "images": [
         {
+          "id": "pax-lancaster-treaty-of-1744-sentinel-2025-08-22",
+          "title": "Lancaster and the surrounding countryside",
+          "alt": "The streets of Lancaster give way to fields and roads in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://exploreoneida.com/wp-content/uploads/2026/08/1744-Courthouse-town-of-Lancaster-Treaty.pdf",
+              "title": "Lancaster, Pennsylvania and the 1744 Treaty"
+            },
+            {
+              "url": "https://www.loc.gov/item/22007828/",
+              "title": "Treaty held at Lancaster with the Six Nations, June 1744"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-of-lancaster-1744-21777",
+              "title": "Treaty of Lancaster, 1744"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern landscape provides geographic context for the city that hosted the 1744 treaty council. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "lancaster-treaty-of-1744",
+            "circle-legacy-center",
+            "coalition-of-natives-and-allies",
+            "haudenosaunee"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 285192,
+              "sha256": "a259d663ff53023fefcec05bc5cdf4c817446641d3909d29e6ce96bbde7a7ff9",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 76831,
+              "sha256": "6a0e540ce3afed1243c9375232aa2dedbb032fccc73070f2d2fed53dfa7eb2ca",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "haudenosaunee-deskaheh-the-graphic-1922",
           "title": "Deskaheh (Levi General), published in 1922",
           "creator": "Photographer unrecorded",
@@ -80492,11 +81294,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:176;--profile-angle:57deg;--profile-photo:url(\"../../assets/profile-visuals/haudenosaunee-deskaheh-the-graphic-1922.jpg\")",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:176;--profile-angle:57deg;--profile-photo:url(\"../../assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -88880,6 +89682,57 @@
       "composition": "fold",
       "images": [
         {
+          "id": "pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10",
+          "title": "University Park and the Centre County landscape",
+          "alt": "A town and campus area among Central Pennsylvania fields and wooded hills.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TTL_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.psu.edu/news/academics/story/indigenous-student-leader-leaves-legacy-penn-state",
+              "title": "Indigenous student leader leaves legacy at Penn State"
+            },
+            {
+              "url": "https://www.psu.edu/news/campus-life/story/campus-groups-mark-2026-indigenous-peoples-day-october-events",
+              "title": "Campus groups mark 2026 Indigenous Peoples Day with October events"
+            },
+            {
+              "url": "https://www.psu.edu/news/campus-life/story/campus-groups-mark-2025-indigenous-peoples-day-october-events",
+              "title": "Campus groups mark 2025 Indigenous Peoples Day with October events"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The present-day State College area provides setting for the university’s public programs. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "indigenous-peoples-student-association-at-penn-state",
+            "indigenous-faculty-and-staff-alliance-at-penn-state"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 252161,
+              "sha256": "621f27361f64feb5a379890c6108204343d4dfae11a6fad5c5bb29a71046e2f2",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/TL/2025/8/S2B_18TTL_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 67423,
+              "sha256": "91e991c6562c3221bd9d1e513d37e8e2c4956c3ca576633ec3301df13d2d9940",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/TL/2025/8/S2B_18TTL_20250810_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-penn-state-hub-robeson-center-naip",
           "title": "Penn State’s HUB–Robeson Center area",
           "alt": "Aerial view of Penn State’s University Park campus around the HUB–Robeson Center and nearby green spaces.",
@@ -88924,11 +89777,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:212;--profile-angle:-64deg;--profile-photo:url(\"../../assets/profile-visuals/pa-penn-state-hub-robeson-center-naip.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:212;--profile-angle:-64deg;--profile-photo:url(\"../../assets/profile-visuals/pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -89437,6 +90290,56 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "pax-indigenous-peoples-day-philly-p2-2026-10-10",
+          "title": "Historical marker at Penn Treaty Park",
+          "alt": "A blue and gold historical marker at the Philadelphia park.",
+          "creator": "Genevieveishungry",
+          "date": "2026-10-10",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penn_Treaty_Park_sign.jpg",
+          "contextSources": [
+            {
+              "url": "https://ipdphilly.org/about/",
+              "title": "About IPD Philly"
+            },
+            {
+              "url": "https://ipdphilly.org/campaign/",
+              "title": "Education campaign"
+            },
+            {
+              "url": "https://philadelphianeighborhoods.com/2026/10/22/celebrating-indigenous-culture-in-philadelphia/",
+              "title": "Celebrating Indigenous culture in Philadelphia"
+            }
+          ],
+          "credit": "Genevieveishungry · CC0",
+          "cardCredit": "Genevieveishungry · CC0",
+          "mediaType": "photograph",
+          "scope": "The marker shows what is commemorated at the park where public Indigenous Peoples’ Day programming has taken place. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "indigenous-peoples-day-philly"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/pax-indigenous-peoples-day-philly-p2-2026-10-10.jpg",
+          "cardAsset": "assets/profile-visuals/pax-indigenous-peoples-day-philly-p2-2026-10-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 899,
+              "bytes": 447706,
+              "sha256": "5675713ad69ecbfd305b0fad368239e2879e8caa2cf134527141cc6d954f07fc",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Penn_Treaty_Park_sign.jpg/960px-Penn_Treaty_Park_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 468,
+              "bytes": 156025,
+              "sha256": "45b1974de7a9dc3fd5d423868d6c9e37d932eb8647398fd691807b698952395c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Penn_Treaty_Park_sign.jpg/500px-Penn_Treaty_Park_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "pa-penn-treaty-park-delaware-river-naip",
           "title": "Penn Treaty Park on the Delaware River",
           "alt": "Aerial view of Penn Treaty Park and the Delaware River waterfront in Philadelphia.",
@@ -89486,10 +90389,10 @@
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:225;--profile-angle:-67deg;--profile-photo:url(\"../../assets/profile-visuals/pa-penn-treaty-park-delaware-river-naip.jpg\")",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:225;--profile-angle:-67deg;--profile-photo:url(\"../../assets/profile-visuals/pax-indigenous-peoples-day-philly-p2-2026-10-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -89641,6 +90544,57 @@
       "composition": "arc",
       "images": [
         {
+          "id": "pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10",
+          "title": "University Park and the Centre County landscape",
+          "alt": "A town and campus area among Central Pennsylvania fields and wooded hills.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TTL_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.psu.edu/news/academics/story/indigenous-student-leader-leaves-legacy-penn-state",
+              "title": "Indigenous student leader leaves legacy at Penn State"
+            },
+            {
+              "url": "https://www.psu.edu/news/campus-life/story/campus-groups-mark-2026-indigenous-peoples-day-october-events",
+              "title": "Campus groups mark 2026 Indigenous Peoples Day with October events"
+            },
+            {
+              "url": "https://www.psu.edu/news/campus-life/story/campus-groups-mark-2025-indigenous-peoples-day-october-events",
+              "title": "Campus groups mark 2025 Indigenous Peoples Day with October events"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The present-day State College area provides setting for the university’s public programs. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "indigenous-peoples-student-association-at-penn-state",
+            "indigenous-faculty-and-staff-alliance-at-penn-state"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 252161,
+              "sha256": "621f27361f64feb5a379890c6108204343d4dfae11a6fad5c5bb29a71046e2f2",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/TL/2025/8/S2B_18TTL_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 67423,
+              "sha256": "91e991c6562c3221bd9d1e513d37e8e2c4956c3ca576633ec3301df13d2d9940",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/TL/2025/8/S2B_18TTL_20250810_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-penn-state-hub-robeson-center-naip",
           "title": "Penn State’s HUB–Robeson Center area",
           "alt": "Aerial view of Penn State’s University Park campus around the HUB–Robeson Center and nearby green spaces.",
@@ -89685,11 +90639,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:29;--profile-angle:43deg;--profile-photo:url(\"../../assets/profile-visuals/pa-penn-state-hub-robeson-center-naip.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:29;--profile-angle:43deg;--profile-photo:url(\"../../assets/profile-visuals/pax-indigenous-peoples-student-association-at-penn-state-sentinel-2025-08-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -103446,6 +104400,57 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29",
+          "title": "Allegheny Reservoir in northern Pennsylvania",
+          "alt": "Dark reservoir water curves past wooded slopes in the Allegheny region.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-06-29",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_17TPG_20250629_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://text-message.blogs.archives.gov/2023/05/30/public-outcry-a-broken-treaty-and-the-controversial-construction-of-the-kinzua-dam/",
+              "title": "Public outcry, a broken treaty and construction of the Kinzua Dam"
+            },
+            {
+              "url": "https://sni.org/culture/history/",
+              "title": "Seneca history"
+            },
+            {
+              "url": "https://www.senecamuseum.org/",
+              "title": "Seneca Nation cultural center"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern reservoir fills a section of the Allegheny valley upstream of Kinzua Dam, the project discussed in the historical sources. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "kinzua-dam-and-seneca-displacement",
+            "seneca-nation-of-indians"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29.jpg",
+          "cardAsset": "assets/profile-visuals/pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 122875,
+              "sha256": "07e1b8cc13c3171705e8c4f195ee15c8a0338157b04ebf847f79e164f4e52db4",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PG/2025/6/S2C_17TPG_20250629_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 29876,
+              "sha256": "bc5f2eaaac072e2c037e2f0c26f2fae9da20a1331f3b07659c9b1da4a1a1fc1a",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PG/2025/6/S2C_17TPG_20250629_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "nyx-kinzua-dam-and-seneca-displacement-p5-2014",
           "title": "Kinzua Dam and Allegheny Reservoir from above",
           "alt": "An aerial view shows the reservoir between wooded hills and the dam at a river bend.",
@@ -103498,11 +104503,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:170;--profile-angle:-44deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-kinzua-dam-and-seneca-displacement-p5-2014.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:170;--profile-angle:-44deg;--profile-photo:url(\"../../assets/profile-visuals/pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -104569,6 +105574,56 @@
       "composition": "wash",
       "images": [
         {
+          "id": "pax-kittanning-historical-village-sentinel-2025-08-03",
+          "title": "Allegheny River corridor near modern Kittanning",
+          "alt": "The Allegheny River bends among woodland, fields and streets around Kittanning.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TPF_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.historicarmstrong.org/armstrong-county-history",
+              "title": "Armstrong County history"
+            },
+            {
+              "url": "https://delawaretribe.org/cultural-education/culture-and-language/lenape-history/",
+              "title": "Lenape history"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/exhibits/past-exhibits/homelands-native-nations-of-allegheny/",
+              "title": "Homelands: Native Nations of Allegheny"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "Present-day Kittanning sits along the same river corridor discussed in the historical sources. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "kittanning-historical-village"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-kittanning-historical-village-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/pax-kittanning-historical-village-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 188873,
+              "sha256": "6e5fcc08531f667209bef0cc4a9cfce26f7eec440e4a56adb66460516298e07c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PF/2025/8/S2B_17TPF_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 52526,
+              "sha256": "33647f9d07c170157d666dc7c8c3c57cc559a08b91bb401497d3221315d0e665",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PF/2025/8/S2B_17TPF_20250803_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-kittanning-allegheny-riverfront-naip",
           "title": "The Allegheny River at Kittanning",
           "alt": "Aerial view of modern Kittanning, the Allegheny River, and the bridge by the waterfront.",
@@ -104612,11 +105667,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:106;--profile-angle:43deg;--profile-photo:url(\"../../assets/profile-visuals/pa-kittanning-allegheny-riverfront-naip.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:106;--profile-angle:43deg;--profile-photo:url(\"../../assets/profile-visuals/pax-kittanning-historical-village-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -108036,6 +109091,57 @@
       "composition": "wash",
       "images": [
         {
+          "id": "pax-logstown-sentinel-2025-09-12",
+          "title": "Ohio and Beaver river valleys in western Pennsylvania",
+          "alt": "A satellite view of the Ohio and Beaver river corridors and nearby communities.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-12",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNF_20250912_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/ColonialandEarlySettlers/StoryofLogstownMilestones.html",
+              "title": "Story of Logstown"
+            },
+            {
+              "url": "https://teachinglegalhistory.unl.edu/s/oer/item/1306",
+              "title": "Treaty of Logstown"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/exhibits/past-exhibits/homelands-native-nations-of-allegheny/",
+              "title": "Homelands: Native Nations of Allegheny"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "Today’s river corridors help situate Logstown and nearby settlements and council sites in the upper Ohio country. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "logstown",
+            "kuskusky-settlements"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-logstown-sentinel-2025-09-12.jpg",
+          "cardAsset": "assets/profile-visuals/pax-logstown-sentinel-2025-09-12-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 244501,
+              "sha256": "4105a90d86e33747816e31e23eea8655398ab254226e75e6513918436b2f59d1",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NF/2025/9/S2B_17TNF_20250912_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 65297,
+              "sha256": "ebc1d34bd9aa05994e06ad38e43c257d18917f7d8aeb074b133df0e41214e6da",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NF/2025/9/S2B_17TNF_20250912_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-kuskusky-new-castle-naip",
           "title": "Shenango River at New Castle, Pennsylvania",
           "alt": "Aerial photograph of the river, bridges, and downtown blocks at New Castle",
@@ -108079,11 +109185,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:282;--profile-angle:25deg;--profile-photo:url(\"../../assets/profile-visuals/pa-kuskusky-new-castle-naip.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:282;--profile-angle:25deg;--profile-photo:url(\"../../assets/profile-visuals/pax-logstown-sentinel-2025-09-12.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -111905,6 +113011,83 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:106;--profile-angle:-67deg;--profile-photo:url(\"../../assets/profile-visuals/sd-kylewide-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "lancaster-treaty-of-1744",
+      "name": "Lancaster Treaty of 1744",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 45,
+      "angle": 0,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "pax-lancaster-treaty-of-1744-sentinel-2025-08-22",
+          "title": "Lancaster and the surrounding countryside",
+          "alt": "The streets of Lancaster give way to fields and roads in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://exploreoneida.com/wp-content/uploads/2026/08/1744-Courthouse-town-of-Lancaster-Treaty.pdf",
+              "title": "Lancaster, Pennsylvania and the 1744 Treaty"
+            },
+            {
+              "url": "https://www.loc.gov/item/22007828/",
+              "title": "Treaty held at Lancaster with the Six Nations, June 1744"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-of-lancaster-1744-21777",
+              "title": "Treaty of Lancaster, 1744"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern landscape provides geographic context for the city that hosted the 1744 treaty council. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "lancaster-treaty-of-1744",
+            "circle-legacy-center",
+            "coalition-of-natives-and-allies",
+            "haudenosaunee"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 285192,
+              "sha256": "a259d663ff53023fefcec05bc5cdf4c817446641d3909d29e6ce96bbde7a7ff9",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 76831,
+              "sha256": "6a0e540ce3afed1243c9375232aa2dedbb032fccc73070f2d2fed53dfa7eb2ca",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:45;--profile-angle:0deg;--profile-photo:url(\"../../assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -116379,6 +117562,57 @@
       "composition": "arc",
       "images": [
         {
+          "id": "pax-logstown-sentinel-2025-09-12",
+          "title": "Ohio and Beaver river valleys in western Pennsylvania",
+          "alt": "A satellite view of the Ohio and Beaver river corridors and nearby communities.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-12",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNF_20250912_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/ColonialandEarlySettlers/StoryofLogstownMilestones.html",
+              "title": "Story of Logstown"
+            },
+            {
+              "url": "https://teachinglegalhistory.unl.edu/s/oer/item/1306",
+              "title": "Treaty of Logstown"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/exhibits/past-exhibits/homelands-native-nations-of-allegheny/",
+              "title": "Homelands: Native Nations of Allegheny"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "Today’s river corridors help situate Logstown and nearby settlements and council sites in the upper Ohio country. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "logstown",
+            "kuskusky-settlements"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-logstown-sentinel-2025-09-12.jpg",
+          "cardAsset": "assets/profile-visuals/pax-logstown-sentinel-2025-09-12-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 244501,
+              "sha256": "4105a90d86e33747816e31e23eea8655398ab254226e75e6513918436b2f59d1",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NF/2025/9/S2B_17TNF_20250912_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 65297,
+              "sha256": "ebc1d34bd9aa05994e06ad38e43c257d18917f7d8aeb074b133df0e41214e6da",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NF/2025/9/S2B_17TNF_20250912_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-ambridge-ohio-river-naip",
           "title": "The Ohio River by Ambridge, Beaver County",
           "alt": "Aerial view of the Ohio River channel, Ambridge, and the nearby river crossing.",
@@ -116422,11 +117656,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:246;--profile-angle:35deg;--profile-photo:url(\"../../assets/profile-visuals/pa-ambridge-ohio-river-naip.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:246;--profile-angle:35deg;--profile-photo:url(\"../../assets/profile-visuals/pax-logstown-sentinel-2025-09-12.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -116703,6 +117937,76 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:123;--profile-angle:75deg;--profile-photo:url(\"../../assets/profile-visuals/mbp-long-plain-museum-site.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "longhouse-at-the-1719-museum",
+      "name": "Longhouse at the 1719 Museum",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 131,
+      "angle": -9,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "pa-mennonite-life-1719-museum-naip",
+          "title": "Lancaster County landscape around the 1719 Museum",
+          "alt": "Aerial view of fields and buildings around the 1719 Museum grounds near Willow Street.",
+          "scope": "2022. The 1719 Museum is a public education venue where Circle Legacy Center and Mennonite Life collaborate on programming about Indigenous history.",
+          "creator": "USDA National Agriculture Imagery Program",
+          "date": "2022-07-20",
+          "credit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "cardCredit": "USDA National Agriculture Imagery Program / USGS The National Map",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-11-30",
+          "profileSlugs": [
+            "circle-legacy-center",
+            "longhouse-at-the-1719-museum"
+          ],
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-76.26872%2C39.97512%2C-76.25552%2C39.98372&bboxSR=4326&imageSR=3857&size=1280%2C1088&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B161443%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-76.26872%2C39.97512%2C-76.25552%2C39.98372&bboxSR=4326&imageSR=3857&size=1280%2C1088&adjustAspectRatio=false&format=jpg&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B161443%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&interpolation=RSP_BilinearInterpolation&compressionQuality=93&f=image",
+          "rightsUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+          "rightsLabel": "Public domain (USDA NAIP)",
+          "contextSources": [
+            {
+              "title": "Lancaster Longhouse",
+              "url": "https://mennonitelife.org/1719-museum/longhouse/"
+            },
+            {
+              "title": "Circle Legacy Center — Projects",
+              "url": "https://circlelegacycenter.com/projects/"
+            }
+          ],
+          "asset": "assets/profile-visuals/pa-mennonite-life-1719-museum-naip.jpg",
+          "cardAsset": "assets/profile-visuals/pa-mennonite-life-1719-museum-naip-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 1020,
+              "bytes": 218778,
+              "sha256": "7b9579515516de887a7ce2e26e5cd03b8f24307a74abec22ad533369a879a89a"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 578,
+              "bytes": 74995,
+              "sha256": "0ecff6bb9454d02cb884eeef6bd1cf87bc900a4904325d546082a78ba8df72c5"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:131;--profile-angle:-9deg;--profile-photo:url(\"../../assets/profile-visuals/pa-mennonite-life-1719-museum-naip.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -125833,6 +127137,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "meadowcroft-rockshelter-and-archaeology",
+      "name": "Meadowcroft Rockshelter and Archaeology",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 352,
+      "angle": 44,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01",
+          "title": "Rock and excavation levels inside Meadowcroft Rockshelter",
+          "alt": "Exposed rock and excavation features at the publicly interpreted shelter.",
+          "creator": "Jbarta",
+          "date": "2012-07-01",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meadowcroft_Rockshelter_09.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.heinzhistorycenter.org/visit/meadowcroft/",
+              "title": "Meadowcroft Rockshelter and Historic Village"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/blog/discover-meadowcroft-rockshelter-used-19000-years-ago/",
+              "title": "Dating the Meadowcroft Rockshelter"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/meadowcroft/exhibits/indian-village/",
+              "title": "Prehistoric Indian Village"
+            }
+          ],
+          "credit": "Jbarta · CC0",
+          "cardCredit": "Jbarta · CC0",
+          "mediaType": "photograph",
+          "scope": "The documented shelter environment provides context for the evidence and dating questions in the guide. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "meadowcroft-rockshelter-and-archaeology",
+            "monongahela-culture"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01.jpg",
+          "cardAsset": "assets/profile-visuals/pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 574,
+              "bytes": 147133,
+              "sha256": "bfe71a5eb93707daddffcd4cdf26f14b5f25807c5293b1c05023b3bed90b6651",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Meadowcroft_Rockshelter_09.jpg/960px-Meadowcroft_Rockshelter_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 299,
+              "bytes": 51499,
+              "sha256": "2aa7359b2b2d23611b55e028e1dd26d38acc28ff828c4f833a61eed391da4055",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Meadowcroft_Rockshelter_09.jpg/500px-Meadowcroft_Rockshelter_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:352;--profile-angle:44deg;--profile-photo:url(\"../../assets/profile-visuals/pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "meadows",
       "name": "Meadows",
       "originalId": null,
@@ -132924,6 +134303,61 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03",
+          "title": "Pittsburgh and the confluence of three rivers",
+          "alt": "A satellite view of the Allegheny, Monongahela and Ohio with streets and the Point between them.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.cotraic.org/native-american-community",
+              "title": "Native American community"
+            },
+            {
+              "url": "https://www.cotraic.org/pow-wow",
+              "title": "Pow wow"
+            },
+            {
+              "url": "https://www.cotraic.org/s/2022-Annual-Report.pdf",
+              "title": "2022 annual report"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The view shows the region for which the Pittsburgh-area intertribal organization is named. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "council-of-three-rivers-american-indian-center",
+            "mingo",
+            "shawnee",
+            "shawnee-tribe",
+            "eastern-shawnee-tribe-of-oklahoma",
+            "absentee-shawnee-tribe-of-indians-of-oklahoma"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 308751,
+              "sha256": "6ac5e107265689c6e15b1590337cebc9fcfc3e15e6ae7879302a40f92147b17c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 81362,
+              "sha256": "7c4f7efd26049717caa0304c8218d41eb11232230f7b8b82540b75de113de773",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "mingo-logan-elm-memorial-2014",
           "title": "Logan Elm State Memorial, Pickaway County, Ohio",
           "alt": "The Logan Elm State Memorial entrance sign in front of a lawn and trees.",
@@ -132967,11 +134401,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:13;--profile-angle:61deg;--profile-photo:url(\"../../assets/profile-visuals/mingo-logan-elm-memorial-2014.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:13;--profile-angle:61deg;--profile-photo:url(\"../../assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -136728,6 +138162,57 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01",
+          "title": "Rock and excavation levels inside Meadowcroft Rockshelter",
+          "alt": "Exposed rock and excavation features at the publicly interpreted shelter.",
+          "creator": "Jbarta",
+          "date": "2012-07-01",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meadowcroft_Rockshelter_09.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.heinzhistorycenter.org/visit/meadowcroft/",
+              "title": "Meadowcroft Rockshelter and Historic Village"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/blog/discover-meadowcroft-rockshelter-used-19000-years-ago/",
+              "title": "Dating the Meadowcroft Rockshelter"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/meadowcroft/exhibits/indian-village/",
+              "title": "Prehistoric Indian Village"
+            }
+          ],
+          "credit": "Jbarta · CC0",
+          "cardCredit": "Jbarta · CC0",
+          "mediaType": "photograph",
+          "scope": "The documented shelter environment provides context for the evidence and dating questions in the guide. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "meadowcroft-rockshelter-and-archaeology",
+            "monongahela-culture"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01.jpg",
+          "cardAsset": "assets/profile-visuals/pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 574,
+              "bytes": 147133,
+              "sha256": "bfe71a5eb93707daddffcd4cdf26f14b5f25807c5293b1c05023b3bed90b6651",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Meadowcroft_Rockshelter_09.jpg/960px-Meadowcroft_Rockshelter_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 299,
+              "bytes": 51499,
+              "sha256": "2aa7359b2b2d23611b55e028e1dd26d38acc28ff828c4f833a61eed391da4055",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Meadowcroft_Rockshelter_09.jpg/500px-Meadowcroft_Rockshelter_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "wv-monongahela-culture-aerial",
           "title": "Mason-Dixon Historical Park in northern West Virginia",
           "alt": "Aerial photograph of the park’s open lawn, visitor buildings and autumn woodland",
@@ -136775,10 +138260,10 @@
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:247;--profile-angle:5deg;--profile-photo:url(\"../../assets/profile-visuals/wv-monongahela-culture-aerial.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:247;--profile-angle:5deg;--profile-photo:url(\"../../assets/profile-visuals/pax-meadowcroft-rockshelter-and-archaeology-p10-2012-07-01.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -137766,6 +139251,81 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 4
+    },
+    {
+      "slug": "moravian-mission-records-in-pennsylvania",
+      "name": "Moravian Mission Records in Pennsylvania",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 77,
+      "angle": -61,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "pax-museum-of-indian-culture-allentown-sentinel-2025-08-22",
+          "title": "Little Lehigh Creek corridor near Allentown",
+          "alt": "A wooded creek corridor runs through the city of Allentown.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TVK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.museumofindianculture.org/",
+              "title": "Programs and exhibitions"
+            },
+            {
+              "url": "https://www.museumofindianculture.org/faq",
+              "title": "Frequently asked questions"
+            },
+            {
+              "url": "https://www.lenape-nation.org/",
+              "title": "Organization and public programs"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The Allentown landscape orients museum readers to the Little Lehigh Creek setting. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "museum-of-indian-culture-allentown",
+            "moravian-mission-records-in-pennsylvania"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-museum-of-indian-culture-allentown-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-museum-of-indian-culture-allentown-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 279549,
+              "sha256": "b993cb87fa7ba4d0f38a33209d3ad37768a6ebf1c81698889aaddb8132683008",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 77432,
+              "sha256": "97333c8622aed20477e997a817de497b5736ee387edf9d32975cc64c927f5d59",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:77;--profile-angle:-61deg;--profile-photo:url(\"../../assets/profile-visuals/pax-museum-of-indian-culture-allentown-sentinel-2025-08-22.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "morell-2",
@@ -139876,6 +141436,81 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:219;--profile-angle:2deg;--profile-photo:url(\"../../assets/profile-visuals/nm-miac-2012.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "museum-of-indian-culture-allentown",
+      "name": "Museum of Indian Culture (Allentown)",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 289,
+      "angle": 46,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "pax-museum-of-indian-culture-allentown-sentinel-2025-08-22",
+          "title": "Little Lehigh Creek corridor near Allentown",
+          "alt": "A wooded creek corridor runs through the city of Allentown.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TVK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.museumofindianculture.org/",
+              "title": "Programs and exhibitions"
+            },
+            {
+              "url": "https://www.museumofindianculture.org/faq",
+              "title": "Frequently asked questions"
+            },
+            {
+              "url": "https://www.lenape-nation.org/",
+              "title": "Organization and public programs"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The Allentown landscape orients museum readers to the Little Lehigh Creek setting. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "museum-of-indian-culture-allentown",
+            "moravian-mission-records-in-pennsylvania"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-museum-of-indian-culture-allentown-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-museum-of-indian-culture-allentown-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 279549,
+              "sha256": "b993cb87fa7ba4d0f38a33209d3ad37768a6ebf1c81698889aaddb8132683008",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 77432,
+              "sha256": "97333c8622aed20477e997a817de497b5736ee387edf9d32975cc64c927f5d59",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:289;--profile-angle:46deg;--profile-photo:url(\"../../assets/profile-visuals/pax-museum-of-indian-culture-allentown-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -142373,6 +144008,59 @@
       "composition": "arc",
       "images": [
         {
+          "id": "pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17",
+          "title": "Susquehanna branches from Shikellamy State Park",
+          "alt": "A wide view over the confluence shows the rivers, bridges and settlements in the valley.",
+          "creator": "Nicholas A. Tonelli",
+          "date": "2009-05-17",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.departments.bucknell.edu/environmental_center/sunbury/website/shikellamy.shtml",
+              "title": "Shikellamy"
+            },
+            {
+              "url": "https://www.northumberlandcountyhistoricalsociety.org/area-history/area-history",
+              "title": "Area history"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/shikellamy-state-park/history",
+              "title": "History of Shikellamy State Park"
+            }
+          ],
+          "credit": "Nicholas A. Tonelli · CC BY 2.0",
+          "cardCredit": "Nicholas A. Tonelli · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "The eastward view from Shikellamy State Park shows where two branches of the Susquehanna meet.  The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "shikellamy-and-shamokin-diplomacy",
+            "shamokin-historical-town",
+            "tutelo",
+            "nanticoke"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg",
+          "cardAsset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "nanticoke-indian-museum-millsboro",
           "title": "Nanticoke Indian Museum, Millsboro, Delaware",
           "creator": "Photographer unrecorded",
@@ -142412,10 +144100,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:71;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/nanticoke-indian-museum-millsboro.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:71;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -145587,6 +147275,57 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "pax-native-american-house-alliance-sentinel-2025-08-22",
+          "title": "Philadelphia and the Delaware River",
+          "alt": "An aerial view from orbit shows Philadelphia’s street grid along the Delaware.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TVK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://nativeamericanhousealliance.org/",
+              "title": "Programs and mission"
+            },
+            {
+              "url": "https://whyy.org/articles/indigenous-communities-philadelphia-cultural-preservation/",
+              "title": "Indigenous communities and cultural preservation in Philadelphia"
+            },
+            {
+              "url": "https://ipdphilly.org/about/",
+              "title": "About IPD Philly"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The Philadelphia city landscape is the regional context for the Alliance and other public groups in the guide. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "native-american-house-alliance",
+            "natives-at-penn"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-native-american-house-alliance-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-native-american-house-alliance-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 384626,
+              "sha256": "b80d17137bddcde61bb69699dee2a297a93d9d20059b9294cb0b7565ca86fd66",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 94000,
+              "sha256": "afdfdfebe08332d6ae6ec44d83755734ca5668c84180bb4ad6c05a982aca4ab8",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-penn-treaty-park-delaware-river-naip",
           "title": "Penn Treaty Park on the Delaware River",
           "alt": "Aerial view of Penn Treaty Park and the Delaware River waterfront in Philadelphia.",
@@ -145635,11 +147374,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:324;--profile-angle:15deg;--profile-photo:url(\"../../assets/profile-visuals/pa-penn-treaty-park-delaware-river-naip.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:324;--profile-angle:15deg;--profile-photo:url(\"../../assets/profile-visuals/pax-native-american-house-alliance-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -147442,6 +149181,83 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:138;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/ma-native-land-conservancy-sentinel-2025-08-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "native-lands-county-park-and-the-susquehanna",
+      "name": "Native Lands County Park and the Susquehanna",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 226,
+      "angle": -57,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22",
+          "title": "Lower Susquehanna near Wrightsville and Columbia",
+          "alt": "A broad river valley with wooded shores and farmland in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/cajo/planyourvisit/native-lands-park.htm",
+              "title": "Native Lands County Park"
+            },
+            {
+              "url": "https://susqnha.org/explore/zimmerman-center/",
+              "title": "Zimmerman Center for Heritage"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/susquehannock-state-park/history",
+              "title": "History of Susquehannock State Park"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The broad river landscape helps set Native Lands County Park within the lower Susquehanna Valley. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "native-lands-county-park-and-the-susquehanna",
+            "susquehannock",
+            "conestoga-indiantown-and-digital-paxton",
+            "the-conestogasusquehannock-tribe"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 190111,
+              "sha256": "d5aab7f346e8257c0a6565a0f64a81b57dd559c0e4ab20aeee000a69c9822c36",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53701,
+              "sha256": "2c2e9c498691c84f500cfdbc46ffd7e31c7cc0ecb43062d89f7533097be56ca3",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:226;--profile-angle:-57deg;--profile-photo:url(\"../../assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -154439,6 +156255,57 @@
       "composition": "wash",
       "images": [
         {
+          "id": "pax-native-american-house-alliance-sentinel-2025-08-22",
+          "title": "Philadelphia and the Delaware River",
+          "alt": "An aerial view from orbit shows Philadelphia’s street grid along the Delaware.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TVK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://nativeamericanhousealliance.org/",
+              "title": "Programs and mission"
+            },
+            {
+              "url": "https://whyy.org/articles/indigenous-communities-philadelphia-cultural-preservation/",
+              "title": "Indigenous communities and cultural preservation in Philadelphia"
+            },
+            {
+              "url": "https://ipdphilly.org/about/",
+              "title": "About IPD Philly"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The Philadelphia city landscape is the regional context for the Alliance and other public groups in the guide. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "native-american-house-alliance",
+            "natives-at-penn"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-native-american-house-alliance-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-native-american-house-alliance-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 384626,
+              "sha256": "b80d17137bddcde61bb69699dee2a297a93d9d20059b9294cb0b7565ca86fd66",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 94000,
+              "sha256": "afdfdfebe08332d6ae6ec44d83755734ca5668c84180bb4ad6c05a982aca4ab8",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VK/2025/8/S2C_18TVK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-penn-houston-hall-campus-naip",
           "title": "Houston Hall area at the University of Pennsylvania",
           "alt": "Aerial view of buildings, green spaces, and streets on the University of Pennsylvania campus in Philadelphia.",
@@ -154486,11 +156353,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:173;--profile-angle:66deg;--profile-photo:url(\"../../assets/profile-visuals/pa-penn-houston-hall-campus-naip.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:173;--profile-angle:66deg;--profile-photo:url(\"../../assets/profile-visuals/pax-native-american-house-alliance-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -180276,6 +182143,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "pennsylvania-tribal-consultation-records",
+      "name": "Pennsylvania Tribal Consultation Records",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 201,
+      "angle": -75,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10",
+          "title": "Harrisburg area and the Susquehanna River",
+          "alt": "A broad river and the streets and developed areas surrounding Harrisburg.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TUK_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.pa.gov/agencies/phmc/historic-preservation/environmental-review/consultation",
+              "title": "Consultation"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/penndot/programs-and-doing-business/environment/cultural-resources-management-program/archaeology-tribes",
+              "title": "Archaeology and tribes"
+            },
+            {
+              "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/programs-and-doing-business/cultural-resources/documents/fhwa-usace%20section%20106%20pa%202023.pdf#page=3",
+              "title": "2023 Section 106 programmatic agreement"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The city and river provide geographic context for state offices discussed in the guide. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "pennsylvania-tribal-consultation-records",
+            "state-museum-of-pennsylvania-repatriation-records"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 274758,
+              "sha256": "c3dbf6ab6a4a4199baa4086eca9ff63b3fabf52ab675a589a27bb8e0eb8dec4c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2B_18TUK_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 73399,
+              "sha256": "b9abc6c997766d45babbb08429a4db4a1fb47fa5b5816ca8bc29158d7e6d119e",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2B_18TUK_20250810_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:201;--profile-angle:-75deg;--profile-photo:url(\"../../assets/profile-visuals/pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "penobscot",
       "name": "Penobscot",
       "originalId": 286,
@@ -189035,6 +190977,72 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:332;--profile-angle:46deg;--profile-photo:url(\"../../assets/profile-visuals/qc-photo-premiere-nation-wolastoqiyik-wahsipekuk.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "presque-isle-and-erie-homelands",
+      "name": "Presque Isle and Erie Homelands",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 128,
+      "angle": -49,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "erie-presque-isle-bay-iss-2017",
+          "title": "Presque Isle Bay and Erie, Pennsylvania, 2017",
+          "alt": "Astronaut photograph showing Lake Erie, the curved Presque Isle peninsula, and the city and bay, with place labels.",
+          "creator": "NASA / Johnson Space Center, Expedition 52 crew",
+          "credit": "NASA / Johnson Space Center, Expedition 52 crew",
+          "date": "June 21, 2017",
+          "scope": "Modern view of the Lake Erie shoreline discussed in Erie County’s account of the Eriez. NASA labels the modern bay, lake and city in the photograph. Shown as a JPEG display copy.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS-052-E006364_(Presque_Isle_Bay_and_Erie).jpg",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:ISS-052-E006364_(Presque_Isle_Bay_and_Erie).jpg#Licensing",
+          "contextSources": [
+            {
+              "title": "History of Erie County",
+              "url": "https://eriecountypa.gov/about/about-erie-county/history-of-erie-county/"
+            }
+          ],
+          "profileSlugs": [
+            "erie",
+            "presque-isle-and-erie-homelands"
+          ],
+          "asset": "assets/profile-visuals/erie-presque-isle-bay-iss-2017.jpg",
+          "cardAsset": "assets/profile-visuals/erie-presque-isle-bay-iss-2017.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ISS-052-E006364_%28Presque_Isle_Bay_and_Erie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "reviewedAt": "2026-11-20",
+          "mediaType": "photograph",
+          "cardCredit": "Photo: NASA / Johnson Space Center, Expedition 52 crew",
+          "derivatives": {
+            "asset": {
+              "width": 720,
+              "height": 480,
+              "bytes": 164563,
+              "sha256": "1765656d72712bb08748a752350ce40fa7dad8f4dd72cf28d7387a7dea3015a3"
+            },
+            "cardAsset": {
+              "width": 720,
+              "height": 480,
+              "bytes": 164563,
+              "sha256": "1765656d72712bb08748a752350ce40fa7dad8f4dd72cf28d7387a7dea3015a3"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:128;--profile-angle:-49deg;--profile-photo:url(\"../../assets/profile-visuals/erie-presque-isle-bay-iss-2017.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -206958,6 +208966,57 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29",
+          "title": "Allegheny Reservoir in northern Pennsylvania",
+          "alt": "Dark reservoir water curves past wooded slopes in the Allegheny region.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-06-29",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_17TPG_20250629_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://text-message.blogs.archives.gov/2023/05/30/public-outcry-a-broken-treaty-and-the-controversial-construction-of-the-kinzua-dam/",
+              "title": "Public outcry, a broken treaty and construction of the Kinzua Dam"
+            },
+            {
+              "url": "https://sni.org/culture/history/",
+              "title": "Seneca history"
+            },
+            {
+              "url": "https://www.senecamuseum.org/",
+              "title": "Seneca Nation cultural center"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern reservoir fills a section of the Allegheny valley upstream of Kinzua Dam, the project discussed in the historical sources. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "kinzua-dam-and-seneca-displacement",
+            "seneca-nation-of-indians"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29.jpg",
+          "cardAsset": "assets/profile-visuals/pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 122875,
+              "sha256": "07e1b8cc13c3171705e8c4f195ee15c8a0338157b04ebf847f79e164f4e52db4",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PG/2025/6/S2C_17TPG_20250629_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 29876,
+              "sha256": "bc5f2eaaac072e2c037e2f0c26f2fae9da20a1331f3b07659c9b1da4a1a1fc1a",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PG/2025/6/S2C_17TPG_20250629_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "c12-seneca-photo",
           "profileSlugs": [
             "seneca",
@@ -207014,11 +209073,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:227;--profile-angle:38deg;--profile-photo:url(\"../../assets/profile-visuals/c12-seneca-photo.jpg\")",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:227;--profile-angle:38deg;--profile-photo:url(\"../../assets/profile-visuals/pax-kinzua-dam-and-seneca-displacement-sentinel-2025-06-29.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -207713,6 +209772,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "shackamaxon-and-penn-treaty-park",
+      "name": "Shackamaxon and Penn Treaty Park",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 248,
+      "angle": 36,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "pax-shackamaxon-and-penn-treaty-park-p1-2010-09-21",
+          "title": "Penn Treaty Park and memorial obelisk",
+          "alt": "A stone memorial stands in a tree-lined Philadelphia park.",
+          "creator": "Smallbones",
+          "date": "2010-09-21",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penn_at_PTPark.JPG",
+          "contextSources": [
+            {
+              "url": "https://philadelphianeighborhoods.com/2026/10/22/celebrating-indigenous-culture-in-philadelphia/",
+              "title": "Celebrating Indigenous culture in Philadelphia"
+            },
+            {
+              "url": "https://www.penntreatypark.org/about-us/history-of-penn-treaty",
+              "title": "History of Penn Treaty"
+            },
+            {
+              "url": "https://www.phila.gov/media/20220106104327/1031-Shackamaxon-St-nomination.pdf#page=16",
+              "title": "1031 Shackamaxon Street historic designation nomination"
+            }
+          ],
+          "credit": "Smallbones · Public domain",
+          "cardCredit": "Smallbones · Public domain",
+          "mediaType": "photograph",
+          "scope": "The Philadelphia park marks a tradition about Shackamaxon and is a site for contemporary Indigenous gatherings. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "shackamaxon-and-penn-treaty-park"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/pax-shackamaxon-and-penn-treaty-park-p1-2010-09-21.jpg",
+          "cardAsset": "assets/profile-visuals/pax-shackamaxon-and-penn-treaty-park-p1-2010-09-21-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 226016,
+              "sha256": "6e98eac463c485b08201ff129cbb0b7e3fdedf8c8cb2a1e4567049a65ebff591",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Penn_at_PTPark.JPG/960px-Penn_at_PTPark.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 65825,
+              "sha256": "25978cf6cf1113b5f1442b7ba352d0cebad310e389ca4a6e856b829b337e5017",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Penn_at_PTPark.JPG/500px-Penn_at_PTPark.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:248;--profile-angle:36deg;--profile-photo:url(\"../../assets/profile-visuals/pax-shackamaxon-and-penn-treaty-park-p1-2010-09-21.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "shackan-indian-band",
       "name": "Shackan Indian Band",
       "originalId": null,
@@ -208198,6 +210331,59 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17",
+          "title": "Susquehanna branches from Shikellamy State Park",
+          "alt": "A wide view over the confluence shows the rivers, bridges and settlements in the valley.",
+          "creator": "Nicholas A. Tonelli",
+          "date": "2009-05-17",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.departments.bucknell.edu/environmental_center/sunbury/website/shikellamy.shtml",
+              "title": "Shikellamy"
+            },
+            {
+              "url": "https://www.northumberlandcountyhistoricalsociety.org/area-history/area-history",
+              "title": "Area history"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/shikellamy-state-park/history",
+              "title": "History of Shikellamy State Park"
+            }
+          ],
+          "credit": "Nicholas A. Tonelli · CC BY 2.0",
+          "cardCredit": "Nicholas A. Tonelli · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "The eastward view from Shikellamy State Park shows where two branches of the Susquehanna meet.  The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "shikellamy-and-shamokin-diplomacy",
+            "shamokin-historical-town",
+            "tutelo",
+            "nanticoke"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg",
+          "cardAsset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "pa-shikellamy-susquehanna-forks-naip",
           "title": "Susquehanna forks near Sunbury and Northumberland",
           "alt": "Aerial view of the Susquehanna River forks, nearby towns, and wooded Pennsylvania hills.",
@@ -208242,10 +210428,10 @@
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:287;--profile-angle:20deg;--profile-photo:url(\"../../assets/profile-visuals/pa-shikellamy-susquehanna-forks-naip.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:287;--profile-angle:20deg;--profile-photo:url(\"../../assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -208468,6 +210654,61 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03",
+          "title": "Pittsburgh and the confluence of three rivers",
+          "alt": "A satellite view of the Allegheny, Monongahela and Ohio with streets and the Point between them.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.cotraic.org/native-american-community",
+              "title": "Native American community"
+            },
+            {
+              "url": "https://www.cotraic.org/pow-wow",
+              "title": "Pow wow"
+            },
+            {
+              "url": "https://www.cotraic.org/s/2022-Annual-Report.pdf",
+              "title": "2022 annual report"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The view shows the region for which the Pittsburgh-area intertribal organization is named. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "council-of-three-rivers-american-indian-center",
+            "mingo",
+            "shawnee",
+            "shawnee-tribe",
+            "eastern-shawnee-tribe-of-oklahoma",
+            "absentee-shawnee-tribe-of-indians-of-oklahoma"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 308751,
+              "sha256": "6ac5e107265689c6e15b1590337cebc9fcfc3e15e6ae7879302a40f92147b17c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 81362,
+              "sha256": "7c4f7efd26049717caa0304c8218d41eb11232230f7b8b82540b75de113de773",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "ok-p67-2016",
           "title": "City Hall in Shawnee, Oklahoma",
           "creator": "kennethaw88",
@@ -208564,11 +210805,11 @@
       ],
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 2,
-        "used": 2
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:166;--profile-angle:5deg;--profile-photo:url(\"../../assets/profile-visuals/ok-p67-2016.jpg\")",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:166;--profile-angle:5deg;--profile-photo:url(\"../../assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -208650,6 +210891,61 @@
       "composition": "arc",
       "images": [
         {
+          "id": "pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03",
+          "title": "Pittsburgh and the confluence of three rivers",
+          "alt": "A satellite view of the Allegheny, Monongahela and Ohio with streets and the Point between them.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.cotraic.org/native-american-community",
+              "title": "Native American community"
+            },
+            {
+              "url": "https://www.cotraic.org/pow-wow",
+              "title": "Pow wow"
+            },
+            {
+              "url": "https://www.cotraic.org/s/2022-Annual-Report.pdf",
+              "title": "2022 annual report"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The view shows the region for which the Pittsburgh-area intertribal organization is named. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "council-of-three-rivers-american-indian-center",
+            "mingo",
+            "shawnee",
+            "shawnee-tribe",
+            "eastern-shawnee-tribe-of-oklahoma",
+            "absentee-shawnee-tribe-of-indians-of-oklahoma"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 308751,
+              "sha256": "6ac5e107265689c6e15b1590337cebc9fcfc3e15e6ae7879302a40f92147b17c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 81362,
+              "sha256": "7c4f7efd26049717caa0304c8218d41eb11232230f7b8b82540b75de113de773",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "shawnee-mission-school-2011",
           "profileSlugs": [
             "shawnee",
@@ -208700,11 +210996,11 @@
       ],
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:79;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/shawnee-mission-school-2011.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:79;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/pax-council-of-three-rivers-american-indian-center-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -209196,6 +211492,83 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:190;--profile-angle:13deg;--profile-photo:url(\"../../assets/profile-visuals/ak-shgagwei-skagway-p92-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "shikellamy-and-shamokin-diplomacy",
+      "name": "Shikellamy and Shamokin Diplomacy",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 74,
+      "angle": -41,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17",
+          "title": "Susquehanna branches from Shikellamy State Park",
+          "alt": "A wide view over the confluence shows the rivers, bridges and settlements in the valley.",
+          "creator": "Nicholas A. Tonelli",
+          "date": "2009-05-17",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.departments.bucknell.edu/environmental_center/sunbury/website/shikellamy.shtml",
+              "title": "Shikellamy"
+            },
+            {
+              "url": "https://www.northumberlandcountyhistoricalsociety.org/area-history/area-history",
+              "title": "Area history"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/shikellamy-state-park/history",
+              "title": "History of Shikellamy State Park"
+            }
+          ],
+          "credit": "Nicholas A. Tonelli · CC BY 2.0",
+          "cardCredit": "Nicholas A. Tonelli · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "The eastward view from Shikellamy State Park shows where two branches of the Susquehanna meet.  The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "shikellamy-and-shamokin-diplomacy",
+            "shamokin-historical-town",
+            "tutelo",
+            "nanticoke"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg",
+          "cardAsset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:74;--profile-angle:-41deg;--profile-photo:url(\"../../assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -219801,6 +222174,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "state-museum-of-pennsylvania-repatriation-records",
+      "name": "State Museum of Pennsylvania Repatriation Records",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 192,
+      "angle": -36,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10",
+          "title": "Harrisburg area and the Susquehanna River",
+          "alt": "A broad river and the streets and developed areas surrounding Harrisburg.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TUK_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.pa.gov/agencies/phmc/historic-preservation/environmental-review/consultation",
+              "title": "Consultation"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/penndot/programs-and-doing-business/environment/cultural-resources-management-program/archaeology-tribes",
+              "title": "Archaeology and tribes"
+            },
+            {
+              "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/programs-and-doing-business/cultural-resources/documents/fhwa-usace%20section%20106%20pa%202023.pdf#page=3",
+              "title": "2023 Section 106 programmatic agreement"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The city and river provide geographic context for state offices discussed in the guide. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "pennsylvania-tribal-consultation-records",
+            "state-museum-of-pennsylvania-repatriation-records"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 274758,
+              "sha256": "c3dbf6ab6a4a4199baa4086eca9ff63b3fabf52ab675a589a27bb8e0eb8dec4c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2B_18TUK_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 73399,
+              "sha256": "b9abc6c997766d45babbb08429a4db4a1fb47fa5b5816ca8bc29158d7e6d119e",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2B_18TUK_20250810_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:192;--profile-angle:-36deg;--profile-photo:url(\"../../assets/profile-visuals/pax-pennsylvania-tribal-consultation-records-sentinel-2025-08-10.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "steady-brook",
       "name": "Steady Brook",
       "originalId": null,
@@ -222723,6 +225171,59 @@
       "composition": "arc",
       "images": [
         {
+          "id": "pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22",
+          "title": "Lower Susquehanna near Wrightsville and Columbia",
+          "alt": "A broad river valley with wooded shores and farmland in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/cajo/planyourvisit/native-lands-park.htm",
+              "title": "Native Lands County Park"
+            },
+            {
+              "url": "https://susqnha.org/explore/zimmerman-center/",
+              "title": "Zimmerman Center for Heritage"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/susquehannock-state-park/history",
+              "title": "History of Susquehannock State Park"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The broad river landscape helps set Native Lands County Park within the lower Susquehanna Valley. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "native-lands-county-park-and-the-susquehanna",
+            "susquehannock",
+            "conestoga-indiantown-and-digital-paxton",
+            "the-conestogasusquehannock-tribe"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 190111,
+              "sha256": "d5aab7f346e8257c0a6565a0f64a81b57dd559c0e4ab20aeee000a69c9822c36",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53701,
+              "sha256": "2c2e9c498691c84f500cfdbc46ffd7e31c7cc0ecb43062d89f7533097be56ca3",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "susquehannock-pinnacle-overlook-river",
           "title": "Susquehanna River near Pinnacle Overlook, Pennsylvania",
           "alt": "Aerial photograph of the Susquehanna River and the wooded slopes near Pinnacle Overlook.",
@@ -222769,11 +225270,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:55;--profile-angle:51deg;--profile-photo:url(\"../../assets/profile-visuals/susquehannock-pinnacle-overlook-river.jpg\")",
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:55;--profile-angle:51deg;--profile-photo:url(\"../../assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -228963,6 +231464,59 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22",
+          "title": "Lower Susquehanna near Wrightsville and Columbia",
+          "alt": "A broad river valley with wooded shores and farmland in south-central Pennsylvania.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUK_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/cajo/planyourvisit/native-lands-park.htm",
+              "title": "Native Lands County Park"
+            },
+            {
+              "url": "https://susqnha.org/explore/zimmerman-center/",
+              "title": "Zimmerman Center for Heritage"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/susquehannock-state-park/history",
+              "title": "History of Susquehannock State Park"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The broad river landscape helps set Native Lands County Park within the lower Susquehanna Valley. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "native-lands-county-park-and-the-susquehanna",
+            "susquehannock",
+            "conestoga-indiantown-and-digital-paxton",
+            "the-conestogasusquehannock-tribe"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 190111,
+              "sha256": "d5aab7f346e8257c0a6565a0f64a81b57dd559c0e4ab20aeee000a69c9822c36",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53701,
+              "sha256": "2c2e9c498691c84f500cfdbc46ffd7e31c7cc0ecb43062d89f7533097be56ca3",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UK/2025/8/S2C_18TUK_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-lancaster-conestoga-greenway-naip",
           "title": "The Conestoga River and greenway near Lancaster",
           "alt": "Aerial view of the winding Conestoga River and the greenway corridor near Lancaster.",
@@ -229010,11 +231564,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:85;--profile-angle:45deg;--profile-photo:url(\"../../assets/profile-visuals/pa-lancaster-conestoga-greenway-naip.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:85;--profile-angle:45deg;--profile-photo:url(\"../../assets/profile-visuals/pax-native-lands-county-park-and-the-susquehanna-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -235256,6 +237810,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "treaty-of-fort-pitt-1778",
+      "name": "Treaty of Fort Pitt (1778)",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 78,
+      "angle": -46,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "pax-fort-pitt-museum-and-native-nations-p5-2014-10-11",
+          "title": "Fort Pitt Blockhouse at Point State Park",
+          "alt": "A low stone and brick building stands near a flagpole at the Point in Pittsburgh.",
+          "creator": "Photojunkie",
+          "date": "2014-10-11",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Pitt_Blockhouse%2C_11_October_2014.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/exhibits/past-exhibits/homelands-native-nations-of-allegheny/",
+              "title": "Homelands: Native Nations of Allegheny"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/visit/fort-pitt/",
+              "title": "Fort Pitt Museum"
+            },
+            {
+              "url": "https://www.heinzhistorycenter.org/whats-on/fort-pitt/exhibits/pittsburghs-revolution/",
+              "title": "Pittsburgh’s Revolution"
+            }
+          ],
+          "credit": "Photojunkie · Public domain",
+          "cardCredit": "Photojunkie · Public domain",
+          "mediaType": "photograph",
+          "scope": "The surviving blockhouse provides present-day context for the historical fort and the surrounding park where the museum interprets regional histories. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "fort-pitt-museum-and-native-nations",
+            "treaty-of-fort-pitt-1778"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/pax-fort-pitt-museum-and-native-nations-p5-2014-10-11.jpg",
+          "cardAsset": "assets/profile-visuals/pax-fort-pitt-museum-and-native-nations-p5-2014-10-11-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 616,
+              "bytes": 188910,
+              "sha256": "4bfc227f02957b94d260b8c2fa3abbea7817b1a8646bdffbd96093979d394914",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fort_Pitt_Blockhouse%2C_11_October_2014.jpg/960px-Fort_Pitt_Blockhouse%2C_11_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 321,
+              "bytes": 55439,
+              "sha256": "222d320c49a9231c55f64e1b840a41cd18e7096f106f03905c5d64bde2494623",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fort_Pitt_Blockhouse%2C_11_October_2014.jpg/500px-Fort_Pitt_Blockhouse%2C_11_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:78;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/pax-fort-pitt-museum-and-native-nations-p5-2014-10-11.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "treaty-of-hartford-1638",
       "name": "Treaty of Hartford (1638)",
       "originalId": null,
@@ -239394,6 +242023,59 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17",
+          "title": "Susquehanna branches from Shikellamy State Park",
+          "alt": "A wide view over the confluence shows the rivers, bridges and settlements in the valley.",
+          "creator": "Nicholas A. Tonelli",
+          "date": "2009-05-17",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.departments.bucknell.edu/environmental_center/sunbury/website/shikellamy.shtml",
+              "title": "Shikellamy"
+            },
+            {
+              "url": "https://www.northumberlandcountyhistoricalsociety.org/area-history/area-history",
+              "title": "Area history"
+            },
+            {
+              "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/shikellamy-state-park/history",
+              "title": "History of Shikellamy State Park"
+            }
+          ],
+          "credit": "Nicholas A. Tonelli · CC BY 2.0",
+          "cardCredit": "Nicholas A. Tonelli · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "The eastward view from Shikellamy State Park shows where two branches of the Susquehanna meet.  The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "shikellamy-and-shamokin-diplomacy",
+            "shamokin-historical-town",
+            "tutelo",
+            "nanticoke"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg",
+          "cardAsset": "assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 960,
+              "height": 287,
+              "bytes": 90946,
+              "sha256": "9bac9c102cba82fa0028366418c989e9ba9b758715de5198b9020e282f370b4a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg/960px-Confluence_of_the_North_Branch_Susquehanna_River_and_the_West_Branch_Susquehanna_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "va183-tutelo-roanoke-wasena-2010",
           "profileSlugs": [
             "tutelo"
@@ -239448,10 +242130,10 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:28;--profile-angle:-67deg;--profile-photo:url(\"../../assets/profile-visuals/va183-tutelo-roanoke-wasena-2010.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:28;--profile-angle:-67deg;--profile-photo:url(\"../../assets/profile-visuals/pax-shikellamy-and-shamokin-diplomacy-p7-2009-05-17.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -249082,6 +251764,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:216;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/nv-schurz-2015.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "walking-purchase-of-1737",
+      "name": "Walking Purchase of 1737",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 323,
+      "angle": -30,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "pax-walking-purchase-of-1737-sentinel-2025-08-22",
+          "title": "Lehigh and Delaware rivers near Easton",
+          "alt": "Roads, built-up areas and hills near the junction of the Lehigh and Delaware.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TVL_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.phmc.state.pa.us/portal/communities/documents/1681-1776/walking-purchase.html",
+              "title": "The Walking Purchase, 1737"
+            },
+            {
+              "url": "https://delawaretribe.org/wp-content/uploads/2026/04/Walking_Purchase_Jennings.pdf",
+              "title": "Walking Purchase historical study"
+            },
+            {
+              "url": "https://digitalpaxton.org/works/digital-paxton/walking-purchase-collection",
+              "title": "Walking Purchase Collection"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The rivers help orient the reader to part of the wider region discussed in the land records. See the archival sources for the extent of the claims. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "walking-purchase-of-1737"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-walking-purchase-of-1737-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/pax-walking-purchase-of-1737-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 267576,
+              "sha256": "b7c7d126312914ac47ff3d01a9a206b82a0876af36c6d8c04733eacd05ea6601",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VL/2025/8/S2C_18TVL_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 71235,
+              "sha256": "1c9f3b4436f00e6f4712dd993734b6aeb40c085973b5046c142fdb86b42b8988",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VL/2025/8/S2C_18TVL_20250822_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:323;--profile-angle:-30deg;--profile-photo:url(\"../../assets/profile-visuals/pax-walking-purchase-of-1737-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -259327,6 +262083,56 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "pax-wyalusing-friedenshutten-sentinel-2025-09-09",
+          "title": "Susquehanna River valley near Wyalusing",
+          "alt": "Wooded ridges, open fields and the winding river in the Wyalusing area.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-09",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TUM_20250909_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://digitalprojects.scranton.edu/s/native-history-wyoming-valley/page/friedenshutten-mission",
+              "title": "Friedenshütten mission"
+            },
+            {
+              "url": "https://www.moravianchurcharchives.org/wp-content/uploads/2020/03/MissInd.pdf",
+              "title": "Records of missions among Indigenous peoples"
+            },
+            {
+              "url": "https://moraviansoundscapes.music.fsu.edu/about-the-project",
+              "title": "About the project"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The satellite view orients the guide to the present-day river valley around Wyalusing. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "wyalusing-friedenshutten"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/pax-wyalusing-friedenshutten-sentinel-2025-09-09.jpg",
+          "cardAsset": "assets/profile-visuals/pax-wyalusing-friedenshutten-sentinel-2025-09-09-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 170421,
+              "sha256": "effbe7bec46d978e4003662b7dd0176b2c9e16a724b526ae2d7578934e56ce93",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UM/2025/9/S2B_18TUM_20250909_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 45905,
+              "sha256": "7ebda6397978fd1db35b54cca35dea4673b8f81387dd11568c0d0725f7e3ad23",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UM/2025/9/S2B_18TUM_20250909_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "pa-wyalusing-susquehanna-river-naip",
           "title": "The Susquehanna River at present-day Wyalusing",
           "alt": "Aerial view of the Susquehanna River, Wyalusing, and surrounding fields and wooded hills.",
@@ -259374,11 +262180,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:349;--profile-angle:-17deg;--profile-photo:url(\"../../assets/profile-visuals/pa-wyalusing-susquehanna-river-naip.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:349;--profile-angle:-17deg;--profile-photo:url(\"../../assets/profile-visuals/pax-wyalusing-friedenshutten-sentinel-2025-09-09.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,

@@ -71,7 +71,9 @@ document.querySelectorAll('.region-page').forEach((page,index)=>{
 });
 const section=document.querySelector('.atlas-map');if(!section)return;
 const svg=section.querySelector('svg'),select=section.querySelector('select'),results=section.querySelector('#map-results'),hover=section.querySelector('.map-hover'),canvas=section.querySelector('.map-canvas');
-const original=svg.getAttribute('viewBox').split(' ').map(Number);let view=[...original],drag=null;
+const original=svg.getAttribute('viewBox').split(' ').map(Number);
+const minWidth=original[2]/6;
+let view=[...original],drag=null,touchGesture=null;
 const links=[...svg.querySelectorAll('[data-map-region]')];
 function choose(id,{focus=false}={}){
  const template=document.getElementById('map-template-'+id);if(!template)return;
@@ -97,15 +99,118 @@ function choose(id,{focus=false}={}){
 }
 function tooltip(a){const title=a.querySelector('title')?.textContent||a.getAttribute('aria-label');hover.textContent=title;hover.hidden=false;}
 links.forEach(a=>{a.addEventListener('pointerenter',event=>{if(event.pointerType!=='touch'&&!drag)tooltip(a);});a.addEventListener('pointerleave',()=>hover.hidden=true);a.addEventListener('focus',()=>tooltip(a));a.addEventListener('blur',()=>hover.hidden=true);});
-function render(){svg.setAttribute('viewBox',view.join(' '));}
-function zoom(factor){const width=Math.max(original[2]/6,Math.min(original[2],view[2]*factor)),height=width*original[3]/original[2];let cx=view[0]+view[2]/2,cy=view[1]+view[3]/2;const chosen=svg.querySelector('a.selected path');if(factor<1&&view[2]===original[2]&&chosen){const box=chosen.getBBox();cx=box.x+box.width/2;cy=box.y+box.height/2;}view=[cx-width/2,cy-height/2,width,height];if(width===original[2])view=[...original];render();}
+
+const clamp=(value,low,high)=>Math.max(low,Math.min(high,value));
+const isZoomed=()=>view[2]<original[2];
+const mapPoint=({clientX,clientY})=>new DOMPoint(clientX,clientY).matrixTransform(svg.getScreenCTM().inverse());
+function setView(x,y,width){
+ const height=width*original[3]/original[2];
+ view=[
+  clamp(x,original[0],original[0]+original[2]-width),
+  clamp(y,original[1],original[1]+original[3]-height),
+  width,height,
+ ];
+ svg.setAttribute('viewBox',view.join(' '));
+ svg.toggleAttribute('data-map-zoomed',isZoomed());
+ hover.hidden=true;
+}
+function placeAt(width,anchor,position){
+ const point=mapPoint(position),ratio=width/view[2];
+ setView(anchor.x-(point.x-view[0])*ratio,anchor.y-(point.y-view[1])*ratio,width);
+}
+function zoom(factor,position){
+ const width=clamp(view[2]*factor,minWidth,original[2]);
+ if(position){placeAt(width,mapPoint(position),position);return;}
+ const chosen=factor<1&&!isZoomed()?svg.querySelector('a.selected path'):null;
+ const box=chosen?.getBBox();
+ const x=box?box.x+box.width/2:view[0]+view[2]/2;
+ const y=box?box.y+box.height/2:view[1]+view[3]/2;
+ setView(x-width/2,y-width*original[3]/original[2]/2,width);
+}
+const reset=()=>setView(original[0],original[1],original[2]);
 section.querySelectorAll('[data-map-zoom]').forEach(b=>b.addEventListener('click',()=>zoom(b.dataset.mapZoom==='in'?.7:1/.7)));
-section.querySelector('[data-map-reset]').addEventListener('click',()=>{view=[...original];render();});
-svg.addEventListener('pointerdown',event=>{if(event.button!==0)return;moved=false;drag={x:event.clientX,y:event.clientY,view:[...view],id:event.pointerId};hover.hidden=true;});
-svg.addEventListener('pointermove',event=>{if(!drag)return;const dx=event.clientX-drag.x,dy=event.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)<6&&!moved)return;moved=true;const rect=svg.getBoundingClientRect();view=[drag.view[0]-dx/rect.width*drag.view[2],drag.view[1]-dy/rect.height*drag.view[3],view[2],view[3]];render();});
-window.addEventListener('pointerup',()=>{drag=null;});
-svg.addEventListener('keydown',event=>{const delta=view[2]*.1;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key)){event.preventDefault();view[0]+=event.key==='ArrowLeft'?-delta:event.key==='ArrowRight'?delta:0;view[1]+=event.key==='ArrowUp'?-delta:event.key==='ArrowDown'?delta:0;render();}});
-svg.addEventListener('pointercancel',()=>{drag=null;moved=false;});
+section.querySelector('[data-map-reset]').addEventListener('click',reset);
+svg.addEventListener('wheel',event=>{
+ if(!event.deltaY||(event.deltaY>0&&!isZoomed()))return;
+ event.preventDefault();
+ const unit=event.deltaMode===1?16:event.deltaMode===2?svg.clientHeight:1;
+ zoom(Math.exp(event.deltaY*unit*.0025),event);
+},{passive:false});
+
+function panStart(point){return {point,anchor:mapPoint(point)};}
+function passedDragThreshold(start,point){
+ return Math.abs(point.clientX-start.clientX)+Math.abs(point.clientY-start.clientY)>=6;
+}
+svg.addEventListener('pointerdown',event=>{
+ if(event.pointerType==='touch'||event.button!==0)return;
+ moved=false;
+ drag=isZoomed()?{...panStart(event),id:event.pointerId}:null;
+});
+svg.addEventListener('pointermove',event=>{
+ if(drag?.id!==event.pointerId)return;
+ if(!moved){
+  if(!passedDragThreshold(drag.point,event))return;
+  moved=true;
+  svg.setPointerCapture(event.pointerId);
+ }
+ placeAt(view[2],drag.anchor,event);
+});
+const endDrag=event=>{if(drag?.id===event.pointerId)drag=null;};
+window.addEventListener('pointerup',endDrag);
+svg.addEventListener('pointercancel',endDrag);
+svg.addEventListener('lostpointercapture',endDrag);
+
+// Preserve ordinary page scrolling over the fully zoomed-out map. Track touches
+// that began on different regions of the same SVG as one gesture.
+const mapTouches=event=>Array.from(event.touches).filter(touch=>svg.contains(touch.target));
+const midpoint=(a,b)=>({clientX:(a.clientX+b.clientX)/2,clientY:(a.clientY+b.clientY)/2});
+const distance=(a,b)=>Math.max(1,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY));
+function startTouch(touches){
+ const [first,second]=touches;
+ if(second){
+  touchGesture={anchor:mapPoint(midpoint(first,second)),distance:distance(first,second),width:view[2]};
+  moved=true;
+  hover.hidden=true;
+ }else{
+  touchGesture=first&&isZoomed()?panStart(first):null;
+ }
+}
+svg.addEventListener('touchstart',event=>{
+ const touches=mapTouches(event);
+ if(touches.length===1)moved=false;
+ startTouch(touches);
+},{passive:true});
+svg.addEventListener('touchmove',event=>{
+ if(!touchGesture)return;
+ const [first,second]=mapTouches(event);
+ if(second){
+  event.preventDefault();
+  const width=clamp(touchGesture.width*touchGesture.distance/distance(first,second),minWidth,original[2]);
+  placeAt(width,touchGesture.anchor,midpoint(first,second));
+ }else if(first&&isZoomed()&&(moved||passedDragThreshold(touchGesture.point,first))){
+  event.preventDefault();
+  moved=true;
+  placeAt(view[2],touchGesture.anchor,first);
+ }
+},{passive:false});
+const endTouch=event=>startTouch(mapTouches(event));
+svg.addEventListener('touchend',endTouch,{passive:true});
+svg.addEventListener('touchcancel',endTouch,{passive:true});
+
+svg.addEventListener('keydown',event=>{
+ const delta=view[2]*.1;
+ switch(event.key){
+  case 'ArrowLeft':setView(view[0]-delta,view[1],view[2]);break;
+  case 'ArrowRight':setView(view[0]+delta,view[1],view[2]);break;
+  case 'ArrowUp':setView(view[0],view[1]-delta,view[2]);break;
+  case 'ArrowDown':setView(view[0],view[1]+delta,view[2]);break;
+  case '+':case '=':zoom(.7);break;
+  case '-':zoom(1/.7);break;
+  case '0':reset();break;
+  default:return;
+ }
+ event.preventDefault();
+});
 showRegion=choose;
 if(pending){
  choose(pending.id,{focus:pending.focus});
