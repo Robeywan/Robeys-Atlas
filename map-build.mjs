@@ -90,7 +90,13 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns}) {
         : profile.name
     );
     const title=r.name+': '+(names.length?names.join(', '):'Regional connections awaiting review');
-    return `<a href="regions/${r.key}/" class="${r.items.length?'has-results':'awaiting-results'}" data-map-region="${e(r.id)}" aria-label="${e(r.name)} — ${names.length} directory ${names.length===1?'entry':'entries'}"><path d="${d}" fill-rule="evenodd"/><title>${e(title)}</title></a>`;
+    // The outline is subpixel-sized at the full map scale on phones.
+    let marker='';
+    if(r.id==='BM'){
+      const [cx,cy]=xy(r.label).map(coordinate=>coordinate.toFixed(1));
+      marker=`<circle class="map-island-hit-area" cx="${cx}" cy="${cy}" r="44" aria-hidden="true"/><circle class="map-island-marker" cx="${cx}" cy="${cy}" r="1.2" aria-hidden="true"/>`;
+    }
+    return `<a href="regions/${r.key}/" class="${r.items.length?'has-results':'awaiting-results'}" data-map-region="${e(r.id)}" aria-label="${e(r.name)} — ${names.length} directory ${names.length===1?'entry':'entries'}"><path d="${d}" fill-rule="evenodd"/>${marker}<title>${e(title)}</title></a>`;
   }).join('');
   const lakes=JSON.parse(fs.readFileSync(cwd+'/data/map-lakes.geojson','utf8'));
   const lakePaths=lakes.features.map(f=>`<path class="map-lake" data-lake-name="${e(f.properties.name||'Unnamed lake')}" d="${rings(f).map(ring=>ring.map((p,i)=>{const [x,y]=xy(p);return (i?'L':'M')+x.toFixed(1)+','+y.toFixed(1);}).join('')+'Z').join('')}" fill-rule="evenodd"><title>${e(f.properties.name||'Lake')}</title></path>`).join('');

@@ -75,6 +75,7 @@ const original=svg.getAttribute('viewBox').split(' ').map(Number);
 const minWidth=original[2]/6;
 let view=[...original],drag=null,touchGesture=null;
 const links=[...svg.querySelectorAll('[data-map-region]')];
+const islandHitArea=svg.querySelector('.map-island-hit-area');
 function choose(id,{focus=false}={}){
  const template=document.getElementById('map-template-'+id);if(!template)return;
  const sourceList=template.content.querySelector('.map-nations');if(sourceList&&sourceList.parentNode!==template.content)return;
@@ -103,7 +104,16 @@ links.forEach(a=>{a.addEventListener('pointerenter',event=>{if(event.pointerType
 const clamp=(value,low,high)=>Math.max(low,Math.min(high,value));
 const isZoomed=()=>view[2]<original[2];
 const mapPoint=({clientX,clientY})=>new DOMPoint(clientX,clientY).matrixTransform(svg.getScreenCTM().inverse());
+function sizeIslandHitArea(){
+ const scale=svg.getScreenCTM()?.a;
+ if(scale>0)islandHitArea.setAttribute('r',String(16/scale));
+}
+if(islandHitArea){
+ sizeIslandHitArea();
+ new ResizeObserver(sizeIslandHitArea).observe(svg);
+}
 function setView(x,y,width){
+ const zoomChanged=width!==view[2];
  const height=width*original[3]/original[2];
  view=[
   clamp(x,original[0],original[0]+original[2]-width),
@@ -112,6 +122,7 @@ function setView(x,y,width){
  ];
  svg.setAttribute('viewBox',view.join(' '));
  svg.toggleAttribute('data-map-zoomed',isZoomed());
+ if(zoomChanged&&islandHitArea)sizeIslandHitArea();
  hover.hidden=true;
 }
 function placeAt(width,anchor,position){
