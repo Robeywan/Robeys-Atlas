@@ -1776,14 +1776,23 @@
       "regionId": "US-KY",
       "originalId": 55,
       "name": "Chickasaw",
-      "associationType": "Historical homeland connection",
-      "period": "Before nineteenth-century removal; broad history passage",
+      "associationType": "Historical homeland and continuing preservation",
+      "period": "Historical and continuing connections",
       "sourceUrl": "https://www.chickasaw.net/our-nation/history",
-      "evidenceNote": "Nation history explicitly names Mississippi, Kentucky, Alabama and Tennessee; broad regional connection, not statewide boundaries.",
-      "reviewDate": "2026-10-21",
+      "evidenceNote": "The Chickasaw Nation includes parts of Kentucky in its historic homeland. Its preservation office names Kentucky among the states where it works to protect culturally important places.",
+      "reviewDate": "2026-12-14",
       "showSourcesInGuide": true,
       "sourceTitle": "History",
-      "sourcePublisher": "Chickasaw Nation"
+      "sourcePublisher": "Chickasaw Nation",
+      "supportingSourceUrls": [
+        "https://www.chickasaw.net/Our-Nation/History/Homeland",
+        "https://chickasaw.net/Services/Culture/Historic-Preservation",
+        "https://treaties.okstate.edu/treaties/treaty-with-the-chickasaw-1818-0174",
+        "https://timeline.chickasaw.net/Calendar-Companion.aspx?categoryname=Treaties"
+      ],
+      "reviewedScope": "Identifies parts of Kentucky in the Nation’s historical homeland and describes changes in government after removal.",
+      "navigationOnly": true,
+      "countsTowardMinimum": false
     },
     {
       "regionId": "US-AL",
@@ -1885,14 +1894,20 @@
       "regionId": "US-KY",
       "originalId": 51,
       "name": "Cherokee",
-      "associationType": "Historical hunting-area connection",
-      "period": "Historical; FAQ inspected 2026-10-21",
+      "associationType": "Historical Cherokee travel and hunting",
+      "period": "Historical travel and hunting",
       "sourceUrl": "https://cherokee.gov/about-the-nation/frequently-asked-questions/history/",
-      "evidenceNote": "Nation FAQ explicitly identifies Kentucky and Virginia as hunting areas; distinct from settlement or present government.",
-      "reviewDate": "2026-10-21",
+      "evidenceNote": "Cherokee Nation’s history describes travel and hunting in present-day Kentucky as part of a wider southern Appalachian geography.",
+      "reviewDate": "2026-12-14",
       "showSourcesInGuide": true,
-      "sourceTitle": "Cherokee Nation: History",
-      "sourcePublisher": "Cherokee Nation"
+      "sourceTitle": "History",
+      "sourcePublisher": "Cherokee Nation",
+      "supportingSourceUrls": [
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/sites-on-the-trail/mantle-rock/"
+      ],
+      "reviewedScope": "The Nation describes Cherokee villages in the southern Appalachians and historical travel and hunting into present-day Kentucky.",
+      "navigationOnly": true,
+      "countsTowardMinimum": false
     },
     {
       "regionId": "US-VA",
@@ -24944,11 +24959,11 @@
     {
       "regionId": "US-KY",
       "name": "Urban Native Collective",
-      "associationType": "Self-described multi-state service-interest context",
-      "period": "Undated H1 description; retained naming read 2026-11-16",
-      "sourceUrl": "https://urbannativecollective.org/",
-      "evidenceNote": "The retained H1 explicitly describes interests across Ohio, Kentucky and Indiana and a Cincinnati, Ohio visit context. These are source-ascribed navigation connections, not exclusive territory, a verified current service boundary or legal-status findings.",
-      "reviewDate": "2026-11-18",
+      "associationType": "Native-led regional organization serving Kentucky",
+      "period": "Present-day connection",
+      "sourceUrl": "https://urbannativecollective.org/home",
+      "evidenceNote": "The Urban Native Collective describes its work with Indigenous people across Ohio, Kentucky, and Indiana. Its Native Sovereignty Center is located in Cincinnati, Ohio.",
+      "reviewDate": "2026-12-14",
       "underlyingReviewDate": "2026-11-16",
       "identityOnly": true,
       "countsTowardMinimum": false,
@@ -24956,8 +24971,12 @@
       "sourceTitle": "Urban Native Collective",
       "sourcePublisher": "Urban Native Collective",
       "supportingSourceUrls": [
-        "https://urbannativecollective.org/nativesovereigntycenter"
-      ]
+        "https://urbannativecollective.org/origin",
+        "https://urbannativecollective.org/nativesovereigntycenter",
+        "https://www.kaircc.com/"
+      ],
+      "reviewedScope": "Identifies Kentucky within the Collective’s stated region and locates its Native Sovereignty Center in Cincinnati.",
+      "navigationOnly": true
     },
     {
       "regionId": "US-IN",
@@ -49561,137 +49580,188 @@
       "regionId": "US-KY",
       "name": "Kentucky American Indian Resource and Community Center",
       "associationType": "Native community organization",
-      "period": "Founded in Kentucky in 2005, with public programs documented in 2024–2025",
+      "period": "Present-day connection",
       "sourceUrl": "https://www.kaircc.com/",
-      "sourceTitle": "Kentucky American Indian Resource and Community Center",
+      "sourceTitle": "About KAIRCC and its programs",
       "sourcePublisher": "Kentucky American Indian Resource and Community Center",
-      "evidenceNote": "The center describes its formation in Kentucky, services to Native families, and public programs at Kentucky venues including Bernheim Forest.",
-      "reviewDate": "2026-11-25",
+      "evidenceNote": "The Kentucky American Indian Resource and Community Center describes education, practical support, and public events for Native families in and around Kentucky. Its public archives document local activities through 2026.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
       "showSourcesInGuide": true,
       "supportingSourceUrls": [
+        "https://www.kaircc.com/2026-past-events",
         "https://www.kaircc.com/2024-2025-past-events",
         "https://bernheim.org/event/indigenous-peoples-day-pow-wow/"
-      ]
+      ],
+      "reviewedScope": "Describes the community center’s Kentucky roots, education and family support in its own account."
     },
     {
       "regionId": "US-KY",
       "name": "Shannoah",
-      "associationType": "Historical Shawnee village",
-      "period": "Eighteenth century, with a visit documented in 1751",
-      "sourceUrl": "https://history.ky.gov/markers/shannoah",
-      "sourceTitle": "Shannoah",
-      "sourcePublisher": "Kentucky Historical Society",
-      "evidenceNote": "The Kentucky Historical Society identifies Shannoah as a historic Shawnee village near South Portsmouth, Kentucky.",
-      "reviewDate": "2026-11-25",
+      "associationType": "Historical Shawnee town and trading center",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx",
+      "sourceTitle": "Lower Shawneetown",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "evidenceNote": "Shannoah, also called Lower Shawneetown, was a major eighteenth-century Shawnee town at the Ohio and Scioto river confluence. Maps and archaeology document evidence on one or both sides of the Ohio.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
-      "showSourcesInGuide": true
+      "showSourcesInGuide": true,
+      "supportingSourceUrls": [
+        "https://history.ky.gov/markers/shannoah",
+        "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/_Topics/history/_Texts/SUMASV/Gist%2A.html",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/85003334",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Old-Fort-Earthworks.aspx"
+      ],
+      "reviewedScope": "Approaches Shannoah through maps, archaeology, the confluence setting, and the continued use of Native-made goods alongside imported objects."
     },
     {
       "regionId": "US-KY",
       "name": "Eskippakithiki",
       "associationType": "Historical Shawnee village",
-      "period": "Circa 1715–1754 according to the Kentucky Historical Society",
+      "period": "Historical connection",
       "sourceUrl": "https://history.ky.gov/markers/indian-old-fields",
-      "sourceTitle": "Indian Old Fields",
+      "sourceTitle": "Indian Old Fields historical marker",
       "sourcePublisher": "Kentucky Historical Society",
-      "evidenceNote": "The Kentucky Historical Society identifies Eskippakithiki as a historical Shawnee village southeast of present-day Winchester, Kentucky.",
-      "reviewDate": "2026-11-25",
+      "evidenceNote": "The Kentucky Historical Society identifies Eskippakithiki as a historical Shawnee village in present-day Clark County. Sources place the village on a wider network of travel and exchange connecting the Bluegrass and the Ohio Valley.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
-      "showSourcesInGuide": true
+      "showSourcesInGuide": true,
+      "supportingSourceUrls": [
+        "https://www.astribe.com/about-us",
+        "https://www.nps.gov/cuga/learn/historyculture/warriors-path.htm",
+        "https://www.hmdb.org/m.asp?m=136644"
+      ],
+      "reviewedScope": "Records the name Eskippakithiki and the historical setting of the village and nearby routes in Clark County."
     },
     {
       "regionId": "US-KY",
       "name": "Wickliffe Mounds State Historic Site",
-      "associationType": "Historical Mississippian village site",
-      "period": "Historical village circa 1100–1350",
-      "sourceUrl": "https://www.nps.gov/places/wickliffe-mounds-state-historic-site.htm",
+      "associationType": "Historical Mississippian village and public park",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://parks.ky.gov/explore/wickliffe-mounds-state-historic-site-7806",
       "sourceTitle": "Wickliffe Mounds State Historic Site",
-      "sourcePublisher": "National Park Service",
-      "evidenceNote": "The National Park Service identifies the Mississippian village site at Wickliffe in far western Kentucky.",
-      "reviewDate": "2026-11-25",
+      "sourcePublisher": "Kentucky State Parks",
+      "evidenceNote": "Wickliffe Mounds interprets a Mississippian village on a bluff near the Mississippi and Ohio rivers. The park and National Park Service place the community’s occupation at about 1100–1350 CE.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
-      "showSourcesInGuide": true
+      "showSourcesInGuide": true,
+      "supportingSourceUrls": [
+        "https://www.nps.gov/places/wickliffe-mounds-state-historic-site.htm",
+        "https://sah-archipedia.org/buildings/KY-01-007-0095",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Jonathan-Creek.aspx",
+        "https://www.nps.gov/articles/000/desecration-of-indigenous-burials-and-other-sacred-sites.htm"
+      ],
+      "reviewedScope": "Describes the state park’s interpretation of the village and the mounds in their public setting."
     },
     {
       "regionId": "US-KY",
       "name": "Trail of Tears Commemorative Park (Hopkinsville)",
       "associationType": "Cherokee removal-route site and heritage center",
-      "period": "Northern Route of Cherokee removal, 1838, and present-day interpretation",
-      "sourceUrl": "https://www.nps.gov/places/trail-of-tears-commemorative-park-hopkinsville-ky.htm",
-      "sourceTitle": "Trail of Tears Commemorative Park, Hopkinsville, KY",
-      "sourcePublisher": "National Park Service",
-      "evidenceNote": "The National Park Service identifies Hopkinsville as a camp and supply stop on the Northern Route of the forced Cherokee removal.",
-      "reviewDate": "2026-11-25",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://remembertheremoval.cherokee.gov/sites-on-the-trail/whitepath-and-fly-smith-graves/",
+      "sourceTitle": "Whitepath and Fly Smith Graves",
+      "sourcePublisher": "Cherokee Nation, Remember the Removal",
+      "evidenceNote": "The Hopkinsville park interprets a winter camp and ration stop on the Northern Route of the Trail of Tears. Cherokee Nation and the National Park Service name Whitepath and Fly Smith as Cherokee leaders who died here in 1838.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
       "showSourcesInGuide": true,
       "supportingSourceUrls": [
-        "https://www.hoptownrec.com/trail-of-tears-park"
-      ]
+        "https://www.nps.gov/places/trail-of-tears-commemorative-park-hopkinsville-ky.htm",
+        "https://www.hoptownrec.com/trail-of-tears-park",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/about-the-ride/",
+        "https://www.nps.gov/trte/planyourvisit/upload/Rackcard-itinerary-Missouri-Kentucky-Illinois-508.pdf"
+      ],
+      "reviewedScope": "Describes two Cherokee leaders and their connection to Hopkinsville during forced removal."
     },
     {
       "regionId": "US-KY",
       "name": "Shawnee",
-      "associationType": "Historical settlement",
-      "period": "Eighteenth century",
-      "sourceUrl": "https://history.ky.gov/markers/shannoah",
-      "sourceTitle": "Shannoah",
-      "sourcePublisher": "Kentucky Historical Society",
-      "evidenceNote": "The Kentucky Historical Society records the historic Shawnee villages of Shannoah near South Portsmouth and Eskippakithiki southeast of Winchester.",
-      "reviewDate": "2026-11-25",
+      "associationType": "Historical communities and present-day preservation",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://www.astribe.com/about-us",
+      "sourceTitle": "About Us",
+      "sourcePublisher": "Absentee Shawnee Tribe of Indians of Oklahoma",
+      "evidenceNote": "The Absentee Shawnee Tribe identifies Kentucky within the wider Shawnee homeland. Village, travel, and park sources describe distinct historical and continuing connections in the Ohio Valley and the Cumberland Gap region.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
       "showSourcesInGuide": true,
       "supportingSourceUrls": [
-        "https://history.ky.gov/markers/indian-old-fields"
-      ]
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx",
+        "https://history.ky.gov/markers/indian-old-fields",
+        "https://www.nps.gov/cuga/learn/historyculture/warriors-path.htm",
+        "https://www.nps.gov/maca/learn/historyculture/native-americans.htm"
+      ],
+      "originalId": 345,
+      "reviewedScope": "The Tribe places Shawnee homelands in the eastern United States, includes Kentucky, and explains the history of the Absentee Shawnee."
     },
     {
       "regionId": "US-KY",
       "name": "Mingo",
-      "associationType": "Historical regional presence",
-      "period": "Before European settlement as described by the Kentucky Historical Society",
+      "associationType": "Historical regional connection in the Kentucky overview",
+      "period": "Historical connection",
       "sourceUrl": "https://history.ky.gov/kentucky-history-at-a-glance",
       "sourceTitle": "Kentucky History at a Glance",
       "sourcePublisher": "Kentucky Historical Society",
-      "evidenceNote": "The Kentucky Historical Society includes the Mingo among Indigenous groups that lived or hunted in the region that is now Kentucky.",
-      "reviewDate": "2026-11-25",
+      "evidenceNote": "The Kentucky Historical Society includes people called Mingo in its regional overview of Indigenous life and hunting. The Seneca-Cayuga Nation’s Ohio Valley history helps readers understand some of the families and communities associated with the historical term.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
-      "showSourcesInGuide": true
+      "showSourcesInGuide": true,
+      "originalId": 215,
+      "supportingSourceUrls": [
+        "https://sctribe.com/sites/default/files/Logan250.pdf",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx",
+        "https://researchrepository.wvu.edu/indigenous-exhibit/22/"
+      ],
+      "reviewedScope": "Names several Indigenous peoples who lived or hunted in the region and puts those ties in the state’s wider chronology."
     },
     {
       "regionId": "US-KY",
       "name": "Osage",
-      "associationType": "Historical regional presence",
-      "period": "Before European settlement as described by the Kentucky Historical Society",
+      "associationType": "Documented regional history and a federal consultation record",
+      "period": "Historical and continuing connections",
       "sourceUrl": "https://history.ky.gov/kentucky-history-at-a-glance",
       "sourceTitle": "Kentucky History at a Glance",
       "sourcePublisher": "Kentucky Historical Society",
-      "evidenceNote": "The Kentucky Historical Society includes the Osage among Indigenous groups that lived or hunted in the region that is now Kentucky.",
-      "reviewDate": "2026-11-25",
+      "evidenceNote": "The Kentucky Historical Society includes Osage people in its broad account of peoples who lived or hunted in the region. A Mammoth Cave trail project also records a 2024 invitation to the Osage Nation’s preservation office.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
-      "showSourcesInGuide": true
+      "showSourcesInGuide": true,
+      "originalId": 271,
+      "supportingSourceUrls": [
+        "https://osageculture.com/culture/geography/ancestral-map",
+        "https://www.osageculture.com/culture/historic-preservation-office",
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9"
+      ],
+      "reviewedScope": "Names several Indigenous peoples who lived or hunted in the region and puts those ties in the state’s wider chronology."
     },
     {
       "regionId": "US-KY",
       "name": "Cherokee",
       "associationType": "Historical forced-removal route",
-      "period": "Northern Route of the Trail of Tears, 1838",
+      "period": "1838–39 forced removal",
       "sourceUrl": "https://www.nps.gov/places/trail-of-tears-commemorative-park-hopkinsville-ky.htm",
-      "sourceTitle": "Trail of Tears Commemorative Park, Hopkinsville, KY",
-      "sourcePublisher": "National Park Service",
-      "evidenceNote": "The National Park Service documents a Cherokee camp and supply stop at Hopkinsville on the Northern Route of the forced removal.",
-      "reviewDate": "2026-11-25",
+      "sourceTitle": "Trail of Tears Commemorative Park, Hopkinsville, Kentucky",
+      "sourcePublisher": "National Park Service, Trail of Tears National Historic Trail",
+      "evidenceNote": "The National Park Service identifies a camp and ration stop at Hopkinsville on the Northern Route. Cherokee Nation’s histories document further places along the route through western Kentucky.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
-      "showSourcesInGuide": true
+      "showSourcesInGuide": true,
+      "originalId": 51,
+      "supportingSourceUrls": [
+        "https://remembertheremoval.cherokee.gov/sites-on-the-trail/whitepath-and-fly-smith-graves/",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/sites-on-the-trail/mantle-rock/"
+      ],
+      "reviewedScope": "Identifies the winter camp, ration stop and public interpretation of Whitepath and Fly Smith in Hopkinsville."
     },
     {
       "regionId": "US-WV",
@@ -49798,19 +49868,22 @@
     {
       "regionId": "US-KY",
       "name": "Wyandot",
-      "associationType": "Historical regional activity",
-      "period": "1782 Battle of Little Mountain",
+      "associationType": "Historical Wyandot activity documented near Little Mountain",
+      "period": "Historical connection",
       "sourceUrl": "https://history.ky.gov/markers/estills-defeat",
-      "sourceTitle": "Estill’s Defeat",
+      "sourceTitle": "Estill’s Defeat historical marker",
       "sourcePublisher": "Kentucky Historical Society",
-      "evidenceNote": "The Kentucky Historical Society marker and the Library of Virginia biography document Wyandot participants at the Battle of Little Mountain near present-day Mount Sterling in 1782.",
-      "reviewDate": "2026-11-25",
+      "evidenceNote": "A Kentucky marker and the Library of Virginia document Wyandot participants in a 1782 encounter near present-day Mount Sterling. The Wyandotte Nation’s own history gives a wider account of its roots, migrations, and political life.",
+      "reviewDate": "2026-12-14",
       "navigationOnly": true,
       "countsTowardMinimum": false,
       "showSourcesInGuide": true,
       "supportingSourceUrls": [
-        "https://www.lva.virginia.gov/collections/dvb/bio/estill-james"
-      ]
+        "https://www.lva.virginia.gov/collections/dvb/bio/estill-james",
+        "https://wyandotte-nation.org/culture/our-history/"
+      ],
+      "originalId": 436,
+      "reviewedScope": "Records the 1782 encounter near Little Mountain with a Wyandot force and represents the marker’s perspective on the battle."
     },
     {
       "regionId": "US-WV",
@@ -51424,36 +51497,43 @@
     {
       "regionId": "US-KY",
       "name": "Native American Student Association (Northern Kentucky University)",
-      "associationType": "Dated Kentucky student organization connection",
+      "associationType": "Dated university student organization record",
       "period": "Documented in the 2019–20 academic year",
       "sourceUrl": "https://inside.nku.edu/content/dam/Sociology-Anthropology-Philosophy/docs/2019-20-sap-student-awards-program.pdf",
-      "sourceTitle": "Department of Sociology, Anthropology, and Philosophy student awards program, 2019–20",
+      "sourceTitle": "Department of Sociology, Anthropology, and Philosophy 2019–20 student awards program",
       "sourcePublisher": "Northern Kentucky University",
       "supportingSourceUrls": [
-        "https://www.nku.edu/campus-planning/campus/"
+        "https://www.nku.edu/artsci/departments/sap/resources/awards/anthropology/",
+        "https://www.nku.edu/campus-planning/campus/",
+        "https://www.nku.edu/student-life/index.html"
       ],
-      "evidenceNote": "The university documents this student organization in 2019–20 and identifies its main campus in Highland Heights, Kentucky.",
-      "reviewDate": "2026-11-25",
+      "evidenceNote": "Northern Kentucky University’s 2019–20 department awards program names the Native American Student Association and identifies its officers for that year. The record is a snapshot of Native student organizing at the Highland Heights campus.",
+      "reviewDate": "2026-12-14",
       "showSourcesInGuide": true,
       "navigationOnly": true,
-      "countsTowardMinimum": false
+      "countsTowardMinimum": false,
+      "reviewedScope": "Lists the Native American Student Association and its officers for one academic year. The university currently returns a missing-page response for the original PDF. The association’s heading appears in previously indexed text, and the guide uses it as a dated record."
     },
     {
       "regionId": "US-KY",
       "name": "Fort Ancient Culture",
-      "associationType": "Historical regional connection",
-      "period": "Late precontact village history",
+      "associationType": "Historical archaeological tradition in Kentucky",
+      "period": "Historical connection",
       "sourceUrl": "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx",
       "sourceTitle": "Prehistoric Archaeology",
       "sourcePublisher": "Kentucky Heritage Council",
       "supportingSourceUrls": [
-        "https://heritage.ky.gov/Documents/Fort-Ancient-booklet.pdf"
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Fox-Farm.aspx",
+        "https://www.wvencyclopedia.org/entries/1978",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/LeBus-Circle.aspx",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx"
       ],
-      "evidenceNote": "The Kentucky Heritage Council describes Fort Ancient village communities in Kentucky. Fort Ancient is an archaeological term for the communities described in these sources.",
-      "reviewDate": "2026-11-25",
+      "evidenceNote": "Kentucky sources use Fort Ancient for archaeological evidence at settlements in parts of the Ohio Valley and eastern and central Kentucky. Fox Farm provides a long example of village growth and changing house arrangements.",
+      "reviewDate": "2026-12-14",
       "showSourcesInGuide": true,
       "navigationOnly": true,
-      "countsTowardMinimum": false
+      "countsTowardMinimum": false,
+      "reviewedScope": "Introduces Kentucky’s archaeological periods and describes both Fort Ancient and Mississippian settlement."
     },
     {
       "regionId": "US-MO",
@@ -51560,36 +51640,40 @@
     {
       "regionId": "US-KY",
       "name": "Southeastern Kentucky Association of Native People",
-      "associationType": "Community organization and public powwow",
-      "period": "Documented Corbin-area programs in 2024 and 2026",
-      "sourceUrl": "https://storage.googleapis.com/wzukusers/user-34985634/documents/a49533fa39b246f2b5564394334a5ce9/2026PowWowVendorPacket.pdf",
-      "sourceTitle": "2026 Honoring Our Veterans Pow Wow vendor packet",
-      "sourcePublisher": "Southeastern Kentucky Association of Native People",
+      "associationType": "Native community organization and public powwow",
+      "period": "Event documented in 2024 and plans documented in 2026",
+      "sourceUrl": "https://www.wymt.com/2024/09/02/community-gathered-celebrate-native-american-heritage/",
+      "sourceTitle": "Community gathered to celebrate Native American heritage",
+      "sourcePublisher": "WYMT",
       "supportingSourceUrls": [
-        "https://www.wymt.com/2024/09/02/community-gathered-celebrate-native-american-heritage/"
+        "https://storage.googleapis.com/wzukusers/user-34985634/documents/a49533fa39b246f2b5564394334a5ce9/2026PowWowVendorPacket.pdf",
+        "https://calendar.powwows.com/events/annual-honoring-our-veterans-pow-wow/"
       ],
-      "evidenceNote": "The association’s vendor packet lists the Corbin venue for its scheduled 2026 powwow. WYMT documented the association hosting a powwow in the Corbin area in 2024.",
-      "reviewDate": "2026-11-26",
+      "evidenceNote": "The Southeastern Kentucky Association of Native People hosted a public gathering near Corbin in 2024, as documented by WYMT. The association’s dated materials also describe plans for its 2026 Honoring Our Veterans Pow Wow.",
+      "reviewDate": "2026-12-14",
       "showSourcesInGuide": true,
       "navigationOnly": true,
-      "countsTowardMinimum": false
+      "countsTowardMinimum": false,
+      "reviewedScope": "Local reporting documents the association hosting a 2024 event and includes the organizers’ account of its purpose."
     },
     {
       "regionId": "US-KY",
       "name": "Ohio Valley Native American Veteran Warrior Society",
-      "associationType": "Community group with a documented Kentucky event",
+      "associationType": "Native veterans’ group documented in a Kentucky event",
       "period": "Documented Jeffersontown event in 2022",
       "sourceUrl": "https://www.fraziermuseum.org/weekly/10-3-2022",
-      "sourceTitle": "Kentucky’s First Ever InterTribal Water Gathering to Take Place This Week in J-town",
-      "sourcePublisher": "Rebecca Stutsman, Water With Blessings, writing for the Frazier Kentucky History Museum",
+      "sourceTitle": "Kentucky’s First InterTribal Water Gathering",
+      "sourcePublisher": "Frazier Kentucky History Museum, Water With Blessings guest contribution",
       "supportingSourceUrls": [
-        "https://www.jeffersontownky.com/Facilities/Facility/Details/21"
+        "https://www.jeffersontownky.com/Facilities/Facility/Details/21",
+        "https://waterwithblessings.org/"
       ],
-      "evidenceNote": "The organizers’ 2022 announcement names the Society as a collaborator and identifies Veterans Memorial Park as the event venue. The city’s listing confirms the park’s location in Jeffersontown, Kentucky.",
-      "reviewDate": "2026-11-26",
+      "evidenceNote": "A 2022 announcement published by the Frazier Kentucky History Museum names the Ohio Valley Native American Veteran Warrior Society as a collaborator in an InterTribal Water Gathering in Jeffersontown.",
+      "reviewDate": "2026-12-14",
       "showSourcesInGuide": true,
       "navigationOnly": true,
-      "countsTowardMinimum": false
+      "countsTowardMinimum": false,
+      "reviewedScope": "A dated announcement names the veterans’ society and its collaborators in the 2022 Jeffersontown gathering."
     },
     {
       "regionId": "US-WV",
@@ -93074,6 +93158,747 @@
       "showSourcesInGuide": true,
       "navigationOnly": true,
       "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Chickasaw Nation",
+      "associationType": "Historical Kentucky homeland and continuing preservation",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://www.chickasaw.net/Our-Nation/History/Homeland",
+      "sourceTitle": "Homeland",
+      "sourcePublisher": "Chickasaw Nation",
+      "supportingSourceUrls": [
+        "https://chickasaw.net/Services/Culture/Historic-Preservation",
+        "https://www.chickasaw.net/our-nation/history",
+        "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+        "https://treaties.okstate.edu/treaties/treaty-with-the-chickasaw-1818-0174"
+      ],
+      "evidenceNote": "The Chickasaw Nation identifies parts of Kentucky as ancestral homeland and describes preservation work there. The Mammoth Cave park names the Nation among the Tribal Nations with which it consults.",
+      "reviewedScope": "The Nation introduces its homeland and describes present-day interpretive work connecting citizens to it.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Cherokee Nation",
+      "associationType": "Historical removal route and tribal-led remembrance",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://www.cherokee.gov/about-the-nation/remember-the-removal/sites-on-the-trail/mantle-rock/",
+      "sourceTitle": "Mantle Rock",
+      "sourcePublisher": "Cherokee Nation, Remember the Removal",
+      "supportingSourceUrls": [
+        "https://remembertheremoval.cherokee.gov/sites-on-the-trail/whitepath-and-fly-smith-graves/",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/about-the-ride/",
+        "https://remembertheremoval.cherokee.gov/sites-on-the-trail/berry-s-ferry-and-berry-homesite/",
+        "https://www.nps.gov/maca/learn/historyculture/native-americans.htm"
+      ],
+      "evidenceNote": "Cherokee Nation’s Remember the Removal project documents western Kentucky locations including Mantle Rock and Hopkinsville. Its public site links these places to a Cherokee-led educational ride and family history.",
+      "reviewedScope": "Names the Hildebrand detachment and describes the Ohio River delay with reference to a missionary’s account.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Absentee Shawnee Tribe of Indians of Oklahoma",
+      "associationType": "Historical connections and present-day park consultation",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://www.astribe.com/about-us",
+      "sourceTitle": "About Us",
+      "sourcePublisher": "Absentee Shawnee Tribe of Indians of Oklahoma",
+      "supportingSourceUrls": [
+        "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx"
+      ],
+      "evidenceNote": "The Absentee Shawnee Tribe’s own history includes Kentucky in the wider Shawnee homeland. Mammoth Cave National Park identifies the Tribe among the Tribal Nations with which the park consults.",
+      "reviewedScope": "The Tribe places Shawnee homelands in the eastern United States, includes Kentucky, and explains the history of the Absentee Shawnee.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Eastern Shawnee Tribe of Oklahoma",
+      "associationType": "Tribal Nation named in Kentucky park consultation",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+      "sourceTitle": "Native Americans",
+      "sourcePublisher": "National Park Service, Mammoth Cave National Park",
+      "supportingSourceUrls": [
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9",
+        "https://estoo-nsn.gov/",
+        "https://researchrepository.wvu.edu/indigenous-exhibit/22/"
+      ],
+      "evidenceNote": "Mammoth Cave National Park identifies the Eastern Shawnee Tribe of Oklahoma among the Tribal Nations traditionally affiliated with park lands. The Kentucky connection here follows the park’s public record of ongoing consultation.",
+      "reviewedScope": "Distinguishes the area’s long Indigenous history, evidence of ancient cave travel, and the seven named Tribal Nations the park describes as traditionally affiliated.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Shawnee Tribe",
+      "associationType": "Tribal Nation named in Kentucky park consultation",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+      "sourceTitle": "Native Americans",
+      "sourcePublisher": "National Park Service, Mammoth Cave National Park",
+      "supportingSourceUrls": [
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9",
+        "https://shawnee-nsn.gov/government/",
+        "https://shawnee-nsn.gov/slip/"
+      ],
+      "evidenceNote": "Mammoth Cave National Park names the Shawnee Tribe among the Tribal Nations with which its staff consult. A dated trails planning record gives a project-level example of the relationship in Kentucky.",
+      "reviewedScope": "Distinguishes the area’s long Indigenous history, evidence of ancient cave travel, and the seven named Tribal Nations the park describes as traditionally affiliated.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Eastern Band of Cherokee Indians",
+      "associationType": "Tribal Nation named in Kentucky park consultation",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+      "sourceTitle": "Native Americans",
+      "sourcePublisher": "National Park Service, Mammoth Cave National Park",
+      "supportingSourceUrls": [
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9",
+        "https://www.ebci.gov/government/",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/about-the-ride/"
+      ],
+      "evidenceNote": "Mammoth Cave National Park identifies the Eastern Band of Cherokee Indians among the Tribal Nations with which it consults. The park’s trails plan also records the Eastern Band as a participant invited for that project.",
+      "reviewedScope": "Distinguishes the area’s long Indigenous history, evidence of ancient cave travel, and the seven named Tribal Nations the park describes as traditionally affiliated.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "United Keetoowah Band of Cherokee Indians in Oklahoma",
+      "associationType": "Tribal Nation named in Kentucky park consultation",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+      "sourceTitle": "Native Americans",
+      "sourcePublisher": "National Park Service, Mammoth Cave National Park",
+      "supportingSourceUrls": [
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9",
+        "https://www.ukb-nsn.gov/tribal-historic-preservation",
+        "https://cherokee.gov/about-the-nation/frequently-asked-questions/history/"
+      ],
+      "evidenceNote": "Mammoth Cave National Park identifies the United Keetoowah Band of Cherokee Indians in Oklahoma among the Tribal Nations with which the park consults. Its trails planning record gives one documented example in Kentucky.",
+      "reviewedScope": "Distinguishes the area’s long Indigenous history, evidence of ancient cave travel, and the seven named Tribal Nations the park describes as traditionally affiliated.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Indian Knoll and the Green River",
+      "associationType": "Late Archaic river use and archaeological evidence",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/Indian-Knoll.aspx",
+      "sourceTitle": "Indian Knoll",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "supportingSourceUrls": [
+        "https://npgallery.nps.gov/AssetDetail/NRIS/66000362",
+        "https://kentuckyarchaeologicalsurvey.org/wp-content/uploads/2020/05/Green-River-Archaic.pdf",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Carlston-Annis.aspx",
+        "https://webbosa.uky.edu/about-us/history-webb-museum-anthropology-office-state-archaeology"
+      ],
+      "evidenceNote": "Indian Knoll is a Green River shell midden used by Indigenous families chiefly during the Late Archaic period. Published studies describe repeated visits, river mussel gathering, and other practices tied to a river landscape.",
+      "reviewedScope": "Describes repeated Late Archaic occupations, river mussels and other foods, and twentieth-century University of Kentucky work.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Carlston Annis and Green River Archaeology",
+      "associationType": "Late Archaic river site and households",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/Carlston-Annis.aspx",
+      "sourceTitle": "Carlston Annis",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "supportingSourceUrls": [
+        "https://kentuckyarchaeologicalsurvey.org/wp-content/uploads/2020/05/Green-River-Archaic.pdf",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Indian-Knoll.aspx",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx",
+        "https://kentuckyarchaeologicalsurvey.org/what-is-kentucky-archaeology/"
+      ],
+      "evidenceNote": "Carlston Annis is a Late Archaic shell midden in the Green River floodplain. Published descriptions place it near productive river shallows and compare the deposits with other places families used repeatedly.",
+      "reviewedScope": "Explains what shell deposits, implements, and food remains show about repeated use of a Green River floodplain.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Green River Shell Middens",
+      "associationType": "Regional archaeology and long-term river use",
+      "period": "Historical connection",
+      "sourceUrl": "https://kentuckyarchaeologicalsurvey.org/wp-content/uploads/2020/05/Green-River-Archaic.pdf",
+      "sourceTitle": "Hunters and Gatherers of the Green River Valley",
+      "sourcePublisher": "Kentucky Archaeological Survey and William S. Webb Museum",
+      "supportingSourceUrls": [
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Indian-Knoll.aspx",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Carlston-Annis.aspx",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/66000362",
+        "https://www.journals.uchicago.edu/doi/10.1086/659645"
+      ],
+      "evidenceNote": "Green River shell middens preserve traces of Indigenous use of river shallows, forests, and floodplains over long periods. Indian Knoll and Carlston Annis are two published examples of Late Archaic use.",
+      "reviewedScope": "A. Gwynn Henderson and Rich Burdin describe relationships between seasonal resources, tools and daily life at Green River shell middens.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Mount Horeb Earthwork and the Bluegrass",
+      "associationType": "Indigenous earthwork and regional archaeology",
+      "period": "Historical connection",
+      "sourceUrl": "https://sah-archipedia.org/buildings/KY-01-067-0057",
+      "sourceTitle": "Mount Horeb Earthwork",
+      "sourcePublisher": "Society of Architectural Historians, SAH Archipedia",
+      "supportingSourceUrls": [
+        "https://kyopa.org/30-days-of-kentucky-archaeology/30-days-kentucky-archaeology-2016/adena-landscapes-project-construction-geometric-earthen-enclosures-bluegrass-kentucky-archaeology-month-2016-30-days-kentucky-archaeology-kentucky-day-2/",
+        "https://kentuckyarchaeologicalsurvey.org/wp-content/uploads/2020/07/Adena-Booklet.pdf",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/LeBus-Circle.aspx",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx"
+      ],
+      "evidenceNote": "Mount Horeb is part of an Indigenous earthwork landscape in Kentucky’s Bluegrass. Published architectural and archaeological accounts identify a circular enclosure and distinguish it from nearby features that had other forms and uses.",
+      "reviewedScope": "Cristina Carbone describes the surviving circular earthwork and distinguishes it from other features of the wider Kentucky Bluegrass complex.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "LeBus Circle and Bluegrass Earthworks",
+      "associationType": "Early Woodland enclosure with evidence of later use",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/LeBus-Circle.aspx",
+      "sourceTitle": "LeBus Circle",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "supportingSourceUrls": [
+        "https://kyopa.org/30-days-of-kentucky-archaeology/30-days-kentucky-archaeology-2016/adena-landscapes-project-construction-geometric-earthen-enclosures-bluegrass-kentucky-archaeology-month-2016-30-days-kentucky-archaeology-kentucky-day-2/",
+        "https://kentuckyarchaeologicalsurvey.org/wp-content/uploads/2020/07/Adena-Booklet.pdf",
+        "https://sah-archipedia.org/buildings/KY-01-067-0057",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx"
+      ],
+      "evidenceNote": "LeBus Circle in the Bluegrass was constructed toward the end of the Early Woodland period. Later deposits also record activity during the Fort Ancient period, many centuries after the original earthwork was made.",
+      "reviewedScope": "Gives the Early Woodland and later Fort Ancient chronologies and shows how imaging work and dating help interpret a worn-down earthwork.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Old Fort Earthworks and the Portsmouth Group",
+      "associationType": "Middle Woodland cross-river earthworks",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/Old-Fort-Earthworks.aspx",
+      "sourceTitle": "Old Fort Earthworks",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "supportingSourceUrls": [
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx",
+        "https://history.ky.gov/markers/shannoah",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx",
+        "https://www.nps.gov/articles/000/desecration-of-indigenous-burials-and-other-sacred-sites.htm"
+      ],
+      "evidenceNote": "Old Fort Earthworks in Greenup County is the Kentucky portion of a larger Middle Woodland earthwork complex around the Ohio and Scioto rivers. It was built long before the nearby town of Shannoah.",
+      "reviewedScope": "Identifies the Kentucky part of the Portsmouth Group, its Middle Woodland construction and a later mistaken interpretation of the walls.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Fox Farm and Fort Ancient Villages",
+      "associationType": "Fort Ancient village archaeology",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/Fox-Farm.aspx",
+      "sourceTitle": "Fox Farm",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "supportingSourceUrls": [
+        "https://kentuckyarchaeologicalsurvey.org/wp-content/uploads/2020/05/Fort-Ancient-booklet.pdf",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx",
+        "https://www.wvencyclopedia.org/entries/1978",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/LeBus-Circle.aspx"
+      ],
+      "evidenceNote": "Fox Farm was a large Fort Ancient village in northern Kentucky, occupied from about 1300 to at least 1650 CE. Published archaeological work records changes in house size, village organization, and farming.",
+      "reviewedScope": "Follows the organization, houses and farming of a Northern Kentucky Fort Ancient village across several centuries.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Jonathan Creek and the Tennessee River",
+      "associationType": "Mississippian town and archaeological records",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/Jonathan-Creek.aspx",
+      "sourceTitle": "Jonathan Creek",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "supportingSourceUrls": [
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx",
+        "https://www.nps.gov/places/wickliffe-mounds-state-historic-site.htm",
+        "https://webbosa.uky.edu/about-us/history-webb-museum-anthropology-office-state-archaeology"
+      ],
+      "evidenceNote": "Jonathan Creek in western Kentucky was a Mississippian mound center on the Tennessee River. The state’s archaeological account describes a town with a plaza, houses, and earthen mounds around 1200–1300 CE.",
+      "reviewedScope": "Presents the Tennessee River center’s layout, changing stockades, houses and investigation before Kentucky Lake.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Mississippian Town Plans in Western Kentucky",
+      "associationType": "Regional comparison of Indigenous towns",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.nps.gov/places/wickliffe-mounds-state-historic-site.htm",
+      "sourceTitle": "Wickliffe Mounds State Historic Site",
+      "sourcePublisher": "National Park Service",
+      "supportingSourceUrls": [
+        "https://sah-archipedia.org/buildings/KY-01-007-0095",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Jonathan-Creek.aspx",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx"
+      ],
+      "evidenceNote": "Wickliffe and Jonathan Creek provide two examples of Mississippian towns in western Kentucky. Their published site studies describe how households, plazas, and mounds were arranged in different river settings.",
+      "reviewedScope": "Introduces the Mississippi River bluff settlement, dated village occupation and archaeological evidence of food and tools.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Mammoth Cave and Indigenous History",
+      "associationType": "Indigenous cave exploration and living ties",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+      "sourceTitle": "Native Americans",
+      "sourcePublisher": "National Park Service, Mammoth Cave National Park",
+      "supportingSourceUrls": [
+        "https://www.nps.gov/places/mammoth-cave-historic-entrance.htm",
+        "https://www.nps.gov/articles/000/prehistoric-cave-discoveries.htm",
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9"
+      ],
+      "evidenceNote": "Indigenous people traveled within Mammoth Cave thousands of years ago. National Park Service materials describe traces of those journeys and name Tribal Nations with continuing relationships to the park.",
+      "reviewedScope": "Distinguishes the area’s long Indigenous history, evidence of ancient cave travel, and the seven named Tribal Nations the park describes as traditionally affiliated.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Red River Gorge and Early Plant Growing",
+      "associationType": "Eastern Kentucky rock shelter archaeology and plant use",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.fws.gov/rivers/river/red",
+      "sourceTitle": "Red River",
+      "sourcePublisher": "U.S. Fish and Wildlife Service, National Wild and Scenic Rivers System",
+      "supportingSourceUrls": [
+        "https://www.cambridge.org/core/journals/american-antiquity/article/abs/domesticated-chenopodium-in-prehistoric-eastern-north-america-new-accelerator-dates-from-eastern-kentucky/B3DF657F64BE25778F511C7C225E366B",
+        "https://www.journals.uchicago.edu/doi/10.1086/659645",
+        "https://www.nps.gov/articles/000/prehistoric-cave-discoveries.htm"
+      ],
+      "evidenceNote": "Rock shelter research in eastern Kentucky helps explain how Indigenous residents began cultivating certain plants. Studies of preserved seeds provide one line of evidence alongside the broader archaeological record of the Red River Gorge.",
+      "reviewedScope": "Provides the geographic setting of the Red River Gorge and identifies archaeological resources within the wider river landscape.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Big Bone Lick and Indigenous Land Use",
+      "associationType": "Indigenous knowledge and northern Kentucky salt springs",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.nps.gov/places/big-bone-lick-state-historic-site-kentucky.htm",
+      "sourceTitle": "Big Bone Lick State Historic Site, Kentucky",
+      "sourcePublisher": "National Park Service",
+      "supportingSourceUrls": [
+        "https://uknowledge.uky.edu/kgs_sp/1/",
+        "https://parks.ky.gov/explore/big-bone-lick-state-historic-site-7807",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx"
+      ],
+      "evidenceNote": "Big Bone Lick in northern Kentucky is a natural salt-spring landscape with evidence of Indigenous use over many periods. Public histories also discuss fossil deposits documented by later visitors and researchers.",
+      "reviewedScope": "Introduces the natural salt springs and distinguishes Indigenous knowledge of the place from later fossil collecting.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Ohio River Villages and Exchange in Kentucky",
+      "associationType": "Regional comparison of village evidence and trade",
+      "period": "Historical connection",
+      "sourceUrl": "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx",
+      "sourceTitle": "Prehistoric Archaeology",
+      "sourcePublisher": "Kentucky Heritage Council",
+      "supportingSourceUrls": [
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Fox-Farm.aspx",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx",
+        "https://sah-archipedia.org/buildings/KY-01-007-0095",
+        "https://www.wvencyclopedia.org/entries/1978"
+      ],
+      "evidenceNote": "Kentucky’s Ohio Valley sites preserve evidence of village life and exchange over different periods. Fox Farm’s house patterns, objects from Shannoah, and wider river routes help readers distinguish local work from goods coming in from elsewhere.",
+      "reviewedScope": "Introduces Kentucky’s archaeological periods and describes both Fort Ancient and Mississippian settlement.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Cumberland Gap and the Warriors’ Path",
+      "associationType": "Historical Indigenous routes and travel",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.nps.gov/cuga/learn/historyculture/warriors-path.htm",
+      "sourceTitle": "Warriors’ Path",
+      "sourcePublisher": "National Park Service, Cumberland Gap National Historical Park",
+      "supportingSourceUrls": [
+        "https://www.nps.gov/places/cumberland-gap.htm",
+        "https://www.astribe.com/about-us",
+        "https://www.hmdb.org/m.asp?m=136644",
+        "https://digitalcommons.unl.edu/etas/3/"
+      ],
+      "evidenceNote": "The pass at Cumberland Gap carried Indigenous travel through the Appalachian mountains. The National Park Service identifies the Shawnee name Athiamiowee for a route through the Gap, used by Shawnee and Cherokee travelers before the Wilderness Road.",
+      "reviewedScope": "Explains the Indigenous routes through Cumberland Gap, including the Shawnee name Athiamiowee and use by Cherokee people.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Shawnee Towns and Trade in Kentucky",
+      "associationType": "Historical Shawnee communities and exchange",
+      "period": "Historical connection",
+      "sourceUrl": "https://archaeology.ky.gov/Find-a-Site/Pages/Lower-Shawneetown.aspx",
+      "sourceTitle": "Lower Shawneetown",
+      "sourcePublisher": "Kentucky Heritage Council, Discover Kentucky Archaeology",
+      "supportingSourceUrls": [
+        "https://history.ky.gov/markers/indian-old-fields",
+        "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/_Topics/history/_Texts/SUMASV/Gist%2A.html",
+        "https://www.astribe.com/about-us",
+        "https://shawnee-nsn.gov/slip/"
+      ],
+      "evidenceNote": "Shannoah at the Ohio–Scioto confluence and Eskippakithiki in the Bluegrass offer two geographical starting points for Shawnee history in Kentucky. The sources place both towns in networks of movement and exchange.",
+      "reviewedScope": "Approaches Shannoah through maps, archaeology, the confluence setting, and the continued use of Native-made goods alongside imported objects.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Little Mountain and Wyandot History",
+      "associationType": "Wyandot participation in a documented 1782 encounter",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.lva.virginia.gov/collections/dvb/bio/estill-james",
+      "sourceTitle": "Estill, James",
+      "sourcePublisher": "Library of Virginia, Dictionary of Virginia Biography",
+      "supportingSourceUrls": [
+        "https://history.ky.gov/markers/estills-defeat",
+        "https://wyandotte-nation.org/culture/our-history/",
+        "https://history.ky.gov/kentucky-history-at-a-glance"
+      ],
+      "evidenceNote": "In March 1782 a Wyandot force fought Kentucky militia near Little Mountain, the area of present-day Mount Sterling. Published sources link the event to war and settlement pressure in the Ohio Valley.",
+      "reviewedScope": "Adds a dated account of the encounter and places it in the larger history of settlement pressure and the American Revolution.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Blue Licks and the Licking River",
+      "associationType": "Eighteenth-century conflict and public commemoration",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.battlefields.org/learn/revolutionary-war/battles/blue-licks",
+      "sourceTitle": "Blue Licks",
+      "sourcePublisher": "American Battlefield Trust",
+      "supportingSourceUrls": [
+        "https://filsonhistorical.org/wp-content/uploads/publicationpdfs/75-2-3_An-Appraisal-of-The-Blue-Licks-Battle_Adams-Michael-C.-C..pdf",
+        "https://parks.ky.gov/explore/blue-licks-battlefield-state-resort-park-7782",
+        "https://history.ky.gov/kentucky-history-at-a-glance"
+      ],
+      "evidenceNote": "Blue Licks on the Licking River is the setting of an August 1782 battle involving Indigenous forces allied with the British and Kentucky militia. The state park interprets the landscape and the later public memory of the event.",
+      "reviewedScope": "Places the 1782 battle at the Licking River within the American Revolution and identifies Indigenous and British participation.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Chickasaw Homeland and the 1818 Treaty",
+      "associationType": "Tribal homeland history and treaty records",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.chickasaw.net/our-nation/history",
+      "sourceTitle": "History",
+      "sourcePublisher": "Chickasaw Nation",
+      "supportingSourceUrls": [
+        "https://treaties.okstate.edu/treaties/treaty-with-the-chickasaw-1818-0174",
+        "https://timeline.chickasaw.net/Calendar-Companion.aspx?categoryname=Treaties",
+        "https://www.sos.ky.gov/land/resources/legislation/Pages/West-of-Tennessee-River.aspx",
+        "https://chickasaw.net/Services/Culture/Historic-Preservation"
+      ],
+      "evidenceNote": "The Chickasaw Nation’s history includes land in present-day Kentucky, and the 1818 treaty describes a large cession affecting western Kentucky and Tennessee. Kentucky’s Land Office explains how part of the area became known as the Jackson Purchase.",
+      "reviewedScope": "Identifies parts of Kentucky in the Nation’s historical homeland and describes changes in government after removal.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Mantle Rock and the Trail of Tears",
+      "associationType": "Cherokee forced-removal landscape and remembrance",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.cherokee.gov/about-the-nation/remember-the-removal/sites-on-the-trail/mantle-rock/",
+      "sourceTitle": "Mantle Rock",
+      "sourcePublisher": "Cherokee Nation, Remember the Removal",
+      "supportingSourceUrls": [
+        "https://www.nps.gov/places/mantle-rock.htm",
+        "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/mantle-rock-preserve/",
+        "https://remembertheremoval.cherokee.gov/sites-on-the-trail/berry-s-ferry-and-berry-homesite/",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/about-the-ride/"
+      ],
+      "evidenceNote": "In the winter of 1838–39, people traveling with Peter Hildebrand’s Cherokee detachment had to wait near Mantle Rock in Livingston County for the Ohio River crossing. Cherokee Nation’s account names the group and describes the delay.",
+      "reviewedScope": "Names the Hildebrand detachment and describes the Ohio River delay with reference to a missionary’s account.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Berry’s Ferry and the Ohio River Crossing",
+      "associationType": "Historical Cherokee removal crossing",
+      "period": "Historical connection",
+      "sourceUrl": "https://remembertheremoval.cherokee.gov/sites-on-the-trail/berry-s-ferry-and-berry-homesite/",
+      "sourceTitle": "Berry’s Ferry and Berry Homesite",
+      "sourcePublisher": "Cherokee Nation, Remember the Removal",
+      "supportingSourceUrls": [
+        "https://npgallery.nps.gov/AssetDetail/NRIS/04001253",
+        "https://www.nps.gov/places/mantle-rock.htm",
+        "https://www.nps.gov/trte/learn/historyculture/upload/TRTE-Transportation-Booklet-FINAL-Section-508-small-2.pdf",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/sites-on-the-trail/mantle-rock/"
+      ],
+      "evidenceNote": "Berry’s Ferry connected the Kentucky shore of the Ohio River with Golconda, Illinois. Cherokee Nation and National Park Service accounts describe the crossing’s place in the Northern Route of forced removal in 1838–39.",
+      "reviewedScope": "Places the Kentucky ferry landing in the Ohio River crossing used during Cherokee removal.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Whitepath and Fly Smith in Hopkinsville",
+      "associationType": "Cherokee leaders in the 1838 removal record",
+      "period": "Historical connection",
+      "sourceUrl": "https://remembertheremoval.cherokee.gov/sites-on-the-trail/whitepath-and-fly-smith-graves/",
+      "sourceTitle": "Whitepath and Fly Smith Graves",
+      "sourcePublisher": "Cherokee Nation, Remember the Removal",
+      "supportingSourceUrls": [
+        "https://www.nps.gov/places/trail-of-tears-commemorative-park-hopkinsville-ky.htm",
+        "https://www.hoptownrec.com/trail-of-tears-park",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/about-the-ride/"
+      ],
+      "evidenceNote": "Cherokee Nation’s route history names Whitepath and Fly Smith at Hopkinsville. Both died there during the forced removal of Cherokee people in 1838.",
+      "reviewedScope": "Describes two Cherokee leaders and their connection to Hopkinsville during forced removal.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Northern Route of Cherokee Removal in Kentucky",
+      "associationType": "Regional forced-removal route and sources",
+      "period": "Historical connection",
+      "sourceUrl": "https://www.cherokee.gov/about-the-nation/remember-the-removal/sites-on-the-trail/mantle-rock/",
+      "sourceTitle": "Mantle Rock",
+      "sourcePublisher": "Cherokee Nation, Remember the Removal",
+      "supportingSourceUrls": [
+        "https://www.nps.gov/places/trail-of-tears-commemorative-park-hopkinsville-ky.htm",
+        "https://remembertheremoval.cherokee.gov/sites-on-the-trail/berry-s-ferry-and-berry-homesite/",
+        "https://www.nps.gov/trte/planyourvisit/upload/Rackcard-itinerary-Missouri-Kentucky-Illinois-508.pdf",
+        "https://www.nps.gov/trte/learn/historyculture/upload/TRTE-Transportation-Booklet-FINAL-Section-508-small-2.pdf"
+      ],
+      "evidenceNote": "The Northern Route of Cherokee forced removal passed through western Kentucky. Public records describe a ration stop at Hopkinsville, winter delays in Livingston County, and departure across the Ohio River.",
+      "reviewedScope": "Names the Hildebrand detachment and describes the Ohio River delay with reference to a missionary’s account.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Remember the Removal in Kentucky",
+      "associationType": "Cherokee-led education and remembrance",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.cherokee.gov/about-the-nation/remember-the-removal/about-the-ride/",
+      "sourceTitle": "About the Ride",
+      "sourcePublisher": "Cherokee Nation, Remember the Removal",
+      "supportingSourceUrls": [
+        "https://remembertheremoval.cherokee.gov/",
+        "https://remembertheremoval.cherokee.gov/meet-the-riders/2026-riders/christina-justice/",
+        "https://www.cherokee.gov/about-the-nation/remember-the-removal/sites-on-the-trail/mantle-rock/",
+        "https://remembertheremoval.cherokee.gov/sites-on-the-trail/whitepath-and-fly-smith-graves/"
+      ],
+      "evidenceNote": "Cherokee Nation’s Remember the Removal program teaches route history and family history through a contemporary bicycle ride. Its public site includes Kentucky stop histories and profiles of individual participants.",
+      "reviewedScope": "The Nation explains how its educational ride combines route history, training, genealogy and remembrance.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Mammoth Cave Tribal Consultation",
+      "associationType": "Living Tribal Nation relationships and public agency records",
+      "period": "Present-day connection",
+      "sourceUrl": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+      "sourceTitle": "Native Americans",
+      "sourcePublisher": "National Park Service, Mammoth Cave National Park",
+      "supportingSourceUrls": [
+        "https://parkplanning.nps.gov/showFile.cfm?projectID=113382&sfid=773054#page=9",
+        "https://chickasaw.net/Services/Culture/Historic-Preservation",
+        "https://www.ukb-nsn.gov/tribal-historic-preservation",
+        "https://shawnee-nsn.gov/government/"
+      ],
+      "evidenceNote": "Mammoth Cave National Park identifies seven Tribal Nations with traditional affiliations and continuing consultation. In a separate trail-planning record it lists the preservation offices contacted for that project, including the Osage Nation.",
+      "reviewedScope": "Distinguishes the area’s long Indigenous history, evidence of ancient cave travel, and the seven named Tribal Nations the park describes as traditionally affiliated.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Bernheim and Indigenous Peoples’ Day",
+      "associationType": "Public gathering organized with a Native community center",
+      "period": "Documented October 2025 event",
+      "sourceUrl": "https://www.kaircc.com/2024-2025-past-events",
+      "sourceTitle": "2024–2025 Past Events",
+      "sourcePublisher": "Kentucky American Indian Resource and Community Center",
+      "supportingSourceUrls": [
+        "https://bernheim.org/event/indigenous-peoples-day-pow-wow/",
+        "https://www.kaircc.com/",
+        "https://www.wlky.com/article/indigenous-peoples-day-kaircc-bernheim-forest-pow-wow/69010763",
+        "https://www.kaircc.com/2026-past-events"
+      ],
+      "evidenceNote": "The Kentucky American Indian Resource and Community Center documents hosting an Indigenous Peoples’ Day powwow with Bernheim in October 2025. The event record provides a local example of intertribal public gathering and education.",
+      "reviewedScope": "The center’s own event record documents its October 2025 gathering with Bernheim and other community activities.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Kentucky Native American Heritage Commission",
+      "associationType": "Kentucky state heritage and educational resource",
+      "period": "Present-day connection",
+      "sourceUrl": "https://heritage.ky.gov/aa-na/Pages/na-commission.aspx",
+      "sourceTitle": "Kentucky Native American Heritage Commission",
+      "sourcePublisher": "Kentucky Heritage Council",
+      "supportingSourceUrls": [
+        "https://apps.legislature.ky.gov/CommitteeDocuments/33/44465/KNAHC%20Slideshow%202026%20%28pdf%29%20-%202.pdf",
+        "https://heritage.ky.gov/Documents/Native_History_KyTeachers.pdf"
+      ],
+      "evidenceNote": "The Kentucky Native American Heritage Commission provides public resources for learning about Native peoples in the state. Its 2026 presentation to a state legislative committee describes examples of education and partnerships.",
+      "reviewedScope": "Outlines the state commission’s mission and links its public education, heritage and teaching resources.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Webb Museum and Archaeological Collections",
+      "associationType": "University archive, public research and repatriation",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://webbosa.uky.edu/about-us/history-webb-museum-anthropology-office-state-archaeology",
+      "sourceTitle": "History of the Webb Museum of Anthropology and Office of State Archaeology",
+      "sourcePublisher": "University of Kentucky, Webb Museum and Office of State Archaeology",
+      "supportingSourceUrls": [
+        "https://webbosa.uky.edu/nagpra",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Indian-Knoll.aspx",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/Jonathan-Creek.aspx",
+        "https://www.nps.gov/articles/000/desecration-of-indigenous-burials-and-other-sacred-sites.htm"
+      ],
+      "evidenceNote": "The University of Kentucky’s Webb Museum and Office of State Archaeology document how twentieth-century field projects formed major state collections. Public materials also describe consultation and the return of ancestors and cultural items.",
+      "reviewedScope": "Describes the development of the university collections, federal work programs and state archaeological records.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Reading Kentucky Archaeological Records",
+      "associationType": "Public archaeology, methods and stewardship",
+      "period": "Historical and continuing connections",
+      "sourceUrl": "https://kentuckyarchaeologicalsurvey.org/what-is-kentucky-archaeology/",
+      "sourceTitle": "What Is Kentucky Archaeology?",
+      "sourcePublisher": "Kentucky Archaeological Survey",
+      "supportingSourceUrls": [
+        "https://archaeology.ky.gov/Find-a-Site/Pages/default.aspx",
+        "https://www.loc.gov/item/99441724/",
+        "https://webbosa.uky.edu/about-us/history-webb-museum-anthropology-office-state-archaeology",
+        "https://webbosa.uky.edu/nagpra"
+      ],
+      "evidenceNote": "Kentucky’s archaeological site summaries, historic registers, and university archives answer different questions. Their public records can help readers follow interpretations while respecting sensitive places and materials.",
+      "reviewedScope": "Explains how archaeological materials and their contexts support interpretations of the past.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
+    },
+    {
+      "regionId": "US-KY",
+      "name": "Adena Earthworks in the Ohio Valley",
+      "associationType": "Historical Woodland earthworks in the Kentucky Bluegrass",
+      "period": "Historical connection",
+      "sourceUrl": "https://sah-archipedia.org/buildings/KY-01-067-0057",
+      "sourceTitle": "Mount Horeb Earthwork",
+      "sourcePublisher": "Society of Architectural Historians, SAH Archipedia",
+      "supportingSourceUrls": [
+        "https://kyopa.org/30-days-of-kentucky-archaeology/30-days-kentucky-archaeology-2016/adena-landscapes-project-construction-geometric-earthen-enclosures-bluegrass-kentucky-archaeology-month-2016-30-days-kentucky-archaeology-kentucky-day-2/",
+        "https://archaeology.ky.gov/Find-a-Site/Pages/LeBus-Circle.aspx",
+        "https://heritage.ky.gov/archaeology/prehistoric/Pages/overview.aspx",
+        "https://www.nps.gov/articles/000/desecration-of-indigenous-burials-and-other-sacred-sites.htm"
+      ],
+      "evidenceNote": "In present-day Kentucky, Mount Horeb and geometric enclosures elsewhere in the Bluegrass help researchers study earthworks associated with the Early Woodland period. The published evidence compares form and setting across communities.",
+      "reviewedScope": "Cristina Carbone describes the surviving circular earthwork and distinguishes it from other features of the wider Kentucky Bluegrass complex.",
+      "reviewDate": "2026-12-14",
+      "showSourcesInGuide": true,
+      "navigationOnly": true,
+      "countsTowardMinimum": false
     }
   ],
   "directoryRegionIds": [
@@ -93122,6 +93947,7 @@
     "US-MD",
     "US-HI",
     "US-VA",
-    "US-WV"
+    "US-WV",
+    "US-KY"
   ]
 }
