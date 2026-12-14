@@ -1,7 +1,7 @@
 {
   "key": "thanksgiving-wampanoag-perspectives",
   "title": "Thanksgiving History from Wampanoag Perspectives",
-  "summary": "Read Wampanoag accounts, a 1621 eyewitness record, and two historical images. Trace how the harvest gathering became part of the Thanksgiving story and why some Indigenous people observe a National Day of Mourning.",
+  "summary": "Read Wampanoag accounts, a 1621 eyewitness record and credited images. Trace how the harvest gathering became part of the Thanksgiving story and why some Indigenous people observe a National Day of Mourning.",
   "intro": "Wampanoag people had their own communities, diplomacy, and traditions of giving thanks long before English settlers arrived. The 1621 harvest gathering at Patuxet, now Plymouth, is one moment in that longer history. Wampanoag historians and community members help us see what the familiar holiday story leaves out.",
   "sources": [
     {
@@ -66,6 +66,13 @@
       "author": "Mashpee Wampanoag Tribe",
       "url": "https://mashpeewampanoagtribe-nsn.gov/culture",
       "note": "The Tribe’s own introduction to its cultural traditions and community life."
+    },
+    {
+      "id": "uaine-2026",
+      "title": "National Day of Mourning 2026 statement",
+      "author": "United American Indians of New England",
+      "url": "https://www.uaine.org/2026_NDOM_press_release.html",
+      "note": "The organizers’ statement explains how they framed the November 2026 gathering and discusses its legal context from their perspective."
     }
   ],
   "sections": [
@@ -107,7 +114,8 @@
             "wampanoag-voices"
           ]
         }
-      ]
+      ],
+      "image": "historic-patuxet-wetu"
     },
     {
       "id": "national-story",
@@ -148,14 +156,23 @@
             "native-perspectives",
             "culture"
           ]
+        },
+        {
+          "text": "United American Indians of New England’s November 2026 statement describes the organizers’ return to Cole’s Hill and sets out what they wanted the public to remember. Read it alongside Wamsutta’s 1970 speech to compare the demands and responsibilities the organizers describe across generations.",
+          "sources": [
+            "uaine-2026",
+            "speech"
+          ]
         }
-      ]
+      ],
+      "image": "cole-hill-plaque"
     }
   ],
   "questions": [
     "What does Winslow record about the Wampanoag contribution to the gathering? What questions does his account leave unanswered?",
     "Whose names are visible on the 1616 map? How does that choice shape the story the map tells?",
-    "Compare Brownscombe’s painting and Wamsutta’s speech. What does each work ask its audience to remember?"
+    "Compare Brownscombe’s painting and Wamsutta’s speech. What does each work ask its audience to remember?",
+    "Compare the organizers’ 2026 statement with the speech prepared by Wamsutta in 1970. How does the meaning of gathering in Plymouth carry across both sources?"
   ],
   "artwork": {
     "smith-new-england-map": {
@@ -181,6 +198,52 @@
       "source": "https://commons.wikimedia.org/wiki/File:Thanksgiving-Brownscombe.jpg",
       "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
       "rightsLabel": "Public domain in the United States"
+    },
+    "historic-patuxet-wetu": {
+      "title": "Reconstructed wetu at Plimoth Patuxet",
+      "alt": "People stand beside a rounded, bark-covered dwelling at the living-history exhibit.",
+      "caption": "The modern reconstruction at the museum illustrates one form of Wampanoag house.",
+      "asset": "assets/profile-visuals/ma-historic-patuxet-homesite-p31-2009.jpg",
+      "width": 960,
+      "height": 720,
+      "creator": "Swampyank",
+      "source": "https://commons.wikimedia.org/wiki/File:Plimoth_Plantation_Native_American_Wigwam.jpg",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "rightsLabel": "CC BY-SA 3.0"
+    },
+    "cole-hill-plaque": {
+      "title": "National Day of Mourning plaque on Cole’s Hill",
+      "alt": "A metal plaque on a stone marker bears the title National Day of Mourning.",
+      "caption": "A photograph of the public memorial plaque in Plymouth. Read it alongside the organizers’ historical account.",
+      "asset": "assets/profile-visuals/ma-national-day-of-mourning-p12-2008.jpg",
+      "width": 960,
+      "height": 720,
+      "creator": "Melissa Doroquez",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Day_of_Mourning_Plaque.jpg",
+      "rights": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "rightsLabel": "CC BY-SA 2.0"
     }
-  }
+  },
+  "relatedGuides": [
+    {
+      "slug": "patuxet-and-tisquantum",
+      "title": "Patuxet and Tisquantum"
+    },
+    {
+      "slug": "historic-patuxet-homesite",
+      "title": "Historic Patuxet Homesite"
+    },
+    {
+      "slug": "national-day-of-mourning",
+      "title": "National Day of Mourning"
+    },
+    {
+      "slug": "herring-pond-wampanoag-tribe",
+      "title": "Herring Pond Wampanoag Tribe"
+    },
+    {
+      "slug": "wopanaak-language-reclamation-project",
+      "title": "Wôpanâak Language Reclamation Project"
+    }
+  ]
 }
