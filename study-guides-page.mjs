@@ -135,7 +135,8 @@ function accessNotice(status) {
 
 function sources(g) {
   const more = g.study ? '<p><a href="#study-sources">Sources for the longer study →</a></p>' : g.references.length ? '<h2 id="reference-list">'+(g.numberedReferences?'Numbered sources for the longer study':'Further reading')+'</h2>'+
-    '<p class="guide-note">These links come from the earlier collection and still need individual review. “Access unconfirmed” means the automated check was inconclusive. You may be able to open the source in a browser.</p>'+
+    (g.reviewedReferences ? '' :
+      '<p class="guide-note">These links come from the earlier collection and still need individual review. “Access unconfirmed” means the automated check was inconclusive. You may be able to open the source in a browser.</p>')+
     '<ol class="guide-references">'+g.references.map((r,i)=>{
       if (r.alternative) {
         const {category,title,note,url} = r.alternative;
@@ -231,7 +232,8 @@ function renderGuide(g, guides) {
     g.related.map(p=>'<li><a href="../../nations/'+p.slug+'/">'+esc(p.title)+'</a></li>').join('')+'</ul></section>' : '';
   const more = !extended ? '' : '<section id="extended-reading" class="guide-long"><h2>Longer study</h2>'+
     (g.study ? renderResearchStudy(g.study,g.photoId,g.linkChecks) :
-      '<p class="guide-note">This earlier study retains its own terminology, dates and references. Its claims have not all been independently checked. Follow the citations and compare them with the opening lesson.</p>'+
+      (g.reviewedExtendedReading ? '' :
+        '<p class="guide-note">This earlier study retains its own terminology, dates and references. Its claims have not all been independently checked. Follow the citations and compare them with the opening lesson.</p>')+
       (g.readingNote?'<p class="guide-note">'+esc(g.readingNote)+'</p>':'')+longReading(g))+'</section>';
   return '<main id="main" class="wrap"><article class="guide-reader">'+
     '<header class="guide-heading" id="guide-top">'+back+'<h1>'+esc(g.title)+'</h1><p>'+esc(g.summary)+'</p>'+
