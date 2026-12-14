@@ -115,6 +115,27 @@
       "author": "Six Nations of the Grand River",
       "url": "https://www.sixnations.ca/about/who-we-are/",
       "note": "Learn how the Grand River community describes its ties to all six Haudenosaunee nations."
+    },
+    {
+      "id": "belt-return",
+      "title": "The day that 12 wampum belts returned to Onondaga",
+      "author": "Onondaga Nation",
+      "url": "https://www.onondaganation.org/culture/the-day-that-12-wampum-belts-returned-to-onondaga/",
+      "note": "The Nation’s account identifies the return, the roles people played and what the belts mean to the community."
+    },
+    {
+      "id": "commemoration",
+      "title": "Canandaigua Treaty commemoration",
+      "author": "Friends of Ganondagan",
+      "url": "https://www.ganondagan.org/canandaigua-treaty-commemoration",
+      "note": "The organizers explain the ongoing observance and teaching connected to the treaty."
+    },
+    {
+      "id": "headwaters-transfer",
+      "title": "Agreement transferring 1,000 acres in the Tully Creek area completed",
+      "author": "Onondaga Nation",
+      "url": "https://www.onondaganation.org/news/2024/agreement-transferring-1000-acres-in-tulley-creek-area-completed/",
+      "note": "The Nation’s September 2024 statement confirms the transfer at the headwaters of Onondaga Creek."
     }
   ],
   "sections": [
@@ -182,6 +203,14 @@
           "sources": [
             "two-row"
           ]
+        },
+        {
+          "text": "The Onondaga Nation has published its own account of the return of 12 wampum belts from New York State custody. Read it with the Nation’s description of how belts carry accounts of agreements and responsibilities.",
+          "sources": [
+            "belt-return",
+            "two-row",
+            "hiawatha-belt"
+          ]
         }
       ]
     },
@@ -230,8 +259,16 @@
             "canandaigua",
             "aftermath"
           ]
+        },
+        {
+          "text": "Friends of Ganondagan describes the annual public commemoration in Canandaigua. Read the organizers’ account with the treaty to see what people today gather to remember and teach.",
+          "sources": [
+            "commemoration",
+            "canandaigua"
+          ]
         }
-      ]
+      ],
+      "image": "canandaigua-lake"
     },
     {
       "id": "communities-today",
@@ -250,6 +287,13 @@
           "sources": [
             "grand-river",
             "confederacy"
+          ]
+        },
+        {
+          "text": "In 2024 the Onondaga Nation announced the return of 1,000 acres at the headwaters of Onondaga Creek. The Nation links stewardship in the Tully Valley to the waters of Onondaga Lake. Its announcement describes the land transfer and the Nation’s plans for land and water stewardship.",
+          "sources": [
+            "headwaters-transfer",
+            "lake"
           ]
         }
       ]
@@ -284,13 +328,21 @@
       "sources": [
         "canandaigua"
       ]
+    },
+    {
+      "year": 2024,
+      "text": "The Onondaga Nation announces the completion of a 1,000-acre transfer at the headwaters of Onondaga Creek",
+      "sources": [
+        "headwaters-transfer"
+      ]
     }
   ],
   "questions": [
     "What does the longhouse help explain about the relationship between the individual nations and the Confederacy?",
     "In the Onondaga teaching story, how does a proposal move among the council benches? Where do the Clan Mothers fit into community leadership?",
     "What can you learn from the delegates’ marks on the 1701 treaty sheet that a translation alone would leave out?",
-    "How do the accounts from Onondaga, Kahnawà:ke, and Six Nations of the Grand River describe different places within a wider set of relationships?"
+    "How do the accounts from Onondaga, Kahnawà:ke, and Six Nations of the Grand River describe different places within a wider set of relationships?",
+    "What responsibilities does the Onondaga Nation describe in its accounts of the return of wampum belts and of the land in the Tully Valley?"
   ],
   "relatedGuides": [
     {
@@ -332,6 +384,30 @@
     {
       "slug": "six-nations-of-the-grand-river",
       "title": "Six Nations of the Grand River"
+    },
+    {
+      "slug": "onondaga-lake",
+      "title": "Onondaga Lake"
+    },
+    {
+      "slug": "two-row-wampum",
+      "title": "Two Row Wampum"
+    },
+    {
+      "slug": "wampum-belts-return-to-onondaga",
+      "title": "Wampum Belts Return to Onondaga"
+    },
+    {
+      "slug": "canandaigua-treaty-1794",
+      "title": "Canandaigua Treaty (1794)"
+    },
+    {
+      "slug": "onondaga-creek-headwaters-land-return",
+      "title": "Onondaga Creek Headwaters Land Return"
+    },
+    {
+      "slug": "akwesasne-and-the-saint-lawrence",
+      "title": "Akwesasne and the Saint Lawrence"
     }
   ],
   "artwork": {
@@ -385,6 +461,19 @@
       "source": "https://commons.wikimedia.org/wiki/File:Kahnawake_vue_de_Montr%C3%A9al_1.jpg",
       "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
       "rightsLabel": "CC BY-SA 4.0",
+      "reproduction": ""
+    },
+    "canandaigua-lake": {
+      "title": "The north shore of Canandaigua Lake",
+      "alt": "Satellite view of Canandaigua, the lake and surrounding rural areas.",
+      "caption": "The image shows the place named in the treaty and annual commemoration. This true-colour satellite image was cropped and resized for the Atlas.",
+      "asset": "assets/profile-visuals/nyx-canandaigua-treaty-1794-sentinel-2025-09-09.jpg",
+      "width": 920,
+      "height": 662,
+      "creator": "Contains modified Copernicus Sentinel data 2025",
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TUN_20250909_0_L2A",
+      "rights": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "rightsLabel": "Copernicus Sentinel data licence",
       "reproduction": ""
     }
   }

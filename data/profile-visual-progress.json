@@ -3,11 +3,11 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 3748,
+    "selectedProfiles": 3779,
     "existingApache": 1,
-    "newProfileTreatments": 3747,
-    "newTreatmentsWithPhotographs": 3656,
-    "decorativeTreatmentsAwaitingPhotographs": 91,
+    "newProfileTreatments": 3778,
+    "newTreatmentsWithPhotographs": 3689,
+    "decorativeTreatmentsAwaitingPhotographs": 89,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -5157,6 +5157,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "akwesasne-and-the-saint-lawrence",
+      "name": "Akwesasne and the Saint Lawrence",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 157,
+      "angle": 49,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16",
+          "title": "The Saint Lawrence River at Akwesasne",
+          "alt": "An overhead view shows the Saint Lawrence, its islands and neighboring towns across the modern international boundary.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TWQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.akwesasne.ca/about-us/our-community/",
+              "title": "Our community"
+            },
+            {
+              "url": "https://www.srmt-nsn.gov/about",
+              "title": "About the Saint Regis Mohawk Tribe"
+            },
+            {
+              "url": "https://akwesasneculturalcenter.org/home/museum/",
+              "title": "Museum"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The state and international boundaries cross the river landscape associated with Akwesasne. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "akwesasne-and-the-saint-lawrence",
+            "akwesasne-mohawk-land-claim"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 205464,
+              "sha256": "9f54859465b0380329caeba8ce9c191ee2cca3d9fbde79cc28f8280ba43f31b5",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53671,
+              "sha256": "b476ffc79c1f7008badbecd030db85b81893ef03f2eccd7bdab9ce896eb2f10c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:157;--profile-angle:49deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "akwesasne-boys-girls-club",
       "name": "Akwesasne Boys & Girls Club",
       "originalId": null,
@@ -5354,6 +5429,81 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:327;--profile-angle:25deg;--profile-photo:url(\"../../assets/profile-visuals/hogansburg-saint-regis-river.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "akwesasne-mohawk-land-claim",
+      "name": "Akwesasne Mohawk Land Claim",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 198,
+      "angle": -21,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16",
+          "title": "The Saint Lawrence River at Akwesasne",
+          "alt": "An overhead view shows the Saint Lawrence, its islands and neighboring towns across the modern international boundary.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TWQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.akwesasne.ca/about-us/our-community/",
+              "title": "Our community"
+            },
+            {
+              "url": "https://www.srmt-nsn.gov/about",
+              "title": "About the Saint Regis Mohawk Tribe"
+            },
+            {
+              "url": "https://akwesasneculturalcenter.org/home/museum/",
+              "title": "Museum"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The state and international boundaries cross the river landscape associated with Akwesasne. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "akwesasne-and-the-saint-lawrence",
+            "akwesasne-mohawk-land-claim"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 205464,
+              "sha256": "9f54859465b0380329caeba8ce9c191ee2cca3d9fbde79cc28f8280ba43f31b5",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53671,
+              "sha256": "b476ffc79c1f7008badbecd030db85b81893ef03f2eccd7bdab9ce896eb2f10c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:198;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -29234,6 +29384,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "canandaigua-treaty-1794",
+      "name": "Canandaigua Treaty (1794)",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 273,
+      "angle": -71,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "nyx-canandaigua-treaty-1794-sentinel-2025-09-09",
+          "title": "The north shore of Canandaigua Lake",
+          "alt": "Satellite view of Canandaigua, the lake and surrounding rural areas.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-09",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TUN_20250909_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://americanindian.si.edu/nationtonation/treaty-of-canandaigua.html",
+              "title": "Treaty of Canandaigua, 1794"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7.pdf#page=59",
+              "title": "Treaty with the Six Nations, 1794"
+            },
+            {
+              "url": "https://www.ganondagan.org/canandaigua-treaty-commemoration",
+              "title": "Canandaigua Treaty commemoration"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image shows the place named in the treaty and annual commemoration. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "canandaigua-treaty-1794"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-canandaigua-treaty-1794-sentinel-2025-09-09.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-canandaigua-treaty-1794-sentinel-2025-09-09-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 203409,
+              "sha256": "19fe766e4d3ac24608a37fc34b7734884e47c9214c3a958d49a979520b532224",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UN/2025/9/S2B_18TUN_20250909_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 58433,
+              "sha256": "7df4694c53a6045964f9548e7edf0500aa250f1e54efa7429f304aa7c3541be9",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UN/2025/9/S2B_18TUN_20250909_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:273;--profile-angle:-71deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-canandaigua-treaty-1794-sentinel-2025-09-09.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "canarsie",
       "name": "Canarsie",
       "originalId": null,
@@ -31387,6 +31611,206 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "cayuga-lake-and-gayogoho-no-homelands",
+      "name": "Cayuga Lake and Gayogo̱hó:nǫˀ Homelands",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 51,
+      "angle": 66,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905",
+          "title": "Cayuga Lake in a postcard from around 1905",
+          "alt": "A historic black-and-white postcard shows Cayuga Lake as seen from the Taughannock Falls area.",
+          "creator": "Rochester News Company, Boston Public Library",
+          "date": "1905",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg",
+          "contextSources": [
+            {
+              "url": "https://gayogohono-learning-project.org/about-us",
+              "title": "About the learning project"
+            },
+            {
+              "url": "https://cayuganation-nsn.gov/history-culture/",
+              "title": "History and culture"
+            },
+            {
+              "url": "https://townithacany.gov/gayogo%CC%B1hon%C7%AB%CB%80/",
+              "title": "Gayogo̱hó:nǫˀ"
+            }
+          ],
+          "credit": "Rochester News Company, Boston Public Library · Public domain",
+          "cardCredit": "Rochester News Company, Boston Public Library · Public domain",
+          "mediaType": "archival image",
+          "scope": "A historical view of the lake within the Gayogo̱hó:nǫˀ homeland. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "cayuga-lake-and-gayogoho-no-homelands",
+            "cayuga-nation"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 617,
+              "bytes": 214180,
+              "sha256": "72b1ec04fe0c06f92664733070d68f5ccd6a06dbb9d4578eaedf47e12644fa3c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg/960px-Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 321,
+              "bytes": 56117,
+              "sha256": "4a7c5c4f59fd41ef5f0c9f58b13afb39e74989ea3c8209c8959c05e6bd92ad35",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg/500px-Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
+          "id": "nyx-cayuga-lake-and-gayogoho-no-homelands-sentinel-2025-09-09",
+          "title": "The north end of Cayuga Lake",
+          "alt": "Satellite view of waterways, wetlands and farm country around the north end of Cayuga Lake.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-09",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TUN_20250909_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://gayogohono-learning-project.org/about-us",
+              "title": "About the learning project"
+            },
+            {
+              "url": "https://cayuganation-nsn.gov/history-culture/",
+              "title": "History and culture"
+            },
+            {
+              "url": "https://townithacany.gov/gayogo%CC%B1hon%C7%AB%CB%80/",
+              "title": "Gayogo̱hó:nǫˀ"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image shows the geographical setting of the lake and part of its watershed. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "cayuga-lake-and-gayogoho-no-homelands"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-sentinel-2025-09-09.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-sentinel-2025-09-09-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 173069,
+              "sha256": "3b726c6d47c261555e467e2e64873b6289c6ec8055069c61af53b676f33d1914",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UN/2025/9/S2B_18TUN_20250909_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 46574,
+              "sha256": "818848b5ee030112ca147394a99f61628d6abc563b3ee042a8887cee406cd470",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UN/2025/9/S2B_18TUN_20250909_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:51;--profile-angle:66deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "cayuga-nation",
+      "name": "Cayuga Nation",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 353,
+      "angle": -76,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905",
+          "title": "Cayuga Lake in a postcard from around 1905",
+          "alt": "A historic black-and-white postcard shows Cayuga Lake as seen from the Taughannock Falls area.",
+          "creator": "Rochester News Company, Boston Public Library",
+          "date": "1905",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg",
+          "contextSources": [
+            {
+              "url": "https://gayogohono-learning-project.org/about-us",
+              "title": "About the learning project"
+            },
+            {
+              "url": "https://cayuganation-nsn.gov/history-culture/",
+              "title": "History and culture"
+            },
+            {
+              "url": "https://townithacany.gov/gayogo%CC%B1hon%C7%AB%CB%80/",
+              "title": "Gayogo̱hó:nǫˀ"
+            }
+          ],
+          "credit": "Rochester News Company, Boston Public Library · Public domain",
+          "cardCredit": "Rochester News Company, Boston Public Library · Public domain",
+          "mediaType": "archival image",
+          "scope": "A historical view of the lake within the Gayogo̱hó:nǫˀ homeland. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "cayuga-lake-and-gayogoho-no-homelands",
+            "cayuga-nation"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 617,
+              "bytes": 214180,
+              "sha256": "72b1ec04fe0c06f92664733070d68f5ccd6a06dbb9d4578eaedf47e12644fa3c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg/960px-Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 321,
+              "bytes": 56117,
+              "sha256": "4a7c5c4f59fd41ef5f0c9f58b13afb39e74989ea3c8209c8959c05e6bd92ad35",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg/500px-Ithaca_-_Cayuga_Lake_from_Taughannock_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:353;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-cayuga-lake-and-gayogoho-no-homelands-p9-1905.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "cayuse",
@@ -48050,6 +48474,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "coreogonel-and-the-cayuga-inlet",
+      "name": "Coreogonel and the Cayuga Inlet",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 158,
+      "angle": 24,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "nyx-coreogonel-and-the-cayuga-inlet-sentinel-2025-09-11",
+          "title": "Cayuga Inlet Valley south of Ithaca",
+          "alt": "Satellite view of wooded slopes and open land in the Cayuga Inlet Valley.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-11",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TUN_20250911_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://archaeology.cornell.edu/inlet-valley-project",
+              "title": "Inlet Valley Project"
+            },
+            {
+              "url": "https://www.tompkinscountyny.gov/All-Departments/Historian-Division/Tompkins-County-History",
+              "title": "Tompkins County history"
+            },
+            {
+              "url": "https://escholarship.org/content/qt4ns7p31r/qt4ns7p31r_noSplash_ec3c9bbd6d164cce15c0988fe794e2b7.pdf",
+              "title": "A Tutelo Inquiry"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The setting connects the inlet landscape with historical accounts of communities south of present-day Ithaca. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "coreogonel-and-the-cayuga-inlet"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-coreogonel-and-the-cayuga-inlet-sentinel-2025-09-11.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-coreogonel-and-the-cayuga-inlet-sentinel-2025-09-11-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 170911,
+              "sha256": "54e3368ed83c7f0a395dc68804a42e95c7186e767d22b950ca30d39f16ab8b97",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UN/2025/9/S2C_18TUN_20250911_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 45715,
+              "sha256": "4407c74099c8c20af15629965dac9903a6dd44b06f83efedc254b612d32c2c1f",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/UN/2025/9/S2C_18TUN_20250911_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:158;--profile-angle:24deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-coreogonel-and-the-cayuga-inlet-sentinel-2025-09-11.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "corner-brook",
       "name": "Corner Brook",
       "originalId": null,
@@ -61213,6 +61711,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "esopus-and-the-1665-treaty",
+      "name": "Esopus and the 1665 Treaty",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 307,
+      "angle": 3,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-esopus-and-the-1665-treaty-p15-2008",
+          "title": "Esopus Creek near Shandaken",
+          "alt": "Trees on both sides of Esopus Creek meet above a rocky streambed.",
+          "creator": "Daniel Case",
+          "date": "2008",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esopus_Creek_near_Shandaken%2C_NY.jpg",
+          "contextSources": [
+            {
+              "url": "https://clerk.ulstercountyny.gov/archives/resources/richard-nicolls-esopus-indian-treaty-1665",
+              "title": "Richard Nicolls Esopus treaty, 1665"
+            },
+            {
+              "url": "https://clerk.ulstercountyny.gov/node/56367",
+              "title": "Peace treaty renewal and tree planting"
+            },
+            {
+              "url": "https://omeka.hrvh.org/exhibits/show/new-paltz-historic-doc-project/research-projects/indigenous-peoples",
+              "title": "Indigenous peoples in the New Paltz records"
+            }
+          ],
+          "credit": "Daniel Case · CC BY-SA 3.0",
+          "cardCredit": "Daniel Case · CC BY-SA 3.0",
+          "mediaType": "photograph",
+          "scope": "An upstream photograph identifies the river associated with the Esopus name and the larger watershed in Ulster County. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "esopus-and-the-1665-treaty"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/nyx-esopus-and-the-1665-treaty-p15-2008.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-esopus-and-the-1665-treaty-p15-2008-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1021,
+              "bytes": 420457,
+              "sha256": "f93f3a3437b624a7d2aa666b5576940bd0aaae0f5769315728f1e50f47f7190e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Esopus_Creek_near_Shandaken%2C_NY.jpg/960px-Esopus_Creek_near_Shandaken%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 532,
+              "bytes": 119713,
+              "sha256": "9c8b73afc0873f716c0244de9bde406bec6fb21e8db8e2e77e132c41f2442c79",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Esopus_Creek_near_Shandaken%2C_NY.jpg/500px-Esopus_Creek_near_Shandaken%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:307;--profile-angle:3deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-esopus-and-the-1665-treaty-p15-2008.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "esquimalt-nation",
       "name": "Esquimalt Nation",
       "originalId": null,
@@ -62152,7 +62724,8 @@
           "alt": "Two red stop signs, one in English and one in Seneca, beside an overpass.",
           "scope": "Road signs in Seneca and English in Salamanca on the Seneca Nation’s Allegany Territory. Faithkeepers School teaches Seneca in nearby Steamburg.",
           "profileSlugs": [
-            "faithkeepers-school"
+            "faithkeepers-school",
+            "seneca-language-reclamation"
           ],
           "rightsLabel": "CC BY-SA 4.0",
           "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -70360,14 +70933,65 @@
       "hue": 309,
       "angle": 8,
       "composition": "fold",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "nyx-ganienkeh-sentinel-2025-09-16",
+          "title": "Northeastern New York and Lake Champlain",
+          "alt": "Satellite view of land and water on the New York side of Lake Champlain, near the Canadian border.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.adirondacklife.com/2022/09/27/what-really-happened-at-moss-lake/",
+              "title": "What really happened at Moss Lake"
+            },
+            {
+              "url": "https://online2.ogs.ny.gov/dncaddenda/47076/Addendum%2001%20C.pdf",
+              "title": "Ganienkeh public project documents"
+            },
+            {
+              "url": "https://online2.ogs.ny.gov/dncaddenda/47076/Addendum%2001%20C.pdf#page=2",
+              "title": "Ganienkeh Territory project addendum (2024)"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "A regional landscape view for reading Ganienkeh’s present northeastern New York location. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "ganienkeh"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-ganienkeh-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-ganienkeh-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 173428,
+              "sha256": "4a497826454841ca0c72e9ff9b3914ca336701d268a7811551cec3ab7ef9ff18",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 45539,
+              "sha256": "23537326b8a4b529dfb45e07d7c0fc97d6f472294214d2b9ab11d13c559eca03",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XQ/2025/9/S2B_18TXQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:309;--profile-angle:8deg;--profile-photo:none",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:309;--profile-angle:8deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-ganienkeh-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -70392,7 +71016,8 @@
           "date": "2007",
           "scope": "The photo shows the reconstructed longhouse at Ganondagan, dedicated in 1998. It helps visitors learn about Seneca life at the site of the historic town.",
           "profileSlugs": [
-            "ganondagan"
+            "ganondagan",
+            "ganondagan-white-corn-project"
           ],
           "rightsLabel": "CC BY-SA 4.0",
           "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -70437,6 +71062,126 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:235;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/ny-ganondagan-bark-longhouse.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "ganondagan-white-corn-project",
+      "name": "Ganondagan White Corn Project",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 76,
+      "angle": 54,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "nyx-ganondagan-white-corn-project-sentinel-2025-07-28",
+          "title": "Victor and the Ganondagan landscape",
+          "alt": "A satellite view shows wooded and agricultural areas around Victor, New York.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-07-28",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_17TQH_20250728_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.ganondagan.org/white-corn-project",
+              "title": "Iroquois White Corn Project"
+            },
+            {
+              "url": "https://www.ganondagan.org/about/SiteHistory.html",
+              "title": "Ganondagan site history"
+            },
+            {
+              "url": "https://parks.ny.gov/historic-sites/ganondagan",
+              "title": "Ganondagan State Historic Site"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The landscape supplies regional context for the historic site and the present White Corn Project. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "ganondagan-white-corn-project"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-ganondagan-white-corn-project-sentinel-2025-07-28.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-ganondagan-white-corn-project-sentinel-2025-07-28-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 211343,
+              "sha256": "a42e8f4eb85ef8a1e5957a52d23125ee98f13c007220f8c965a3589b5338e8aa",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/QH/2025/7/S2A_17TQH_20250728_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 61781,
+              "sha256": "bc853fede0113952b05821b5db790a18a21989b2a629f7de109ffb30902efaee",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/QH/2025/7/S2A_17TQH_20250728_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
+          "id": "ny-ganondagan-bark-longhouse",
+          "title": "Reconstructed Seneca bark longhouse at Ganondagan",
+          "alt": "The bark-covered longhouse standing on an open lawn at Ganondagan State Historic Site.",
+          "creator": "Dmadeo",
+          "date": "2007",
+          "scope": "The photo shows the reconstructed longhouse at Ganondagan, dedicated in 1998. It helps visitors learn about Seneca life at the site of the historic town.",
+          "profileSlugs": [
+            "ganondagan",
+            "ganondagan-white-corn-project"
+          ],
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-02",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ganondagan-house.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ganondagan-house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Dmadeo / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Dmadeo / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "contextSources": [
+            {
+              "title": "About Ganondagan",
+              "url": "https://www.ganondagan.org/about/SiteHistory.html"
+            },
+            {
+              "title": "Bark Longhouse",
+              "url": "https://www.ganondagan.org/bark-longhouse"
+            }
+          ],
+          "asset": "assets/profile-visuals/ny-ganondagan-bark-longhouse.jpg",
+          "cardAsset": "assets/profile-visuals/ny-ganondagan-bark-longhouse-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 1320,
+              "height": 990,
+              "bytes": 246713,
+              "sha256": "9e86bc4f2ead2093ac755105ef79a5d14bca642924e4c612dfaebadb4686fbb0"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 510,
+              "bytes": 62644,
+              "sha256": "a373039172f15ba7ae9f57d184476f0145c8f30bd75a6f351e032e0e1611b81b"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:76;--profile-angle:54deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-ganondagan-white-corn-project-sentinel-2025-07-28.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -79130,6 +79875,57 @@
       "composition": "sweep",
       "images": [
         {
+          "id": "nyx-onchiota-adirondack-land-return-p8-2016",
+          "title": "Autumn woods near Onchiota",
+          "alt": "A hillside in the Adirondacks is covered with orange, yellow and green trees.",
+          "creator": "Tony Webster",
+          "date": "2016",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_(30273939986).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nature.org/en-us/newsroom/land-return-onchiota/",
+              "title": "Adirondack land transfer in Onchiota"
+            },
+            {
+              "url": "https://6nicc.com/home/history/",
+              "title": "History of the cultural center"
+            },
+            {
+              "url": "https://www.esf.edu/nativepeoples/nativeearth.php",
+              "title": "Native Earth"
+            }
+          ],
+          "credit": "Tony Webster · CC BY 2.0",
+          "cardCredit": "Tony Webster · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "The photograph shows the regional forest landscape along Gabriels–Onchiota Road. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "onchiota-adirondack-land-return",
+            "haudenosaunee-environmental-task-force"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/nyx-onchiota-adirondack-land-return-p8-2016.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onchiota-adirondack-land-return-p8-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 262758,
+              "sha256": "5b03e8d79cf7ff6cfea3bb337e4632132133c005ca86368c703a946e98ae3b52",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg/960px-Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 74848,
+              "sha256": "8af235ce486e28024d1abb08cb882b44f84eb97dde2baa33c9660921731f6521",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg/500px-Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "onchiota-adirondack-setting",
           "mediaType": "photograph",
           "reviewedAt": "2026-12-03",
@@ -79179,10 +79975,10 @@
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:331;--profile-angle:36deg;--profile-photo:url(\"../../assets/profile-visuals/onchiota-adirondack-setting.jpg\")",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:331;--profile-angle:36deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onchiota-adirondack-land-return-p8-2016.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -90542,6 +91338,72 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "inwood-hill-and-the-hudson",
+      "name": "Inwood Hill and the Hudson",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 21,
+      "angle": 2,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "urban-indigenous-collective-inwood-park",
+          "title": "Inwood Hill Park in Upper Manhattan",
+          "alt": "A lawn overlooking water and the Henry Hudson Bridge in Inwood Hill Park",
+          "creator": "Spiro541",
+          "date": "May 2002",
+          "scope": "This park view shows the setting of Drums Along the Hudson. The 2026 festival program lists the Urban Indigenous Collective.",
+          "profileSlugs": [
+            "urban-indigenous-collective",
+            "inwood-hill-and-the-hudson"
+          ],
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-02",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inwoodhillpark.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Inwoodhillpark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Spiro541 / Wikimedia Commons · Public domain (resized)",
+          "cardCredit": "Spiro541 / Wikimedia Commons · Public domain (resized)",
+          "contextSources": [
+            {
+              "title": "Drums Along the Hudson 2026 program",
+              "url": "https://drumsalongthehudson.org/images/programs/Drums2026Progr-Iweb.pdf#page=2"
+            }
+          ],
+          "asset": "assets/profile-visuals/urban-indigenous-collective-inwood-park.jpg",
+          "cardAsset": "assets/profile-visuals/urban-indigenous-collective-inwood-park-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 800,
+              "height": 533,
+              "bytes": 121599,
+              "sha256": "8108b26e10333d78b52226c39a8eef394b0c21506913e462c7a2b5ac4adf1759"
+            },
+            "cardAsset": {
+              "width": 680,
+              "height": 453,
+              "bytes": 81198,
+              "sha256": "79ad469336fc7e412b9e5326fde1092b23934145da3e7e4230dbb578c23f125e"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:21;--profile-angle:2deg;--profile-photo:url(\"../../assets/profile-visuals/urban-indigenous-collective-inwood-park.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "ione-band-of-miwok-indians-of-california",
       "name": "Ione Band of Miwok Indians of California",
       "originalId": null,
@@ -92352,6 +93214,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:136;--profile-angle:-63deg;--profile-photo:url(\"../../assets/profile-visuals/jakaltek-jacaltenango-hills-1986.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "jamaica-bay-and-canarsie",
+      "name": "Jamaica Bay and Canarsie",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 3,
+      "angle": 55,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "nyx-jamaica-bay-and-canarsie-sentinel-2025-08-22",
+          "title": "Canarsie and Jamaica Bay",
+          "alt": "Satellite view of the Brooklyn shore facing the broad waters of Jamaica Bay.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TWL_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/parkhistory/online_books/gate/jamaica_bay_hrs.pdf",
+              "title": "Jamaica Bay historic resource study"
+            },
+            {
+              "url": "https://www.nps.gov/places/000/canarsie-pier.htm",
+              "title": "Canarsie Pier"
+            },
+            {
+              "url": "https://www.nyc.gov/site/brooklyncb18/about/canarsie.page",
+              "title": "Canarsie"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "A modern aerial view for comparing the shoreline with descriptions in the history of Canarsie and Jamaica Bay. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "jamaica-bay-and-canarsie"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-jamaica-bay-and-canarsie-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-jamaica-bay-and-canarsie-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 143543,
+              "sha256": "d3ab3ffb788c4892bfb238f8d8432b19cf30c83d0e279835daddf514aca0c12e",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WL/2025/8/S2C_18TWL_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 42183,
+              "sha256": "1565250f6af969ae0350c821c104c41853a22193278431b1442568fc664796fd",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WL/2025/8/S2C_18TWL_20250822_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:3;--profile-angle:55deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-jamaica-bay-and-canarsie-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -101778,6 +102714,80 @@
         "used": 1
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:91;--profile-angle:71deg;--profile-photo:url(\"../../assets/profile-visuals/mb-sentinel-kinonjeoshtegon-first-nation.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "kinzua-dam-and-seneca-displacement",
+      "name": "Kinzua Dam and Seneca Displacement",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 170,
+      "angle": -44,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "nyx-kinzua-dam-and-seneca-displacement-p5-2014",
+          "title": "Kinzua Dam and Allegheny Reservoir from above",
+          "alt": "An aerial view shows the reservoir between wooded hills and the dam at a river bend.",
+          "creator": "Senator2029",
+          "date": "2014",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allegheny_Reservoir_and_Kinzua_Dam%2C_aerial_view%2C_2014-04-02.jpg",
+          "contextSources": [
+            {
+              "url": "https://text-message.blogs.archives.gov/2023/05/30/public-outcry-a-broken-treaty-and-the-controversial-construction-of-the-kinzua-dam/",
+              "title": "Public outcry, a broken treaty and the Kinzua Dam"
+            },
+            {
+              "url": "https://www.govinfo.gov/app/details/CHRG-88shrg29543",
+              "title": "Kinzua Dam hearing on Seneca relocation, 1964"
+            },
+            {
+              "url": "https://sni.org/culture/history/",
+              "title": "History"
+            }
+          ],
+          "credit": "Senator2029 · CC BY-SA 3.0",
+          "cardCredit": "Senator2029 · CC BY-SA 3.0",
+          "mediaType": "photograph",
+          "scope": "The view shows the dam and reservoir associated with the displacement of Seneca households in New York. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "kinzua-dam-and-seneca-displacement"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/nyx-kinzua-dam-and-seneca-displacement-p5-2014.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-kinzua-dam-and-seneca-displacement-p5-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 146564,
+              "sha256": "c582a01f8ff7a1588f5077b14669917ed6d901e07b06eb0580862508208311bb",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Allegheny_Reservoir_and_Kinzua_Dam%2C_aerial_view%2C_2014-04-02.jpg/960px-Allegheny_Reservoir_and_Kinzua_Dam%2C_aerial_view%2C_2014-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 44164,
+              "sha256": "cda2ecc5730fe1dc672fd180320de3892e96462d6aaa65900b050b8a13741041",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Allegheny_Reservoir_and_Kinzua_Dam%2C_aerial_view%2C_2014-04-02.jpg/500px-Allegheny_Reservoir_and_Kinzua_Dam%2C_aerial_view%2C_2014-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:170;--profile-angle:-44deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-kinzua-dam-and-seneca-displacement-p5-2014.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -111424,6 +112434,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "lenapehoking-in-new-york-city",
+      "name": "Lenapehoking in New York City",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 265,
+      "angle": -7,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-lenapehoking-in-new-york-city-p19-2009",
+          "title": "Governors Island from the air",
+          "alt": "An aerial image shows Governors Island, surrounded by the waters of New York Harbor.",
+          "creator": "Arturoramos",
+          "date": "2009",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Governors_Island_aerial.jpg",
+          "contextSources": [
+            {
+              "url": "https://lenape.center/our-work",
+              "title": "Our work"
+            },
+            {
+              "url": "https://www.bklynlibrary.org/media/press/first-ever-lenape-curated",
+              "title": "Library hosts first Lenape-curated exhibition"
+            },
+            {
+              "url": "https://delawaretribe.org/cultural-education/culture-and-language/lenape-history/",
+              "title": "Lenape history"
+            }
+          ],
+          "credit": "Arturoramos · CC BY-SA 3.0",
+          "cardCredit": "Arturoramos · CC BY-SA 3.0",
+          "mediaType": "photograph",
+          "scope": "This modern view situates one Lenape place within the changing New York Harbor landscape. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "lenapehoking-in-new-york-city",
+            "paggank-governors-island"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/nyx-lenapehoking-in-new-york-city-p19-2009.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-lenapehoking-in-new-york-city-p19-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 800,
+              "height": 600,
+              "bytes": 154360,
+              "sha256": "6fd9d3f5e4101fe492acb0640be68649a09caa835e9c0ee1ca7edb990cf43d64",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Governors_Island_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            },
+            "cardAsset": {
+              "width": 800,
+              "height": 600,
+              "bytes": 154360,
+              "sha256": "6fd9d3f5e4101fe492acb0640be68649a09caa835e9c0ee1ca7edb990cf43d64",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Governors_Island_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:265;--profile-angle:-7deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-lenapehoking-in-new-york-city-p19-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "lenapehoking-reestablishment-project",
       "name": "Lenapehoking Reestablishment Project",
       "originalId": null,
@@ -121004,14 +122089,66 @@
       "hue": 270,
       "angle": -37,
       "composition": "arc",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "nyx-shinnecock-bay-and-coastal-stewardship-p10-2018",
+          "title": "The shore of Shinnecock Bay",
+          "alt": "A sandy shoreline lies beside the bay with a bridge visible in the distance.",
+          "creator": "Mike Peel",
+          "date": "2018",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinnecock_Bay_2018_04.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.epa.gov/sites/default/files/2016-09/documents/shinnecock_nation_ccadaptation_plan_9.27.13.pdf",
+              "title": "Shinnecock Nation climate adaptation plan"
+            },
+            {
+              "url": "https://www.shinnecockkelpfarmers.com/",
+              "title": "Shinnecock Kelp Farmers"
+            },
+            {
+              "url": "https://www.nature.org/en-us/magazine/magazine-articles/shinnecock-women-kelp-farmers/",
+              "title": "Shinnecock women and kelp farming"
+            }
+          ],
+          "credit": "Mike Peel · CC BY-SA 4.0",
+          "cardCredit": "Mike Peel · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The bay is the coastal landscape described by the Nation and local growers. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "shinnecock-bay-and-coastal-stewardship",
+            "mas-house-bipoc-art-studio"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-shinnecock-bay-and-coastal-stewardship-p10-2018.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-shinnecock-bay-and-coastal-stewardship-p10-2018-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 128099,
+              "sha256": "460dff7654a569a0867f7e2a4a1c081dec59e89d4d0823dbfb72582a72f0479e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shinnecock_Bay_2018_04.jpg/960px-Shinnecock_Bay_2018_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 36008,
+              "sha256": "2342079e8061a663af89a415002e327528edcffb52c60849ecdb218a4125fb07",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shinnecock_Bay_2018_04.jpg/500px-Shinnecock_Bay_2018_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:270;--profile-angle:-37deg;--profile-photo:none",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:270;--profile-angle:-37deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-shinnecock-bay-and-coastal-stewardship-p10-2018.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -134842,6 +135979,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "montaukett-indian-fields-and-eastville",
+      "name": "Montaukett Indian Fields and Eastville",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 141,
+      "angle": 72,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-montaukett-indian-fields-and-eastville-sentinel-2025-09-20",
+          "title": "The eastern Montauk landscape",
+          "alt": "Satellite view of the Montauk peninsula between bays and the Atlantic Ocean.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-20",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19TBF_20250920_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.ehamptonny.gov/ArchiveCenter/ViewFile/Item/142",
+              "title": "East Hampton historical survey"
+            },
+            {
+              "url": "https://www.eastvillehistorical.org/eastville-walking-tour",
+              "title": "Eastville walking tour"
+            },
+            {
+              "url": "https://www.jeremynative.com/shop/indian-fields-331/",
+              "title": "Indian Fields"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The broader landscape is part of the eastern Long Island setting of Montaukett history. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "montaukett-indian-fields-and-eastville"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-montaukett-indian-fields-and-eastville-sentinel-2025-09-20.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-montaukett-indian-fields-and-eastville-sentinel-2025-09-20-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 132256,
+              "sha256": "ab3813f3644de68b42acafbe174835b0110ecbb1bfccbc1d641a21e52e3fa4d2",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/19/T/BF/2025/9/S2B_19TBF_20250920_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 37359,
+              "sha256": "4de7df5104481824784f21f15da5eae802fff5f44ccd90d3765c374ae06b1ed8",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/19/T/BF/2025/9/S2B_19TBF_20250920_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:141;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-montaukett-indian-fields-and-eastville-sentinel-2025-09-20.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "montezuma-castle-national-monument",
       "name": "Montezuma Castle National Monument",
       "originalId": null,
@@ -142207,6 +143418,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:50;--profile-angle:21deg;--profile-photo:url(\"../../assets/profile-visuals/co-boulder2-2019.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "national-museum-of-the-american-indian-in-new-york",
+      "name": "National Museum of the American Indian in New York",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 88,
+      "angle": 41,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "nyx-national-museum-of-the-american-indian-in-new-york-p21-2026",
+          "title": "Alexander Hamilton U.S. Custom House entrance",
+          "alt": "The stone front of the Custom House rises behind a broad entry stair and building signs in lower Manhattan.",
+          "creator": "Epicgenius",
+          "date": "2026",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_U.S._Custom_House_Jan_2026_01.jpg",
+          "contextSources": [
+            {
+              "url": "https://americanindian.si.edu/visit/ny",
+              "title": "New York visitor guide"
+            },
+            {
+              "url": "https://americanindian.si.edu/visit/ny/architecture-history",
+              "title": "Architecture and history"
+            },
+            {
+              "url": "https://americanindian.si.edu/nk360",
+              "title": "Native Knowledge 360°"
+            }
+          ],
+          "credit": "Epicgenius · CC BY-SA 4.0",
+          "cardCredit": "Epicgenius · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The Smithsonian’s New York museum is housed in the Custom House by Bowling Green. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "national-museum-of-the-american-indian-in-new-york"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-national-museum-of-the-american-indian-in-new-york-p21-2026.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-national-museum-of-the-american-indian-in-new-york-p21-2026-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 114049,
+              "sha256": "a71b4b7444cc0e3767b961457dda194729f4b152b5982f48cc02516fa5b4ff2c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Alexander_Hamilton_U.S._Custom_House_Jan_2026_01.jpg/960px-Alexander_Hamilton_U.S._Custom_House_Jan_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 40772,
+              "sha256": "2c79fbd3f2546fb91654591de6c9c1d6b976ad6fef78c1f137f4999d07e9d1e9",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Alexander_Hamilton_U.S._Custom_House_Jan_2026_01.jpg/500px-Alexander_Hamilton_U.S._Custom_House_Jan_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:88;--profile-angle:41deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-national-museum-of-the-american-indian-in-new-york-p21-2026.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -155328,6 +156613,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "new-york-tribal-government-records",
+      "name": "New York Tribal Government Records",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 297,
+      "angle": -23,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "nyx-new-york-tribal-government-records-p24-2017",
+          "title": "New York State Capitol in Albany",
+          "alt": "The stone façade of the New York State Capitol above the public grounds in Albany.",
+          "creator": "Shaunfrombrooklyn",
+          "date": "2017",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_State_Capitol_building%2C_full.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nysed.gov/indigenous-education/tribal-nations-new-york-state",
+              "title": "Tribal nations of New York State"
+            },
+            {
+              "url": "https://www.nysenate.gov/legislation/laws/IND",
+              "title": "New York Indian Law"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/pdf/2026-01899.pdf",
+              "title": "Federal list of recognized Indian entities, January 2026"
+            }
+          ],
+          "credit": "Shaunfrombrooklyn · CC BY-SA 4.0",
+          "cardCredit": "Shaunfrombrooklyn · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The state government building provides context for the New York public records listed in the guide. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "new-york-tribal-government-records"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-new-york-tribal-government-records-p24-2017.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-new-york-tribal-government-records-p24-2017-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 198927,
+              "sha256": "df15e60f9285edb61f68ee6be31cb5fa20a6e3b1966658e58eacba13359b1b5c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/New_York_State_Capitol_building%2C_full.jpg/960px-New_York_State_Capitol_building%2C_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 58280,
+              "sha256": "ad3f38eaa1ae4bd541ce52c7a4a9b3f2d75d63259dc42afada2bb805eb5fa36d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/New_York_State_Capitol_building%2C_full.jpg/500px-New_York_State_Capitol_building%2C_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:297;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-new-york-tribal-government-records-p24-2017.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "newfoundland-aboriginal-womens-network",
       "name": "Newfoundland Aboriginal Women’s Network",
       "originalId": null,
@@ -167254,6 +168613,131 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "onchiota-adirondack-land-return",
+      "name": "Onchiota Adirondack Land Return",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 38,
+      "angle": 39,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "nyx-onchiota-adirondack-land-return-p8-2016",
+          "title": "Autumn woods near Onchiota",
+          "alt": "A hillside in the Adirondacks is covered with orange, yellow and green trees.",
+          "creator": "Tony Webster",
+          "date": "2016",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_(30273939986).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nature.org/en-us/newsroom/land-return-onchiota/",
+              "title": "Adirondack land transfer in Onchiota"
+            },
+            {
+              "url": "https://6nicc.com/home/history/",
+              "title": "History of the cultural center"
+            },
+            {
+              "url": "https://www.esf.edu/nativepeoples/nativeearth.php",
+              "title": "Native Earth"
+            }
+          ],
+          "credit": "Tony Webster · CC BY 2.0",
+          "cardCredit": "Tony Webster · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "The photograph shows the regional forest landscape along Gabriels–Onchiota Road. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "onchiota-adirondack-land-return",
+            "haudenosaunee-environmental-task-force"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/nyx-onchiota-adirondack-land-return-p8-2016.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onchiota-adirondack-land-return-p8-2016-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 262758,
+              "sha256": "5b03e8d79cf7ff6cfea3bb337e4632132133c005ca86368c703a946e98ae3b52",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg/960px-Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 74848,
+              "sha256": "8af235ce486e28024d1abb08cb882b44f84eb97dde2baa33c9660921731f6521",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg/500px-Bright_Fall_Colors_-_Hills_of_Onchiota_-_Autumn_in_Vermontville%2C_Upstate_New_York_%2830273939986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
+          "id": "nyx-onchiota-adirondack-land-return-sentinel-2025-09-16",
+          "title": "The Adirondack landscape at Onchiota",
+          "alt": "Satellite image of forest and water in the Adirondacks around Onchiota.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-16",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TWQ_20250916_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.nature.org/en-us/newsroom/land-return-onchiota/",
+              "title": "Adirondack land transfer in Onchiota"
+            },
+            {
+              "url": "https://6nicc.com/home/history/",
+              "title": "History of the cultural center"
+            },
+            {
+              "url": "https://www.esf.edu/nativepeoples/nativeearth.php",
+              "title": "Native Earth"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "This broad view gives context for the forest stewardship described in the land transfer announcement. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "onchiota-adirondack-land-return"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-onchiota-adirondack-land-return-sentinel-2025-09-16.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onchiota-adirondack-land-return-sentinel-2025-09-16-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 134491,
+              "sha256": "a32e7a6097fb42907bc1a48842968ef151f3bfb13752028cce8801f44b67a753",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 30359,
+              "sha256": "e83a8796d059c631922c542513f8375e9a06d3351d43d8dcbb81472a005d0855",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:38;--profile-angle:39deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onchiota-adirondack-land-return-p8-2016.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "one-arrow-first-nation",
       "name": "One Arrow First Nation",
       "originalId": null,
@@ -167399,6 +168883,80 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "oneida-carry-and-fort-stanwix",
+      "name": "Oneida Carry and Fort Stanwix",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 150,
+      "angle": -47,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-oneida-carry-and-fort-stanwix-p22-2017",
+          "title": "Entrance to reconstructed Fort Stanwix",
+          "alt": "A bridge leads to the gate of the reconstructed wood fort in Rome, New York.",
+          "creator": "Horsedentist",
+          "date": "2017",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Stanwix_-_Drawbridge_used_counter_wieghts.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/articles/000/a-timeline-history-of-the-oneida-carry.htm",
+              "title": "Timeline of the Oneida Carry"
+            },
+            {
+              "url": "https://www.nps.gov/articles/000/1768-boundary-line-treaty-of-fort-stanwix.htm",
+              "title": "1768 Boundary Line Treaty of Fort Stanwix"
+            },
+            {
+              "url": "https://www.nps.gov/articles/000/treaty-and-land-transaction-of-1784.htm",
+              "title": "Treaty and land transaction of 1784"
+            }
+          ],
+          "credit": "Horsedentist · CC BY-SA 4.0",
+          "cardCredit": "Horsedentist · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The public reconstruction stands near the land route historical sources call the Oneida Carry. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "oneida-carry-and-fort-stanwix"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-oneida-carry-and-fort-stanwix-p22-2017.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-oneida-carry-and-fort-stanwix-p22-2017-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 960,
+              "bytes": 269614,
+              "sha256": "71dbfe9822a96a42becee540208173a3dd80e970c1e09b3c60c93e50dd16fadc",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fort_Stanwix_-_Drawbridge_used_counter_wieghts.jpg/960px-Fort_Stanwix_-_Drawbridge_used_counter_wieghts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 500,
+              "bytes": 80161,
+              "sha256": "6ba2a30c9ce988353e5f97b39822f15f823a71ac94f656c503fdd3af83dc4ff7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fort_Stanwix_-_Drawbridge_used_counter_wieghts.jpg/500px-Fort_Stanwix_-_Drawbridge_used_counter_wieghts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:150;--profile-angle:-47deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-oneida-carry-and-fort-stanwix-p22-2017.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "oneida-indian-nation",
@@ -167797,6 +169355,60 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "nyx-onondaga-lake-p1-2022",
+          "title": "Onondaga Lake from Willow Bay",
+          "alt": "Trees and green lawn line the shore of Onondaga Lake at Willow Bay.",
+          "creator": "Andre Carrotflower",
+          "date": "2022",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.onondaganation.org/land-rights/onondaga-lake/",
+              "title": "Onondaga Lake"
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/confederacys-creation/",
+              "title": "The Confederacy’s creation"
+            },
+            {
+              "url": "https://dec.ny.gov/regulatory/nrd/major-ongoing-nrd-assessments",
+              "title": "Natural resource damage assessments"
+            }
+          ],
+          "credit": "Andre Carrotflower · CC BY-SA 4.0",
+          "cardCredit": "Andre Carrotflower · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The public shoreline park is one modern view of a lake the Onondaga Nation describes through its own history. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "onondaga-lake",
+            "onondaga",
+            "ska-nonh-great-law-of-peace-center",
+            "two-row-wampum",
+            "wampum-belts-return-to-onondaga"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 576,
+              "bytes": 273083,
+              "sha256": "c2ac9a56d3b992782f1d4649ccf129bd4e3776ff4d44a75c48e6ea0665126c14",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/960px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 300,
+              "bytes": 73774,
+              "sha256": "5b02b5344d375d04a3f12230e9daf8f36e79ef6ecb45a0d101efeb196a961e0a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/500px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "c12-onondaga-photo",
           "profileSlugs": [
             "onondaga"
@@ -167852,15 +169464,167 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:234;--profile-angle:-51deg;--profile-photo:url(\"../../assets/profile-visuals/c12-onondaga-photo.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:234;--profile-angle:-51deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "onondaga-creek-headwaters-land-return",
+      "name": "Onondaga Creek Headwaters Land Return",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 51,
+      "angle": 31,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "nyx-onondaga-creek-headwaters-land-return-sentinel-2025-09-19",
+          "title": "Onondaga Creek headwaters near Tully",
+          "alt": "A satellite view shows agricultural and wooded areas in the Tully Valley.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-19",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TVN_20250919_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.onondaganation.org/news/2024/agreement-transferring-1000-acres-in-tulley-creek-area-completed/",
+              "title": "Agreement transferring 1,000 acres in the Tully Creek area completed"
+            },
+            {
+              "url": "https://www.onondaganation.org/news/2024/celebrating-the-tully-valley-land-return-aerial-video/",
+              "title": "Celebrating the Tully Valley land return"
+            },
+            {
+              "url": "https://www.onondaganation.org/land-rights/onondaga-lake/",
+              "title": "Onondaga Lake"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image gives the regional landscape of the headwaters without identifying parcel boundaries. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "onondaga-creek-headwaters-land-return"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-onondaga-creek-headwaters-land-return-sentinel-2025-09-19.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onondaga-creek-headwaters-land-return-sentinel-2025-09-19-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 181660,
+              "sha256": "d5236f5a11d6e036eb407e75c3e27c60d7670f91ccfaa1fc447dfdeddb57ca7c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VN/2025/9/S2B_18TVN_20250919_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 52555,
+              "sha256": "1ee0cbef6e49fa8977b7b178420425e9050d899fe622c3da985545d51e77f3c5",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VN/2025/9/S2B_18TVN_20250919_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:51;--profile-angle:31deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onondaga-creek-headwaters-land-return-sentinel-2025-09-19.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "onondaga-lake",
+      "name": "Onondaga Lake",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 78,
+      "angle": 39,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "nyx-onondaga-lake-p1-2022",
+          "title": "Onondaga Lake from Willow Bay",
+          "alt": "Trees and green lawn line the shore of Onondaga Lake at Willow Bay.",
+          "creator": "Andre Carrotflower",
+          "date": "2022",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.onondaganation.org/land-rights/onondaga-lake/",
+              "title": "Onondaga Lake"
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/confederacys-creation/",
+              "title": "The Confederacy’s creation"
+            },
+            {
+              "url": "https://dec.ny.gov/regulatory/nrd/major-ongoing-nrd-assessments",
+              "title": "Natural resource damage assessments"
+            }
+          ],
+          "credit": "Andre Carrotflower · CC BY-SA 4.0",
+          "cardCredit": "Andre Carrotflower · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The public shoreline park is one modern view of a lake the Onondaga Nation describes through its own history. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "onondaga-lake",
+            "onondaga",
+            "ska-nonh-great-law-of-peace-center",
+            "two-row-wampum",
+            "wampum-belts-return-to-onondaga"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 576,
+              "bytes": 273083,
+              "sha256": "c2ac9a56d3b992782f1d4649ccf129bd4e3776ff4d44a75c48e6ea0665126c14",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/960px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 300,
+              "bytes": 73774,
+              "sha256": "5b02b5344d375d04a3f12230e9daf8f36e79ef6ecb45a0d101efeb196a961e0a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/500px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:78;--profile-angle:39deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "onondaga-nation-farm",
@@ -167872,6 +169636,56 @@
       "angle": -15,
       "composition": "arc",
       "images": [
+        {
+          "id": "nyx-onondaga-nation-farm-sentinel-2025-09-19",
+          "title": "Onondaga Creek south of Syracuse",
+          "alt": "Satellite view showing the Onondaga Creek valley south of Syracuse with farmland, development and wooded areas.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-19",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TVN_20250919_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.onondaganation.org/uncategorized/2025/angela-ferguson-of-onondaga-nation-farm-on-the-importance-of-saving-seeds/",
+              "title": "Angela Ferguson on the importance of saving seeds"
+            },
+            {
+              "url": "https://www.onondaganation.org/news/2020/national-geographic-visits-onondaga-nation-farm/",
+              "title": "Onondaga Nation Farm visits and teaching"
+            },
+            {
+              "url": "https://akwesasneseedhub.org/",
+              "title": "Akwesasne Seed Hub"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "A broad view of central New York in the area discussed in the Nation’s farm and watershed sources. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "onondaga-nation-farm"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-onondaga-nation-farm-sentinel-2025-09-19.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onondaga-nation-farm-sentinel-2025-09-19-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 246902,
+              "sha256": "80e032b38ee0513f7a5130b3641cfe3650ceffdd35171a9358404340c52daa93",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VN/2025/9/S2B_18TVN_20250919_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 65622,
+              "sha256": "657251c6aba8c20e3dba9809b6a70144b070a854c5cca64f8f94c466da8cd878",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/VN/2025/9/S2B_18TVN_20250919_0_L2A/TCI.tif"
+            }
+          }
+        },
         {
           "id": "onondaga-nation-i81-sign",
           "title": "Sign for the Onondaga Nation and Nedrow",
@@ -167916,11 +169730,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:201;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/onondaga-nation-i81-sign.jpg\")",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:201;--profile-angle:-15deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onondaga-nation-farm-sentinel-2025-09-19.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -168849,6 +170663,80 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:137;--profile-angle:62deg;--profile-photo:url(\"../../assets/profile-visuals/idaho-boise-city-hall-bell.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "oriska-and-oneida-revolutionary-history",
+      "name": "Oriska and Oneida Revolutionary History",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 60,
+      "angle": -48,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "nyx-oriska-and-oneida-revolutionary-history-p3-2023",
+          "title": "Oriskany Battlefield State Historic Site",
+          "alt": "A light stone memorial stands beside a tree on the public battlefield grounds.",
+          "creator": "Kenneth C. Zirkel",
+          "date": "2023",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriskany_Battlefield_State_Historic_Site.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/articles/000/the-battle-at-oriska.htm",
+              "title": "The Battle at Oriska"
+            },
+            {
+              "url": "https://parks.ny.gov/historic-sites/oriskanybattlefield/maps.aspx",
+              "title": "Oriskany Battlefield State Historic Site"
+            },
+            {
+              "url": "https://www.oneidaindiannation.com/first-allies-the-revolutionary-war",
+              "title": "First allies: The Revolutionary War"
+            }
+          ],
+          "credit": "Kenneth C. Zirkel · CC BY 4.0",
+          "cardCredit": "Kenneth C. Zirkel · CC BY 4.0",
+          "mediaType": "photograph",
+          "scope": "A modern view of the historic site and its monument, to read with accounts of people connected to the 1777 event. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "oriska-and-oneida-revolutionary-history"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/nyx-oriska-and-oneida-revolutionary-history-p3-2023.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-oriska-and-oneida-revolutionary-history-p3-2023-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 287145,
+              "sha256": "20b9b7b257cab728c44eec4eb84c35766842483cdb355aad87a815923612b9b8",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Oriskany_Battlefield_State_Historic_Site.jpg/960px-Oriskany_Battlefield_State_Historic_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 86511,
+              "sha256": "114257188fe96b02b97b489a53ba0774111fdb4c1483fce8165ba78318ce109b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Oriskany_Battlefield_State_Historic_Site.jpg/500px-Oriskany_Battlefield_State_Historic_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:60;--profile-angle:-48deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-oriska-and-oneida-revolutionary-history-p3-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -171084,6 +172972,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "paggank-governors-island",
+      "name": "Paggank (Governors Island)",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 220,
+      "angle": 2,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "nyx-lenapehoking-in-new-york-city-p19-2009",
+          "title": "Governors Island from the air",
+          "alt": "An aerial image shows Governors Island, surrounded by the waters of New York Harbor.",
+          "creator": "Arturoramos",
+          "date": "2009",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Governors_Island_aerial.jpg",
+          "contextSources": [
+            {
+              "url": "https://lenape.center/our-work",
+              "title": "Our work"
+            },
+            {
+              "url": "https://www.bklynlibrary.org/media/press/first-ever-lenape-curated",
+              "title": "Library hosts first Lenape-curated exhibition"
+            },
+            {
+              "url": "https://delawaretribe.org/cultural-education/culture-and-language/lenape-history/",
+              "title": "Lenape history"
+            }
+          ],
+          "credit": "Arturoramos · CC BY-SA 3.0",
+          "cardCredit": "Arturoramos · CC BY-SA 3.0",
+          "mediaType": "photograph",
+          "scope": "This modern view situates one Lenape place within the changing New York Harbor landscape. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "lenapehoking-in-new-york-city",
+            "paggank-governors-island"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/nyx-lenapehoking-in-new-york-city-p19-2009.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-lenapehoking-in-new-york-city-p19-2009-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 800,
+              "height": 600,
+              "bytes": 154360,
+              "sha256": "6fd9d3f5e4101fe492acb0640be68649a09caa835e9c0ee1ca7edb990cf43d64",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Governors_Island_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            },
+            "cardAsset": {
+              "width": 800,
+              "height": 600,
+              "bytes": 154360,
+              "sha256": "6fd9d3f5e4101fe492acb0640be68649a09caa835e9c0ee1ca7edb990cf43d64",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Governors_Island_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:220;--profile-angle:2deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-lenapehoking-in-new-york-city-p19-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "pahranagat-national-wildlife-refuge",
       "name": "Pahranagat National Wildlife Refuge",
       "originalId": null,
@@ -172425,6 +174388,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:34;--profile-angle:59deg;--profile-photo:url(\"../../assets/profile-visuals/nu-pangnirtung-p21-2006.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "papscanee-island-land-return",
+      "name": "Papscanee Island Land Return",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 198,
+      "angle": -31,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-papscanee-island-land-return-sentinel-2025-09-10",
+          "title": "The Hudson River at Papscanee Island",
+          "alt": "Satellite image of the Hudson south of Albany and low-lying land along its eastern shore.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_18TWN_20250910_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://mohican-nsn.gov/wp-content/uploads/2025/07/papscanee-island-booklet-1.pdf",
+              "title": "Papscanee Island booklet"
+            },
+            {
+              "url": "https://www.openspaceinstitute.org/news/papscanee-island-nature-preserve-returned-to-the-stockbridge-munsee-community",
+              "title": "Papscanee Island Nature Preserve returned"
+            },
+            {
+              "url": "https://hudsontaconic.org/htl-preserves/papscanee-island-nature-preserve/",
+              "title": "Papscanee Island Nature Preserve"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image gives a regional view of the floodplain and river landscape around Papscanee Island. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "papscanee-island-land-return"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-papscanee-island-land-return-sentinel-2025-09-10.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-papscanee-island-land-return-sentinel-2025-09-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 234896,
+              "sha256": "06d2ea31de61da51b043aea267c53919e66b7384b34d0c567321d56fbff5e5f9",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WN/2025/9/S2A_18TWN_20250910_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 67481,
+              "sha256": "de1ea9727bc508d36de3e5999e99d5503bbacb079496e9f153e30b540f993e4b",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WN/2025/9/S2A_18TWN_20250910_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:198;--profile-angle:-31deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-papscanee-island-land-return-sentinel-2025-09-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -183475,6 +185512,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "poospatuck-and-forge-river",
+      "name": "Poospatuck and Forge River",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 69,
+      "angle": -17,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "nyx-poospatuck-and-forge-river-sentinel-2025-06-25",
+          "title": "The Forge River near Mastic",
+          "alt": "Satellite image of waterways and neighborhoods around Mastic and the Forge River.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-06-25",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_18TXL_20250625_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.nysed.gov/indigenous-education/tribal-nations-new-york-state",
+              "title": "Tribal nations of New York State"
+            },
+            {
+              "url": "https://www.nps.gov/places/land-use-trail-boardwalk-landing.htm",
+              "title": "Land Use Trail Boardwalk Landing"
+            },
+            {
+              "url": "https://www.brookhavenny.gov/DocumentCenter/View/39059/Mastic-Beach-Neighborhood-Road-Revitalization-Area-NRRA-Final-Generic-Environmental-Impact-Statement-DGEIS-January-2026",
+              "title": "Mastic Beach environmental impact statement"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The river landscape helps situate publicly documented history around Mastic and Poospatuck. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "poospatuck-and-forge-river"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-poospatuck-and-forge-river-sentinel-2025-06-25.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-poospatuck-and-forge-river-sentinel-2025-06-25-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 161547,
+              "sha256": "557ef09ea8a76eef9dc5546e9fb081b2164bb72275b41bd723d66e99a39c3300",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XL/2025/6/S2B_18TXL_20250625_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 44784,
+              "sha256": "a18fe72cd907dcca459c63c6eae9773ff4de4100225c3f106c2cb7b755795086",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/XL/2025/6/S2B_18TXL_20250625_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:69;--profile-angle:-17deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-poospatuck-and-forge-river-sentinel-2025-06-25.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "popkum-indian-band",
       "name": "Popkum Indian Band",
       "originalId": null,
@@ -190034,6 +192145,56 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "nyx-ramapo-munsee-land-alliance-sentinel-2025-08-22",
+          "title": "Ramapo River and the borderland",
+          "alt": "Satellite view of the Ramapo River valley, wooded slopes and residential areas around the New York–New Jersey line.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-22",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18TWL_20250822_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.tlc-nj.org/post/ramapo-reclaim-split-rock",
+              "title": "Ramapo Munsee land work at Split Rock"
+            },
+            {
+              "url": "https://dec.ny.gov/sites/default/files/2025-05/nyscppdetailedprojectsummaries.pdf",
+              "title": "Land conservation project summaries, 2025"
+            },
+            {
+              "url": "https://njedl.rutgers.edu/organization/ramapough-munsee-lenape-nation",
+              "title": "Ramapough Munsee Lenape Nation resource record"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "A broad satellite view for understanding the cross-border landscape described in Ramapo conservation sources. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "ramapo-munsee-land-alliance"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-ramapo-munsee-land-alliance-sentinel-2025-08-22.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-ramapo-munsee-land-alliance-sentinel-2025-08-22-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 152538,
+              "sha256": "e68deee9a49d8febd06fa0e6642ada705552761c8301d7529bd1e0f0449d4dd4",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WL/2025/8/S2C_18TWL_20250822_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 38011,
+              "sha256": "acf0de24fb9169c1512f75e32929fbcba715e2d3c93d8e4fc772c8c5a534154a",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WL/2025/8/S2C_18TWL_20250822_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "nj-ramapo-lake-state-forest-naip",
           "title": "Ramapo Lake and Ramapo Mountain State Forest",
           "alt": "Aerial view of Ramapo Lake surrounded by the forests of the Ramapo Mountains in New Jersey.",
@@ -190081,11 +192242,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:245;--profile-angle:-25deg;--profile-photo:url(\"../../assets/profile-visuals/nj-ramapo-lake-state-forest-naip.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:245;--profile-angle:-25deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-ramapo-munsee-land-alliance-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -202705,6 +204866,72 @@
       "substantiveInspectedSources": 3
     },
     {
+      "slug": "seneca-language-reclamation",
+      "name": "Seneca Language Reclamation",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 269,
+      "angle": 68,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "allegany-seneca-bilingual-stop-sign",
+          "title": "Seneca and English stop signs in Salamanca",
+          "alt": "Two red stop signs, one in English and one in Seneca, beside an overpass.",
+          "scope": "Road signs in Seneca and English in Salamanca on the Seneca Nation’s Allegany Territory. Faithkeepers School teaches Seneca in nearby Steamburg.",
+          "profileSlugs": [
+            "faithkeepers-school",
+            "seneca-language-reclamation"
+          ],
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "creator": "Andre Carrotflower",
+          "date": "2021-11-11",
+          "mediaType": "photograph",
+          "reviewedAt": "2026-12-03",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilingual_stop_sign_on_Seneca_Allegany_Reservation,_Salamanca,_New_York_-_20211111.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bilingual_stop_sign_on_Seneca_Allegany_Reservation%2C_Salamanca%2C_New_York_-_20211111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Andre Carrotflower / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "cardCredit": "Andre Carrotflower / Wikimedia Commons · CC BY-SA 4.0 (resized)",
+          "contextSources": [
+            {
+              "title": "Seneca Nation (New York): 2017 Culture of Health Prize Winner",
+              "url": "https://www.rwjf.org/en/grants/grantee-stories/2017/2017-winner-seneca-nation-ny.html"
+            }
+          ],
+          "asset": "assets/profile-visuals/allegany-seneca-bilingual-stop-sign.jpg",
+          "cardAsset": "assets/profile-visuals/allegany-seneca-bilingual-stop-sign-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 743,
+              "height": 1320,
+              "bytes": 238044,
+              "sha256": "2d5179bead3e92b1e9ec4bbc73f03d275a549cb81c1fc352173114486615a8ef"
+            },
+            "cardAsset": {
+              "width": 383,
+              "height": 680,
+              "bytes": 76171,
+              "sha256": "888de82dc0d51a29976e0f25deef4444320d800e7a8a7939422e7ff6a78e51c0"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:269;--profile-angle:68deg;--profile-photo:url(\"../../assets/profile-visuals/allegany-seneca-bilingual-stop-sign.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "seneca-nation-of-indians",
       "name": "Seneca Nation of Indians",
       "originalId": null,
@@ -205165,6 +207392,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "shinnecock-bay-and-coastal-stewardship",
+      "name": "Shinnecock Bay and Coastal Stewardship",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 200,
+      "angle": -45,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "nyx-shinnecock-bay-and-coastal-stewardship-p10-2018",
+          "title": "The shore of Shinnecock Bay",
+          "alt": "A sandy shoreline lies beside the bay with a bridge visible in the distance.",
+          "creator": "Mike Peel",
+          "date": "2018",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinnecock_Bay_2018_04.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.epa.gov/sites/default/files/2016-09/documents/shinnecock_nation_ccadaptation_plan_9.27.13.pdf",
+              "title": "Shinnecock Nation climate adaptation plan"
+            },
+            {
+              "url": "https://www.shinnecockkelpfarmers.com/",
+              "title": "Shinnecock Kelp Farmers"
+            },
+            {
+              "url": "https://www.nature.org/en-us/magazine/magazine-articles/shinnecock-women-kelp-farmers/",
+              "title": "Shinnecock women and kelp farming"
+            }
+          ],
+          "credit": "Mike Peel · CC BY-SA 4.0",
+          "cardCredit": "Mike Peel · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The bay is the coastal landscape described by the Nation and local growers. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "shinnecock-bay-and-coastal-stewardship",
+            "mas-house-bipoc-art-studio"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-shinnecock-bay-and-coastal-stewardship-p10-2018.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-shinnecock-bay-and-coastal-stewardship-p10-2018-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 128099,
+              "sha256": "460dff7654a569a0867f7e2a4a1c081dec59e89d4d0823dbfb72582a72f0479e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shinnecock_Bay_2018_04.jpg/960px-Shinnecock_Bay_2018_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 36008,
+              "sha256": "2342079e8061a663af89a415002e327528edcffb52c60849ecdb218a4125fb07",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shinnecock_Bay_2018_04.jpg/500px-Shinnecock_Bay_2018_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:200;--profile-angle:-45deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-shinnecock-bay-and-coastal-stewardship-p10-2018.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "shinnecock-kelp-farmers",
       "name": "Shinnecock Kelp Farmers",
       "originalId": null,
@@ -205223,6 +207525,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:290;--profile-angle:26deg;--profile-photo:url(\"../../assets/profile-visuals/shinnecock-kelp-farmers-ponquogue.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "shinnecock-west-woods-land-return",
+      "name": "Shinnecock West Woods Land Return",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 80,
+      "angle": -55,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "nyx-shinnecock-west-woods-land-return-sentinel-2025-08-09",
+          "title": "The west side of Shinnecock Bay",
+          "alt": "Satellite view of the western part of Shinnecock Bay and the land around Hampton Bays.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-09",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19TBF_20250809_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.shinnecock-nsn.gov/post/shinnecock-nation-celebrates-reclamation-of-first-piece-of-aboriginal-land-in-over-400-years-histori",
+              "title": "Shinnecock Nation celebrates reclamation of land"
+            },
+            {
+              "url": "https://www.wshu.org/long-island-news/2025-05-29/shinnecock-nation-ancestral-land-hampton-bays",
+              "title": "Shinnecock Nation reclaims ancestral land in Hampton Bays"
+            },
+            {
+              "url": "https://www.shinnecock-nsn.gov/who-we-are",
+              "title": "Who we are"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "This broad view locates the Hampton Bays landscape without showing a parcel boundary. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "shinnecock-west-woods-land-return"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-shinnecock-west-woods-land-return-sentinel-2025-08-09.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-shinnecock-west-woods-land-return-sentinel-2025-08-09-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 185894,
+              "sha256": "5b6df93e4967b831e89d42f0aeacb6ffe2b078d3f6c0eaf62aa35e2b844cd118",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/19/T/BF/2025/8/S2C_19TBF_20250809_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 52192,
+              "sha256": "d1f9b38ce787e1858bd8705d21b5227963b1deb319db3e911cc3133374793424",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/19/T/BF/2025/8/S2C_19TBF_20250809_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:80;--profile-angle:-55deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-shinnecock-west-woods-land-return-sentinel-2025-08-09.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -208170,6 +210546,60 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "nyx-onondaga-lake-p1-2022",
+          "title": "Onondaga Lake from Willow Bay",
+          "alt": "Trees and green lawn line the shore of Onondaga Lake at Willow Bay.",
+          "creator": "Andre Carrotflower",
+          "date": "2022",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.onondaganation.org/land-rights/onondaga-lake/",
+              "title": "Onondaga Lake"
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/confederacys-creation/",
+              "title": "The Confederacy’s creation"
+            },
+            {
+              "url": "https://dec.ny.gov/regulatory/nrd/major-ongoing-nrd-assessments",
+              "title": "Natural resource damage assessments"
+            }
+          ],
+          "credit": "Andre Carrotflower · CC BY-SA 4.0",
+          "cardCredit": "Andre Carrotflower · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The public shoreline park is one modern view of a lake the Onondaga Nation describes through its own history. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "onondaga-lake",
+            "onondaga",
+            "ska-nonh-great-law-of-peace-center",
+            "two-row-wampum",
+            "wampum-belts-return-to-onondaga"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 576,
+              "bytes": 273083,
+              "sha256": "c2ac9a56d3b992782f1d4649ccf129bd4e3776ff4d44a75c48e6ea0665126c14",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/960px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 300,
+              "bytes": 73774,
+              "sha256": "5b02b5344d375d04a3f12230e9daf8f36e79ef6ecb45a0d101efeb196a961e0a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/500px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "skanonh-center-former-mission",
           "title": "The former Ste. Marie site on Onondaga Lake",
           "alt": "Two wooden buildings and a stone fire ring at the reconstructed French mission",
@@ -208218,10 +210648,10 @@
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:76;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/skanonh-center-former-mission.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:76;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -225665,6 +228095,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "thomas-indian-school",
+      "name": "Thomas Indian School",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 26,
+      "angle": -62,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "nyx-thomas-indian-school-p6-1981",
+          "title": "Former Thomas Indian School administration building",
+          "alt": "A black-and-white photograph shows a multi-story building and open ground at the former school.",
+          "creator": "Historic American Buildings Survey, Library of Congress",
+          "date": "1981",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Indian_School_Admin_Bldg_1981.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.governor.ny.gov/news/governor-hochul-visits-seneca-nation-and-issues-formal-apology-new-york-states-role-operating",
+              "title": "Formal state apology for the Thomas Indian School"
+            },
+            {
+              "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1300/ny1381/data/ny1381data.pdf#page=2",
+              "title": "Thomas Indian School historical and descriptive data"
+            },
+            {
+              "url": "https://www.bia.gov/service/federal-indian-boarding-school-initiative",
+              "title": "Federal Indian Boarding School Initiative"
+            }
+          ],
+          "credit": "Historic American Buildings Survey, Library of Congress · Public domain",
+          "cardCredit": "Historic American Buildings Survey, Library of Congress · Public domain",
+          "mediaType": "archival image",
+          "scope": "The federal architectural survey documents the former school on the Cattaraugus Territory. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "thomas-indian-school"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/nyx-thomas-indian-school-p6-1981.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-thomas-indian-school-p6-1981-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 775,
+              "bytes": 169158,
+              "sha256": "2923d4acfb788a4ab1e6053dbb3182f0ba89a3e8015865ff08f4d7fd614ce558",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Thomas_Indian_School_Admin_Bldg_1981.jpg/960px-Thomas_Indian_School_Admin_Bldg_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 404,
+              "bytes": 67547,
+              "sha256": "7ec42afeedc81ee7382ba0032783f65b5b8575a35cf4125ed2fa3a856d9e641a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Thomas_Indian_School_Admin_Bldg_1981.jpg/500px-Thomas_Indian_School_Admin_Bldg_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:26;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-thomas-indian-school-p6-1981.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "thompson-nlakapamux",
       "name": "Thompson (Nlaka'pamux)",
       "originalId": 383,
@@ -228887,6 +231391,80 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:166;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/tn-toqua-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "tonawanda-creek-and-seneca-stewardship",
+      "name": "Tonawanda Creek and Seneca Stewardship",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 212,
+      "angle": 16,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-tonawanda-creek-and-seneca-stewardship-sentinel-2025-09-09",
+          "title": "Tonawanda Creek landscape",
+          "alt": "Satellite view of wooded and cultivated areas along the Tonawanda Creek region in western New York.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-09-09",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TQH_20250909_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.culturalsurvival.org/news/tonawanda-seneca-nation-calls-indigenous-environmental-justice-nys-must-uphold-treaties",
+              "title": "Tonawanda Seneca Nation calls for Indigenous environmental justice"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-seneca-tonawanda-band-1857-0767",
+              "title": "Treaty with the Seneca, Tonawanda Band, 1857"
+            },
+            {
+              "url": "https://www.epa.gov/tribal/region-2-indian-nations-program",
+              "title": "Region 2 Indian Nations program"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "A broad regional view for learning about watershed care near the Nation’s territory. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "tonawanda-creek-and-seneca-stewardship"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-tonawanda-creek-and-seneca-stewardship-sentinel-2025-09-09.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-tonawanda-creek-and-seneca-stewardship-sentinel-2025-09-09-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 163482,
+              "sha256": "5bff7c6c53f7a7c9c0681ce0776d099b1bfc9c49aa811cb1f1ad7d82fe18452c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/QH/2025/9/S2B_17TQH_20250909_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 43519,
+              "sha256": "a537625f60dcbc1f9e515f876028e8a5054918cb0817e2e365e6713a5e38d747",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/QH/2025/9/S2B_17TQH_20250909_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:212;--profile-angle:16deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-tonawanda-creek-and-seneca-stewardship-sentinel-2025-09-09.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -234448,6 +237026,80 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "tuscarora-nation-in-new-york",
+      "name": "Tuscarora Nation in New York",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 238,
+      "angle": -21,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-tuscarora-nation-in-new-york-sentinel-2025-07-28",
+          "title": "Niagara escarpment near Lewiston",
+          "alt": "Satellite view of a wooded escarpment and developed and agricultural areas near the Niagara River.",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-07-28",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_17TPH_20250728_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://tuscaroranation.org/",
+              "title": "Tuscarora Nation"
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/who-we-are/",
+              "title": "Who we are"
+            },
+            {
+              "url": "https://www.nysed.gov/indigenous-education/tribal-nations-new-york-state",
+              "title": "Tribal nations of New York State"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The western New York landscape gives geographical context for the Nation’s public materials. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "tuscarora-nation-in-new-york"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/nyx-tuscarora-nation-in-new-york-sentinel-2025-07-28.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-tuscarora-nation-in-new-york-sentinel-2025-07-28-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 186918,
+              "sha256": "b54f951fb48aa75da8b7f11fb0eb88be4a615f2162c0f8ea2e6461d5f37d83f2",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PH/2025/7/S2A_17TPH_20250728_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53943,
+              "sha256": "58a4ca3b6a92832b9fddb10caf061d9e6950e415e54eff8408828a1cfee6ea69",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/PH/2025/7/S2A_17TPH_20250728_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:238;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-tuscarora-nation-in-new-york-sentinel-2025-07-28.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "tuscarora-nation-of-north-carolina",
       "name": "Tuscarora Nation of North Carolina",
       "originalId": null,
@@ -235259,6 +237911,84 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:103;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/bc-photo-two-rivers-metis-society.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "two-row-wampum",
+      "name": "Two Row Wampum",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 356,
+      "angle": 19,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-onondaga-lake-p1-2022",
+          "title": "Onondaga Lake from Willow Bay",
+          "alt": "Trees and green lawn line the shore of Onondaga Lake at Willow Bay.",
+          "creator": "Andre Carrotflower",
+          "date": "2022",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.onondaganation.org/land-rights/onondaga-lake/",
+              "title": "Onondaga Lake"
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/confederacys-creation/",
+              "title": "The Confederacy’s creation"
+            },
+            {
+              "url": "https://dec.ny.gov/regulatory/nrd/major-ongoing-nrd-assessments",
+              "title": "Natural resource damage assessments"
+            }
+          ],
+          "credit": "Andre Carrotflower · CC BY-SA 4.0",
+          "cardCredit": "Andre Carrotflower · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The public shoreline park is one modern view of a lake the Onondaga Nation describes through its own history. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "onondaga-lake",
+            "onondaga",
+            "ska-nonh-great-law-of-peace-center",
+            "two-row-wampum",
+            "wampum-belts-return-to-onondaga"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 576,
+              "bytes": 273083,
+              "sha256": "c2ac9a56d3b992782f1d4649ccf129bd4e3776ff4d44a75c48e6ea0665126c14",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/960px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 300,
+              "bytes": 73774,
+              "sha256": "5b02b5344d375d04a3f12230e9daf8f36e79ef6ecb45a0d101efeb196a961e0a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/500px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:356;--profile-angle:19deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -238836,7 +241566,8 @@
           "date": "May 2002",
           "scope": "This park view shows the setting of Drums Along the Hudson. The 2026 festival program lists the Urban Indigenous Collective.",
           "profileSlugs": [
-            "urban-indigenous-collective"
+            "urban-indigenous-collective",
+            "inwood-hill-and-the-hudson"
           ],
           "rightsLabel": "Public domain",
           "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -244723,6 +247454,84 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:34;--profile-angle:-11deg;--profile-photo:url(\"../../assets/profile-visuals/ma-aquinnah-clay-cliffs.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wampum-belts-return-to-onondaga",
+      "name": "Wampum Belts Return to Onondaga",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 72,
+      "angle": -71,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "nyx-onondaga-lake-p1-2022",
+          "title": "Onondaga Lake from Willow Bay",
+          "alt": "Trees and green lawn line the shore of Onondaga Lake at Willow Bay.",
+          "creator": "Andre Carrotflower",
+          "date": "2022",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.onondaganation.org/land-rights/onondaga-lake/",
+              "title": "Onondaga Lake"
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/confederacys-creation/",
+              "title": "The Confederacy’s creation"
+            },
+            {
+              "url": "https://dec.ny.gov/regulatory/nrd/major-ongoing-nrd-assessments",
+              "title": "Natural resource damage assessments"
+            }
+          ],
+          "credit": "Andre Carrotflower · CC BY-SA 4.0",
+          "cardCredit": "Andre Carrotflower · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The public shoreline park is one modern view of a lake the Onondaga Nation describes through its own history. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "onondaga-lake",
+            "onondaga",
+            "ska-nonh-great-law-of-peace-center",
+            "two-row-wampum",
+            "wampum-belts-return-to-onondaga"
+          ],
+          "reviewedAt": "2026-12-13",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg",
+          "cardAsset": "assets/profile-visuals/nyx-onondaga-lake-p1-2022-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 576,
+              "bytes": 273083,
+              "sha256": "c2ac9a56d3b992782f1d4649ccf129bd4e3776ff4d44a75c48e6ea0665126c14",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/960px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 300,
+              "bytes": 73774,
+              "sha256": "5b02b5344d375d04a3f12230e9daf8f36e79ef6ecb45a0d101efeb196a961e0a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg/500px-Onondaga_Lake_Park_-_20220506_-_04_-_Shoreline_looking_southeast_from_Willow_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:72;--profile-angle:-71deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-onondaga-lake-p1-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
