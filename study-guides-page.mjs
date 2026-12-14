@@ -37,7 +37,7 @@ export function createStudyCollection({ lessons, readings, originals, special, c
     });
     const oldTitle = study?.title || collection?.title || original?.title || '';
     const url = absolute('studies/' + route + '/');
-    return { ...lesson, photo, route, url, oldTitle, study, references, related, checked:lessons.checked, linkChecks:lessons.warnings,
+    return { ...lesson, photo, route, url, oldTitle, study, references, related, checked:lesson.checked ?? lessons.checked, linkChecks:lessons.warnings,
       blocks: original?.blocks || readings[key] || [] };
   }).sort((a,b) => a.title.localeCompare(b.title,'en',{sensitivity:'base',numeric:true}));
   for (const field of ['key','route']) {

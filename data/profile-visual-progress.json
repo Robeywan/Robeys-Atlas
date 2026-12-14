@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 3931,
+    "selectedProfiles": 3953,
     "existingApache": 1,
-    "newProfileTreatments": 3930,
-    "newTreatmentsWithPhotographs": 3841,
+    "newProfileTreatments": 3952,
+    "newTreatmentsWithPhotographs": 3863,
     "decorativeTreatmentsAwaitingPhotographs": 89,
     "autoEnrolledThisBuild": []
   },
@@ -3633,6 +3633,80 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:257;--profile-angle:-68deg;--profile-photo:url(\"../../assets/profile-visuals/adams-lake-lower-adams-river-salmon-2014.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "adena-earthworks-in-the-ohio-valley",
+      "name": "Adena Earthworks in the Ohio Valley",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 167,
+      "angle": -65,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wvx-adena-earthworks-in-the-ohio-valley-p5-2023-06-18",
+          "title": "Grave Creek Mound viewed across the grounds",
+          "alt": "A grass-covered earthwork beyond an open lawn and trees",
+          "creator": "w_lemay",
+          "date": "2023-06-18",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040491076.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/13",
+              "title": "Adena"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/2086",
+              "title": "Grave Creek Mound"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/491",
+              "title": "South Charleston Mound"
+            }
+          ],
+          "credit": "w_lemay · CC BY-SA 2.0",
+          "cardCredit": "w_lemay · CC BY-SA 2.0",
+          "mediaType": "photograph",
+          "scope": "The mound at Moundsville is one example of the earthworks discussed in the Adena readings. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "adena-earthworks-in-the-ohio-valley"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/wvx-adena-earthworks-in-the-ohio-valley-p5-2023-06-18.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-adena-earthworks-in-the-ohio-valley-p5-2023-06-18-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1280,
+              "bytes": 597111,
+              "sha256": "3fc63ea4c5f095933ec7dc0c9aee42c6351dcf42f502edc02ba42109709e339c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040491076.jpg/960px-Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040491076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 667,
+              "bytes": 159630,
+              "sha256": "8d9ba89607361ed0c4470f4b41f52699aa0aafabfb73c56cf5273afd589bdeee",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040491076.jpg/500px-Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040491076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:167;--profile-angle:-65deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-adena-earthworks-in-the-ohio-valley-p5-2023-06-18.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -22013,6 +22087,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "bens-run-earthworks",
+      "name": "Bens Run Earthworks",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 64,
+      "angle": -52,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wvx-bens-run-earthworks-sentinel-2025-08-10",
+          "title": "Ohio River along western Tyler County",
+          "alt": "A wide river with developed areas and wooded slopes along its banks",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_17SMD_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/420",
+              "title": "Bens Run Earthworks"
+            },
+            {
+              "url": "https://archive.wvculture.org/history/nativeamericans/bensrun.html",
+              "title": "Earthworks at Bens Run"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/772",
+              "title": "Tyler County"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image situates the Bens Run accounts in the wider Ohio River valley. The recorded earthwork layout remains uncertain. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "bens-run-earthworks"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-bens-run-earthworks-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-bens-run-earthworks-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 154656,
+              "sha256": "94bf4c880ad4a5c99917b561883d613c64250dc72c91fd379680cea737e8b899",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MD/2025/8/S2A_17SMD_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 39439,
+              "sha256": "2a91370609bd40ff73e398eeab5d885255f1b44c95ae3248f6d1b461f9cc1059",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MD/2025/8/S2A_17SMD_20250810_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:64;--profile-angle:-52deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-bens-run-earthworks-sentinel-2025-08-10.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "bents-old-fort-national-historic-site",
       "name": "Bent’s Old Fort National Historic Site",
       "originalId": null,
@@ -37395,6 +37543,80 @@
       "substantiveInspectedSources": 7
     },
     {
+      "slug": "cherokee-boundary-treaties-and-west-virginia",
+      "name": "Cherokee Boundary Treaties and West Virginia",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 282,
+      "angle": 65,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wvx-cherokee-boundary-treaties-and-west-virginia-sentinel-2025-08-31",
+          "title": "The Ohio River north of Point Pleasant",
+          "alt": "Wooded land and fields around the Ohio River and its smaller valleys",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-31",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_17SLD_20250831_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/734",
+              "title": "Treaty of Hard Labor"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/738",
+              "title": "Treaty of Lochaber"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1085",
+              "title": "Cherokees"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "This modern overhead view can help readers locate one of the rivers in the treaty readings. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "cherokee-boundary-treaties-and-west-virginia"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-cherokee-boundary-treaties-and-west-virginia-sentinel-2025-08-31.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-cherokee-boundary-treaties-and-west-virginia-sentinel-2025-08-31-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 220752,
+              "sha256": "957ba10be7f9491b48fe7359aafc723157fe225408de80cc59be9abf6e8cfbdc",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LD/2025/8/S2C_17SLD_20250831_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 58893,
+              "sha256": "6bae7e603d598c23d8b87d2dd2dcbf7c1ebb98c250b22397c7c008308017f52d",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LD/2025/8/S2C_17SLD_20250831_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:282;--profile-angle:65deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-cherokee-boundary-treaties-and-west-virginia-sentinel-2025-08-31.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "cherokee-citizens-league-of-southeast-texas",
       "name": "Cherokee Citizens League of Southeast Texas",
       "originalId": null,
@@ -45380,6 +45602,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "clover-site-and-the-ohio-river",
+      "name": "Clover Site and the Ohio River",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 269,
+      "angle": 28,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wvx-fort-ancient-culture-sentinel-2025-08-31",
+          "title": "Ohio River near Green Bottom in Cabell County",
+          "alt": "Broad river bends bordered by farmland and forest",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-31",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_17SLC_20250831_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1978",
+              "title": "Fort Ancient Culture"
+            },
+            {
+              "url": "https://wvencyclopedia.org/entries/660",
+              "title": "Buffalo Archeological Site"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1270",
+              "title": "Clover Archeological Site"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image shows the Ohio River setting near one of the village sites discussed in the Fort Ancient readings. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "fort-ancient-culture",
+            "clover-site-and-the-ohio-river"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-fort-ancient-culture-sentinel-2025-08-31.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-fort-ancient-culture-sentinel-2025-08-31-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 182557,
+              "sha256": "1dfb32e646bc7f0f6c63864c0d11732d079af67b0a9ac6e0ba1ce3fa730e2a72",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LC/2025/8/S2C_17SLC_20250831_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 47688,
+              "sha256": "0cf8922acc0bfddc2f3743027fb4169d91d808ef90f44bdb1dad85674a21cc22",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LC/2025/8/S2C_17SLC_20250831_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:269;--profile-angle:28deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-fort-ancient-culture-sentinel-2025-08-31.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "cloverdale-rancheria-of-pomo-indians-of-california",
       "name": "Cloverdale Rancheria of Pomo Indians of California",
       "originalId": null,
@@ -51063,6 +51360,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "cornstalk-and-point-pleasant",
+      "name": "Cornstalk and Point Pleasant",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 60,
+      "angle": 12,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wvx-cornstalk-and-point-pleasant-p6-before-2007",
+          "title": "Point Pleasant at the Ohio and Kanawha rivers",
+          "alt": "An aerial photograph of two rivers meeting, with Point Pleasant on the right",
+          "creator": "Charles Johnson, U.S. Army Corps of Engineers",
+          "date": "before 2007",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanawha_Ohio_confluence.jpg",
+          "contextSources": [
+            {
+              "url": "https://encyclopediavirginia.org/entries/cornstalk-d-november-10-1777/",
+              "title": "Cornstalk (d. 1777)"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1549",
+              "title": "Cornstalk"
+            },
+            {
+              "url": "https://researchrepository.wvu.edu/indigenous-exhibit/22/",
+              "title": "The Shawnee"
+            }
+          ],
+          "credit": "Charles Johnson, U.S. Army Corps of Engineers · Public domain",
+          "cardCredit": "Charles Johnson, U.S. Army Corps of Engineers · Public domain",
+          "mediaType": "photograph",
+          "scope": "The rivers show why travel and settlement on both banks matter to the interpretation of Point Pleasant. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "cornstalk-and-point-pleasant"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wvx-cornstalk-and-point-pleasant-p6-before-2007.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-cornstalk-and-point-pleasant-p6-before-2007-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 767,
+              "bytes": 309359,
+              "sha256": "a7b17f00afdfea5e9d265f5d46dc7ed4061c7b053b44f0330851988f339ef42c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kanawha_Ohio_confluence.jpg/960px-Kanawha_Ohio_confluence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 399,
+              "bytes": 98287,
+              "sha256": "84bc2cdf986d730d6d8a1b57222020c523956ac0c7a03548dfb78b93a3511e3a",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kanawha_Ohio_confluence.jpg/500px-Kanawha_Ohio_confluence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:60;--profile-angle:12deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-cornstalk-and-point-pleasant-p6-before-2007.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "coronado-historic-site",
       "name": "Coronado Historic Site",
       "originalId": null,
@@ -53365,6 +53736,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:221;--profile-angle:42deg;--profile-photo:url(\"../../assets/profile-visuals/sk-photo-crescent-lake-metis-community.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "criel-mound-and-south-charleston",
+      "name": "Criel Mound and South Charleston",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 332,
+      "angle": 61,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wvx-criel-mound-and-south-charleston-p2-2006-02-12",
+          "title": "Criel Mound in South Charleston",
+          "alt": "A broad grass-covered mound with steps, viewed from a lawn",
+          "creator": "David G. Simpson",
+          "date": "2006-02-12",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Criel_Mound.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/491",
+              "title": "South Charleston Mound"
+            },
+            {
+              "url": "https://npgallery.nps.gov/AssetDetail/NRIS/70000655",
+              "title": "National Register record for South Charleston Mound"
+            },
+            {
+              "url": "https://sah-archipedia.org/buildings/WV-01-KA16",
+              "title": "South Charleston Mound (Criel Mound)"
+            }
+          ],
+          "credit": "David G. Simpson · Public domain",
+          "cardCredit": "David G. Simpson · Public domain",
+          "mediaType": "photograph",
+          "scope": "The exterior photograph shows the surviving Criel Mound in its modern park setting. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "criel-mound-and-south-charleston"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wvx-criel-mound-and-south-charleston-p2-2006-02-12.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-criel-mound-and-south-charleston-p2-2006-02-12-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 220680,
+              "sha256": "df0f4d23910bbcb6df0299aa55d33ace7e7d7f526b554a6e809f8d51cef54392",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Criel_Mound.jpg/960px-Criel_Mound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 64408,
+              "sha256": "cdbed5d334f1072eaf9aab44cdac93b034db1e03e32b1b45f585590914c6eefa",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Criel_Mound.jpg/500px-Criel_Mound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:332;--profile-angle:61deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-criel-mound-and-south-charleston-p2-2006-02-12.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -59409,6 +59854,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:276;--profile-angle:74deg;--profile-photo:url(\"../../assets/profile-visuals/ab-photo-duncans-first-nation.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "dunmores-war-and-camp-charlotte",
+      "name": "Dunmore’s War and Camp Charlotte",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 188,
+      "angle": 18,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "wvx-dunmores-war-and-camp-charlotte-sentinel-2025-08-31",
+          "title": "Ohio and Kanawha river corridor at Point Pleasant",
+          "alt": "Two rivers meet between towns, fields and wooded ground",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-31",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_17SLD_20250831_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://encyclopediavirginia.org/entries/lord-dunmores-war/",
+              "title": "Lord Dunmore’s War"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/732",
+              "title": "Treaty of Camp Charlotte"
+            },
+            {
+              "url": "https://sctribe.com/sites/default/files/Logan250.pdf",
+              "title": "The Logan Legacy Trail: 250 Years After Point Pleasant"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The view shows the West Virginia end of the lesson. The published source identifies the place on the Scioto River in Ohio where the later council took place. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "dunmores-war-and-camp-charlotte"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-dunmores-war-and-camp-charlotte-sentinel-2025-08-31.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-dunmores-war-and-camp-charlotte-sentinel-2025-08-31-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 218222,
+              "sha256": "864eba7ea2976e6eb8be6af8678ebfb2325c1d00687cf8afcc54dfae9558c9b6",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LD/2025/8/S2C_17SLD_20250831_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 58886,
+              "sha256": "5a476af441b884f44746459acaafe351768af37b64aa5e2ca4cec92975cda23b",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LD/2025/8/S2C_17SLD_20250831_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:188;--profile-angle:18deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-dunmores-war-and-camp-charlotte-sentinel-2025-08-31.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -68415,6 +68934,57 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "wvx-fort-ancient-culture-sentinel-2025-08-31",
+          "title": "Ohio River near Green Bottom in Cabell County",
+          "alt": "Broad river bends bordered by farmland and forest",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-31",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_17SLC_20250831_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1978",
+              "title": "Fort Ancient Culture"
+            },
+            {
+              "url": "https://wvencyclopedia.org/entries/660",
+              "title": "Buffalo Archeological Site"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1270",
+              "title": "Clover Archeological Site"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image shows the Ohio River setting near one of the village sites discussed in the Fort Ancient readings. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "fort-ancient-culture",
+            "clover-site-and-the-ohio-river"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-fort-ancient-culture-sentinel-2025-08-31.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-fort-ancient-culture-sentinel-2025-08-31-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 182557,
+              "sha256": "1dfb32e646bc7f0f6c63864c0d11732d079af67b0a9ac6e0ba1ce3fa730e2a72",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LC/2025/8/S2C_17SLC_20250831_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 47688,
+              "sha256": "0cf8922acc0bfddc2f3743027fb4169d91d808ef90f44bdb1dad85674a21cc22",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/LC/2025/8/S2C_17SLC_20250831_0_L2A/TCI.tif"
+            }
+          }
+        },
+        {
           "id": "buffalo-west-virginia-kanawha-valley",
           "title": "Kanawha River valley near Buffalo, West Virginia",
           "alt": "Aerial photograph of the present-day town of Buffalo, the Kanawha River, and nearby fields.",
@@ -68462,11 +69032,11 @@
       ],
       "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:82;--profile-angle:-20deg;--profile-photo:url(\"../../assets/profile-visuals/buffalo-west-virginia-kanawha-valley.jpg\")",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:82;--profile-angle:-20deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-fort-ancient-culture-sentinel-2025-08-31.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -72321,6 +72891,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:106;--profile-angle:-57deg;--profile-photo:url(\"../../assets/profile-visuals/bc-photo-fort-st-john-metis-society.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "fort-stanwix-and-ohio-river-treaty-records",
+      "name": "Fort Stanwix and Ohio River Treaty Records",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 203,
+      "angle": 60,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wvx-fort-stanwix-and-ohio-river-treaty-records-p9-1755-1757",
+          "title": "John Mitchell’s map of North America, first published in 1755",
+          "alt": "Eighteenth-century map of eastern North America with rivers, place names, political claims and a decorative cartouche",
+          "creator": "John Mitchell · Library of Congress, Geography and Map Division",
+          "date": "1755–1757",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitchell_Map-full.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/articles/000/1768-boundary-line-treaty-of-fort-stanwix.htm",
+              "title": "1768 Boundary Line Treaty of Fort Stanwix"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-of-fort-stanwix-1768-21783",
+              "title": "Treaty of Fort Stanwix, 1768"
+            },
+            {
+              "url": "https://sctribe.com/sites/default/files/Logan250.pdf",
+              "title": "The Logan Legacy Trail: 250 Years After Point Pleasant"
+            }
+          ],
+          "credit": "John Mitchell · Library of Congress, Geography and Map Division · Public domain",
+          "cardCredit": "John Mitchell · Library of Congress, Geography and Map Division · Public domain",
+          "mediaType": "historical map",
+          "scope": "This edition of Mitchell’s map conveys a British imperial view of the region. The detail viewer in the Library of Congress reading lets you examine the words around the rivers. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "fort-stanwix-and-ohio-river-treaty-records"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wvx-fort-stanwix-and-ohio-river-treaty-records-p9-1755-1757.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-fort-stanwix-and-ohio-river-treaty-records-p9-1755-1757-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 678,
+              "bytes": 308485,
+              "sha256": "d17638da53857450ff1cad2aebd866786e15dc4861c93aeaf750c187d8f04751",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mitchell_Map-full.jpg/960px-Mitchell_Map-full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 353,
+              "bytes": 84768,
+              "sha256": "5fdff37ee586709d5e83eef1ac1a86ccc8a3d03717baec0bd466cc60bcddae01",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mitchell_Map-full.jpg/500px-Mitchell_Map-full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:203;--profile-angle:60deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-fort-stanwix-and-ohio-river-treaty-records-p9-1755-1757.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -79462,6 +80106,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "grave-creek-mound-and-moundsville",
+      "name": "Grave Creek Mound and Moundsville",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 240,
+      "angle": -20,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wvx-grave-creek-mound-and-moundsville-p1-2023-06-18",
+          "title": "Grave Creek Mound in Moundsville",
+          "alt": "A grass-covered mound seen above its boundary fence and roadside trees",
+          "creator": "w_lemay",
+          "date": "2023-06-18",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040672909.jpg",
+          "contextSources": [
+            {
+              "url": "https://wvculture.org/explore/grave-creek-mound/",
+              "title": "Grave Creek Mound Archaeological Complex"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/2086",
+              "title": "Grave Creek Mound"
+            },
+            {
+              "url": "https://npgallery.nps.gov/AssetDetail/NRIS/66000751",
+              "title": "National Register record for Grave Creek Mound"
+            }
+          ],
+          "credit": "w_lemay · CC BY-SA 2.0",
+          "cardCredit": "w_lemay · CC BY-SA 2.0",
+          "mediaType": "photograph",
+          "scope": "The photograph shows the exterior of the earthwork in its modern setting. The state complex explains what is known about the mound and its later care. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "grave-creek-mound-and-moundsville"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/wvx-grave-creek-mound-and-moundsville-p1-2023-06-18.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-grave-creek-mound-and-moundsville-p1-2023-06-18-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 340482,
+              "sha256": "312abf46cfef9b500e10a0eef86a961e9dc0c5cfa6c59fb5dc4d12e183e78a65",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040672909.jpg/960px-Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040672909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 91150,
+              "sha256": "8d03401b42ece8cc85ec0aabb9c9d6606fd0b2e2949c7b49a6847dadcb16f053",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040672909.jpg/500px-Grave_Creek_Mound%2C_Moundsville%2C_WV_-_53040672909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:240;--profile-angle:-20deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-grave-creek-mound-and-moundsville-p1-2023-06-18.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "great-basin-national-park",
       "name": "Great Basin National Park",
       "originalId": null,
@@ -83185,6 +83903,80 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 1
+    },
+    {
+      "slug": "harpers-ferry-and-the-potomac-shenandoah-confluence",
+      "name": "Harpers Ferry and the Potomac–Shenandoah Confluence",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 280,
+      "angle": 25,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wvx-harpers-ferry-and-the-potomac-shenandoah-confluence-p11-2023-07-26",
+          "title": "The Potomac from the Shenandoah confluence at Harpers Ferry",
+          "alt": "Water running between wooded banks, with a rocky shoreline in the foreground",
+          "creator": "Dough4872",
+          "date": "2023-07-26",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potomac_River_looking_east_from_Shenandoah_River_confluence_in_Harpers_Ferry_WV.jpeg",
+          "contextSources": [
+            {
+              "url": "https://drum.lib.umd.edu/items/cf1e7612-c116-4bf8-a598-ea9139f365dc",
+              "title": "Ethnographic Overview and Assessment, Harpers Ferry"
+            },
+            {
+              "url": "https://www.nps.gov/subjects/culturallandscapes/hafe-ncr-cl-list.htm",
+              "title": "Cultural Landscapes of Harpers Ferry National Historical Park"
+            },
+            {
+              "url": "https://researchrepository.wvu.edu/indigenous-exhibit/24/",
+              "title": "Native Trails Then and Now"
+            }
+          ],
+          "credit": "Dough4872 · CC BY-SA 4.0",
+          "cardCredit": "Dough4872 · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The photograph looks east down the Potomac from the place where it meets the Shenandoah. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "harpers-ferry-and-the-potomac-shenandoah-confluence"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wvx-harpers-ferry-and-the-potomac-shenandoah-confluence-p11-2023-07-26.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-harpers-ferry-and-the-potomac-shenandoah-confluence-p11-2023-07-26-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 207648,
+              "sha256": "8b477fadcbfe9b193e0d65ab64231fb3e456ed4b6d995c197123457c5780a498",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Potomac_River_looking_east_from_Shenandoah_River_confluence_in_Harpers_Ferry_WV.jpeg/960px-Potomac_River_looking_east_from_Shenandoah_River_confluence_in_Harpers_Ferry_WV.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 60899,
+              "sha256": "e74b4a00f84466474d1631e57c692c798f6bd3e3043b19bf771c65d38f91da82",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Potomac_River_looking_east_from_Shenandoah_River_confluence_in_Harpers_Ferry_WV.jpeg/500px-Potomac_River_looking_east_from_Shenandoah_River_confluence_in_Harpers_Ferry_WV.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:280;--profile-angle:25deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-harpers-ferry-and-the-potomac-shenandoah-confluence-p11-2023-07-26.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "harriman-site",
@@ -92434,6 +93226,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "indigenous-appalachia-at-west-virginia-university",
+      "name": "Indigenous Appalachia at West Virginia University",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 124,
+      "angle": -25,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wvx-indigenous-appalachia-at-west-virginia-university-p12-2021-09-11",
+          "title": "Woodburn Hall at West Virginia University",
+          "alt": "Red-brick academic buildings with towers behind Woodburn Circle",
+          "creator": "Alysonpwhite",
+          "date": "2021-09-11",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woodburn_Hall_(WVU).jpg",
+          "contextSources": [
+            {
+              "url": "https://researchrepository.wvu.edu/indigenous-exhibit/",
+              "title": "Indigenous Appalachia exhibition collection"
+            },
+            {
+              "url": "https://researchrepository.wvu.edu/indigenous-exhibit/23/",
+              "title": "Indigenous People in Appalachia Today"
+            },
+            {
+              "url": "https://researchrepository.wvu.edu/indigenous-exhibit/35/",
+              "title": "Annette Saunooke Clapsaddle"
+            }
+          ],
+          "credit": "Alysonpwhite · CC BY-SA 4.0",
+          "cardCredit": "Alysonpwhite · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The building gives a Morgantown campus setting. Follow the exhibition link to read its original panels and credits. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "indigenous-appalachia-at-west-virginia-university"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wvx-indigenous-appalachia-at-west-virginia-university-p12-2021-09-11.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-indigenous-appalachia-at-west-virginia-university-p12-2021-09-11-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 897,
+              "bytes": 236898,
+              "sha256": "d1c12ffd16a124a364177250c1f5adaedd5b502c9e80031c8c109f6208dca908",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Woodburn_Hall_%28WVU%29.jpg/960px-Woodburn_Hall_%28WVU%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 467,
+              "bytes": 71578,
+              "sha256": "ad2663370c048b222a392019bc740774ff6495fb745abbe5ad04edf8c38df994",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Woodburn_Hall_%28WVU%29.jpg/500px-Woodburn_Hall_%28WVU%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:124;--profile-angle:-25deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-indigenous-appalachia-at-west-virginia-university-p12-2021-09-11.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "indigenous-art-at-the-hood-museum",
       "name": "Indigenous Art at the Hood Museum",
       "originalId": null,
@@ -94172,6 +95038,80 @@
         "used": 0
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:9;--profile-angle:-39deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "indigenous-trails-of-west-virginia",
+      "name": "Indigenous Trails of West Virginia",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 94,
+      "angle": -44,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wvx-indigenous-trails-of-west-virginia-p3-2024-08-19",
+          "title": "New River Gorge and its modern bridge",
+          "alt": "A bridge arch spanning a deep river valley between wooded slopes",
+          "creator": "Bailsisrad",
+          "date": "2024-08-19",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_River_Gorge_Bridge_West_Virginia.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/801",
+              "title": "Indian Trails"
+            },
+            {
+              "url": "https://researchrepository.wvu.edu/indigenous-exhibit/24/",
+              "title": "Native Trails Then and Now"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/222",
+              "title": "The Seneca Trail"
+            }
+          ],
+          "credit": "Bailsisrad · CC BY-SA 4.0",
+          "cardCredit": "Bailsisrad · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "Use the modern view of the gorge to think about valley crossings. The historical route readings describe the evidence for particular crossings. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "indigenous-trails-of-west-virginia"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wvx-indigenous-trails-of-west-virginia-p3-2024-08-19.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-indigenous-trails-of-west-virginia-p3-2024-08-19-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 370424,
+              "sha256": "a7c2a0028e4692f7b0742bb1b2023fe614fd918ce244fd491069edd560205ee0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/New_River_Gorge_Bridge_West_Virginia.jpg/960px-New_River_Gorge_Bridge_West_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 101862,
+              "sha256": "59cd8b00c6aeadd5926fa802c482efc546a88cf0231bf0b87382d55ee51d1f80",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/New_River_Gorge_Bridge_West_Virginia.jpg/500px-New_River_Gorge_Bridge_West_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:94;--profile-angle:-44deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-indigenous-trails-of-west-virginia-p3-2024-08-19.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -101608,6 +102548,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:215;--profile-angle:-69deg;--profile-photo:url(\"../../assets/profile-visuals/ny-kanatsiohareke-two-row.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "kanawha-river-villages-and-trade",
+      "name": "Kanawha River Villages and Trade",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 62,
+      "angle": 2,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wvx-kanawha-river-villages-and-trade-sentinel-2025-08-10",
+          "title": "Kanawha River valley around Buffalo",
+          "alt": "A river between fields, wooded hills and small developed areas",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_17SMC_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://wvencyclopedia.org/entries/660",
+              "title": "Buffalo Archeological Site"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1978",
+              "title": "Fort Ancient Culture"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1270",
+              "title": "Clover Archeological Site"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "This landscape photograph from orbit situates the Buffalo readings in the wider river valley. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "kanawha-river-villages-and-trade"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-kanawha-river-villages-and-trade-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-kanawha-river-villages-and-trade-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 167164,
+              "sha256": "7a615445001d4dc4a4f7bbaf81aae34366bad3b9164e1007108538477839d79f",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 44940,
+              "sha256": "e7e1f38481c6f602328d96febbab88414b5736cad5df29bfde50b811e296fb1c",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:62;--profile-angle:2deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-kanawha-river-villages-and-trade-sentinel-2025-08-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -122025,6 +123039,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "logan-and-yellow-creek",
+      "name": "Logan and Yellow Creek",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 96,
+      "angle": -38,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wvx-logan-and-yellow-creek-sentinel-2025-08-03",
+          "title": "The Ohio River near the mouth of Yellow Creek",
+          "alt": "A sweeping river bend bordered by wooded hills and developed river flats",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://sctribe.com/sites/default/files/Logan250.pdf",
+              "title": "The Logan Legacy Trail: 250 Years After Point Pleasant"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1397",
+              "title": "Chief Logan"
+            },
+            {
+              "url": "https://encyclopediavirginia.org/primary-documents/logans-lament-virginia-gazette-february-4-1775/",
+              "title": "Logan’s Lament, Virginia Gazette, February 4, 1775"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "This wider view provides the river setting for the Seneca-Cayuga Nation’s account of communities on both banks. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "logan-and-yellow-creek"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-logan-and-yellow-creek-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-logan-and-yellow-creek-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 173133,
+              "sha256": "01460a556bc1384405d4fbdebbcec03b124709ce68fe80dee1cd2a1d112ffd64",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 46819,
+              "sha256": "b167ce412528c4ba46635cd495c2db358f9466e6d3efaa81c6eed8cb27eebb69",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:96;--profile-angle:-38deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-logan-and-yellow-creek-sentinel-2025-08-03.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "logstown",
       "name": "Logstown",
       "originalId": null,
@@ -123571,6 +124659,80 @@
         "used": 1
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:265;--profile-angle:-32deg;--profile-photo:url(\"../../assets/profile-visuals/ga-lower-muskogee-creek-tribe-aerial.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "lower-new-river-indigenous-history",
+      "name": "Lower New River Indigenous History",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 23,
+      "angle": 17,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wvx-lower-new-river-indigenous-history-p8-2008-05-24",
+          "title": "Sandstone Falls on the New River",
+          "alt": "A line of white water across a broad river with forested hills behind it",
+          "creator": "Dave Bieri, National Park Service",
+          "date": "2008-05-24",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandstone_Falls_is_the_largest_waterfall_on_the_New_River._(a1955da9-944b-4809-98d9-91269ddd7a00).JPG",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/neri/learn/historyculture/history-of-native-americans-in-the-lower-new-river-region.htm",
+              "title": "History of Native Americans in the Lower New River Region"
+            },
+            {
+              "url": "https://cwva.org/uploads/Main/maslowski_cultural_affiliation_statement.pdf",
+              "title": "Robert F. Maslowski, Cultural Affiliation Statement"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/247",
+              "title": "Archeology"
+            }
+          ],
+          "credit": "Dave Bieri, National Park Service · Public domain",
+          "cardCredit": "Dave Bieri, National Park Service · Public domain",
+          "mediaType": "photograph",
+          "scope": "The photograph shows one part of the New River landscape interpreted by the National Park Service. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "lower-new-river-indigenous-history"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wvx-lower-new-river-indigenous-history-p8-2008-05-24.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-lower-new-river-indigenous-history-p8-2008-05-24-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 292769,
+              "sha256": "ecf773eef2611c790f2ab011b0b2329a23e2bb9ca14f8d3e3f852170ad2a6745",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sandstone_Falls_is_the_largest_waterfall_on_the_New_River._%28a1955da9-944b-4809-98d9-91269ddd7a00%29.JPG/960px-Sandstone_Falls_is_the_largest_waterfall_on_the_New_River._%28a1955da9-944b-4809-98d9-91269ddd7a00%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 85524,
+              "sha256": "2d8470f33a17a4feec355afbe0487e014678eeeb5a68d00e2c726938b0c41946",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sandstone_Falls_is_the_largest_waterfall_on_the_New_River._%28a1955da9-944b-4809-98d9-91269ddd7a00%29.JPG/500px-Sandstone_Falls_is_the_largest_waterfall_on_the_New_River._%28a1955da9-944b-4809-98d9-91269ddd7a00%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:23;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-lower-new-river-indigenous-history-p8-2008-05-24.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -144845,6 +146007,80 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:46;--profile-angle:40deg;--profile-photo:url(\"../../assets/profile-visuals/al-moundville-licensed-photo.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "mount-carbon-and-kanawha-stone-walls",
+      "name": "Mount Carbon and Kanawha Stone Walls",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 56,
+      "angle": 27,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wvx-mount-carbon-and-kanawha-stone-walls-sentinel-2025-08-10",
+          "title": "Upper Kanawha Valley near Mount Carbon",
+          "alt": "Steep wooded ridges with a river valley and pockets of cleared land",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_17SMC_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1380",
+              "title": "Mount Carbon Stone Walls"
+            },
+            {
+              "url": "https://wonderfulwv.com/no-stone-unturned/",
+              "title": "Zack Harold, No Stone Unturned"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/247",
+              "title": "Archeology"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image shows the wider Appalachian landscape around Mount Carbon. The linked readings describe the recorded stone walls. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "mount-carbon-and-kanawha-stone-walls"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-mount-carbon-and-kanawha-stone-walls-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-mount-carbon-and-kanawha-stone-walls-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 136494,
+              "sha256": "7cfc69e22aeb716f3cffb7ccddc9a71cbfeed30085a4d0e0002022213db872a8",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 34452,
+              "sha256": "5fb1544e3d249893240b925f2b7d7f87af14eab710787428fef3da42f07afa28",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:56;--profile-angle:27deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-mount-carbon-and-kanawha-stone-walls-sentinel-2025-08-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -171801,6 +173037,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "northern-west-virginia-and-monongahela-villages",
+      "name": "Northern West Virginia and Monongahela Villages",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 305,
+      "angle": -7,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wvx-northern-west-virginia-and-monongahela-villages-sentinel-2025-08-03",
+          "title": "The Monongahela Valley near the West Virginia–Pennsylvania line",
+          "alt": "Wooded hills, clearings and waterways in the broader Monongahela Valley",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/1954",
+              "title": "Monongahela Culture"
+            },
+            {
+              "url": "https://wvculture.org/wp-content/uploads/2021/10/2020-2024-WV-Statewide-Historic-Preservation-Plan.pdf",
+              "title": "West Virginia Statewide Historic Preservation Plan, 2020–2024"
+            },
+            {
+              "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/programs-and-doing-business/cultural-resources/documents/mystery-of-the-monongahela.pdf",
+              "title": "Mystery of the Monongahela"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The image shows the larger river landscape across today’s state line, where the comparison of published village studies begins. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "northern-west-virginia-and-monongahela-villages"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-northern-west-virginia-and-monongahela-villages-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-northern-west-virginia-and-monongahela-villages-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 196143,
+              "sha256": "5d22aea5ca91651f66986d14c1ab3360eb96e2b94590e2357a42baba96e07e36",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 53586,
+              "sha256": "55536f49b3b40f45ae78375e76d1b6b3f332cd2155b342651b8eda9351d92a08",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:305;--profile-angle:-7deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-northern-west-virginia-and-monongahela-villages-sentinel-2025-08-03.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "northfork-rancheria-of-mono-indians-of-california",
       "name": "Northfork Rancheria of Mono Indians of California",
       "originalId": null,
@@ -186830,6 +188140,75 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:14;--profile-angle:51deg;--profile-photo:url(\"../../assets/profile-visuals/ab-peace-river-metis-district-p81-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "peace-tree-ceremony-at-west-virginia-university",
+      "name": "Peace Tree Ceremony at West Virginia University",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 230,
+      "angle": 63,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wvu-downtown-native-american-studies-venue",
+          "title": "West Virginia University downtown campus in Morgantown",
+          "alt": "Aerial photograph of university buildings and green space on the downtown campus near Martin Hall.",
+          "scope": "West Virginia University identifies the white pine near Martin Hall as the site of its public Peace Tree ceremony. The photograph shows the surrounding downtown campus. The source frame is shown in natural color and resized for the web.",
+          "creator": "U.S. Geological Survey, U.S. Department of Agriculture and The National Map",
+          "credit": "Aerial photo: USGS, USDA and The National Map",
+          "cardCredit": "Aerial photo: USGS, USDA and The National Map",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "west-virginia-university-native-american-studies-program",
+            "peace-tree-ceremony-at-west-virginia-university"
+          ],
+          "reviewedAt": "2026-11-25",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer",
+          "sourceImageUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-8900778.61%2C4812994.44%2C-8900350.1%2C4813315.82&bboxSR=3857&imageSR=3857&size=1200%2C900&format=jpg&compressionQuality=92&f=image",
+          "rightsLabel": "Public domain · The National Map",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "contextSources": [
+            {
+              "title": "Native American Studies",
+              "url": "https://cal.wvu.edu/department/native_american_studies"
+            },
+            {
+              "title": "WVU 34th Annual Peace Tree Ceremony",
+              "url": "https://cal.wvu.edu/event/wvu-34th-annual-peace-tree-ceremony"
+            }
+          ],
+          "asset": "assets/profile-visuals/wvu-downtown-native-american-studies-venue.jpg",
+          "cardAsset": "assets/profile-visuals/wvu-downtown-native-american-studies-venue-card.jpg",
+          "derivatives": {
+            "asset": {
+              "bytes": 296484,
+              "sha256": "8d419cc7975946d498e02dd89da1fc85c5c87f98294e7707bcb899da01dbadc5",
+              "width": 1200,
+              "height": 900
+            },
+            "cardAsset": {
+              "bytes": 100423,
+              "sha256": "63c32f5da9846cb2bbe2565bf030b64efe369bf5ac7877b03614f83930ef775f",
+              "width": 680,
+              "height": 510
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:230;--profile-angle:63deg;--profile-photo:url(\"../../assets/profile-visuals/wvu-downtown-native-american-studies-venue.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -203639,6 +205018,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "reading-early-kanawha-travel-accounts",
+      "name": "Reading Early Kanawha Travel Accounts",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 99,
+      "angle": 42,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wvx-reading-early-kanawha-travel-accounts-sentinel-2025-08-10",
+          "title": "Upper Kanawha Valley between Charleston and Marmet",
+          "alt": "A broad river beside developed flats and long wooded ridges",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_17SMC_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/380",
+              "title": "Batte and Hallom Expedition"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/275",
+              "title": "Gabriel Arthur"
+            },
+            {
+              "url": "https://static1.squarespace.com/static/5f6661d808d9df3d7a7e5ea6/t/67c8ff29738d871d889cf4e5/1741225772226/SIS_39.pdf",
+              "title": "Abraham Wood’s account, discussed by R. P. Stephen Davis Jr."
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "The modern river view situates the readings in the wider Kanawha Valley. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "reading-early-kanawha-travel-accounts"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-reading-early-kanawha-travel-accounts-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-reading-early-kanawha-travel-accounts-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 158586,
+              "sha256": "8c028265ec24ec46b7341627c96b9306812ff8d14bd6f87a31446d6f061fd036",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 40614,
+              "sha256": "c9363954f0c64cdfbb08afa704da95882c7dfa087a0cb1b3543a2195dae63153",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:99;--profile-angle:42deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-reading-early-kanawha-travel-accounts-sentinel-2025-08-10.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "reading-smiths-virginia-map",
       "name": "Reading Smith’s Virginia map",
       "originalId": null,
@@ -203706,6 +205159,80 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:117;--profile-angle:-16deg;--profile-photo:url(\"../../assets/profile-visuals/vax-reading-smiths-virginia-map-p3-1612.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "reading-west-virginia-archaeological-records",
+      "name": "Reading West Virginia Archaeological Records",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 111,
+      "angle": 73,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "wvx-reading-west-virginia-archaeological-records-sentinel-2025-08-03",
+          "title": "The Ohio River and Moundsville",
+          "alt": "A river bend with a town grid, fields and wooded hills",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-03",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_17TNE_20250803_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/247",
+              "title": "Archeology"
+            },
+            {
+              "url": "https://wvculture.org/agencies/state-historic-preservation-office-shpo/national-historic-landmarks/",
+              "title": "National Historic Landmarks in West Virginia"
+            },
+            {
+              "url": "https://www.nps.gov/articles/000/desecration-of-indigenous-burials-and-other-sacred-sites.htm",
+              "title": "Desecration of Indigenous Burials and Other Sacred Sites"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "This view places a town and its museum in the larger landscape. The archaeological examples and their documentation appear in the readings. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "reading-west-virginia-archaeological-records"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-reading-west-virginia-archaeological-records-sentinel-2025-08-03.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-reading-west-virginia-archaeological-records-sentinel-2025-08-03-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 201189,
+              "sha256": "679f1d14e88a1f22646e5f568cc9eaa91ea864fe502c6ff1f65957b6ba66917d",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 54041,
+              "sha256": "87a83f8a5bef3e945c87ec014b6f757b8e03abce8f3b37498e048db8cba49cf1",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/T/NE/2025/8/S2B_17TNE_20250803_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:111;--profile-angle:73deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-reading-west-virginia-archaeological-records-sentinel-2025-08-03.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -216319,6 +217846,80 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "seneca-trail-and-appalachian-travel",
+      "name": "Seneca Trail and Appalachian Travel",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 101,
+      "angle": 27,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "wvx-seneca-trail-and-appalachian-travel-p10-2023-07-12",
+          "title": "Seneca Rocks above the North Fork River valley",
+          "alt": "Sharp gray rock faces above green woodland and beneath blue sky",
+          "creator": "Tanya E. Flores, USDA Forest Service",
+          "date": "2023-07-12",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monongahela_National_Forest_(20230712-FS-TEF29).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/222",
+              "title": "The Seneca Trail"
+            },
+            {
+              "url": "https://www.wvencyclopedia.org/entries/801",
+              "title": "Indian Trails"
+            },
+            {
+              "url": "https://researchrepository.wvu.edu/indigenous-exhibit/24/",
+              "title": "Native Trails Then and Now"
+            }
+          ],
+          "credit": "Tanya E. Flores, USDA Forest Service · Public domain",
+          "cardCredit": "Tanya E. Flores, USDA Forest Service · Public domain",
+          "mediaType": "photograph",
+          "scope": "The photograph shows one eastern West Virginia mountain landscape. Use the linked trail readings for the corridor reconstructed by historians. The Atlas uses web-size images and crops them to fit the directory card.",
+          "profileSlugs": [
+            "seneca-trail-and-appalachian-travel"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wvx-seneca-trail-and-appalachian-travel-p10-2023-07-12.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-seneca-trail-and-appalachian-travel-p10-2023-07-12-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 619,
+              "bytes": 187480,
+              "sha256": "7d1a081dafadb0778c9a82041fb242732bf46fc37d56a5b242d0a945e09708ca",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Monongahela_National_Forest_%2820230712-FS-TEF29%29.jpg/960px-Monongahela_National_Forest_%2820230712-FS-TEF29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 322,
+              "bytes": 56069,
+              "sha256": "c1aed87ceb6c28519f36f13000c64b257da14111cf1adffbffb9143ef75bef17",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Monongahela_National_Forest_%2820230712-FS-TEF29%29.jpg/500px-Monongahela_National_Forest_%2820230712-FS-TEF29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:101;--profile-angle:27deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-seneca-trail-and-appalachian-travel-p10-2023-07-12.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "senecacayuga-nation",
       "name": "Seneca-Cayuga Nation",
       "originalId": null,
@@ -228331,6 +229932,80 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:102;--profile-angle:27deg;--profile-photo:url(\"../../assets/profile-visuals/nl-photo-st-albans.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "st-albans-and-early-kanawha-archaeology",
+      "name": "St. Albans and Early Kanawha Archaeology",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 255,
+      "angle": -9,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wvx-st-albans-and-early-kanawha-archaeology-sentinel-2025-08-10",
+          "title": "The Kanawha River near St. Albans",
+          "alt": "A river bend dividing a built-up valley with wooded hills nearby",
+          "creator": "Contains modified Copernicus Sentinel data 2025",
+          "date": "2025-08-10",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_17SMC_20250810_0_L2A",
+          "contextSources": [
+            {
+              "url": "https://www.wvencyclopedia.org/entries/134",
+              "title": "St. Albans Archeological Site"
+            },
+            {
+              "url": "https://npgallery.nps.gov/AssetDetail/NRIS/74002012",
+              "title": "National Register record for St. Albans Site"
+            },
+            {
+              "url": "https://wvculture.org/wp-content/uploads/2021/03/St.-albans-site.pdf",
+              "title": "St. Albans Site nomination"
+            }
+          ],
+          "credit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "cardCredit": "Contains modified Copernicus Sentinel data 2025 · Copernicus Sentinel data licence",
+          "mediaType": "satellite image",
+          "scope": "This broad view introduces the modern Kanawha Valley setting. This true-colour satellite image was cropped and resized for the Atlas.",
+          "profileSlugs": [
+            "st-albans-and-early-kanawha-archaeology"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Copernicus Sentinel data licence",
+          "rightsUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "asset": "assets/profile-visuals/wvx-st-albans-and-early-kanawha-archaeology-sentinel-2025-08-10.jpg",
+          "cardAsset": "assets/profile-visuals/wvx-st-albans-and-early-kanawha-archaeology-sentinel-2025-08-10-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 920,
+              "height": 662,
+              "bytes": 224874,
+              "sha256": "0d6294787d43523aefde198e3caa00bc5988bfed92fe84bf744e7cc4d2e218ee",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            },
+            "cardAsset": {
+              "width": 460,
+              "height": 331,
+              "bytes": 59462,
+              "sha256": "f391cfc895d0e958cadcf5f75dab24f68d04216a45b7c264ad7590d3ac39b13e",
+              "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/17/S/MC/2025/8/S2A_17SMC_20250810_0_L2A/TCI.tif"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:255;--profile-angle:-9deg;--profile-photo:url(\"../../assets/profile-visuals/wvx-st-albans-and-early-kanawha-archaeology-sentinel-2025-08-10.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -264586,7 +266261,8 @@
           "cardCredit": "Aerial photo: USGS, USDA and The National Map",
           "mediaType": "photograph",
           "profileSlugs": [
-            "west-virginia-university-native-american-studies-program"
+            "west-virginia-university-native-american-studies-program",
+            "peace-tree-ceremony-at-west-virginia-university"
           ],
           "reviewedAt": "2026-11-25",
           "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer",
