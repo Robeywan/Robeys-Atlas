@@ -27,7 +27,13 @@ const queuedDirectory=JSON.parse(fs.readFileSync(path.join(cwd,'data/queued-dire
 function validateResearchLinks(p){
  if(!Object.prototype.hasOwnProperty.call(p,'researchLinks'))return;
  const fail=message=>{throw Error('Invalid research links '+String(p.name??'')+': '+message);};
- if(typeof p.name!=='string'||!p.name.trim()||!isNameOnlyOutline(p)||p.researchStatus!=='queued'||p.researchComplete!==false||!Array.isArray(p.sources)||p.sources.length||!Array.isArray(p.sections)||p.sections.length)fail('requires a queued name-only outline with empty sources and sections');
+ const hasReading=Array.isArray(p.sources)&&Array.isArray(p.sections);
+ const queued=isNameOnlyOutline(p)&&p.researchStatus==='queued'&&hasReading&&!p.sources.length&&!p.sections.length;
+ const sourceGuide=p.entryStage==='source-context'&&p.researchStatus==='source-guide'&&hasReading&&(
+  p.sources.length>0&&p.sections.length>0||
+  !p.sources.length&&!p.sections.length&&p.listedReadingSources>0
+ );
+ if(typeof p.name!=='string'||!p.name.trim()||p.researchComplete!==false||(!queued&&!sourceGuide))fail('requires a queued outline or a source guide with selected reading');
  if(!Array.isArray(p.researchLinks)||!p.researchLinks.length)fail('requires a nonempty array when present');
  const required=['url','title','reviewedAt','reviewScope','navigationOnly','countsTowardMinimum'];
  const allowed=new Set([...required,'publisher','accessNotes']);
