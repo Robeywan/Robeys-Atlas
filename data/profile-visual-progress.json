@@ -3,11 +3,11 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 4380,
+    "selectedProfiles": 4410,
     "existingApache": 1,
-    "newProfileTreatments": 4379,
-    "newTreatmentsWithPhotographs": 4325,
-    "decorativeTreatmentsAwaitingPhotographs": 54,
+    "newProfileTreatments": 4409,
+    "newTreatmentsWithPhotographs": 4369,
+    "decorativeTreatmentsAwaitingPhotographs": 40,
     "autoEnrolledThisBuild": []
   },
   "treatments": [
@@ -9863,14 +9863,67 @@
       "hue": 160,
       "angle": -10,
       "composition": "ribbon",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-wgema-and-potawatomi-in-milwaukee-a22-undated",
+          "title": "City of Milwaukee and Lake Michigan",
+          "alt": "Aerial photograph of Milwaukee neighborhoods, city center and Lake Michigan",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.potawatomiventures.com/the-hub/honoring-community-exploring-opportunity-tribal-members-and-elders-tour-data-holdings-and-the-wgema-campus",
+              "title": "Tribal Members and Elders Tour Data Holdings and the Wgema Campus"
+            },
+            {
+              "url": "https://www.fcpotawatomi.com/news/volume-22/wgetthta-building-grand-opening/",
+              "title": "Wgetthta Building Grand Opening"
+            },
+            {
+              "url": "https://www.fcpotawatomi.com/cultural-preservation/timeline-of-potawatomi-history/",
+              "title": "Timeline of Potawatomi History"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The broad view of the city provides urban context for Forest County Potawatomi’s work in Milwaukee. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "wgema-and-potawatomi-in-milwaukee",
+            "american-indian-chamber-of-commerce-of-wisconsin"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-wgema-and-potawatomi-in-milwaukee-a22-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-wgema-and-potawatomi-in-milwaukee-a22-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 205665,
+              "sha256": "648f5d332f3b99dfc341cce6123c590a4ee2b18c3b27fe6754a7898d0649b865",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.99%2C42.988%2C-87.877%2C43.08&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 41710,
+              "sha256": "12fa6a26821a28f60ad9aaefeafe4de34e55724e3839314fb9f830afc971e8df",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.99%2C42.988%2C-87.877%2C43.08&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:160;--profile-angle:-10deg;--profile-photo:none",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:160;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/wix-wgema-and-potawatomi-in-milwaukee-a22-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -13961,6 +14014,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "apostle-islands-and-ojibwe-stewardship",
+      "name": "Apostle Islands and Ojibwe stewardship",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 60,
+      "angle": -8,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wix-apostle-islands-and-ojibwe-stewardship-f13-2014",
+          "title": "Lake Superior shore in the Apostle Islands",
+          "alt": "Sandstone shoreline and green trees above blue waters in the Apostle Islands",
+          "creator": "Jim Sorbie",
+          "date": "2014",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apostle_Islands_Lakeshore_-_Flickr_-_Jim_Sorbie.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/apis/learn/historyculture/home-of-the-ojibwe.htm",
+              "title": "Home of the Ojibwe"
+            },
+            {
+              "url": "https://glifwc.org/sites/default/files/uploads/documents/2024-07/2012%20Ziigwan.Niibin%20%28Spring.Summer%29%20Mazina%27igan.pdf#page=5",
+              "title": "Mazina’igan, Spring and Summer 2012"
+            },
+            {
+              "url": "https://www.badriver-nsn.gov/kakagon-and-bad-river-sloughs-recognized-as-a-wetland-of-international-importance/",
+              "title": "Kakagon and Bad River Sloughs recognized as a Wetland of International Importance"
+            }
+          ],
+          "credit": "Jim Sorbie · CC BY 2.0",
+          "cardCredit": "Jim Sorbie · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "The modern shoreline illustrates the waters and islands discussed in Ojibwe and park histories. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "apostle-islands-and-ojibwe-stewardship"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/wix-apostle-islands-and-ojibwe-stewardship-f13-2014.jpg",
+          "cardAsset": "assets/profile-visuals/wix-apostle-islands-and-ojibwe-stewardship-f13-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 643,
+              "bytes": 255653,
+              "sha256": "88543b9633cf1350f23e0479bb1670ad2de462aba6f6ffa66bc788048f2e3300",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Apostle_Islands_Lakeshore_-_Flickr_-_Jim_Sorbie.jpg/960px-Apostle_Islands_Lakeshore_-_Flickr_-_Jim_Sorbie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 335,
+              "bytes": 73287,
+              "sha256": "275032e20ef9dba9bee77685bfabde23e03b58b861c80b92295109ffc169b5e9",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Apostle_Islands_Lakeshore_-_Flickr_-_Jim_Sorbie.jpg/500px-Apostle_Islands_Lakeshore_-_Flickr_-_Jim_Sorbie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:60;--profile-angle:-8deg;--profile-photo:url(\"../../assets/profile-visuals/wix-apostle-islands-and-ojibwe-stewardship-f13-2014.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "appalachian-american-indians-of-west-virginia",
       "name": "Appalachian American Indians of West Virginia",
       "originalId": null,
@@ -15762,6 +15890,81 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:210;--profile-angle:76deg;--profile-photo:url(\"../../assets/profile-visuals/nu-photo-arviat.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "arvid-e-miller-library-and-museum",
+      "name": "Arvid E. Miller Library and Museum",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 168,
+      "angle": 21,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wix-arvid-e-miller-library-and-museum-a13-undated",
+          "title": "Bowler and Gresham region",
+          "alt": "Aerial photograph of wooded and developed land in northeastern Wisconsin",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://mohican-nsn.gov/arvid-e-miller-library-museum/",
+              "title": "Arvid E. Miller Library & Museum"
+            },
+            {
+              "url": "https://www.firstnations.org/wp-content/uploads/2024/05/2022-23-NATOW-Travel-Guide-compressed.pdf#page=28",
+              "title": "Native Tourism Guide, Arvid E. Miller Library & Museum"
+            },
+            {
+              "url": "https://mohican-nsn.gov/wp-content/uploads/2025/07/2017breif-history-1.pdf",
+              "title": "A Brief History of the Mohican Nation Stockbridge-Munsee Band"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The image shows the wider northeastern Wisconsin region where the Stockbridge-Munsee Community maintains the library and museum. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "arvid-e-miller-library-and-museum"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-arvid-e-miller-library-and-museum-a13-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-arvid-e-miller-library-and-museum-a13-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 174562,
+              "sha256": "3f2634a76217ee5df84f355806ed5e35a76d84fc3c3cf9e288ebe324dd79165f",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.13%2C44.8%2C-88.83%2C45.01&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 44082,
+              "sha256": "fc50d34fd0bcc284081f308d2804a6be3116fd3c7e2b5ae62509436a9f5275ce",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.13%2C44.8%2C-88.83%2C45.01&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:168;--profile-angle:21deg;--profile-photo:url(\"../../assets/profile-visuals/wix-arvid-e-miller-library-and-museum-a13-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -19917,6 +20120,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "bad-axe-and-sauk-removal",
+      "name": "Bad Axe and Sauk removal",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 261,
+      "angle": -18,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wix-bad-axe-and-sauk-removal-a21-undated",
+          "title": "Upper Mississippi River in the Bad Axe valley region",
+          "alt": "Aerial photograph of Mississippi River channels and forested bluffs",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.archives.gov/files/research/military/indian-wars/black-hawk-war-1831-1832.pdf",
+              "title": "Black Hawk War, 1831–1832"
+            },
+            {
+              "url": "https://uipress.lib.uiowa.edu/bdi/DetailsPage.aspx?id=31",
+              "title": "Black Hawk"
+            },
+            {
+              "url": "https://www.loc.gov/pictures/item/2007680212/",
+              "title": "Battle of Bad Axe, Wisconsin, August 1832"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The broad modern river valley orients readers to the historical records of the 1832 attack on Black Hawk’s people. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "bad-axe-and-sauk-removal"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-bad-axe-and-sauk-removal-a21-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-bad-axe-and-sauk-removal-a21-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 209989,
+              "sha256": "561f82acf20521bfadb36cdcd8ab4915893dc45efd0b7ce81359328af58aafee",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.4%2C43.3%2C-90.99%2C43.57&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 54986,
+              "sha256": "9f18d126277095d9291faedd6d947f57b1d4a090ec773b179981e929d27c37b8",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.4%2C43.3%2C-90.99%2C43.57&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:261;--profile-angle:-18deg;--profile-photo:url(\"../../assets/profile-visuals/wix-bad-axe-and-sauk-removal-a21-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "bad-river-band-of-lake-superior-chippewa",
       "name": "Bad River Band of Lake Superior Chippewa",
       "originalId": null,
@@ -19941,7 +20219,8 @@
           "primary": "https://www.fws.gov/media/bad-river-wisconsin",
           "review": "Actual exact FWS media body lines 170–192 read: original-file link, USFWS credit, 26 April 2010 date, explicit media usage rights Public Domain and lower-falls spawning caption. Individual photographer not named; agency creator/credit retained. No archive gift or donor attribution. Actual original pixels inspected with view_image at a proportional display size.",
           "profileSlugs": [
-            "bad-river-band-of-lake-superior-chippewa"
+            "bad-river-band-of-lake-superior-chippewa",
+            "bad-river-museum"
           ],
           "mediaType": "photograph",
           "archive": "U.S. Fish and Wildlife Service media archive",
@@ -19995,6 +20274,87 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "bad-river-museum",
+      "name": "Bad River Museum",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 106,
+      "angle": -77,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "bad-river-sturgeon-habitat-usfws-2010",
+          "title": "Lake sturgeon spawning habitat at the lower falls of the Bad River, 2010",
+          "creator": "U.S. Fish and Wildlife Service",
+          "sourceUrl": "https://www.fws.gov/media/bad-river-wisconsin",
+          "sourceImageUrl": "https://www.fws.gov/sites/default/files/images/2024-04/ls5.jpg",
+          "rightsLabel": "Public domain — USFWS media record",
+          "rightsUrl": "https://www.fws.gov/media/bad-river-wisconsin",
+          "date": "2010-04-26",
+          "alt": "Rocky rapids and wooded banks at the lower falls of the Bad River, photographed by USFWS in 2010.",
+          "scope": "The exact USFWS record identifies the lower falls of the Bad River as lake sturgeon spawning habitat. A selected FWS report project body explicitly names Bad River Band as recipient and sponsor of research on Bad River sturgeon nursery/rearing habitat, including the lower river. This supplies a documented ecosystem-work relationship to the exact Band, beyond a place-name association. The photograph is conservation context; the sources do not identify this camera position as a project sampling station or establish ownership, access permission, current conditions or ecological outcomes. Complete available 2288×1712 source frame proportionally resized to 1800×1347 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "context": "https://www.fws.gov/sites/default/files/documents/GLFWRA-Report-to-Congress-1990-2010.pdf",
+          "primary": "https://www.fws.gov/media/bad-river-wisconsin",
+          "review": "Actual exact FWS media body lines 170–192 read: original-file link, USFWS credit, 26 April 2010 date, explicit media usage rights Public Domain and lower-falls spawning caption. Individual photographer not named; agency creator/credit retained. No archive gift or donor attribution. Actual original pixels inspected with view_image at a proportional display size.",
+          "profileSlugs": [
+            "bad-river-band-of-lake-superior-chippewa",
+            "bad-river-museum"
+          ],
+          "mediaType": "photograph",
+          "archive": "U.S. Fish and Wildlife Service media archive",
+          "profileScope": "Exact named current government route; no automatic inheritance to umbrella or related profiles.",
+          "asset": "assets/profile-visuals/bad-river-sturgeon-habitat-usfws-2010.jpg",
+          "cardAsset": "assets/profile-visuals/bad-river-sturgeon-habitat-usfws-2010.jpg",
+          "credit": "U.S. Fish and Wildlife Service; Lake sturgeon spawning habitat at the lower falls of the Bad River, 2010. Public domain — USFWS media record. Source record and photograph license linked.",
+          "cardCredit": "U.S. Fish and Wildlife Service · Public domain — USFWS media record",
+          "contextSources": [
+            {
+              "title": "Exact government / institutional relationship",
+              "url": "https://www.fws.gov/sites/default/files/documents/GLFWRA-Report-to-Congress-1990-2010.pdf",
+              "inspectionScope": "Actual selected body read; relation is stated in scope. Supporting context only, not substantive-source credit."
+            }
+          ],
+          "primarySourceUrl": "https://www.fws.gov/media/bad-river-wisconsin",
+          "recordInspection": "Actual exact FWS media body lines 170–192 read: original-file link, USFWS credit, 26 April 2010 date, explicit media usage rights Public Domain and lower-falls spawning caption. Individual photographer not named; agency creator/credit retained. No archive gift or donor attribution. Actual original pixels inspected with view_image at a proportional display size.",
+          "reviewedAt": "2026-10-27",
+          "dateReviewed": "2026-10-27",
+          "status": "actual-file-inspected-ready",
+          "dimensions": {
+            "width": 2288,
+            "height": 1712
+          },
+          "bytes": 821039,
+          "sha256": "02d61226eac329914c197dcd13391c9ead6578b502a2f73c20d5cb48506cff50",
+          "fileInspection": {
+            "decoded": true,
+            "visuallyInspected": true,
+            "tool": "view_image",
+            "date": "2026-10-27"
+          },
+          "crop": "Full available retrieved frame preserved; no source crop or image generation. Proportional web derivatives and CSS display crops are documented separately.",
+          "derivativeFacts": "Original downloaded unchanged. Visual inspection used a scaled complete frame; no pixel-by-pixel full-resolution assessment is claimed. No preview-only/original access limit for this downloaded record.",
+          "reproductionNote": "Complete available 2288×1712 source frame proportionally resized to 1800×1347 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "width": 1800,
+          "height": 1347,
+          "originalSha256": "02d61226eac329914c197dcd13391c9ead6578b502a2f73c20d5cb48506cff50",
+          "assetSha256": "707227a56e9e5ca812e7fe2abcaefe182c1a7d0f8aa980f3de194d669092f265"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:106;--profile-angle:-77deg;--profile-photo:url(\"../../assets/profile-visuals/bad-river-sturgeon-habitat-usfws-2010.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "badger",
@@ -24280,14 +24640,66 @@
       "hue": 220,
       "angle": -68,
       "composition": "ribbon",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-bell-site-a40-undated",
+          "title": "Lower Fox River and Lake Butte des Morts country",
+          "alt": "Aerial photograph of Lake Butte des Morts and the Fox River landscape",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.researchgate.net/publication/292708642_Revising_the_Community_Plan_of_the_Bell_Site_47_WN_009_Processes_and_Outcomes_of_GIS_Spatial_Analysis",
+              "title": "Revising the Community Plan of the Bell Site"
+            },
+            {
+              "url": "https://wisarchsurvey.org/wp/wp-content/uploads/2018/10/Walder-2015.pdf#page=185",
+              "title": "A Thousand Beads to Each Nation"
+            },
+            {
+              "url": "https://www.uwlax.edu/profile/hwalder/",
+              "title": "Profile for Heather Walder"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "This broad modern view provides regional context for the historical Meskwaki sources. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "bell-site"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-bell-site-a40-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-bell-site-a40-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 173589,
+              "sha256": "e372d0f6bb58bbe5a566062b971e16ba83f2053498db10577c7a0333ee2272cd",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.707%2C43.987%2C-88.441%2C44.045&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 43399,
+              "sha256": "a17e8d819db5ad166a699e4a83fa847cf74b6a60861ce3c01ed5fef927cc03f3",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.707%2C43.987%2C-88.441%2C44.045&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:220;--profile-angle:-68deg;--profile-photo:none",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:220;--profile-angle:-68deg;--profile-photo:url(\"../../assets/profile-visuals/wix-bell-site-a40-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -31400,6 +31812,81 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:46;--profile-angle:-25deg;--profile-photo:url(\"../../assets/profile-visuals/nj-brotherton-indian-mills-naip.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "brothertown-and-lake-winnebago",
+      "name": "Brothertown and Lake Winnebago",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 178,
+      "angle": 72,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wix-brothertown-and-lake-winnebago-a14-undated",
+          "title": "Lake Winnebago and its eastern shore",
+          "alt": "Aerial photograph of Lake Winnebago and surrounding shore and farmland",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://brothertownindians.org/history/",
+              "title": "History"
+            },
+            {
+              "url": "https://brothertownindians.org/heritage/",
+              "title": "Heritage"
+            },
+            {
+              "url": "https://brothertownindians.org/restoration/",
+              "title": "Restoration"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The modern image shows part of the landscape where the Brothertown Indian Nation established a Wisconsin community. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "brothertown-and-lake-winnebago"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-brothertown-and-lake-winnebago-a14-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-brothertown-and-lake-winnebago-a14-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 154182,
+              "sha256": "66fcf49242e324d33e7f03ca2362d11d06b48585ea91de475e1d5ab73a89edf2",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.49%2C43.77%2C-88.09%2C44.13&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 48975,
+              "sha256": "0818cd2fd6c3cd293db90b0b7ed319018a2635341e53f5f0f172caa9157862a7",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.49%2C43.77%2C-88.09%2C44.13&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:178;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/wix-brothertown-and-lake-winnebago-a14-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -50437,6 +50924,82 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "chippewa-flowage-and-pahquahwong",
+      "name": "Chippewa Flowage and Pahquahwong",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 140,
+      "angle": -13,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-ojibwe-treaty-rights-in-wisconsin-a04-undated",
+          "title": "Lakes and forest in Sawyer County",
+          "alt": "Aerial photograph of the Lac Courte Oreilles and Chippewa Flowage lake country",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://glifwc.org/sites/default/files/uploads/documents/2024-10/Voigt%2040_0.pdf",
+              "title": "Voigt at 40"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-chippewa-1837-0491",
+              "title": "Treaty with the Chippewa, 1837"
+            },
+            {
+              "url": "https://www.kbic-nsn.gov/tribal-governance/treaty-of-1842/",
+              "title": "Treaty of 1842"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The landscape illustrates inland waters described in regional treaty and stewardship histories. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "ojibwe-treaty-rights-in-wisconsin",
+            "chippewa-flowage-and-pahquahwong"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-ojibwe-treaty-rights-in-wisconsin-a04-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-ojibwe-treaty-rights-in-wisconsin-a04-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 189725,
+              "sha256": "e9921dc08b24b5a25cd41c9ffeb5285da2727e5a15583d4cf7a5376d76bee11a",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.58%2C45.79%2C-91.2%2C46.08&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 49134,
+              "sha256": "1f56d06cfbd4ff2b6aeae59d0dcdd6b04da66c1862723bb469190557459b3e90",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.58%2C45.79%2C-91.2%2C46.08&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:140;--profile-angle:-13deg;--profile-photo:url(\"../../assets/profile-visuals/wix-ojibwe-treaty-rights-in-wisconsin-a04-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "chippewas-of-georgina-island",
       "name": "Chippewas of Georgina Island",
       "originalId": null,
@@ -55919,14 +56482,66 @@
       "hue": 40,
       "angle": 70,
       "composition": "ribbon",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-college-of-menominee-nation-f04-2014",
+          "title": "College of Menominee Nation nutrition education in Keshena",
+          "alt": "Foods prepared during a College of Menominee Nation nutrition class on the reservation",
+          "creator": "U.S. Department of Agriculture, Food and Nutrition Service",
+          "date": "2014",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140910-FNS-RBN-0050.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.menominee.edu/about-cmn",
+              "title": "About CMN"
+            },
+            {
+              "url": "https://aihec.org/tribal-colleges-and-universities/",
+              "title": "Tribal Colleges and Universities"
+            },
+            {
+              "url": "https://www.menominee.edu/sustainable-development-institute/about-sdi",
+              "title": "About the Sustainable Development Institute"
+            }
+          ],
+          "credit": "U.S. Department of Agriculture, Food and Nutrition Service · CC BY 2.0",
+          "cardCredit": "U.S. Department of Agriculture, Food and Nutrition Service · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "A dated photograph of a class at the Menominee reservation Food Distribution Center documents a College community education activity. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "college-of-menominee-nation"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/wix-college-of-menominee-nation-f04-2014.jpg",
+          "cardAsset": "assets/profile-visuals/wix-college-of-menominee-nation-f04-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 639,
+              "bytes": 214147,
+              "sha256": "02f89665dcb11f58bd2b1439c1cfa0b465575c2751bc35db7b120e5a29a71e7c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/20140910-FNS-RBN-0050.jpg/960px-20140910-FNS-RBN-0050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 69451,
+              "sha256": "f9e3d45189ba3865aa9755b9fea1378443c95a92b82e57e5113a71213effc2a3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/20140910-FNS-RBN-0050.jpg/500px-20140910-FNS-RBN-0050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:40;--profile-angle:70deg;--profile-photo:none",
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:40;--profile-angle:70deg;--profile-photo:url(\"../../assets/profile-visuals/wix-college-of-menominee-nation-f04-2014.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -62566,6 +63181,82 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "crandon-mine-purchase-and-tribal-stewardship",
+      "name": "Crandon mine purchase and tribal stewardship",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 24,
+      "angle": 53,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated",
+          "title": "Forest County and the Crandon area",
+          "alt": "Aerial photograph of lakes and forest in northeastern Wisconsin near Crandon",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://glifwc.org/about/news/20th-anniversary-celebration-purchase-crandon-mine",
+              "title": "20th Anniversary Celebration of the Purchase of the Crandon Mine"
+            },
+            {
+              "url": "https://www.epa.gov/sites/default/files/2014-11/documents/casestudy-sokaogon.pdf",
+              "title": "Sokaogon Chippewa Community Water Quality Standards"
+            },
+            {
+              "url": "https://www.fcpotawatomi.com/cultural-preservation/",
+              "title": "Cultural Preservation"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The regional forest and waters provide context for the Nations’ land purchase and stewardship. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "crandon-mine-purchase-and-tribal-stewardship",
+            "forest-county-potawatomi-cultural-preservation"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 159707,
+              "sha256": "ac9c812ba5109b8d21c6b34d81b9529335c8e4c24e8f302e64ec6b81809430cc",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.89%2C45.47%2C-88.55%2C45.73&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 40470,
+              "sha256": "d5773506db51b4e65c9aa8d92d07b8895ff4b57c8a199b4366faedb93a616a15",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.89%2C45.47%2C-88.55%2C45.73&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:24;--profile-angle:53deg;--profile-photo:url(\"../../assets/profile-visuals/wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "crater-lake-national-park",
@@ -74166,6 +74857,69 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "electa-quinney-and-stockbridge-education",
+      "name": "Electa Quinney and Stockbridge education",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 116,
+      "angle": 59,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "c5-stockbridge-mission-house-daderot2017",
+          "profileSlugs": [
+            "stockbridgemunsee-band-of-mohican-indians",
+            "stockbridge-mohican-homelands",
+            "electa-quinney-and-stockbridge-education"
+          ],
+          "asset": "assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg",
+          "cardAsset": "assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg",
+          "title": "Mission House property, Stockbridge — context for Mohican Miles",
+          "creator": "Daderot",
+          "credit": "Daderot, Mission House, Stockbridge, Massachusetts,21 August 2017; Wikimedia Commons; CC0 1.0.",
+          "cardCredit": "Daderot · Mission House property · CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_House_-_Stockbridge,_Massachusetts_-_DSC05804.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Mission_House_-_Stockbridge%2C_Massachusetts_-_DSC05804.jpg",
+          "rightsLabel": "CC0 1.0 — photographer’s explicit dedication",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "The Mission House exterior and garden in Stockbridge, Massachusetts.",
+          "scope": "Commons file-specific own-work identification, creator, date and explicit CC0 dedication inspected; downloaded 5472x3648 original and full frame visually inspected. The Trustees’ past-exhibition account establishes that the Stockbridge-Munsee Tribe curated Mohican Miles from its archives in the separate Carriage House behind the Mission House. This 2017 photograph gives property/institution context before that 2021-2022 exhibit. It is not an image of the exhibition, a Tribal dwelling, the Wisconsin reservation or an endorsement of the missionary history. The separate exhibition space is not claimed to be the main house shown. No crop or pixel editing made here. Complete available 5472×3648 source frame proportionally resized to 1800×1200 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "reviewedAt": "2026-10-27",
+          "contextSources": [
+            {
+              "title": "Mohican Miles — past exhibition",
+              "url": "https://thetrustees.org/exhibit/mohican-miles/",
+              "inspectionScope": "Full past-exhibit body read, explicitly naming Tribal curation and separate Carriage House location."
+            }
+          ],
+          "originalDimensions": [
+            5472,
+            3648
+          ],
+          "sha256": "43cfb5c52466271fab0270598b432d4951dceb213ec5ab18a44722f943efb57d",
+          "derivativesStatus": "Original or full-frame decoded pixels only supplied. Root will create proportional web derivatives; preserve the complete frame and disclose CSS card/background crops.",
+          "reproductionNote": "Complete available 5472×3648 source frame proportionally resized to 1800×1200 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "width": 1800,
+          "height": 1200,
+          "originalSha256": "43cfb5c52466271fab0270598b432d4951dceb213ec5ab18a44722f943efb57d",
+          "assetSha256": "10c1435626bf9cb13a68dcb170bd8669fbf9aec05b540cccbe5cb448b49a2621"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:116;--profile-angle:59deg;--profile-photo:url(\"../../assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "electa-quinney-institute-for-american-indian-education",
       "name": "Electa Quinney Institute for American Indian Education",
       "originalId": null,
@@ -74174,14 +74928,66 @@
       "hue": 349,
       "angle": -62,
       "composition": "fold",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-electa-quinney-institute-for-american-indian-educatio-a24-undated",
+          "title": "University of Wisconsin–Milwaukee and its lakefront setting",
+          "alt": "Aerial photograph of the UW–Milwaukee area and the nearby shoreline",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://uwm.edu/electa-quinney/about/",
+              "title": "About the Electa Quinney Institute"
+            },
+            {
+              "url": "https://pbswisconsineducation.org/bio/electa-quinney/",
+              "title": "Electa Quinney, Mohican Teacher and Mentor"
+            },
+            {
+              "url": "https://uwm.edu/news/two-centuries-later-electa-quinney-lives-again-onstage/",
+              "title": "Two centuries later, Electa Quinney lives again onstage"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The city and shore give campus context for the Electa Quinney Institute. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "electa-quinney-institute-for-american-indian-education"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-electa-quinney-institute-for-american-indian-educatio-a24-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-electa-quinney-institute-for-american-indian-educatio-a24-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 264165,
+              "sha256": "20fb5d76c2aea18e37eb46101c6996aa62b91d4805f92b75ae3914e1a097de89",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.906%2C43.057%2C-87.862%2C43.096&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 63381,
+              "sha256": "13651a9e94bcf6ba9a247dcb06fcc92f573c62cb0108ca151002a4af3f81faaf",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.906%2C43.057%2C-87.862%2C43.096&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:349;--profile-angle:-62deg;--profile-photo:none",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:349;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/wix-electa-quinney-institute-for-american-indian-educatio-a24-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -80258,6 +81064,82 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "forest-county-potawatomi-cultural-preservation",
+      "name": "Forest County Potawatomi cultural preservation",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 23,
+      "angle": -48,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated",
+          "title": "Forest County and the Crandon area",
+          "alt": "Aerial photograph of lakes and forest in northeastern Wisconsin near Crandon",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://glifwc.org/about/news/20th-anniversary-celebration-purchase-crandon-mine",
+              "title": "20th Anniversary Celebration of the Purchase of the Crandon Mine"
+            },
+            {
+              "url": "https://www.epa.gov/sites/default/files/2014-11/documents/casestudy-sokaogon.pdf",
+              "title": "Sokaogon Chippewa Community Water Quality Standards"
+            },
+            {
+              "url": "https://www.fcpotawatomi.com/cultural-preservation/",
+              "title": "Cultural Preservation"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The regional forest and waters provide context for the Nations’ land purchase and stewardship. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "crandon-mine-purchase-and-tribal-stewardship",
+            "forest-county-potawatomi-cultural-preservation"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 159707,
+              "sha256": "ac9c812ba5109b8d21c6b34d81b9529335c8e4c24e8f302e64ec6b81809430cc",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.89%2C45.47%2C-88.55%2C45.73&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 40470,
+              "sha256": "d5773506db51b4e65c9aa8d92d07b8895ff4b57c8a199b4366faedb93a616a15",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.89%2C45.47%2C-88.55%2C45.73&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:23;--profile-angle:-48deg;--profile-photo:url(\"../../assets/profile-visuals/wix-crandon-mine-purchase-and-tribal-stewardship-a08-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "fork-branch-and-lenape-school-records",
@@ -87772,6 +88654,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "frog-bay-tribal-national-park",
+      "name": "Frog Bay Tribal National Park",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 289,
+      "angle": -64,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "wix-frog-bay-tribal-national-park-a38-undated",
+          "title": "Northern Bayfield Peninsula at Lake Superior",
+          "alt": "Aerial photograph of woodland and Lake Superior along the northern Bayfield Peninsula",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://wisconsinfirstnations.org/wp-content/uploads/2018/09/Frog-Bay-Brochure-2017_August-2017.pdf",
+              "title": "Frog Bay Tribal National Park public brochure"
+            },
+            {
+              "url": "https://glifwc.org/sites/default/files/uploads/documents/2024-07/2012%20Ziigwan.Niibin%20%28Spring.Summer%29%20Mazina%27igan.pdf#page=5",
+              "title": "Mazina’igan, Spring and Summer 2012"
+            },
+            {
+              "url": "https://www.bayfieldcounty.wi.gov/1176/Frog-Bay-Tribal-National-Park",
+              "title": "Frog Bay Tribal National Park"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The wider shoreline provides geographic context for Red Cliff’s Frog Bay Tribal National Park. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "frog-bay-tribal-national-park"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-frog-bay-tribal-national-park-a38-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-frog-bay-tribal-national-park-a38-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 176335,
+              "sha256": "41d80130c6096d29bbbd7445fb4089d4479885888f8cadd13df5afa109943816",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-90.835%2C46.85%2C-90.744%2C46.926&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 37240,
+              "sha256": "73b39a1d01b558db5f3b40311586dbb723e1b0246b073e30319714e688a5d613",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-90.835%2C46.85%2C-90.744%2C46.926&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:289;--profile-angle:-64deg;--profile-photo:url(\"../../assets/profile-visuals/wix-frog-bay-tribal-national-park-a38-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "frog-lake-cree-nation",
       "name": "Frog Lake Cree Nation",
       "originalId": null,
@@ -89778,14 +90735,67 @@
       "hue": 34,
       "angle": 39,
       "composition": "orbit",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-gerald-l-ignace-indian-health-center-a34-undated",
+          "title": "Milwaukee’s south-side neighborhoods",
+          "alt": "Aerial photograph of street grids, parkland and development in southern Milwaukee",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://gliihc.net/about/introduction/",
+              "title": "Introduction"
+            },
+            {
+              "url": "https://gliihc.net/a-half-century-of-service-gerald-ignace-pioneered-health-services-for-milwaukees-native-american-community/",
+              "title": "A Half Century of Service"
+            },
+            {
+              "url": "https://gliihc.net/anwc/cultural-program/",
+              "title": "Cultural Program"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The photograph gives neighborhood context for the Ignace center’s work in Milwaukee. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "gerald-l-ignace-indian-health-center",
+            "indian-council-of-the-elderly"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-gerald-l-ignace-indian-health-center-a34-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-gerald-l-ignace-indian-health-center-a34-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 232100,
+              "sha256": "9c8fee1b045342f937c510a463203db493841ad7972497bdcbb9dd0d6af5e318",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.997%2C42.926%2C-87.907%2C43.02&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 47322,
+              "sha256": "27ce9eda2fe23292aca110e52de46b21e589e44608ea89e0beeaee0681198f24",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.997%2C42.926%2C-87.907%2C43.02&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:34;--profile-angle:39deg;--profile-photo:none",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:34;--profile-angle:39deg;--profile-photo:url(\"../../assets/profile-visuals/wix-gerald-l-ignace-indian-health-center-a34-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -94817,14 +95827,66 @@
       "hue": 19,
       "angle": 52,
       "composition": "sweep",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-great-lakes-indian-fish-wildlife-commission-a35-undated",
+          "title": "Northwestern Wisconsin lake country",
+          "alt": "Aerial photograph of forest and lakes in northwestern Wisconsin",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://glifwc.org/about-us/commission",
+              "title": "About the Commission"
+            },
+            {
+              "url": "https://glifwc.org/exercising-treaty-rights",
+              "title": "Exercising Treaty Rights"
+            },
+            {
+              "url": "https://glifwc.org/sites/default/files/uploads/documents/2024-10/Voigt%2040_0.pdf",
+              "title": "Voigt at 40"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "These northern Wisconsin waters provide regional context for the Commission’s work on inland waters and treaty resources. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "great-lakes-indian-fish-wildlife-commission"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-great-lakes-indian-fish-wildlife-commission-a35-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-great-lakes-indian-fish-wildlife-commission-a35-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 167661,
+              "sha256": "eefbb417fcdd3e185fe8980ebffb5e0ceef1c3f53348cc0b538d9afe82a017ab",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.71%2C45.674%2C-91.36%2C45.875&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 42940,
+              "sha256": "a437d88a390f94ebd022086bc409c38f4f686f944d2772990b958cfa2315dad6",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.71%2C45.674%2C-91.36%2C45.875&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:19;--profile-angle:52deg;--profile-photo:none",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:19;--profile-angle:52deg;--profile-photo:url(\"../../assets/profile-visuals/wix-great-lakes-indian-fish-wildlife-commission-a35-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -94915,14 +95977,66 @@
       "hue": 342,
       "angle": -43,
       "composition": "sweep",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-great-lakes-intertribal-council-a05-undated",
+          "title": "Lac du Flambeau lake country",
+          "alt": "Aerial photograph of lakes and wooded shorelines around Lac du Flambeau",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.glitc.org/mission-vision/",
+              "title": "Mission and Vision"
+            },
+            {
+              "url": "https://www.glitc.org/tribes-served/",
+              "title": "Tribes Served"
+            },
+            {
+              "url": "https://doa.wi.gov/Pages/Tribal-Relations.aspx",
+              "title": "Tribal Relations"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The area around Lac du Flambeau provides regional context for the Council’s base in northern Wisconsin. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "great-lakes-intertribal-council"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-great-lakes-intertribal-council-a05-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-great-lakes-intertribal-council-a05-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 179104,
+              "sha256": "bb581bac643ac774151c6f1845b25edc89fd20e8b4bf630040288f82f413e543",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.99%2C45.85%2C-89.65%2C46.1&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 45298,
+              "sha256": "108aeb4b2c9f340cc18dee623d5c0f43ddb7003aaaa6b2cff7cd01aa7a237170",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.99%2C45.85%2C-89.65%2C46.1&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:342;--profile-angle:-43deg;--profile-photo:none",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:342;--profile-angle:-43deg;--profile-photo:url(\"../../assets/profile-visuals/wix-great-lakes-intertribal-council-a05-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -102578,7 +103692,8 @@
         {
           "id": "c6-hochunk-wisconsin-meeting",
           "profileSlugs": [
-            "hochunk"
+            "hochunk",
+            "hoocak-language-and-preservation"
           ],
           "asset": "assets/profile-visuals/hochunk-whiteeagle-walsh-dol-2021.jpg",
           "cardAsset": "assets/profile-visuals/hochunk-whiteeagle-walsh-dol-2021.jpg",
@@ -102692,6 +103807,81 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:175;--profile-angle:-39deg;--profile-photo:url(\"../../assets/profile-visuals/mnx-hochunk-at-long-prairie-and-blue-earth-a27-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "hochunk-homelands-and-wisconsin-rivers",
+      "name": "Ho-Chunk homelands and Wisconsin rivers",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 311,
+      "angle": 43,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-hochunk-homelands-and-wisconsin-rivers-a10-undated",
+          "title": "Black River country near Black River Falls",
+          "alt": "Aerial photograph of river, woodland and developed areas in western Wisconsin",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://ho-chunknation.com/about/",
+              "title": "About the Ho-Chunk Nation"
+            },
+            {
+              "url": "https://wisconsinfirstnations.org/ho-chunk-nation/",
+              "title": "Ho-Chunk Nation"
+            },
+            {
+              "url": "https://winnebagotribe.com/tribal-history/",
+              "title": "Tribal History"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The Black River region is part of the Wisconsin homeland discussed in public Ho-Chunk histories. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "hochunk-homelands-and-wisconsin-rivers"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-hochunk-homelands-and-wisconsin-rivers-a10-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-hochunk-homelands-and-wisconsin-rivers-a10-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 204546,
+              "sha256": "c1743ddfd117d1dc85a0e8296f63e049e8cd22f8444ef65743516d8e9c076de6",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-90.98%2C44.16%2C-90.53%2C44.48&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 54717,
+              "sha256": "7a1a2f4a133ad7348f2e8dd02f15c2b97e0a4e6073ad9f41e120925edf47c682",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-90.98%2C44.16%2C-90.53%2C44.48&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:311;--profile-angle:43deg;--profile-photo:url(\"../../assets/profile-visuals/wix-hochunk-homelands-and-wisconsin-rivers-a10-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -103381,6 +104571,65 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:21;--profile-angle:-28deg;--profile-photo:url(\"../../assets/profile-visuals/bc-homalco-first-nation-p60-2013.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "hoocak-language-and-preservation",
+      "name": "Hoocąk language and preservation",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 156,
+      "angle": -41,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "c6-hochunk-wisconsin-meeting",
+          "profileSlugs": [
+            "hochunk",
+            "hoocak-language-and-preservation"
+          ],
+          "asset": "assets/profile-visuals/hochunk-whiteeagle-walsh-dol-2021.jpg",
+          "cardAsset": "assets/profile-visuals/hochunk-whiteeagle-walsh-dol-2021.jpg",
+          "title": "Marlon WhiteEagle and Marty Walsh at Ho-Chunk tribal offices, May25,2021",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marty_Walsh_and_Marlon_WhiteEagle_(51203548127)_(cropped).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Marty_Walsh_and_Marlon_WhiteEagle_%2851203548127%29_%28cropped%29.jpg",
+          "rightsLabel": "CC BY2.0, as explicitly stated on the file page; official Department of Labor photograph with federal-work reuse statement also reproduced there.",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "creator": "Ariana Lindquist / U.S. Department of Labor; existing crop by MarginalCost",
+          "credit": "Ariana Lindquist / U.S. Department of Labor,May25,2021,L-21-05-25-B-0730. Existing crop by MarginalCost via Wikimedia Commons. CC BY 2.0. No affiliation or endorsement implied.",
+          "cardCredit": "Ariana Lindquist / USDOL · CC BY 2.0",
+          "alt": "Marty Walsh and then Ho-Chunk Nation President Marlon WhiteEagle shake hands at the Nation’s offices in2021.",
+          "scope": "An individually scoped Wisconsin Ho-Chunk Nation meeting illustrates one government within this broader people-name route. It is not every Ho-Chunk community or present leadership. Actual Commons file-description body read, including date/place/subject, official USDOL credit and reused federal-work statement, explicit CC BY 2.0 image licence and crop history. CC BY 2.0 deed read. Exact1917×1277 image downloaded and visually inspected: Walsh at left, WhiteEagle at right, Ho-Chunk Nation wall/flag context visible. Dated historical officeholder attribution only; no present presidency, policy outcome or endorsement inferred. This image already carries a lossless crop20% horizontally and20% vertically recorded by Commons; the supplied file adds no alteration. Original linked USDOL Flickr page403ed in web tool, so original Flickr metadata is not claimed independently inspected; Commons image/credit/licence and EXIF attribution were inspected. Complete available 1917×1277 source frame proportionally resized to 1800×1199 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "reviewedAt": "2026-10-27",
+          "pixelInspection": "Downloaded exact JPEG and visually inspected full composition via view_image on2026-10-27. No generative alteration or retouching. The downloaded source frame was inspected before the proportional web derivative documented in reproductionNote; CSS layout may crop responsively.",
+          "reproductionNote": "Complete available 1917×1277 source frame proportionally resized to 1800×1199 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "width": 1800,
+          "height": 1199,
+          "originalSha256": "193d3e6cfce4a7df331198433938168150827fe0165dca80e0596478e7e6995b",
+          "assetSha256": "ba6ca0707b67dd0aae80ae1ad1b467d3b2f8e74bbf7bd63da80a95e72a149d34",
+          "contextSources": [
+            {
+              "title": "Ho-Chunk Nation — scoped institutional source",
+              "url": "https://ho-chunknation.com/about/",
+              "inspectionScope": "Retained actual-content review of the named Nation; no automatic equivalence with the Winnebago Tribe of Nebraska."
+            }
+          ],
+          "recordInspection": "Existing exact cleared registry record copied with all creator/source/rights/copying limits preserved. Root viewed the current unchanged web pixels again; no new original-resolution retrieval or source count is claimed.",
+          "mediaType": "photograph"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:156;--profile-angle:-41deg;--profile-photo:url(\"../../assets/profile-visuals/hochunk-whiteeagle-walsh-dol-2021.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -108013,14 +109262,66 @@
       "hue": 33,
       "angle": -46,
       "composition": "fold",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-indian-community-school-a23-undated",
+          "title": "Franklin and the Milwaukee County region",
+          "alt": "Aerial photograph of housing, open spaces and woodland in suburban Milwaukee County",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.ics-edu.org/article/885885",
+              "title": "Celebrating Over 50 Years of Indian-Controlled Education"
+            },
+            {
+              "url": "https://www.susted.com/wordpress/content/our-ways-culture-as-the-heart-of-the-indian-community-school_2018_06/",
+              "title": "Our Ways, Culture as the Heart of the Indian Community School"
+            },
+            {
+              "url": "https://pbswisconsin.org/news-item/why-wisconsin-schools-teach-native-history-and-culture/",
+              "title": "Why Wisconsin schools teach Native history and culture"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "Franklin is where Indian Community School works today. The image shows the broader setting of the school. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "indian-community-school"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-indian-community-school-a23-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-indian-community-school-a23-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 212234,
+              "sha256": "f3f7b365cf5e42012666bbe017c2248c2491ba5e311deb2417e0c1e4c3310376",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.09%2C42.869%2C-87.976%2C42.956&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 46596,
+              "sha256": "94627ee2df730332b39312fa48d4a4bdb7e16c64765d85526e0af4eeddc2d96c",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.09%2C42.869%2C-87.976%2C42.956&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:33;--profile-angle:-46deg;--profile-photo:none",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:33;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/wix-indian-community-school-a23-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -108104,14 +109405,67 @@
       "hue": 94,
       "angle": 1,
       "composition": "wash",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-gerald-l-ignace-indian-health-center-a34-undated",
+          "title": "Milwaukee’s south-side neighborhoods",
+          "alt": "Aerial photograph of street grids, parkland and development in southern Milwaukee",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://gliihc.net/about/introduction/",
+              "title": "Introduction"
+            },
+            {
+              "url": "https://gliihc.net/a-half-century-of-service-gerald-ignace-pioneered-health-services-for-milwaukees-native-american-community/",
+              "title": "A Half Century of Service"
+            },
+            {
+              "url": "https://gliihc.net/anwc/cultural-program/",
+              "title": "Cultural Program"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The photograph gives neighborhood context for the Ignace center’s work in Milwaukee. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "gerald-l-ignace-indian-health-center",
+            "indian-council-of-the-elderly"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-gerald-l-ignace-indian-health-center-a34-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-gerald-l-ignace-indian-health-center-a34-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 232100,
+              "sha256": "9c8fee1b045342f937c510a463203db493841ad7972497bdcbb9dd0d6af5e318",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.997%2C42.926%2C-87.907%2C43.02&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 47322,
+              "sha256": "27ce9eda2fe23292aca110e52de46b21e589e44608ea89e0beeaee0681198f24",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.997%2C42.926%2C-87.907%2C43.02&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:94;--profile-angle:1deg;--profile-photo:none",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:94;--profile-angle:1deg;--profile-photo:url(\"../../assets/profile-visuals/wix-gerald-l-ignace-indian-health-center-a34-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -119362,6 +120716,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "kakagon-and-bad-river-sloughs",
+      "name": "Kakagon and Bad River Sloughs",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 146,
+      "angle": 78,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wix-kakagon-and-bad-river-sloughs-f01-2010",
+          "title": "Lake Superior shore at Long Island",
+          "alt": "Sand and trees on the Long Island shore of Lake Superior",
+          "creator": "National Park Service",
+          "date": "2010",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_beach_view_of_Lake_Superior_with_a_boat_near_shore._(989472da-045c-43b4-bc59-100c0b607e90).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.badriver-nsn.gov/kakagon-and-bad-river-sloughs-recognized-as-a-wetland-of-international-importance/",
+              "title": "Kakagon and Bad River Sloughs recognized as a Wetland of International Importance"
+            },
+            {
+              "url": "https://www.badriver-nsn.gov/natural-resources/environmental/",
+              "title": "Environmental Department"
+            },
+            {
+              "url": "https://dnr.wisconsin.gov/topic/lands/RamsarWetlands",
+              "title": "Ramsar Wetlands of International Importance in Wisconsin"
+            }
+          ],
+          "credit": "National Park Service · Public domain",
+          "cardCredit": "National Park Service · Public domain",
+          "mediaType": "photograph",
+          "scope": "Long Island forms part of the broader Chequamegon Bay coastal landscape near the Bad River wetlands. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "kakagon-and-bad-river-sloughs"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wix-kakagon-and-bad-river-sloughs-f01-2010.jpg",
+          "cardAsset": "assets/profile-visuals/wix-kakagon-and-bad-river-sloughs-f01-2010-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 190722,
+              "sha256": "caa3bbd748f35f208d7f241c43fefe14d8b4d026d3d0f56d82d99817101e48f3",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Aerial_beach_view_of_Lake_Superior_with_a_boat_near_shore._%28989472da-045c-43b4-bc59-100c0b607e90%29.jpg/960px-Aerial_beach_view_of_Lake_Superior_with_a_boat_near_shore._%28989472da-045c-43b4-bc59-100c0b607e90%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 52684,
+              "sha256": "c121acb609ad05f324a1154b2afa4087173aee6bf5f6b5453e05a14e6bb860d8",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Aerial_beach_view_of_Lake_Superior_with_a_boat_near_shore._%28989472da-045c-43b4-bc59-100c0b607e90%29.jpg/500px-Aerial_beach_view_of_Lake_Superior_with_a_boat_near_shore._%28989472da-045c-43b4-bc59-100c0b607e90%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:146;--profile-angle:78deg;--profile-photo:url(\"../../assets/profile-visuals/wix-kakagon-and-bad-river-sloughs-f01-2010.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "kaktovik-qaaktugvik",
       "name": "Kaktovik (Qaaktuġvik)",
       "originalId": null,
@@ -127434,6 +128863,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "kingsley-bend-and-hochunk-stewardship",
+      "name": "Kingsley Bend and Ho-Chunk stewardship",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 17,
+      "angle": -48,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-kingsley-bend-and-hochunk-stewardship-f11-1973",
+          "title": "Wisconsin River in the Wisconsin Dells",
+          "alt": "A 1973 photograph of the river and wooded rock banks in the Wisconsin Dells",
+          "creator": "Ted Rozumalski, U.S. National Archives",
+          "date": "1973",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BOATING_ON_THE_WISCONSIN_RIVER_AT_WISCONSIN_DELLS%2C_A_POPULAR_RECREATION_AREA_-_NARA_-_550824.jpg",
+          "contextSources": [
+            {
+              "url": "https://wisconsinfirstnations.org/kingsley-bend-mound-group/",
+              "title": "Kingsley Bend Mound Group"
+            },
+            {
+              "url": "https://ho-chunknation.com/government/executive-branch/heritage-preservation/",
+              "title": "Heritage Preservation"
+            },
+            {
+              "url": "https://dnr.wisconsin.gov/topic/Lands/CulturalRes/mounds",
+              "title": "Native American Mounds"
+            }
+          ],
+          "credit": "Ted Rozumalski, U.S. National Archives · Public domain",
+          "cardCredit": "Ted Rozumalski, U.S. National Archives · Public domain",
+          "mediaType": "photograph",
+          "scope": "This historical image shows the wider Wisconsin Dells river landscape discussed in the Ho-Chunk regional reading. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "kingsley-bend-and-hochunk-stewardship"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wix-kingsley-bend-and-hochunk-stewardship-f11-1973.jpg",
+          "cardAsset": "assets/profile-visuals/wix-kingsley-bend-and-hochunk-stewardship-f11-1973-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 646,
+              "bytes": 152574,
+              "sha256": "e78f5ee4bfe9b34a6b47179c1f14a77a307989656a42e98fe7ed086ef1d47615",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/BOATING_ON_THE_WISCONSIN_RIVER_AT_WISCONSIN_DELLS%2C_A_POPULAR_RECREATION_AREA_-_NARA_-_550824.jpg/960px-BOATING_ON_THE_WISCONSIN_RIVER_AT_WISCONSIN_DELLS%2C_A_POPULAR_RECREATION_AREA_-_NARA_-_550824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 336,
+              "bytes": 55040,
+              "sha256": "ed23815143bc1c2aad7b47e614705c1ce93422bceb9d8694b9ffdab988cd7f42",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/BOATING_ON_THE_WISCONSIN_RIVER_AT_WISCONSIN_DELLS%2C_A_POPULAR_RECREATION_AREA_-_NARA_-_550824.jpg/500px-BOATING_ON_THE_WISCONSIN_RIVER_AT_WISCONSIN_DELLS%2C_A_POPULAR_RECREATION_AREA_-_NARA_-_550824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:17;--profile-angle:-48deg;--profile-photo:url(\"../../assets/profile-visuals/wix-kingsley-bend-and-hochunk-stewardship-f11-1973.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "kinistin-saulteaux-nation",
       "name": "Kinistin Saulteaux Nation",
       "originalId": null,
@@ -134841,14 +136345,66 @@
       "hue": 308,
       "angle": -62,
       "composition": "arc",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-lac-courte-oreilles-ojibwe-university-a28-undated",
+          "title": "Hayward and the Lac Courte Oreilles lake region",
+          "alt": "Aerial photograph of lakes and woodlands around Hayward and Lac Courte Oreilles",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.lco.edu/history/",
+              "title": "History"
+            },
+            {
+              "url": "https://www.lco.edu/",
+              "title": "Lac Courte Oreilles Ojibwe University"
+            },
+            {
+              "url": "https://lco-nsn.gov/history/",
+              "title": "History"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The modern landscape shows the wider region served by the University. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "lac-courte-oreilles-ojibwe-university"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-lac-courte-oreilles-ojibwe-university-a28-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-lac-courte-oreilles-ojibwe-university-a28-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 143878,
+              "sha256": "27b27f18d3d6989794b276ea1805efcd287b5d99f217d4e83638e6de9f7e631b",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.47%2C45.86%2C-91.22%2C46.02&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 37142,
+              "sha256": "c8135478ab5323fa220226ccc8ee127ea3d501985941fa1a1dc916a16068f970",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.47%2C45.86%2C-91.22%2C46.02&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:308;--profile-angle:-62deg;--profile-photo:none",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:308;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/wix-lac-courte-oreilles-ojibwe-university-a28-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -134957,7 +136513,8 @@
           "primary": "https://commons.wikimedia.org/wiki/File:Govt_Boarding_School_Lac_du_Flambeau.jpg",
           "review": "Actual Commons record lines 130–147 read: precise building, 28 August 2019, own work, Jeff the quiet; explicit creator CC0 dedication applies to photograph (not merely Commons metadata). No donor/gift attribution.",
           "profileSlugs": [
-            "lac-du-flambeau-band-of-lake-superior-chippewa"
+            "lac-du-flambeau-band-of-lake-superior-chippewa",
+            "lac-du-flambeau-museum-and-cultural-center"
           ],
           "mediaType": "photograph",
           "archive": "Wikimedia Commons; primary provenance stated in recordInspection",
@@ -135011,6 +136568,87 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 3
+    },
+    {
+      "slug": "lac-du-flambeau-museum-and-cultural-center",
+      "name": "Lac du Flambeau Museum and Cultural Center",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 359,
+      "angle": 69,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "lac-du-flambeau-boys-dormitory-2019",
+          "title": "Former government boarding-school boys dormitory, Lac du Flambeau, 2019",
+          "creator": "Jeff the quiet",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Govt_Boarding_School_Lac_du_Flambeau.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Govt_Boarding_School_Lac_du_Flambeau.jpg",
+          "rightsLabel": "CC0 1.0 — creator dedication",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "date": "2019-08-28",
+          "alt": "The yellow former boys dormitory of the government boarding school at Lac du Flambeau, photographed in 2019.",
+          "scope": "The photographer identifies the 1895 boys dormitory at the Lac du Flambeau government boarding school. The exact Band's preservation page identifies the Boys Dorm as the Mikwendaagoziwag Heritage Center. This is a surviving boarding-school building, not a traditional dwelling, a universal community scene or evidence of any individual child's experience. Only public exterior pixels are used; the small visitor is unnamed. Complete available 3648×2736 source frame proportionally resized to 1800×1350 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "context": "https://ldftribe.com/tribal-operations/tribal-historic-preservation-office/",
+          "primary": "https://commons.wikimedia.org/wiki/File:Govt_Boarding_School_Lac_du_Flambeau.jpg",
+          "review": "Actual Commons record lines 130–147 read: precise building, 28 August 2019, own work, Jeff the quiet; explicit creator CC0 dedication applies to photograph (not merely Commons metadata). No donor/gift attribution.",
+          "profileSlugs": [
+            "lac-du-flambeau-band-of-lake-superior-chippewa",
+            "lac-du-flambeau-museum-and-cultural-center"
+          ],
+          "mediaType": "photograph",
+          "archive": "Wikimedia Commons; primary provenance stated in recordInspection",
+          "profileScope": "Exact named current government route; no automatic inheritance to umbrella or related profiles.",
+          "asset": "assets/profile-visuals/lac-du-flambeau-boys-dormitory-2019.jpg",
+          "cardAsset": "assets/profile-visuals/lac-du-flambeau-boys-dormitory-2019.jpg",
+          "credit": "Jeff the quiet; Former government boarding-school boys dormitory, Lac du Flambeau, 2019. CC0 1.0 — creator dedication. Source record and photograph license linked.",
+          "cardCredit": "Jeff the quiet · CC0 1.0 — creator dedication",
+          "contextSources": [
+            {
+              "title": "Exact government / institutional relationship",
+              "url": "https://ldftribe.com/tribal-operations/tribal-historic-preservation-office/",
+              "inspectionScope": "Actual selected body read; relation is stated in scope. Supporting context only, not substantive-source credit."
+            }
+          ],
+          "primarySourceUrl": "https://commons.wikimedia.org/wiki/File:Govt_Boarding_School_Lac_du_Flambeau.jpg",
+          "recordInspection": "Actual Commons record lines 130–147 read: precise building, 28 August 2019, own work, Jeff the quiet; explicit creator CC0 dedication applies to photograph (not merely Commons metadata). No donor/gift attribution.",
+          "reviewedAt": "2026-10-27",
+          "dateReviewed": "2026-10-27",
+          "status": "actual-file-inspected-ready",
+          "dimensions": {
+            "width": 3648,
+            "height": 2736
+          },
+          "bytes": 4953298,
+          "sha256": "727bbd014c95801556b3169064de9d2899990490a54e807feac263c2c9b70746",
+          "fileInspection": {
+            "decoded": true,
+            "visuallyInspected": true,
+            "tool": "view_image",
+            "date": "2026-10-27"
+          },
+          "crop": "Full available retrieved frame preserved; no source crop or image generation. Proportional web derivatives and CSS display crops are documented separately.",
+          "derivativeFacts": "Original downloaded unchanged. Visual inspection used a scaled complete frame; no pixel-by-pixel full-resolution assessment is claimed. No preview-only/original access limit for this downloaded record.",
+          "reproductionNote": "Complete available 3648×2736 source frame proportionally resized to 1800×1350 and JPEG recompressed; no pixel crop or retouching. Original source copy retained privately. CSS crops/overlays affect display only.",
+          "width": 1800,
+          "height": 1350,
+          "originalSha256": "727bbd014c95801556b3169064de9d2899990490a54e807feac263c2c9b70746",
+          "assetSha256": "d4117601734fe188e9e365213057bf423dc168c5999db6ce776d01128a4827d6"
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:359;--profile-angle:69deg;--profile-photo:url(\"../../assets/profile-visuals/lac-du-flambeau-boys-dormitory-2019.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "lac-la-biche-metis-district",
@@ -142643,6 +144281,81 @@
         "used": 1
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:71;--profile-angle:-47deg;--profile-photo:url(\"../../assets/profile-visuals/dex-living-indigenous-at-delaware-art-museum-p5-1995-2013.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "lizard-mound-state-park",
+      "name": "Lizard Mound State Park",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 20,
+      "angle": 47,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wix-lizard-mound-state-park-a39-undated",
+          "title": "Woodlands and farmland in Washington County",
+          "alt": "Aerial photograph of wooded and agricultural land in southeastern Wisconsin",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://dnr.wisconsin.gov/topic/parks/lizardmound",
+              "title": "Lizard Mound State Park"
+            },
+            {
+              "url": "https://dnr.wisconsin.gov/topic/Lands/CulturalRes/mounds",
+              "title": "Native American Mounds"
+            },
+            {
+              "url": "https://wisconsinfirstnations.org/kingsley-bend-mound-group/",
+              "title": "Kingsley Bend Mound Group"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "A broad view of the area around the public park provides landscape context for the Wisconsin mound reading. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "lizard-mound-state-park"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-lizard-mound-state-park-a39-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-lizard-mound-state-park-a39-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 226690,
+              "sha256": "af6c1f0672784f9c376236b4d4adbac71a0ea06c020b7374521c3f1bc1dbc0cf",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.287%2C43.388%2C-88.082%2C43.525&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 57981,
+              "sha256": "a348ec1f162ea37c2194441b6bc7a809dbe7e6d09368ade6d30c3ae41069a6cd",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.287%2C43.388%2C-88.082%2C43.525&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:20;--profile-angle:47deg;--profile-photo:url(\"../../assets/profile-visuals/wix-lizard-mound-state-park-a39-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -156161,6 +157874,81 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "menominee-forest-and-wolf-river",
+      "name": "Menominee forest and Wolf River",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 340,
+      "angle": -23,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-menominee-forest-and-wolf-river-f03-2025",
+          "title": "Menominee Tribal Enterprises sawmill",
+          "alt": "Interior of the Menominee Tribal Enterprises sawmill with lumber equipment",
+          "creator": "U.S. Forest Service",
+          "date": "2025",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_Products_-_Menominee_Tribal_Enterprise_(20240809-FS-PJK-009).jpg",
+          "contextSources": [
+            {
+              "url": "https://www.mtelumber.com/SustainableForestry/MenomineeForest",
+              "title": "Menominee Forest"
+            },
+            {
+              "url": "https://www.menominee-nsn.gov/culturepages/briefhistory",
+              "title": "Brief History"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-menominee-1854-0626",
+              "title": "Treaty with the Menominee, 1854"
+            }
+          ],
+          "credit": "U.S. Forest Service · Public domain",
+          "cardCredit": "U.S. Forest Service · Public domain",
+          "mediaType": "photograph",
+          "scope": "A Forest Service photograph documents the Tribally managed mill in a report on its infrastructure and sustainable forestry. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "menominee-forest-and-wolf-river"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wix-menominee-forest-and-wolf-river-f03-2025.jpg",
+          "cardAsset": "assets/profile-visuals/wix-menominee-forest-and-wolf-river-f03-2025-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 540,
+              "bytes": 178737,
+              "sha256": "7a717712dfb77d5e539e381f4d9dff9a415c467622f46226a2e85af8980b1cd7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Wood_Products_-_Menominee_Tribal_Enterprise_%2820240809-FS-PJK-009%29.jpg/960px-Wood_Products_-_Menominee_Tribal_Enterprise_%2820240809-FS-PJK-009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 281,
+              "bytes": 57877,
+              "sha256": "0d5227d1a703b6cc07c98e71f42c042df30aff3daace0f559debb8597fd3b6e2",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Wood_Products_-_Menominee_Tribal_Enterprise_%2820240809-FS-PJK-009%29.jpg/500px-Wood_Products_-_Menominee_Tribal_Enterprise_%2820240809-FS-PJK-009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:340;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/wix-menominee-forest-and-wolf-river-f03-2025.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "menominee-indian-tribe-of-wisconsin",
       "name": "Menominee Indian Tribe of Wisconsin",
       "originalId": null,
@@ -156210,6 +157998,156 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "menominee-sustainable-development-institute",
+      "name": "Menominee Sustainable Development Institute",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 352,
+      "angle": 14,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wix-menominee-sustainable-development-institute-f05-2020",
+          "title": "Keshena Lake in Menominee County",
+          "alt": "Cloudy sky and a wooded shore across Keshena Lake",
+          "creator": "Royalbroil",
+          "date": "2020",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KeshenaLake.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.menominee.edu/sustainable-development-institute/about-sdi",
+              "title": "About the Sustainable Development Institute"
+            },
+            {
+              "url": "https://sustainabledevelopmentinstitute.org/cfaf/",
+              "title": "Center for First Americans Forestlands"
+            },
+            {
+              "url": "https://www.menominee.edu/about-cmn",
+              "title": "About CMN"
+            }
+          ],
+          "credit": "Royalbroil · CC BY-SA 4.0",
+          "cardCredit": "Royalbroil · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "Keshena Lake illustrates the landscape around the College’s Menominee community. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "menominee-sustainable-development-institute"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wix-menominee-sustainable-development-institute-f05-2020.jpg",
+          "cardAsset": "assets/profile-visuals/wix-menominee-sustainable-development-institute-f05-2020-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 83197,
+              "sha256": "779c4c1317afc1e424c20cda82a5c6b9d2755be9678c86a7e5cceed50f93b47e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/KeshenaLake.jpg/960px-KeshenaLake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 25356,
+              "sha256": "4e405d6b07a39b6b437579b8d4fc1e9f9a25a6c38c2f5d2f0540bd74f590240d",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/KeshenaLake.jpg/500px-KeshenaLake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:352;--profile-angle:14deg;--profile-photo:url(\"../../assets/profile-visuals/wix-menominee-sustainable-development-institute-f05-2020.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "menominee-termination-and-restoration",
+      "name": "Menominee termination and restoration",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 340,
+      "angle": 57,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-menominee-termination-and-restoration-a30-undated",
+          "title": "Keshena and Menominee woodlands",
+          "alt": "Aerial photograph of the Wolf River and broader wooded landscape near Keshena",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://menominee-nsn.gov/CulturePages/HistoricalInfo/Restoration",
+              "title": "Restoration"
+            },
+            {
+              "url": "https://recollectionwisconsin.org/collections/menominee-collection-on-the-termination-and-restoration-era-1961-1973",
+              "title": "Menominee Collection on the Termination and Restoration Era, 1961–1973"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg770-2.pdf",
+              "title": "Menominee Restoration Act, 1973"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The view provides context for the northeastern Wisconsin homeland discussed in histories of termination and restoration. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "menominee-termination-and-restoration"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-menominee-termination-and-restoration-a30-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-menominee-termination-and-restoration-a30-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 147672,
+              "sha256": "46dac491f5ccec89dbdf96a3c00f42979fab122ac6e49a74932a3e1aa349ca53",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.73%2C44.845%2C-88.45%2C45.058&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 35853,
+              "sha256": "eb601f630988ac6bf6169b24aaddd4505c617223c3f859946f15bc195cb4e083",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.73%2C44.845%2C-88.45%2C45.058&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:340;--profile-angle:57deg;--profile-photo:url(\"../../assets/profile-visuals/wix-menominee-termination-and-restoration-a30-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
     },
     {
       "slug": "menominee-village",
@@ -167772,6 +169710,81 @@
         "used": 1
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:181;--profile-angle:-68deg;--profile-photo:url(\"../../assets/profile-visuals/or-p21-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "mole-lake-and-sokaogon-manoomin",
+      "name": "Mole Lake and Sokaogon manoomin",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 65,
+      "angle": -47,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "wix-mole-lake-and-sokaogon-manoomin-a06-undated",
+          "title": "Mole Lake and nearby waters",
+          "alt": "Aerial photograph of lakes and forests in northeastern Wisconsin around Mole Lake",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://sokaogonchippewa.com/wild-rice-reseeding-project-on-pickerel-lake/",
+              "title": "Wild Rice Reseeding Project on Pickerel Lake"
+            },
+            {
+              "url": "https://www.epa.gov/sites/default/files/2014-11/documents/casestudy-sokaogon.pdf",
+              "title": "Sokaogon Chippewa Community Water Quality Standards"
+            },
+            {
+              "url": "https://sokaogonchippewa.com/our-history/history/",
+              "title": "History"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The regional lake landscape gives context for the Sokaogon Community’s work caring for water and manoomin. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "mole-lake-and-sokaogon-manoomin"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-mole-lake-and-sokaogon-manoomin-a06-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-mole-lake-and-sokaogon-manoomin-a06-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 164132,
+              "sha256": "e769a8830df6aeaadc3f749fdd365c4f745f97a0a2e23c4c720721e2c69362be",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.05%2C45.43%2C-88.67%2C45.68&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 42501,
+              "sha256": "4669c80798e6b796295277af3f9979a04c46d9d27bb19a46ffb91999e4576e87",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.05%2C45.43%2C-88.67%2C45.68&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:65;--profile-angle:-47deg;--profile-photo:url(\"../../assets/profile-visuals/wix-mole-lake-and-sokaogon-manoomin-a06-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -205609,6 +207622,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "ojibwe-treaties-at-la-pointe",
+      "name": "Ojibwe treaties at La Pointe",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 339,
+      "angle": -33,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wix-ojibwe-treaties-at-la-pointe-f14-2005",
+          "title": "Approaching La Pointe by ferry",
+          "alt": "A view from the ferry toward La Pointe on Madeline Island",
+          "creator": "Oneconscious at English Wikipedia",
+          "date": "2005",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ApproachingMadelineIsland.JPG",
+          "contextSources": [
+            {
+              "url": "https://www.badriver-nsn.gov/treaty-of-1854/",
+              "title": "Treaty of 1854"
+            },
+            {
+              "url": "https://www.kbic-nsn.gov/tribal-governance/treaty-of-1842/",
+              "title": "Treaty of 1842"
+            },
+            {
+              "url": "https://home.nps.gov/apis/learn/historyculture/upload/People-and-Places-A-Human-History-of-the-Apostle-Islands-508-_reduced.pdf#page=61",
+              "title": "People and Places, A Human History of the Apostle Islands"
+            }
+          ],
+          "credit": "Oneconscious at English Wikipedia · CC BY-SA 3.0",
+          "cardCredit": "Oneconscious at English Wikipedia · CC BY-SA 3.0",
+          "mediaType": "photograph",
+          "scope": "The modern ferry approaches La Pointe, where the 1842 and 1854 treaties were made. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "ojibwe-treaties-at-la-pointe"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "asset": "assets/profile-visuals/wix-ojibwe-treaties-at-la-pointe-f14-2005.jpg",
+          "cardAsset": "assets/profile-visuals/wix-ojibwe-treaties-at-la-pointe-f14-2005-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 112884,
+              "sha256": "db95d8c3d3454ebd1dc7e6b76e522159fc7ef30c4e0da22eb0a0f47fd21fd7e0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/ApproachingMadelineIsland.JPG/960px-ApproachingMadelineIsland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 35321,
+              "sha256": "b0119637b168218ba2b161d2f518d141313f0d64581b0c2b670ee55c921413b5",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/ApproachingMadelineIsland.JPG/500px-ApproachingMadelineIsland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:339;--profile-angle:-33deg;--profile-photo:url(\"../../assets/profile-visuals/wix-ojibwe-treaties-at-la-pointe-f14-2005.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "ojibwe-treaties-of-1837-and-1854",
       "name": "Ojibwe treaties of 1837 and 1854",
       "originalId": null,
@@ -205677,6 +207765,82 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:114;--profile-angle:-56deg;--profile-photo:url(\"../../assets/profile-visuals/mnx-ojibwe-treaties-of-1837-and-1854-f11-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "ojibwe-treaty-rights-in-wisconsin",
+      "name": "Ojibwe treaty rights in Wisconsin",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 135,
+      "angle": 26,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-ojibwe-treaty-rights-in-wisconsin-a04-undated",
+          "title": "Lakes and forest in Sawyer County",
+          "alt": "Aerial photograph of the Lac Courte Oreilles and Chippewa Flowage lake country",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://glifwc.org/sites/default/files/uploads/documents/2024-10/Voigt%2040_0.pdf",
+              "title": "Voigt at 40"
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-chippewa-1837-0491",
+              "title": "Treaty with the Chippewa, 1837"
+            },
+            {
+              "url": "https://www.kbic-nsn.gov/tribal-governance/treaty-of-1842/",
+              "title": "Treaty of 1842"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The landscape illustrates inland waters described in regional treaty and stewardship histories. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "ojibwe-treaty-rights-in-wisconsin",
+            "chippewa-flowage-and-pahquahwong"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-ojibwe-treaty-rights-in-wisconsin-a04-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-ojibwe-treaty-rights-in-wisconsin-a04-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 189725,
+              "sha256": "e9921dc08b24b5a25cd41c9ffeb5285da2727e5a15583d4cf7a5376d76bee11a",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.58%2C45.79%2C-91.2%2C46.08&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 49134,
+              "sha256": "1f56d06cfbd4ff2b6aeae59d0dcdd6b04da66c1862723bb469190557459b3e90",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-91.58%2C45.79%2C-91.2%2C46.08&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:135;--profile-angle:26deg;--profile-photo:url(\"../../assets/profile-visuals/wix-ojibwe-treaty-rights-in-wisconsin-a04-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -207646,14 +209810,66 @@
       "hue": 78,
       "angle": 64,
       "composition": "arc",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-oneida-nation-museum-a41-undated",
+          "title": "Oneida and the Duck Creek region",
+          "alt": "Aerial photograph of farm, woodland and settlement in the Oneida area near Green Bay",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://exploreoneida.com/attractions/oneida-nation-museum/",
+              "title": "Kahnekano Lu, Oneida Nation Museum"
+            },
+            {
+              "url": "https://exploreoneida.com/culture/timeline/",
+              "title": "Oneida History Timeline"
+            },
+            {
+              "url": "https://oneida-nsn.gov/our-ways/language/history/",
+              "title": "Language History"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The view shows the Wisconsin community in which the Oneida Nation operates its museum. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "oneida-nation-museum"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-oneida-nation-museum-a41-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-oneida-nation-museum-a41-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 167535,
+              "sha256": "45d4d9d29e79b78c3d75b3c7bef9e37534e3fb725f27d758f59b557f2f662b16",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.32%2C44.459%2C-88.16%2C44.55&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 44123,
+              "sha256": "f81a613ebbb39406b183efbfdf9caba6f447cd48dec5495518ff3680762631c4",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.32%2C44.459%2C-88.16%2C44.55&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:78;--profile-angle:64deg;--profile-photo:none",
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:78;--profile-angle:64deg;--profile-photo:url(\"../../assets/profile-visuals/wix-oneida-nation-museum-a41-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -207738,6 +209954,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "oneida-treaty-of-1838-in-wisconsin",
+      "name": "Oneida treaty of 1838 in Wisconsin",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 70,
+      "angle": 43,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-oneida-treaty-of-1838-in-wisconsin-a12-undated",
+          "title": "Oneida and the Green Bay region",
+          "alt": "Aerial photograph of fields, woodlots and settlement near Green Bay",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-oneida-1838-0517",
+              "title": "Treaty with the Oneida, 1838"
+            },
+            {
+              "url": "https://oneida-nsn.gov/blog/2018/02/02/1838-treaty-with-oneida/",
+              "title": "1838 Treaty with Oneida"
+            },
+            {
+              "url": "https://exploreoneida.com/culture/timeline/",
+              "title": "Oneida History Timeline"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The modern view of the Green Bay region offers geographic context for the Wisconsin Oneida treaty record. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "oneida-treaty-of-1838-in-wisconsin"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-oneida-treaty-of-1838-in-wisconsin-a12-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-oneida-treaty-of-1838-in-wisconsin-a12-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 202175,
+              "sha256": "9b28a720787b0a14c00b41e877e37d4147e9809b267703a683f85ceed713c685",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.41%2C44.39%2C-88.1%2C44.62&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 51719,
+              "sha256": "327a065a57eecfbb174be89f8edf686c754a8b89d10ad1df88cd581dd51811e5",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.41%2C44.39%2C-88.1%2C44.62&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:70;--profile-angle:43deg;--profile-photo:url(\"../../assets/profile-visuals/wix-oneida-treaty-of-1838-in-wisconsin-a12-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "oneota-and-the-little-sioux-river",
       "name": "Oneota and the Little Sioux River",
       "originalId": null,
@@ -207806,6 +210097,81 @@
         "used": 1
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:158;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/iax-oneota-and-the-little-sioux-river-f08-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "oneota-communities-in-wisconsin",
+      "name": "Oneota communities in Wisconsin",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 111,
+      "angle": 58,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-oneota-communities-in-wisconsin-a16-undated",
+          "title": "Lake Koshkonong and the Rock River",
+          "alt": "Aerial photograph of Lake Koshkonong, the Rock River and surrounding land",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.uwlax.edu/mvac/past-cultures/past-cultures-overview/",
+              "title": "Past Cultures Overview"
+            },
+            {
+              "url": "https://uwm.edu/archaeology-laboratory/research/pima/",
+              "title": "Project in the Archaeology of the Midcontinent"
+            },
+            {
+              "url": "https://www.uwlax.edu/mvac/past-cultures/specific-sites/sand-lake-archaeological-district/",
+              "title": "Sand Lake Archaeological District"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The modern water and land shapes orient readers to one of the regions studied by archaeologists. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "oneota-communities-in-wisconsin"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-oneota-communities-in-wisconsin-a16-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-oneota-communities-in-wisconsin-a16-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 217055,
+              "sha256": "6efe3427f5ac565d5b0a3c105c38f8a30d66cda6bc74807f8fce9879759950ef",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.19%2C42.77%2C-88.87%2C43.01&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 55870,
+              "sha256": "d00e38ba073804f4cf3172af43bbca1fc8541de12e165623742e8db010ba1e7e",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-89.19%2C42.77%2C-88.87%2C43.01&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:111;--profile-angle:58deg;--profile-photo:url(\"../../assets/profile-visuals/wix-oneota-communities-in-wisconsin-a16-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -261996,14 +264362,66 @@
       "hue": 155,
       "angle": -71,
       "composition": "arc",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-southeastern-oneida-tribal-services-f09-2011",
+          "title": "Milwaukee from Mitchell Street",
+          "alt": "Modern Milwaukee buildings and roads seen from Mitchell Street",
+          "creator": "Paul Sableman",
+          "date": "2011",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Milwaukee_from_Mitchell_Street_(6264819995).jpg",
+          "contextSources": [
+            {
+              "url": "https://oneida-nsn.gov/divisions/human-services/south-eastern-oneida-tribal-services/services/",
+              "title": "South Eastern Oneida Tribal Services"
+            },
+            {
+              "url": "https://hopenetworkinc.org/our-partners/",
+              "title": "Our Partners"
+            },
+            {
+              "url": "https://oneida-nsn.gov/wp-content/uploads/2025/03/Human-Services-Directory_2025.pdf#page=38",
+              "title": "Human Services Directory"
+            }
+          ],
+          "credit": "Paul Sableman · CC BY 2.0",
+          "cardCredit": "Paul Sableman · CC BY 2.0",
+          "mediaType": "photograph",
+          "scope": "This view of the city provides regional context for Oneida services in southeastern Wisconsin. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "southeastern-oneida-tribal-services"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "asset": "assets/profile-visuals/wix-southeastern-oneida-tribal-services-f09-2011.jpg",
+          "cardAsset": "assets/profile-visuals/wix-southeastern-oneida-tribal-services-f09-2011-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 720,
+              "bytes": 168392,
+              "sha256": "940c1750752b011ba960ae273dc51566db9eccabfc739f39000a1e2ffb4d2312",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Downtown_Milwaukee_from_Mitchell_Street_%286264819995%29.jpg/960px-Downtown_Milwaukee_from_Mitchell_Street_%286264819995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 375,
+              "bytes": 54369,
+              "sha256": "ade698aa87d5051013dfa1055e041342441044ee77c5b5a34aaad3435540559e",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Downtown_Milwaukee_from_Mitchell_Street_%286264819995%29.jpg/500px-Downtown_Milwaukee_from_Mitchell_Street_%286264819995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:155;--profile-angle:-71deg;--profile-photo:none",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:155;--profile-angle:-71deg;--profile-photo:url(\"../../assets/profile-visuals/wix-southeastern-oneida-tribal-services-f09-2011.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -267339,7 +269757,8 @@
           "id": "c5-stockbridge-mission-house-daderot2017",
           "profileSlugs": [
             "stockbridgemunsee-band-of-mohican-indians",
-            "stockbridge-mohican-homelands"
+            "stockbridge-mohican-homelands",
+            "electa-quinney-and-stockbridge-education"
           ],
           "asset": "assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg",
           "cardAsset": "assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg",
@@ -267401,7 +269820,8 @@
           "id": "c5-stockbridge-mission-house-daderot2017",
           "profileSlugs": [
             "stockbridgemunsee-band-of-mohican-indians",
-            "stockbridge-mohican-homelands"
+            "stockbridge-mohican-homelands",
+            "electa-quinney-and-stockbridge-education"
           ],
           "asset": "assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg",
           "cardAsset": "assets/profile-visuals/c5-stockbridge-mission-house-daderot2017.jpg",
@@ -287248,6 +289668,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "tsyunhehkwa-and-oneida-food-sovereignty",
+      "name": "Tsyunhehkwa and Oneida food sovereignty",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 34,
+      "angle": -1,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "wix-tsyunhehkwa-and-oneida-food-sovereignty-f10-2014",
+          "title": "Visit to the Oneida Nation cannery",
+          "alt": "Two people discuss preserved food at the Oneida Nation cannery during a USDA visit",
+          "creator": "U.S. Department of Agriculture",
+          "date": "2014",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140415-OSEC-UNK-0006_(13929010275).jpg",
+          "contextSources": [
+            {
+              "url": "https://wpp.med.wisc.edu/featured-grantees/seeds-to-table-celebration/",
+              "title": "From Seeds to Table, Celebrating Traditional Culinary Practices in Modern Oneida Life"
+            },
+            {
+              "url": "https://oneida-nsn.gov/divisions/environmental/food-ag-area/tsyunhehkwa/",
+              "title": "Tsyunhehkwa"
+            },
+            {
+              "url": "https://oneida-nsn.gov/divisions/environmental/food-ag-area/oneida-nation-cannery/",
+              "title": "Oneida Nation Cannery"
+            }
+          ],
+          "credit": "U.S. Department of Agriculture · Public domain",
+          "cardCredit": "U.S. Department of Agriculture · Public domain",
+          "mediaType": "photograph",
+          "scope": "A government photograph documents a 2014 visit to the Nation’s Wisconsin cannery. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "tsyunhehkwa-and-oneida-food-sovereignty"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/wix-tsyunhehkwa-and-oneida-food-sovereignty-f10-2014.jpg",
+          "cardAsset": "assets/profile-visuals/wix-tsyunhehkwa-and-oneida-food-sovereignty-f10-2014-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1181,
+              "bytes": 219628,
+              "sha256": "4d3aeee807339b61f73748b94f1184ac63da1be42e92118c97abc87b75e19f1c",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20140415-OSEC-UNK-0006_%2813929010275%29.jpg/960px-20140415-OSEC-UNK-0006_%2813929010275%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 615,
+              "bytes": 77439,
+              "sha256": "62099c022dffac7cf59fedf9ae7fd78c432951d1aeaa20651bf06e6618efa6b8",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20140415-OSEC-UNK-0006_%2813929010275%29.jpg/500px-20140415-OSEC-UNK-0006_%2813929010275%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:34;--profile-angle:-1deg;--profile-photo:url(\"../../assets/profile-visuals/wix-tsyunhehkwa-and-oneida-food-sovereignty-f10-2014.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "tthebatthie-denesu-ine-nation",
       "name": "Tthebatthie Dënésųłiné Nation",
       "originalId": null,
@@ -295051,6 +297546,81 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "upper-st-croix-ojibwe-lake-country",
+      "name": "Upper St. Croix Ojibwe lake country",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 271,
+      "angle": 68,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wix-upper-st-croix-ojibwe-lake-country-a07-undated",
+          "title": "Upper St. Croix River country",
+          "alt": "Aerial photograph of woods, lakes and the upper St. Croix region in northwestern Wisconsin",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://stcroixojibwe-nsn.gov/history/",
+              "title": "History"
+            },
+            {
+              "url": "https://stcroixojibwe-nsn.gov/department/environmental-natural-resources/",
+              "title": "Environmental and Natural Resources"
+            },
+            {
+              "url": "https://stcroixojibwe-nsn.gov/department/registration-and-conservation/",
+              "title": "Registration and Conservation"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The river and lake country provides geographic context for the Tribe’s public history. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "upper-st-croix-ojibwe-lake-country"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-upper-st-croix-ojibwe-lake-country-a07-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-upper-st-croix-ojibwe-lake-country-a07-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 198904,
+              "sha256": "abbb124111a1c9b0fe0e1e1810bc9d2b4db36b0d790dff79a7991bcd18cd5824",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-92.62%2C45.89%2C-92.22%2C46.2&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 50127,
+              "sha256": "a4195e3ce96c9edcc2ed1824da7575165789cbfed14607f22b73b99d89f3e701",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-92.62%2C45.89%2C-92.22%2C46.2&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:271;--profile-angle:68deg;--profile-photo:url(\"../../assets/profile-visuals/wix-upper-st-croix-ojibwe-lake-country-a07-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "upper-tanana",
       "name": "Upper Tanana",
       "originalId": 418,
@@ -296554,6 +299124,81 @@
         "used": 1
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:274;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/gl-photo-uummannaq.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "uw-green-bay-first-nations-studies",
+      "name": "UW–Green Bay First Nations Studies",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 268,
+      "angle": 73,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-uw-green-bay-first-nations-studies-a26-undated",
+          "title": "UW–Green Bay campus area and the bay",
+          "alt": "Aerial photograph of the UW–Green Bay campus area, woods and Green Bay",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://catalog.uwgb.edu/undergraduate/programs/first-nations-studies/",
+              "title": "First Nations Studies"
+            },
+            {
+              "url": "https://www.uwgb.edu/multicultural-resource-center/student-organizations/",
+              "title": "Student Organizations"
+            },
+            {
+              "url": "https://www.wiea.net/",
+              "title": "Wisconsin Indian Education Association"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The local view gives geographical context for the University’s First Nations Studies program. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "uw-green-bay-first-nations-studies"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-uw-green-bay-first-nations-studies-a26-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-uw-green-bay-first-nations-studies-a26-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 208431,
+              "sha256": "58636f16623a2cd4626b15626d90db72202213b1e3ce3c7d9af87e0ec6e9458f",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.947%2C44.503%2C-87.857%2C44.557&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 50398,
+              "sha256": "573ef5e8af4824abeef4419582ba3b9225bdb2b4983ad2ee4f317646649c96d6",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.947%2C44.503%2C-87.857%2C44.557&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:268;--profile-angle:73deg;--profile-photo:url(\"../../assets/profile-visuals/wix-uw-green-bay-first-nations-studies-a26-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -307233,6 +309878,82 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "wgema-and-potawatomi-in-milwaukee",
+      "name": "Wgema and Potawatomi in Milwaukee",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 319,
+      "angle": 79,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "wix-wgema-and-potawatomi-in-milwaukee-a22-undated",
+          "title": "City of Milwaukee and Lake Michigan",
+          "alt": "Aerial photograph of Milwaukee neighborhoods, city center and Lake Michigan",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.potawatomiventures.com/the-hub/honoring-community-exploring-opportunity-tribal-members-and-elders-tour-data-holdings-and-the-wgema-campus",
+              "title": "Tribal Members and Elders Tour Data Holdings and the Wgema Campus"
+            },
+            {
+              "url": "https://www.fcpotawatomi.com/news/volume-22/wgetthta-building-grand-opening/",
+              "title": "Wgetthta Building Grand Opening"
+            },
+            {
+              "url": "https://www.fcpotawatomi.com/cultural-preservation/timeline-of-potawatomi-history/",
+              "title": "Timeline of Potawatomi History"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The broad view of the city provides urban context for Forest County Potawatomi’s work in Milwaukee. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "wgema-and-potawatomi-in-milwaukee",
+            "american-indian-chamber-of-commerce-of-wisconsin"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-wgema-and-potawatomi-in-milwaukee-a22-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-wgema-and-potawatomi-in-milwaukee-a22-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 205665,
+              "sha256": "648f5d332f3b99dfc341cce6123c590a4ee2b18c3b27fe6754a7898d0649b865",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.99%2C42.988%2C-87.877%2C43.08&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 41710,
+              "sha256": "12fa6a26821a28f60ad9aaefeafe4de34e55724e3839314fb9f830afc971e8df",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.99%2C42.988%2C-87.877%2C43.08&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:319;--profile-angle:79deg;--profile-photo:url(\"../../assets/profile-visuals/wix-wgema-and-potawatomi-in-milwaukee-a22-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "whale-cove",
       "name": "Whale Cove",
       "originalId": null,
@@ -310942,6 +313663,157 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "wisconsin-act-31-and-native-education",
+      "name": "Wisconsin Act 31 and Native education",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 199,
+      "angle": -31,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "wix-wisconsin-act-31-and-native-education-f12-2019",
+          "title": "Tribal flags in the Wisconsin State Capitol",
+          "alt": "Tribal flags displayed inside the Wisconsin State Capitol",
+          "creator": "Kenneth C. Zirkel",
+          "date": "2019",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisconsin_tribal_flags_at_state_capitol.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wiea.net/wisconsin-act-31",
+              "title": "Wisconsin Act 31"
+            },
+            {
+              "url": "https://pbswisconsin.org/news-item/why-wisconsin-schools-teach-native-history-and-culture/",
+              "title": "Why Wisconsin schools teach Native history and culture"
+            },
+            {
+              "url": "https://wisconsinfirstnations.org/frequently-asked-questions/",
+              "title": "Frequently Asked Questions"
+            }
+          ],
+          "credit": "Kenneth C. Zirkel · CC BY-SA 4.0",
+          "cardCredit": "Kenneth C. Zirkel · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The flags in the Capitol offer visual context for the relationships between Tribal Nations and the state discussed in public education sources. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "wisconsin-act-31-and-native-education",
+            "wisconsin-indian-education-association"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wix-wisconsin-act-31-and-native-education-f12-2019.jpg",
+          "cardAsset": "assets/profile-visuals/wix-wisconsin-act-31-and-native-education-f12-2019-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 516,
+              "bytes": 186507,
+              "sha256": "19f0a067733c24c25a3a92b95b29f78e684181685ed559aaf22dc7197396e2c0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wisconsin_tribal_flags_at_state_capitol.jpg/960px-Wisconsin_tribal_flags_at_state_capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 269,
+              "bytes": 58291,
+              "sha256": "edec7a4debd756c141e0aaef7fc01881726bff9a066d576eb27603fa69d33b17",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wisconsin_tribal_flags_at_state_capitol.jpg/500px-Wisconsin_tribal_flags_at_state_capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:199;--profile-angle:-31deg;--profile-photo:url(\"../../assets/profile-visuals/wix-wisconsin-act-31-and-native-education-f12-2019.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "wisconsin-heights-and-the-black-hawk-war",
+      "name": "Wisconsin Heights and the Black Hawk War",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 22,
+      "angle": 47,
+      "composition": "sweep",
+      "images": [
+        {
+          "id": "wix-wisconsin-heights-and-the-black-hawk-war-a20-undated",
+          "title": "Lower Wisconsin River bluff country",
+          "alt": "Aerial photograph of the broad Wisconsin River corridor and adjacent bluffs",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://npgallery.nps.gov/GetAsset/f38ca931-45bd-4caa-bb69-6b667a46f8ed/#page=11",
+              "title": "Wisconsin Heights Battlefield National Register nomination"
+            },
+            {
+              "url": "https://dnr.wisconsin.gov/topic/lands/lowerwisconsin/history",
+              "title": "History of the Lower Wisconsin State Riverway"
+            },
+            {
+              "url": "https://www.archives.gov/files/research/military/indian-wars/black-hawk-war-1831-1832.pdf",
+              "title": "Black Hawk War, 1831–1832"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "This modern river scene provides context for the records of a forced movement through the Wisconsin River valley. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "wisconsin-heights-and-the-black-hawk-war"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-wisconsin-heights-and-the-black-hawk-war-a20-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-wisconsin-heights-and-the-black-hawk-war-a20-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 234234,
+              "sha256": "d7cc789ad106e62f125f21bf7b3eea2e9179e304df7c195b1db096395296ffd2",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-90.1%2C43.07%2C-89.63%2C43.37&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 61262,
+              "sha256": "cf935fc8f86565821e54d3e0f94b9b4b1311fa41c3a75f3b6c936c1b460449f4",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-90.1%2C43.07%2C-89.63%2C43.37&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:22;--profile-angle:47deg;--profile-photo:url(\"../../assets/profile-visuals/wix-wisconsin-heights-and-the-black-hawk-war-a20-undated.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 0
+    },
+    {
       "slug": "wisconsin-indian-education-association",
       "name": "Wisconsin Indian Education Association",
       "originalId": null,
@@ -310950,14 +313822,67 @@
       "hue": 173,
       "angle": -24,
       "composition": "arc",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-wisconsin-act-31-and-native-education-f12-2019",
+          "title": "Tribal flags in the Wisconsin State Capitol",
+          "alt": "Tribal flags displayed inside the Wisconsin State Capitol",
+          "creator": "Kenneth C. Zirkel",
+          "date": "2019",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisconsin_tribal_flags_at_state_capitol.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.wiea.net/wisconsin-act-31",
+              "title": "Wisconsin Act 31"
+            },
+            {
+              "url": "https://pbswisconsin.org/news-item/why-wisconsin-schools-teach-native-history-and-culture/",
+              "title": "Why Wisconsin schools teach Native history and culture"
+            },
+            {
+              "url": "https://wisconsinfirstnations.org/frequently-asked-questions/",
+              "title": "Frequently Asked Questions"
+            }
+          ],
+          "credit": "Kenneth C. Zirkel · CC BY-SA 4.0",
+          "cardCredit": "Kenneth C. Zirkel · CC BY-SA 4.0",
+          "mediaType": "photograph",
+          "scope": "The flags in the Capitol offer visual context for the relationships between Tribal Nations and the state discussed in public education sources. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "wisconsin-act-31-and-native-education",
+            "wisconsin-indian-education-association"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "asset": "assets/profile-visuals/wix-wisconsin-act-31-and-native-education-f12-2019.jpg",
+          "cardAsset": "assets/profile-visuals/wix-wisconsin-act-31-and-native-education-f12-2019-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 516,
+              "bytes": 186507,
+              "sha256": "19f0a067733c24c25a3a92b95b29f78e684181685ed559aaf22dc7197396e2c0",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wisconsin_tribal_flags_at_state_capitol.jpg/960px-Wisconsin_tribal_flags_at_state_capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 269,
+              "bytes": 58291,
+              "sha256": "edec7a4debd756c141e0aaef7fc01881726bff9a066d576eb27603fa69d33b17",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wisconsin_tribal_flags_at_state_capitol.jpg/500px-Wisconsin_tribal_flags_at_state_capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:173;--profile-angle:-24deg;--profile-photo:none",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:173;--profile-angle:-24deg;--profile-photo:url(\"../../assets/profile-visuals/wix-wisconsin-act-31-and-native-education-f12-2019.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
@@ -312575,14 +315500,62 @@
       "hue": 98,
       "angle": -18,
       "composition": "orbit",
-      "images": [],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "images": [
+        {
+          "id": "wix-woodland-indian-art-inc-a36-undated",
+          "title": "Lower Fox River and Green Bay country",
+          "alt": "Aerial photograph of settlement and waterways in the Green Bay area",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://www.woodlandindianart.com/",
+              "title": "Woodland Indian Art"
+            },
+            {
+              "url": "https://www.woodlandindianart.com/wiasm",
+              "title": "Woodland Indian Art Show & Market"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "The modern Green Bay area provides geographic context for the organization’s public arts programs. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "woodland-indian-art-inc"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/wix-woodland-indian-art-inc-a36-undated.jpg",
+          "cardAsset": "assets/profile-visuals/wix-woodland-indian-art-inc-a36-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 214597,
+              "sha256": "92afe6cc34fb100f11fc182d6bc596654d685ebb825e3ec14ca11e67dddbb864",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.481%2C44.43%2C-88.117%2C44.7&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 54186,
+              "sha256": "877d0431af69405271090c2d38841e04d4451daa015e96403b71f8bef71c9518",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-88.481%2C44.43%2C-88.117%2C44.7&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
       "imageCoverage": {
-        "status": "Decorative treatment; authentic imagery pending",
-        "available": 0,
-        "used": 0
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
       },
-      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:98;--profile-angle:-18deg;--profile-photo:none",
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:98;--profile-angle:-18deg;--profile-photo:url(\"../../assets/profile-visuals/wix-woodland-indian-art-inc-a36-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
