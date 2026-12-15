@@ -25,12 +25,15 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     region.showCards = true;
     return region.name;
   });
+  const curatedDirectoryNames = new Set(directoryNames);
   const guideConnections=new Map();
   const profileProgress=profiles.map(p=>{
     const connections=associations.filter(a=>a.profile.slug===p.slug);
     const forGuide=connections.filter(a=>a.showSourcesInGuide===true);
     if(forGuide.length)guideConnections.set(p.slug,forGuide);
     p.mapRegions=[...new Set(connections.map(a=>a.regionId))].map(id=>({id,name:byId.get(id).name,key:byId.get(id).key})).sort((a,b)=>a.name.localeCompare(b.name));
+    // Curated filters follow explicit map connections even when a general search group has the same name.
+    p.regionGroups = p.regionGroups.filter(name => !curatedDirectoryNames.has(name));
     for (const region of p.mapRegions) {
       if (byId.get(region.id).showCards && !p.regionGroups.includes(region.name)) p.regionGroups.push(region.name);
     }
