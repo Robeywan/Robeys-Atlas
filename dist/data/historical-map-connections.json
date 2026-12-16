@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-15",
-  "mapCount": 25,
-  "linkedEntryCount": 15,
+  "mapCount": 31,
+  "linkedEntryCount": 22,
   "connections": [
     {
       "originalId": 42,
@@ -469,6 +469,167 @@
       "mapId": "historical-chickasaw-nation-allotment-1900",
       "mapTitle": "Chickasaw Nation in Indian Territory, map dated 1900",
       "mapRecordUrl": "https://www.loc.gov/item/2007627495/"
+    },
+    {
+      "profileSlug": "council",
+      "relationship": "Historical geography of Council",
+      "period": "1951",
+      "relevance": "The sheet labels Council on the Niukluk River, inland from the Norton Sound coast.",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/250000/AK_Solomon_708022_1951_250000_geo.pdf",
+          "label": "Solomon reconnaissance topographic map, 1951",
+          "detail": "This 1:250,000 edition labels Council on the Niukluk River, Solomon above Dickson and the Norton Sound coast, and White Mountain downstream on the Fish River."
+        },
+        {
+          "url": "https://kawerak.org/our-region/council/",
+          "label": "Akauchak / Kaułiq",
+          "detail": "The Tribal account places Council in a longstanding Niukluk and Fish River homeland and describes the gold rush, continued family residence and summer use."
+        }
+      ],
+      "profileName": "Council",
+      "mapId": "historical-solomon-alaska-1951",
+      "mapTitle": "Solomon, Alaska, USGS reconnaissance map",
+      "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/250000/AK_Solomon_708022_1951_250000_geo.pdf"
+    },
+    {
+      "profileSlug": "solomon",
+      "relationship": "Historical geography of Solomon",
+      "period": "1951",
+      "relevance": "The sheet places Solomon upriver from Dickson, near the Norton Sound coast.",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/250000/AK_Solomon_708022_1951_250000_geo.pdf",
+          "label": "Solomon reconnaissance topographic map, 1951",
+          "detail": "This 1:250,000 edition labels Council on the Niukluk River, Solomon above Dickson and the Norton Sound coast, and White Mountain downstream on the Fish River."
+        },
+        {
+          "url": "https://www.villageofsolomon.org/history",
+          "label": "Anuutaq history and the Solomon Roadhouse",
+          "detail": "The Tribe describes seasonal movements, the Fish River families, schooling, relocation, its former roadhouse and the youth and elders camp."
+        }
+      ],
+      "profileName": "Solomon",
+      "mapId": "historical-solomon-alaska-1951",
+      "mapTitle": "Solomon, Alaska, USGS reconnaissance map",
+      "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/250000/AK_Solomon_708022_1951_250000_geo.pdf"
+    },
+    {
+      "profileSlug": "eklutna",
+      "relationship": "Historical geography of Eklutna",
+      "period": "1960",
+      "relevance": "The sheet labels the community and river, the tidal flats of Knik Arm, and the Alaska Railroad and Glenn Highway near the shore.",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Anchorage%20B-7_353974_1960_63360_geo.pdf",
+          "label": "Anchorage B-7 quadrangle, 1960",
+          "detail": "The sheet labels Eklutna near the river mouth and shows its relation to the tidal flats, Glenn Highway and Alaska Railroad."
+        },
+        {
+          "url": "https://eklutna-nsn.gov/departments/land-and-environment/eklutna-river/",
+          "label": "Eklutna River · Idlughetnu",
+          "detail": "The Tribe describes salmon, the 1929 dams, its monitoring work and the 2021 water release."
+        }
+      ],
+      "profileName": "Eklutna",
+      "mapId": "historical-eklutna-anchorage-b7-1960",
+      "mapTitle": "Eklutna on the USGS Anchorage B-7 quadrangle",
+      "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Anchorage%20B-7_353974_1960_63360_geo.pdf"
+    },
+    {
+      "profileSlug": "knik",
+      "relationship": "Historical geography of Knik",
+      "period": "1952 · Revised 1965",
+      "relevance": "The sheet places the Knik site between Knik Lake and the shore of Knik Arm. Its base is dated 1952, with minor revisions in 1965.",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Anchorage%20B-8_353980_1952_63360_geo.pdf",
+          "label": "Anchorage B-8 quadrangle, 1952 with 1965 revisions",
+          "detail": "The sheet places Knik below Knik Lake along Knik Arm. The margin dates the base edition to 1952 and minor revisions to 1965."
+        },
+        {
+          "url": "https://www.kniktribe.org/alaska-knik-tribe-history",
+          "label": "Knik Tribe history",
+          "detail": "The Tribe discusses Dena’ina names for Knik and Knik Arm, early trade and its account of Chief Visilla’s leadership."
+        }
+      ],
+      "profileName": "Knik",
+      "mapId": "historical-knik-anchorage-b8-1965",
+      "mapTitle": "Knik on the USGS Anchorage B-8 quadrangle",
+      "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Anchorage%20B-8_353980_1952_63360_geo.pdf"
+    },
+    {
+      "profileSlug": "salamatof",
+      "relationship": "Historical geography of Salamatof",
+      "period": "1951 · Revised 1972",
+      "relevance": "The historic site, beach, creek and lake labels lie northwest of Kenai. The 1951 sheet carries minor revisions from 1972.",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Kenai%20C-4_356625_1951_63360_geo.pdf",
+          "label": "Kenai C-4 quadrangle, 1951 with 1972 revisions",
+          "detail": "The sheet distinguishes the site and beach on the Cook Inlet coast from named lakes inland and shows Nikiski Wharf north of the site."
+        },
+        {
+          "url": "https://pubs.usgs.gov/publication/pp567",
+          "label": "Dictionary of Alaska Place Names",
+          "detail": "The Salamatof entries distinguish a stream, beach and historic Dena’ina village. The book attributes an early report to the survey by Martin and colleagues."
+        }
+      ],
+      "profileName": "Salamatof",
+      "mapId": "historical-salamatof-kenai-c4-1972",
+      "mapTitle": "Salamatof on the USGS Kenai C-4 quadrangle",
+      "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Kenai%20C-4_356625_1951_63360_geo.pdf"
+    },
+    {
+      "profileSlug": "dot-lake",
+      "relationship": "Historical geography of Dot Lake",
+      "period": "1955 · Revised 1960",
+      "relevance": "The 1:63,360 sheet identifies the lake, the village and the nearby route of the Alaska Highway. Minor revisions date to 1960.",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Mount%20Hayes%20C-1_357658_1955_63360_geo.pdf",
+          "label": "Mount Hayes C-1 quadrangle, 1955 with 1960 revisions",
+          "detail": "The map labels Dot Lake, the village, the Alaska Highway and the Tanana River. The base is dated 1955 with minor revisions in 1960."
+        },
+        {
+          "url": "https://www.dotlakevillage.org/community/",
+          "label": "Community and village history",
+          "detail": "The Village names Doris Charles, Peter and Big Albert, describes building homes by the Alaska Highway and distinguishes the Native corporation from the Village."
+        }
+      ],
+      "profileName": "Dot Lake",
+      "mapId": "historical-dot-lake-mount-hayes-c1-1960",
+      "mapTitle": "Dot Lake on the USGS Mount Hayes C-1 quadrangle",
+      "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Mount%20Hayes%20C-1_357658_1955_63360_geo.pdf"
+    },
+    {
+      "profileSlug": "kaguyak-village",
+      "relationship": "Historical geography of Kaguyak Village",
+      "period": "1962 photography · 1967 report",
+      "relevance": "The BLM mosaic shows the village in 1962. The USGS report added a dashed line for the approximate 1964 inundation limit and published it as figure 28.",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        {
+          "url": "https://dggs.alaska.gov/webpubs/usgs/p/text/p0542f.pdf#page=43",
+          "label": "Effects of the 1964 earthquake on Kodiak and nearby islands",
+          "detail": "Pages F37–F39 document the fishing village, the tsunami’s effect on buildings and the shoreline, and include a BLM aerial mosaic and two federal photographs."
+        },
+        {
+          "url": "https://alutiiqmuseum.org/collection/Detail/word/301",
+          "label": "Kaguyak · Kangiyaq",
+          "detail": "The Museum shares the Alutiiq place name and pronunciation, histories of settlement and the tsunami, and an original photograph readers can view at the Museum."
+        }
+      ],
+      "profileName": "Kaguyak Village",
+      "mapId": "historical-kaguyak-blm-mosaic-1962",
+      "mapTitle": "Kaguyak before the tsunami, with the 1964 flood limit",
+      "mapRecordUrl": "https://dggs.alaska.gov/webpubs/usgs/p/text/p0542f.pdf#page=43"
     }
   ]
 }
