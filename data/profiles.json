@@ -157638,8 +157638,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal government",
     "region": "Northeastern California",
-    "overview": "Cedarville Rancheria is a Tribal government in northeastern California. Its public directory gives Alturas as its administrative location.",
-    "relationshipNote": "Cedarville Rancheria is a Tribal government in northeastern California. Its public directory gives Alturas as its administrative location.",
+    "overview": "Cedarville Rancheria is a Northern Paiute Tribe in Surprise Valley, California. The Rancheria traces its formation to 1914 and its citizenship to a 1954 census roll. It operates a tribal court, environmental programs and services for families.",
+    "relationshipNote": "The Rancheria is centered in Surprise Valley, with an operations office in Alturas. The Tribe describes ancestral ties across parts of California, Nevada and Oregon.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -157653,6 +157653,40 @@
           "ca-cedarville-rancheria-california-2-20261212",
           "ca-cedarville-rancheria-california-3-20261212"
         ]
+      },
+      {
+        "title": "A Northern Paiute rancheria in Surprise Valley",
+        "text": "Cedarville Rancheria is a Northern Paiute tribal government in the far northeast of California. The Rancheria dates its formation to 1914 and traces membership to descendants of people on its official 1954 census roll. Its administrative office is in Alturas, while the Rancheria and its Cedarville enterprise are in Surprise Valley. The Tribe places members’ ancestral lands across parts of present-day California, Nevada and Oregon.",
+        "sourceIds": [
+          "ca-cedarville-rancheria-california-1-20261212",
+          "d3-cedarville-rancheria-california-cedarcourt",
+          "d3-cedarville-rancheria-california-cedarmap"
+        ],
+        "imageIds": [
+          "d3-cedarville-1990"
+        ]
+      },
+      {
+        "title": "The valley and its wetlands",
+        "text": "Surprise Valley lies against the Warner Mountains in the western Great Basin. The broad valley floor and seasonal water visible on its survey sheet provide context for the Rancheria’s wetland and environmental work. The Tribe describes running a wetlands program and controlling invasive weeds alongside services for tribal families. It also maintains housing and other programs and describes its relationship with Strong Family Health Center in nearby Alturas.",
+        "sourceIds": [
+          "ca-cedarville-rancheria-california-1-20261212",
+          "d3-cedarville-rancheria-california-cedarphoto",
+          "d3-cedarville-rancheria-california-cedarmap"
+        ],
+        "imageIds": [
+          "d3-cedar-surprise-valley-2016"
+        ]
+      },
+      {
+        "title": "Tribal law and Northern Paiute language",
+        "text": "The Rancheria administers a Tribal Court as part of its government. The National Indian Law Library links the Tribe’s legal records and publishes a federal court opinion describing the Tribal Court in operation. The Northern Paiute Language Project gives access to public regional language materials made with speakers from several communities. The Rancheria’s own history is the starting point for its membership, programs and priorities.",
+        "sourceIds": [
+          "ca-cedarville-rancheria-california-1-20261212",
+          "d3-cedarville-rancheria-california-cedarcourt",
+          "d3-cedarville-rancheria-california-cedarnill",
+          "d3-cedarville-rancheria-california-cedarlanguage"
+        ]
       }
     ],
     "sources": [
@@ -157660,17 +157694,17 @@
         "id": "ca-cedarville-rancheria-california-1-20261212",
         "title": "About Cedarville Rancheria",
         "url": "https://cedarvillerancheria.com/about/",
-        "publisher": "Cedarville Rancheria, California",
+        "publisher": "Cedarville Rancheria",
         "type": "Indigenous-led",
         "topics": [
-          "Northeastern California",
-          "Tribal government"
+          "History and community"
         ],
-        "annotation": "The Rancheria manages its own wetland and environmental programs alongside housing, social services and a Tribal court.",
-        "contentReviewScope": "The Rancheria manages its own wetland and environmental programs alongside housing, social services and a Tribal court.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "annotation": "The Rancheria dates its formation to 1914 and explains its 1954 census roll, ancestral lands and government programs.",
+        "contentReviewScope": "The Rancheria dates its formation to 1914 and explains its 1954 census roll, ancestral lands and government programs.",
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       },
       {
         "id": "ca-cedarville-rancheria-california-2-20261212",
@@ -157703,6 +157737,83 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-cedarville-rancheria-california-cedarcourt",
+        "type": "Indigenous-led",
+        "publisher": "Native American Rights Fund, National Indian Law Library",
+        "title": "Knighton v. Cedarville Rancheria of Northern Paiute Indians",
+        "url": "https://www.narf.org/nill/bulletins/federal/documents/knighton_v_cedarville_rancheria.html",
+        "annotation": "Publishes the 2017 court opinion that names the Tribe and describes its Tribal Court and a dispute over that court’s civil jurisdiction.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Publishes the 2017 court opinion that names the Tribe and describes its Tribal Court and a dispute over that court’s civil jurisdiction.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-cedarville-rancheria-california-cedarmap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "Cedarville and Surprise Valley — 1990 provisional edition",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/CA/24000/CA_Cedarville_289092_1990_24000_geo.pdf",
+        "annotation": "The provisional Cedarville sheet names the town and the Cedarville Rancheria and shows the valley floor east of the Warner Mountains.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The provisional Cedarville sheet names the town and the Cedarville Rancheria and shows the valley floor east of the Warner Mountains.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-cedarville-rancheria-california-cedarphoto",
+        "type": "Museum / archive",
+        "publisher": "U.S. Bureau of Land Management",
+        "title": "Surprise Valley Barrel Springs Backcountry Byway",
+        "url": "https://commons.wikimedia.org/wiki/File:-mypubliclandsroadtrip_2016-_Take_the_Backroads,_Surprise_Valley_Barrel_Springs_(27584164543).jpg",
+        "annotation": "Claude Singleton’s public-domain BLM photograph shows the Surprise Valley landscape on the byway near Cedarville.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Claude Singleton’s public-domain BLM photograph shows the Surprise Valley landscape on the byway near Cedarville.",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-cedarville-rancheria-california-cedarnill",
+        "type": "Indigenous-led",
+        "publisher": "Native American Rights Fund, National Indian Law Library",
+        "title": "Cedarville Rancheria, California — Tribal Law",
+        "url": "https://nill.narf.org/tribes/cedarville.html",
+        "annotation": "A reference for the Rancheria’s Tribal law and governmental identity.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "A reference for the Rancheria’s Tribal law and governmental identity.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-cedarville-rancheria-california-cedarlanguage",
+        "type": "Academic / reference",
+        "publisher": "University of California, Santa Cruz",
+        "title": "Northern Paiute Language Project",
+        "url": "https://paiute.ucsc.edu/",
+        "annotation": "A regional language project from which readers can reach the recorded speakers and public materials developed in collaboration with Northern Paiute communities.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "A regional language project from which readers can reach the recorded speakers and public materials developed in collaboration with Northern Paiute communities.",
+        "countsTowardMinimum": true
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -157719,12 +157830,17 @@
     ],
     "searchTerms": [
       "Alturas",
-      "Modoc County"
+      "Modoc County",
+      "Northern Paiute",
+      "Surprise Valley",
+      "Cedarville",
+      "Warner Mountains"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "alturas-indian-rancheria-california",
-      "fort-bidwell-indian-community-of-the-fort-bidwell-reservation-of-california"
+      "fort-bidwell-indian-community-of-the-fort-bidwell-reservation-of-california",
+      "paiute"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -157733,9 +157849,10 @@
     },
     "overviewSourceIds": [
       "ca-cedarville-rancheria-california-1-20261212",
-      "ca-cedarville-rancheria-california-2-20261212",
-      "ca-cedarville-rancheria-california-3-20261212"
-    ]
+      "d3-cedarville-rancheria-california-cedarcourt",
+      "d3-cedarville-rancheria-california-cedarnill"
+    ],
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Chemehuevi Indian Tribe of the Chemehuevi Reservation, California",
@@ -159100,8 +159217,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal government",
     "region": "Eastern California",
-    "overview": "The Fort Independence Indian Community identifies itself as Paiute and describes Inyo County in eastern California as home.",
-    "relationshipNote": "The Fort Independence Indian Community identifies itself as Paiute and describes Inyo County in eastern California as home.",
+    "overview": "The Fort Independence Indian Community is a Paiute nation at Oak Creek in Payahuunadü, the Owens Valley. Its account of sovereignty, historic preservation and land and water stewardship connects a long Paiute presence in the valley with its work today.",
+    "relationshipNote": "The Tribe’s reservation is near the town of Independence, where Camp Independence was a U.S. military post. Those places appear separately in historical records.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -159115,6 +159232,40 @@
           "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-2-20261212",
           "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-3-20261212"
         ]
+      },
+      {
+        "title": "The reservation in Payahuunadü",
+        "text": "The Fort Independence Indian Community is a sovereign Paiute nation in Inyo County. Its 2024 plan dates the establishment of the reservation to 1915. The reservation is north of the town of Independence in Payahuunadü, the Owens Valley. The valley lies between the Sierra Nevada and the Inyo Mountains, with tributaries flowing from the mountains to the valley floor. The survey sheet places the reservation and Oak Creek in this setting.",
+        "sourceIds": [
+          "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-1-20261212",
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortplan",
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortmap",
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortwater"
+        ],
+        "imageIds": [
+          "d3-fort-independence-1982"
+        ]
+      },
+      {
+        "title": "Water knowledge, removal and return",
+        "text": "Paiute people in the valley distributed water through systems that supported native food plants as well as settlement. The National Park Service describes the U.S. Army’s 1863 forced march of Owens Valley Paiute people to Fort Tejon and how families later returned. The Owens Valley Indian Water Commission traces a further loss of control over land and water as outside settlement and water exports transformed the valley. Its history provides a regional account of the changes that shaped communities including Fort Independence.",
+        "sourceIds": [
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortwater",
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortnps",
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortphoto"
+        ],
+        "imageIds": [
+          "d3-fort-owens-valley-williamson"
+        ]
+      },
+      {
+        "title": "Cultural and environmental responsibilities today",
+        "text": "The Tribe maintains a Tribal Historic Preservation Office to oversee cultural resources and take part in consultation. It also runs environmental programs and public enterprises at Oak Creek. The 2024 climate plan describes the Tribe’s decisions about energy, air quality and local infrastructure. Its priorities show how community services and stewardship guide the work of tribal government.",
+        "sourceIds": [
+          "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-1-20261212",
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortplan",
+          "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortthpo"
+        ]
       }
     ],
     "sources": [
@@ -159122,17 +159273,17 @@
         "id": "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-1-20261212",
         "title": "Fort Independence Indian Reservation",
         "url": "https://fortindependence.com/",
-        "publisher": "Fort Independence Indian Community of Paiute Indians of the Fort Independence Reservation, California",
+        "publisher": "Fort Independence Indian Community",
         "type": "Indigenous-led",
         "topics": [
-          "Eastern California",
-          "Tribal government"
+          "History and community"
         ],
-        "annotation": "The Tribe shares information about its government, historic preservation office and family services in Independence.",
-        "contentReviewScope": "The Tribe shares information about its government, historic preservation office and family services in Independence.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "annotation": "The Tribe describes its Paiute identity, sovereignty and public programs for citizens on and off the reservation.",
+        "contentReviewScope": "The Tribe describes its Paiute identity, sovereignty and public programs for citizens on and off the reservation.",
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       },
       {
         "id": "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-2-20261212",
@@ -159165,6 +159316,99 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortplan",
+        "type": "Indigenous-led",
+        "publisher": "Fort Independence Indian Community",
+        "title": "Fort Independence Indian Reservation Priority Climate Action Plan",
+        "url": "https://www.epa.gov/system/files/documents/2024-04/fort-independence-indian-community-pcap.pdf#page=5",
+        "annotation": "The Tribe’s 2024 plan, hosted by EPA, dates the establishment of the reservation and describes its geography, economic enterprises and environmental priorities.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Tribe’s 2024 plan, hosted by EPA, dates the establishment of the reservation and describes its geography, economic enterprises and environmental priorities.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortmap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "The Fort Independence Reservation and Oak Creek — 1982 survey edition",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/CA/24000/CA_Independence_291537_1982_24000_geo.pdf",
+        "annotation": "The Independence sheet marks the Fort Independence Indian Reservation, Oak Creek and the Owens River. The reservation outline reflects the map edition.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Independence sheet marks the Fort Independence Indian Reservation, Oak Creek and the Owens River. The reservation outline reflects the map edition.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortwater",
+        "type": "Indigenous-led",
+        "publisher": "Owens Valley Indian Water Commission",
+        "title": "Water and Land History",
+        "url": "https://www.oviwc.org/water-land-history",
+        "annotation": "A tribal consortium explains Payahuunadü, historic irrigation, land loss and the effects of Los Angeles water exports.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "A tribal consortium explains Payahuunadü, historic irrigation, land loss and the effects of Los Angeles water exports.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortnps",
+        "type": "Government",
+        "publisher": "National Park Service",
+        "title": "Owens Valley Paiute",
+        "url": "https://www.nps.gov/manz/learn/historyculture/owens-valley-paiute.htm",
+        "annotation": "Manzanar’s interpretation explains regional Paiute water knowledge, the 1863 forced march to Fort Tejon and families’ return.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Manzanar’s interpretation explains regional Paiute water knowledge, the 1863 forced march to Fort Tejon and families’ return.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortphoto",
+        "type": "Museum / archive",
+        "publisher": "Daniel Mayer via Wikimedia Commons",
+        "title": "Mount Williamson from Manzanar",
+        "url": "https://commons.wikimedia.org/wiki/File:Mount_Williamson_from_Manzanar.jpg",
+        "annotation": "A 2009 photograph of the Sierra Nevada from the Owens Valley with attribution and CC BY-SA 3.0 documented in the file record.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "A 2009 photograph of the Sierra Nevada from the Owens Valley with attribution and CC BY-SA 3.0 documented in the file record.",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortthpo",
+        "type": "Indigenous-led",
+        "publisher": "Fort Independence Indian Community",
+        "title": "Tribal Historic Preservation Office",
+        "url": "https://fortindependence.com/thpo/",
+        "annotation": "The Tribe describes its preservation office and responsibilities for cultural resources.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Tribe describes its preservation office and responsibilities for cultural resources.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -159180,7 +159424,11 @@
       }
     ],
     "searchTerms": [
-      "Owens Valley"
+      "Owens Valley",
+      "Fort Independence Paiute",
+      "Fort Independence Indian Reservation",
+      "Payahuunadü",
+      "Oak Creek"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
@@ -159195,9 +159443,11 @@
     },
     "overviewSourceIds": [
       "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-1-20261212",
-      "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-2-20261212",
-      "ca-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-3-20261212"
-    ]
+      "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortplan",
+      "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortwater",
+      "d3-fort-independence-indian-community-of-paiute-indians-of-the-fort-independence-reservation-california-fortthpo"
+    ],
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Grindstone Indian Rancheria of Wintun-Wailaki Indians of California",
@@ -177724,7 +177974,7 @@
     "compiledAt": "2026-10-26",
     "kind": "Named Alaska Native tribal community / government",
     "region": "Alaska",
-    "overview": "Chickaloon Native Village, Nay’dini’aa Na’ Kayax, describes itself as an Ahtna Athabascan Tribe in Southcentral Alaska. Its own brief history and account of the Ya Ne Dah Ah school connect political rebuilding with language and cultural education. These public accounts offer a focused introduction to community priorities and historical change.",
+    "overview": "Chickaloon Native Village, Nay’dini’aa Na’ Kayax, is an Ahtna Tribe in Southcentral Alaska. Its elders rebuilt the Traditional Council in 1973. The Tribe’s school, community archive and restoration work bring Ahtna language, family history and the land into daily life.",
     "relationshipNote": "An individually named Alaska Native tribal-community/government route, retained separately from broader people and language collections. This identification-only check does not establish ethnicity, constituent peoples, descent or membership from the name; fuller relationships and history remain queued.",
     "researchStatus": "source-guide",
     "entryStage": "reviewed-starting-guide",
@@ -177743,6 +177993,37 @@
         "text": "The Tribe’s school history credits Katherine (Wickersham) Wade with founding Ya Ne Dah Ah Dats’ehwdeldiixden in 1992. It explains that she began with a summer school at home and wanted children to develop a strong cultural identity through Ahtna language and learning. The account describes a curriculum combining Ahtna language and culture with academic standards and states an aim to increase daily Ahtna use and mentor future teachers. These are the school’s published purposes and methods; the page does not establish present enrollment or measure language revitalization outcomes.",
         "sourceIds": [
           "s15-chickaloon-school"
+        ]
+      },
+      {
+        "title": "Council rebuilding and the federal record",
+        "text": "The Tribe dates the rebuilding of its Traditional Council by Elders to 1973. A November 1982 preliminary Bureau of Indian Affairs list named Chickaloon Village among the Alaska entities prioritized for federal funding and services. The October 1993 and January 2026 lists use the name Chickaloon Native Village. These federal records document changes in how the government was listed. The Tribe’s account explains what the Elders intended to accomplish through organizing in 1973.",
+        "sourceIds": [
+          "s15-chickaloon-history",
+          "d3-chickaloon-native-village-chick82",
+          "d3-chickaloon-native-village-chick93",
+          "ak-chickaloon-native-village-3-20261212"
+        ]
+      },
+      {
+        "title": "A community archive on the Tribe’s terms",
+        "text": "The Tribe’s public history records Larraine Wade telling stories to children at culture camp in 2018. In the Anchorage Museum’s 2024 account, tribal staff describe working with archivists to identify relatives and recover access to photographs taken away from the community. The Village uses its own database to give families and other Ahtna people access within rules they help decide. The federal grant documents part of the work of sustaining that archive.",
+        "sourceIds": [
+          "d3-chickaloon-native-village-chickintro",
+          "d3-chickaloon-native-village-chickarchive",
+          "d3-chickaloon-native-village-chickneh"
+        ]
+      },
+      {
+        "title": "Repairing Moose Creek",
+        "text": "The school history gives the Ahtna name of nearby Moose Creek, Tsidek’etna’, and explains why language and place belong together. The Council leads a public fish-passage project there to restore areas damaged by mines and a railroad. The project’s published goals include reconnecting the floodplain and enabling salmon to reach more habitat. The photograph shows fieldwork that helps locate places where the old railroad changed the creek.",
+        "sourceIds": [
+          "d3-chickaloon-native-village-chickfws",
+          "d3-chickaloon-native-village-chickbridge",
+          "s15-chickaloon-school"
+        ],
+        "imageIds": [
+          "d3-moose-creek-rail-bridge"
         ]
       }
     ],
@@ -177834,6 +178115,113 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-chickaloon-native-village-chick82",
+        "type": "Government",
+        "publisher": "Bureau of Indian Affairs",
+        "title": "Preliminary List of Native Entities in Alaska, November 1982",
+        "url": "https://www.govinfo.gov/content/pkg/FR-1982-11-24/pdf/FR-1982-11-24.pdf#page=186",
+        "annotation": "Printed page 53134 lists Chickaloon Village among the entities given priority for Bureau of Indian Affairs funding and services. The notice calls the Alaska list preliminary.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Printed page 53134 lists Chickaloon Village among the entities given priority for Bureau of Indian Affairs funding and services. The notice calls the Alaska list preliminary.",
+        "countsTowardMinimum": true,
+        "accessNotes": "The complete preliminary Alaska list and the notice heading were checked in the indexed official scan."
+      },
+      {
+        "id": "d3-chickaloon-native-village-chick93",
+        "type": "Government",
+        "publisher": "Bureau of Indian Affairs",
+        "title": "Indian Entities Recognized and Eligible to Receive Services, October 1993",
+        "url": "https://archives.federalregister.gov/issue_slice/1993/10/21/54362-54370.pdf#page=8",
+        "annotation": "The Alaska list on printed page 54369 includes Chickaloon Native Village under that name by October 21, 1993.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Alaska list on printed page 54369 includes Chickaloon Native Village under that name by October 21, 1993.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-chickaloon-native-village-chickintro",
+        "type": "Indigenous-led",
+        "publisher": "Chickaloon Village Traditional Council",
+        "title": "Nay’dini’aa Na’ Kayax History — Introduction",
+        "url": "https://www.chickaloon.org/introduction/",
+        "annotation": "The Tribe explains why it tells its own history and includes a 2018 record of Larraine Wade sharing stories at culture camp.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Tribe explains why it tells its own history and includes a 2018 record of Larraine Wade sharing stories at culture camp.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-chickaloon-native-village-chickarchive",
+        "type": "Museum / archive",
+        "publisher": "Anchorage Museum",
+        "title": "Working Together to Virtually Repatriate Chickaloon’s Tribal Images and Cultural Materials",
+        "url": "https://www.anchoragemuseum.org/about-us/stories-and-voices/anchorage-museum-blog/2024/working-together-to-virtually-repatriate-chickaloon-s-tribal-images-and-cultural-materials/",
+        "annotation": "Selena Ortega, Lisa Wade and Angela Wade describe identifying family photographs and gaining greater control over access and use.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Selena Ortega, Lisa Wade and Angela Wade describe identifying family photographs and gaining greater control over access and use.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-chickaloon-native-village-chickneh",
+        "type": "Government",
+        "publisher": "National Endowment for the Humanities",
+        "title": "Chickaloon Village Traditional Council grant PW-290630-23",
+        "url": "https://awardsearch.neh.gov/AwardDetail.aspx?gn=PW-290630-23",
+        "annotation": "The federal grant abstract documents the Council’s archive work and partnership.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The federal grant abstract documents the Council’s archive work and partnership.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-chickaloon-native-village-chickfws",
+        "type": "Government",
+        "publisher": "U.S. Fish and Wildlife Service",
+        "title": "Upper Moose Creek Watershed Fish Passage Project",
+        "url": "https://www.fws.gov/project/upper-moose-creek-watershed-fish-passage-project",
+        "annotation": "The agency describes the effects of mines and railroad construction on the watershed and identifies the Council as project lead. Project goals are distinguished from results.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The agency describes the effects of mines and railroad construction on the watershed and identifies the Council as project lead. Project goals are distinguished from results.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-chickaloon-native-village-chickbridge",
+        "type": "Museum / archive",
+        "publisher": "U.S. Fish and Wildlife Service",
+        "title": "Moose Creek Bridge, Alaska",
+        "url": "https://www.fws.gov/media/moose-creek-bridge-alaska",
+        "annotation": "Mary Price’s public-domain photograph identifies Chickaloon fish biologist Brian Winnestaffer surveying a former railroad crossing.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Mary Price’s public-domain photograph identifies Chickaloon fish biologist Brian Winnestaffer surveying a former railroad crossing.",
+        "countsTowardMinimum": false
       }
     ],
     "identityVerifiedAt": "2026-10-26",
@@ -177852,11 +178240,6 @@
     "relatedProfileSlugs": [
       "chickaloon"
     ],
-    "researchGaps": [
-      "A focused starting guide, with two reviewed community works; it is not a comprehensive history.",
-      "The brief history’s recognition-date sentence was not used to reconstruct legal chronology.",
-      "Additional public oral histories, authored scholarship and dated program reports remain to be reviewed; restricted archive materials were not accessed."
-    ],
     "initialAdequacy": {
       "status": "Still unfinished",
       "reviewedAt": "2026-11-02",
@@ -177869,9 +178252,11 @@
     },
     "overviewSourceIds": [
       "s15-chickaloon-history",
-      "s15-chickaloon-school"
+      "s15-chickaloon-school",
+      "d3-chickaloon-native-village-chickarchive",
+      "d3-chickaloon-native-village-chickfws"
     ],
-    "reviewedAt": "2026-11-02",
+    "reviewedAt": "2026-12-15",
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
     "startingGuide": {
@@ -193661,8 +194046,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal government or community",
     "region": "Alaska",
-    "overview": "A portage connected Kanatak to Becharof Lake. An 1890 census entry is one of the written records of the village on this route.",
-    "relationshipNote": "The local history describes Kanatak. The place name alone does not establish citizenship or the extent of Tribal lands.",
+    "overview": "The Native Tribe of Kanatak is an Alutiiq Tribal community with roots at Portage Bay on the Alaska Peninsula. Its public history records seasonal travel and family life before and after the oil boom, including continued ties to the old village after families moved.",
+    "relationshipNote": "The Tribe and the historic place at Portage Bay have related Atlas entries.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -193673,6 +194058,41 @@
         "text": "The Alaska section of the January 30, 2026 notice lists “Native Village of Kanatak”.",
         "sourceIds": [
           "ak-native-village-of-kanatak-1-20261212"
+        ]
+      },
+      {
+        "title": "Portage Bay and the routes inland",
+        "text": "The historic village of Kanatak stood at the head of Portage Bay in the Gulf of Alaska. In her account for the Tribe, Marlane Shanigan remembers Alutiiq and Russian Orthodox family life and seasonal travel across the Alaska Peninsula. Families moved between the coastal village and places such as Becharof Lake and Egegik to fish, hunt and visit relatives. The Alutiiq Museum places these connections in a wider network of Sugpiaq and Alutiiq communities.",
+        "sourceIds": [
+          "d3-native-village-of-kanatak-kanstory",
+          "d3-native-village-of-kanatak-kanhistory",
+          "d3-native-village-of-kanatak-kanlanguage",
+          "d3-native-village-of-kanatak-kanmap"
+        ],
+        "imageIds": [
+          "d3-kanatak-ugashik-c1"
+        ]
+      },
+      {
+        "title": "Oil exploration and life after the boom",
+        "text": "Drilling equipment arrived by steamer in 1922 and oil exploration brought a sudden influx of workers, stores and building activity. Prospectors left after the industry failed to establish commercial production. Shanigan remembers her family shifting its winter home to Egegik in 1954, a departure from its usual summer fishing trips there. She also recounts families returning across the mountains and by boat or plane as visits to the old village grew less frequent.",
+        "sourceIds": [
+          "d3-native-village-of-kanatak-kanstory",
+          "d3-native-village-of-kanatak-kanoil",
+          "d3-native-village-of-kanatak-kanhistory"
+        ]
+      },
+      {
+        "title": "Tribal continuity across communities",
+        "text": "Kanatak remains a federally recognized Tribe. The Bristol Bay Native Association includes the Tribal council in its directory, while the Tribe’s own public site records family history and cultural priorities. Shanigan names the ties that carried Kanatak through the decline of the settlement. In her account, the fishing routes and memories of families living elsewhere continued to connect them to this place.",
+        "sourceIds": [
+          "d3-native-village-of-kanatak-kanstory",
+          "ak-native-village-of-kanatak-2-20261212",
+          "d3-native-village-of-kanatak-kanassoc",
+          "d3-native-village-of-kanatak-kanlake"
+        ],
+        "imageIds": [
+          "d3-kanatak-becharof-peulik"
         ]
       }
     ],
@@ -193697,17 +194117,17 @@
         "id": "ak-native-village-of-kanatak-2-20261212",
         "title": "Native Tribe of Kanatak",
         "url": "https://www.kanatak.com/",
-        "publisher": "kanatak.com",
+        "publisher": "Native Tribe of Kanatak",
         "type": "Indigenous-led",
         "topics": [
-          "Alaska",
-          "Tribal government or community"
+          "History and community"
         ],
-        "annotation": "Follow this local or regional source for another perspective on Kanatak.",
-        "contentReviewScope": "Follow this local or regional source for another perspective on Kanatak.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "annotation": "The Tribe’s public site describes its mission of maintaining culture, links public records and posts a contact route.",
+        "contentReviewScope": "The Tribe’s public site describes its mission of maintaining culture, links public records and posts a contact route.",
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       },
       {
         "id": "ak-native-village-of-kanatak-3-20261212",
@@ -193723,6 +194143,114 @@
         "contentReviewScope": "Read the CommunityHistory field for the state’s account of Kanatak. The record dates to 2018 and uses the terminology of its sources.",
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-native-village-of-kanatak-kanstory",
+        "type": "Indigenous-led",
+        "publisher": "Native Tribe of Kanatak",
+        "title": "Marlane Shanigan’s history of Kanatak",
+        "url": "https://www.kanatak.com/about.html",
+        "annotation": "Shanigan relates her family’s seasonal travel, the 1954 winter move and continued connections to Kanatak after the oil industry left.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Shanigan relates her family’s seasonal travel, the 1954 winter move and continued connections to Kanatak after the oil industry left.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-native-village-of-kanatak-kanhistory",
+        "type": "Government",
+        "publisher": "National Park Service",
+        "title": "Beyond the Moon Crater Myth — A New History of the Aniakchak Landscape",
+        "url": "https://irma.nps.gov/DataStore/FileSource/Get/2185846?filename=Ringsmuth2007_MoonCrater.pdf#page=161",
+        "annotation": "Katherine Johnson Ringsmuth reconstructs the Cold Bay district’s oil exploration, salmon fishing, cross-peninsula ties and families’ continued connection to Becharof Lake.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Katherine Johnson Ringsmuth reconstructs the Cold Bay district’s oil exploration, salmon fishing, cross-peninsula ties and families’ continued connection to Becharof Lake.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-native-village-of-kanatak-kanlanguage",
+        "type": "Indigenous-led",
+        "publisher": "Alutiiq Museum",
+        "title": "Alaska Peninsula People",
+        "url": "https://alutiiqmuseum.org/collection/Detail/word/87",
+        "annotation": "The Alutiiq Museum describes the Alaska Peninsula’s Alutiiq communities and relationships across Kodiak and the peninsula.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Alutiiq Museum describes the Alaska Peninsula’s Alutiiq communities and relationships across Kodiak and the peninsula.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-native-village-of-kanatak-kanmap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "Kanatak and Portage Bay on the Alaska Peninsula — 1951, minor revision 1975",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Ugashik%20C-1_360109_1951_63360_geo.pdf",
+        "annotation": "The Ugashik C-1 sheet depicts the head of Portage Bay and the mountains around the historic village of Kanatak.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Ugashik C-1 sheet depicts the head of Portage Bay and the mountains around the historic village of Kanatak.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-native-village-of-kanatak-kanoil",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey",
+        "title": "The Cold Bay–Chignik District, 1922 field report",
+        "url": "https://pubs.usgs.gov/bul/0755d/report.pdf#page=15",
+        "annotation": "The federal geologists record the August 1922 arrival of drilling equipment and the influx of oil workers at the head of Portage Bay.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The federal geologists record the August 1922 arrival of drilling equipment and the influx of oil workers at the head of Portage Bay.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-native-village-of-kanatak-kanassoc",
+        "type": "Indigenous-led",
+        "publisher": "Bristol Bay Native Association",
+        "title": "Tribal Council List",
+        "url": "https://bbna.com/our-communities/tribal-councils/tribal-council-list/",
+        "annotation": "The regional nonprofit’s current directory lists the Native Tribe of Kanatak as a member tribal council.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The regional nonprofit’s current directory lists the Native Tribe of Kanatak as a member tribal council.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-native-village-of-kanatak-kanlake",
+        "type": "Museum / archive",
+        "publisher": "U.S. Fish and Wildlife Service",
+        "title": "Becharof Lake and Mount Peulik",
+        "url": "https://www.fws.gov/media/becharof-lake-and-mount-peulik",
+        "annotation": "Federal image of Mount Peulik and Becharof Lake, a regional landscape connected to the travel described by Shanigan.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Federal image of Mount Peulik and Becharof Lake, a regional landscape connected to the travel described by Shanigan.",
         "countsTowardMinimum": false
       }
     ],
@@ -193740,11 +194268,17 @@
     ],
     "searchTerms": [
       "Kanatak",
-      "Native Village of Kanatak"
+      "Native Village of Kanatak",
+      "Kanatak Tribal Council",
+      "Native Tribe of Kanatak",
+      "Portage Bay",
+      "Becharof Lake",
+      "Cold Bay District"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
-      "kanatak"
+      "kanatak",
+      "egegik"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -193752,9 +194286,11 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ak-native-village-of-kanatak-3-20261212"
+      "d3-native-village-of-kanatak-kanstory",
+      "d3-native-village-of-kanatak-kanhistory",
+      "d3-native-village-of-kanatak-kanassoc"
     ],
-    "readingPrompt": "Compare the account of Kanatak from kanatak.com with the state history. Which names and events does each source emphasize?"
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Native Village of Karluk",
@@ -214115,8 +214651,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal government",
     "region": "North Coast of California",
-    "overview": "The Hopland Band of Pomo Indians is based in Hopland, in the Russian River valley of Mendocino County.",
-    "relationshipNote": "The Hopland Band of Pomo Indians is based in Hopland, in the Russian River valley of Mendocino County. The federal directory lists the Tribe in Hopland, California.",
+    "overview": "The Hopland Band of Pomo Indians identifies its people as Sho-Ka-Wah, a Central Pomo name rooted in the Russian River and Sanel Valley. The Band’s history connects the village of Shanel, basketry, trade and ceremony with a continuing responsibility to care for the valley.",
+    "relationshipNote": "The Band’s history connects the present reservation to the village of Shanel and the old rancheria.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -214129,6 +214665,38 @@
           "ca-hopland-band-of-pomo-indians-california-1-20261212",
           "ca-hopland-band-of-pomo-indians-california-2-20261212",
           "ca-hopland-band-of-pomo-indians-california-3-20261212"
+        ]
+      },
+      {
+        "title": "Sho-Ka-Wah, Shanel and the Russian River",
+        "text": "The Band identifies its traditional home as the Sanel Valley and surrounding parts of what is now southeastern Mendocino County. In Central Pomo, the people call themselves Sho-Ka-Wah, referring to the east side of the river. The Band identifies Shanel as its principal village and describes its assembly houses and leaders. The USGS sheet shows the valley, modern Hopland and the Russian River’s course through the area.",
+        "sourceIds": [
+          "d3-hopland-band-of-pomo-indians-california-hophistory",
+          "d3-hopland-band-of-pomo-indians-california-hopmap"
+        ],
+        "imageIds": [
+          "d3-hopland-sanel-1960"
+        ]
+      },
+      {
+        "title": "Acorns, basket weaving and exchange",
+        "text": "The Band describes processing acorns for food, fishing the Russian River and its tributaries, and gathering sedge roots for basketry. It records baskets made for fishing and trapping and clamshell beads made for exchange with other communities. Its history describes gatherings at Shanel that brought trade and games together. The Smithsonian holds a 1952 basket by Susie Billy, who is identified in the object record as Hopland Band Pomo and Kashaya Pomo. She used willow, sedge root, bulrush root and dyes.",
+        "sourceIds": [
+          "d3-hopland-band-of-pomo-indians-california-hophistory",
+          "d3-hopland-band-of-pomo-indians-california-hopbasket"
+        ]
+      },
+      {
+        "title": "Displacement, ceremony and present-day governance",
+        "text": "The Band’s history describes dispossession following Spanish, Mexican and American expansion and a move from the old rancheria to the present reservation east of town. The same account describes the roundhouse as a place of ceremony and assembly and speaks of a revival of dance traditions. The Band publishes its constitution and government information and documents work on water, cultural resources, and the voices of elders. Its public account of Frog Woman Rock gives readers a Tribal source for the place’s name and cultural meaning.",
+        "sourceIds": [
+          "d3-hopland-band-of-pomo-indians-california-hophistory",
+          "d3-hopland-band-of-pomo-indians-california-hoptribe",
+          "d3-hopland-band-of-pomo-indians-california-hopnill",
+          "d3-hopland-band-of-pomo-indians-california-hopriver"
+        ],
+        "imageIds": [
+          "d3-hopland-russian-river-2022"
         ]
       }
     ],
@@ -214180,6 +214748,100 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-hopland-band-of-pomo-indians-california-hophistory",
+        "type": "Indigenous-led",
+        "publisher": "Hopland Band of Pomo Indians",
+        "title": "About the Hopland Band of Pomo Indians",
+        "url": "https://www.hbpi.gov/getpage.php?name=About_Us",
+        "annotation": "The Band’s account explains Sho-Ka-Wah, Shanel, food and river practices, basketry, ceremony, trade, displacement and resettlement.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Band’s account explains Sho-Ka-Wah, Shanel, food and river practices, basketry, ceremony, trade, displacement and resettlement.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-hopland-band-of-pomo-indians-california-hopmap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "The Russian River and the Hopland area — 1960, USGS file copy stamped 1962",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/CA/24000/CA_Hopland_291423_1960_24000_geo.pdf",
+        "annotation": "The Hopland sheet marks Hopland and the Russian River in the Sanel Valley described in the Band’s history.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Hopland sheet marks Hopland and the Russian River in the Sanel Valley described in the Band’s history.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-hopland-band-of-pomo-indians-california-hopbasket",
+        "type": "Museum / archive",
+        "publisher": "Smithsonian National Museum of the American Indian",
+        "title": "Basket by Susie Billy, catalog 26/1332",
+        "url": "https://americanindian.si.edu/collections-search/object/NMAI_277429",
+        "annotation": "Identifies the weaver as Hopland Band Pomo and Kashaya Pomo and records the basket’s connection to Hopland.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Identifies the weaver as Hopland Band Pomo and Kashaya Pomo and records the basket’s connection to Hopland.",
+        "countsTowardMinimum": true,
+        "accessNotes": "The Smithsonian’s indexed record was read in full. The record links the museum photograph under its usage terms."
+      },
+      {
+        "id": "d3-hopland-band-of-pomo-indians-california-hoptribe",
+        "type": "Indigenous-led",
+        "publisher": "Hopland Band of Pomo Indians",
+        "title": "Hopland Band of Pomo Indians",
+        "url": "https://www.hbpi.gov/",
+        "annotation": "The Band describes public culture and government programs and links to its accounts of Frog Woman Rock and elder interviews.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Band describes public culture and government programs and links to its accounts of Frog Woman Rock and elder interviews.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-hopland-band-of-pomo-indians-california-hopnill",
+        "type": "Indigenous-led",
+        "publisher": "Native American Rights Fund, National Indian Law Library",
+        "title": "Hopland Band of Pomo Indians — Tribal Law",
+        "url": "https://nill.narf.org/tribes/hopland_pomo.html",
+        "annotation": "The library points to the Band’s constitution and additional records.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The library points to the Band’s constitution and additional records.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-hopland-band-of-pomo-indians-california-hopriver",
+        "type": "Museum / archive",
+        "publisher": "Pi.1415926535 via Wikimedia Commons",
+        "title": "U.S. 101 bridge over the Russian River near Hopland",
+        "url": "https://commons.wikimedia.org/wiki/File:US_101_bridge_over_the_Russian_River_near_Hopland,_July_2022.JPG",
+        "annotation": "The photographer identifies the modern bridge and publishes the photograph under CC BY-SA 4.0.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The photographer identifies the modern bridge and publishes the photograph under CC BY-SA 4.0.",
+        "countsTowardMinimum": false
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -214195,12 +214857,19 @@
       }
     ],
     "searchTerms": [
-      "Hopland"
+      "Hopland",
+      "Sho-Ka-Wah",
+      "Shanel",
+      "Sanel Valley",
+      "Central Pomo",
+      "Russian River",
+      "Susie Billy"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "pomo",
-      "pinoleville-pomo-nation-california"
+      "pinoleville-pomo-nation-california",
+      "potter-valley-tribe-california"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -214208,10 +214877,11 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ca-hopland-band-of-pomo-indians-california-1-20261212",
-      "ca-hopland-band-of-pomo-indians-california-2-20261212",
-      "ca-hopland-band-of-pomo-indians-california-3-20261212"
-    ]
+      "d3-hopland-band-of-pomo-indians-california-hophistory",
+      "d3-hopland-band-of-pomo-indians-california-hoptribe",
+      "d3-hopland-band-of-pomo-indians-california-hopbasket"
+    ],
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Inaja Band of Diegueno Mission Indians of the Inaja and Cosmit Reservation, California",
@@ -254713,10 +255383,10 @@
     "originalId": null,
     "added": true,
     "compiledAt": "2026-12-12",
-    "kind": "Tribal council or organization",
+    "kind": "Tribal government",
     "region": "Alaska",
-    "overview": "Older English-language records sometimes call the Hän village “Johnny’s” after a local leader. That name can help readers distinguish references to the village from accounts of the mining camp.",
-    "relationshipNote": "The local history describes Eagle Village. The place name alone does not establish citizenship or the extent of Tribal lands.",
+    "overview": "The Eagle IRA Council is the Tribal government of the Native Village of Eagle, a Hän community on the upper Yukon. The 2009 ice jam forced families to rebuild on higher ground. They continue to share ties through the Hän language, fishing and life along the river.",
+    "relationshipNote": "Eagle Village and the neighboring City of Eagle have distinct governments and histories. The tribal council serves the Native Village of Eagle.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -254745,14 +255415,14 @@
         "publisher": "Tanana Chiefs Conference",
         "type": "Indigenous-led",
         "topics": [
-          "Alaska",
-          "Tribal council or organization"
+          "History and community"
         ],
-        "annotation": "Follow this local or regional source for another perspective on Eagle Village.",
-        "contentReviewScope": "Follow this local or regional source for another perspective on Eagle Village.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "annotation": "The consortium identifies the Native Village of Eagle, Eagle Village’s position and its historic relationships to the Yukon River and the neighboring city.",
+        "contentReviewScope": "The consortium identifies the Native Village of Eagle, Eagle Village’s position and its historic relationships to the Yukon River and the neighboring city.",
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       },
       {
         "id": "ak-eagle-ira-council-3-20261212",
@@ -254785,6 +255455,98 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-eagle-ira-council-eagleplan",
+        "type": "Indigenous-led",
+        "publisher": "Native Village of Eagle and Tanana Chiefs Conference",
+        "title": "Native Village of Eagle Economic Development & Community Plan",
+        "url": "https://www.tananachiefs.org/wp-content/uploads/2021/04/Native-Village-of-Eagle-Economic-Development-Community-Plan-2019-Final.pdf#page=20",
+        "annotation": "The 2019 community plan describes Hän language and culture, transportation, local governance, and village priorities following flooding.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The 2019 community plan describes Hän language and culture, transportation, local governance, and village priorities following flooding.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-eagle-ira-council-eaglemap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "Eagle and Eagle Village on the upper Yukon — 1957, minor revision 1977",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/250000/AK_Eagle_360834_1957_250000_geo.pdf",
+        "annotation": "The Eagle sheet marks Eagle and Eagle Village separately, close to the present Alaska–Yukon boundary. It shows the location of Eagle Village before the 2009 flood.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Eagle sheet marks Eagle and Eagle Village separately, close to the present Alaska–Yukon boundary. It shows the location of Eagle Village before the 2009 flood.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-eagle-ira-council-eaglehan",
+        "type": "Indigenous-led",
+        "publisher": "Yukon Native Language Centre",
+        "title": "About the Hän Language",
+        "url": "https://ynlc.ca/about-the-han-language/",
+        "annotation": "The Centre describes connections between speakers in Eagle and Dawson City and names language classes and gatherings.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Centre describes connections between speakers in Eagle and Dawson City and names language classes and gatherings.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-eagle-ira-council-eaglesubsistence",
+        "type": "Government",
+        "publisher": "Alaska Department of Fish and Game",
+        "title": "The Harvest and Use of Wild Resources in the Yukon Flats, Eagle section",
+        "url": "https://www.adfg.alaska.gov/techpap/TP398.pdf#page=117",
+        "annotation": "The Eagle section identifies Hän country and documents fishing, hunting, gathering and local uses in the study year.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Eagle section identifies Hän country and documents fishing, hunting, gathering and local uses in the study year.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-eagle-ira-council-eagleflood",
+        "type": "Government",
+        "publisher": "National Park Service",
+        "title": "Spring Breakup on the Yukon: What Happens When the Ice Stops",
+        "url": "https://www.nps.gov/articles/aps-18-1-9.htm",
+        "annotation": "The article explains spring ice jams and credits National Weather Service photographer Scott Lindsey’s May 5, 2009 image of old Eagle Village.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The article explains spring ice jams and credits National Weather Service photographer Scott Lindsey’s May 5, 2009 image of old Eagle Village.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-eagle-ira-council-eaglerecovery",
+        "type": "Reporting / interview",
+        "publisher": "KUAC Public Radio",
+        "title": "Four Years Later, Eagle Is Still Recovering from Historic Flood",
+        "url": "https://fm.kuac.org/life-in-alaska/2013-01-14/four-years-later-eagle-is-still-recovering-from-historic-flood",
+        "annotation": "Interviews with residents document the damage, village relocation and recovery as of January 2013.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Interviews with residents document the damage, village relocation and recovery as of January 2013.",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
@@ -254793,6 +255555,39 @@
         "text": "In 2018, Alaska’s transportation inventory recorded barge freight and a road connection for Eagle Village.",
         "sourceIds": [
           "ak-eagle-ira-council-4-20261212"
+        ]
+      },
+      {
+        "title": "The Native Village of Eagle on the Yukon",
+        "text": "The Eagle IRA Council serves the Native Village of Eagle, a Hän community on the upper Yukon near the Alaska–Yukon border. Tanana Chiefs Conference distinguishes Eagle Village from the neighboring City of Eagle, which grew as a mining and supply center. The town, river and international boundary can all be read on the historic sheet. The Village’s 2019 community plan is the better guide to the community’s geography after the 2009 flood.",
+        "sourceIds": [
+          "ak-eagle-ira-council-2-20261212",
+          "d3-eagle-ira-council-eagleplan",
+          "d3-eagle-ira-council-eaglemap"
+        ],
+        "imageIds": [
+          "d3-eagle-yukon-1957"
+        ]
+      },
+      {
+        "title": "Hän language and a river economy",
+        "text": "Hän speakers in Eagle and in the Dawson City area share a language that crosses the international border. The Yukon Native Language Centre describes language and song revival involving elders and relatives in both countries. Eagle’s community plan ties local culture to living along the river. A state subsistence study records how residents use salmon and other fish, moose, berries and other foods under changing access and harvest conditions.",
+        "sourceIds": [
+          "d3-eagle-ira-council-eaglehan",
+          "d3-eagle-ira-council-eagleplan",
+          "d3-eagle-ira-council-eaglesubsistence"
+        ]
+      },
+      {
+        "title": "The 2009 ice jam and relocation",
+        "text": "When river ice jammed during spring breakup in May 2009, water backed up and drove ice onto the banks. The flood devastated old Eagle Village. KUAC’s 2013 interviews document the work of starting again on higher ground and the different problems facing Eagle Village and the neighboring city. The Village’s later plan records goals for housing, access and community infrastructure after the move.",
+        "sourceIds": [
+          "d3-eagle-ira-council-eagleflood",
+          "d3-eagle-ira-council-eaglerecovery",
+          "d3-eagle-ira-council-eagleplan"
+        ],
+        "imageIds": [
+          "d3-eagle-village-ice-jam-2009"
         ]
       }
     ],
@@ -254809,11 +255604,16 @@
       }
     ],
     "searchTerms": [
-      "Eagle Village"
+      "Eagle Village",
+      "Native Village of Eagle",
+      "Hän",
+      "Han Kutchin",
+      "Yukon River"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
-      "native-village-of-eagle"
+      "native-village-of-eagle",
+      "trondek-hwechin"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -254821,9 +255621,12 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ak-eagle-ira-council-3-20261212"
+      "d3-eagle-ira-council-eagleplan",
+      "d3-eagle-ira-council-eaglehan",
+      "d3-eagle-ira-council-eagleflood",
+      "d3-eagle-ira-council-eaglerecovery"
     ],
-    "readingPrompt": "Compare the account of Eagle Village from Tanana Chiefs Conference with the state history. Which names and events does each source emphasize?"
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Louden Tribal Council",
@@ -259418,8 +260221,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Alaska Native community or place",
     "region": "Alaska",
-    "overview": "A trading post opened near present-day Dillingham in 1818. It drew visitors from the Kuskokwim, Cook Inlet and Alaska Peninsula as well as people living around Bristol Bay.",
-    "relationshipNote": "The local history describes Dillingham. The place name alone does not establish citizenship or the extent of Tribal lands.",
+    "overview": "Curyung is the Yup’ik name associated with Dillingham at the meeting of the Wood and Nushagak rivers. Salmon, work along the waterfront and family stories link Curyung to other Bristol Bay communities. The Curyung Tribal Council shares those stories through a community audio archive.",
+    "relationshipNote": "The Curyung Tribal Council has a separate entry. Public histories use Curyung for the community also known as Dillingham.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -259472,6 +260275,115 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-curyung-curybook",
+        "type": "Indigenous-led",
+        "publisher": "Bristol Bay Native Corporation",
+        "title": "Before Bristol Bay — Curyung",
+        "url": "https://www.bbnc.net/wp-content/uploads/2024/06/Before-Bristol-Bay-Book.pdf#page=13",
+        "annotation": "A contribution from Curyung Tribal Administrator Courtenay Carty gives the meaning of the Yup’ik place name and explains geography and community history.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "A contribution from Curyung Tribal Administrator Courtenay Carty gives the meaning of the Yup’ik place name and explains geography and community history.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-curyung-curymap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "Dillingham, the Wood River and the Nushagak — 1954, minor revision 1973",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/250000/AK_Dillingham_361768_1954_250000_geo.pdf",
+        "annotation": "The Dillingham sheet shows the confluence beside Dillingham and nearby places including Kanakanak near the head of Nushagak Bay.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Dillingham sheet shows the confluence beside Dillingham and nearby places including Kanakanak near the head of Nushagak Bay.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-curyung-curyfish",
+        "type": "Other / see annotation",
+        "publisher": "Bristol Bay oral history and StoryMaps project",
+        "title": "A Way of Life — Bristol Bay’s Salmon Fisheries",
+        "url": "https://storymaps.arcgis.com/stories/94091df4896f4eca9fee3bc293e56388",
+        "annotation": "The Dillingham and Clark’s Point chapters describe canneries and feature firsthand accounts of fishing in Bristol Bay.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Dillingham and Clark’s Point chapters describe canneries and feature firsthand accounts of fishing in Bristol Bay.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-curyung-curybridge",
+        "type": "Indigenous-led",
+        "publisher": "Curyung Tribal Council",
+        "title": "Curyung Story Bridge",
+        "url": "https://www.curyungstorybridge.org/",
+        "annotation": "The project’s introduction states who collects, organizes and shares the recordings and related photographs.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The project’s introduction states who collects, organizes and shares the recordings and related photographs.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-curyung-curyair",
+        "type": "Museum / archive",
+        "publisher": "U.S. Army Corps of Engineers Digital Visual Library",
+        "title": "Dillingham, Alaska, aerial view",
+        "url": "https://commons.wikimedia.org/wiki/File:Dillingham_Alaska_aerial_view.jpg",
+        "annotation": "An undated federal aerial photograph shows the relationship between the town, tidal water and shoreline.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "An undated federal aerial photograph shows the relationship between the town, tidal water and shoreline.",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-curyung-curyculture",
+        "type": "Indigenous-led",
+        "publisher": "Curyung Tribal Council",
+        "title": "Culture — Curyung Story Bridge",
+        "url": "https://www.curyungstorybridge.org/culture",
+        "annotation": "The Council-sponsored collection describes Curyugmiut identity and connects to the storytellers’ own public recordings.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Council-sponsored collection describes Curyugmiut identity and connects to the storytellers’ own public recordings.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-curyung-curynill",
+        "type": "Indigenous-led",
+        "publisher": "Native American Rights Fund, National Indian Law Library",
+        "title": "Curyung Tribal Council — Tribal Law",
+        "url": "https://www.narf.org/nill/tribes/curyung.html",
+        "annotation": "Records that Curyung Tribal Council was previously known as the Native Village of Dillingham.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Records that Curyung Tribal Council was previously known as the Native Village of Dillingham.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "sections": [
@@ -259480,6 +260392,39 @@
         "text": "In 2018, Alaska’s transportation inventory recorded an airport, a harbor or dock, and barge freight for Dillingham.",
         "sourceIds": [
           "ak-curyung-3-20261212"
+        ]
+      },
+      {
+        "title": "Where river waters meet at Curyung",
+        "text": "Curyung is the Yup’ik name associated with Dillingham, where the Wood River system meets the Nushagak near Bristol Bay. Tribal Administrator Courtenay Carty explains the name as a reference to the place where the water turns murky. The historic Dillingham sheet shows the Wood River outlet, the Nushagak River and nearby villages and landing places. Modern maps and public records often use the name Dillingham.",
+        "sourceIds": [
+          "d3-curyung-curybook",
+          "d3-curyung-curymap"
+        ],
+        "imageIds": [
+          "d3-curyung-dillingham-1954"
+        ]
+      },
+      {
+        "title": "Salmon, canneries and family work",
+        "text": "Families fished and traveled through the Nushagak watershed long before commercial canneries appeared. The Bristol Bay salmon StoryMap follows the growth of canneries in the late nineteenth and early twentieth centuries and records local memories of commercial fishing passed down within families. The aerial photograph shows why Dillingham’s waterfront became central to transport and work. The Curyung Story Bridge continues that story through residents’ own accounts of subsistence and fishing.",
+        "sourceIds": [
+          "d3-curyung-curybook",
+          "d3-curyung-curyfish",
+          "d3-curyung-curybridge",
+          "d3-curyung-curyair"
+        ],
+        "imageIds": [
+          "d3-curyung-dillingham-air"
+        ]
+      },
+      {
+        "title": "Curyugmiut stories and tribal government",
+        "text": "The Curyung Tribal Council’s Story Bridge uses Curyugmiut for the people of Curyung. It describes a community with Yup’ik, Dena’ina, Alutiiq and Sugpiaq, Iñupiaq, and other family histories. The Council sponsors the collection of public audio stories and related photographs with tribal and local storytellers. Its collection groups stories around topics such as subsistence, education and family history, so readers can follow an account in the teller’s own words.",
+        "sourceIds": [
+          "d3-curyung-curyculture",
+          "d3-curyung-curybridge",
+          "d3-curyung-curynill"
         ]
       }
     ],
@@ -259496,12 +260441,19 @@
       }
     ],
     "searchTerms": [
-      "Dillingham"
+      "Dillingham",
+      "Curyugmiut",
+      "Nushagak",
+      "Wood River",
+      "Bristol Bay",
+      "Snag Point"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "curyung-tribal-council",
-      "bristol-bay-native-association"
+      "bristol-bay-native-association",
+      "clarks-point",
+      "ekuk"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -259509,9 +260461,11 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ak-curyung-2-20261212"
+      "d3-curyung-curybook",
+      "d3-curyung-curyculture",
+      "d3-curyung-curybridge"
     ],
-    "readingPrompt": "Choose an event in the account of Dillingham. Which source tells you when it happened, and what else would you like to learn from people who know the place?"
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Egegik",
@@ -272898,8 +273852,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Alaska Native community or place",
     "region": "Alaska",
-    "overview": "The Nome history identifies Malemiut, Kauweramiut and Unalikmiut connections to the Seward Peninsula before the better-known accounts of the gold rush.",
-    "relationshipNote": "The local history describes Nome. The place name alone does not establish citizenship or the extent of Tribal lands.",
+    "overview": "Nome, or Sitnasuak, is an Iñupiaq place and a Bering Strait regional center on Norton Sound. Fishing grounds and travel routes preceded the gold rush. The city is now home to people from several Native communities, and the Nome Eskimo Community and Sitnasuak Native Corporation are based here.",
+    "relationshipNote": "Nome is the city and historic place. The Nome Eskimo Community is a Tribal government and Sitnasuak Native Corporation serves shareholders.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -272925,17 +273879,17 @@
         "id": "ak-nome-2-20261212",
         "title": "Nome",
         "url": "https://kawerak.org/our-region/nome/",
-        "publisher": "Kawerak",
+        "publisher": "Kawerak, Inc.",
         "type": "Indigenous-led",
         "topics": [
-          "Alaska",
-          "Alaska Native community or place"
+          "History and community"
         ],
-        "annotation": "Follow this local or regional source for another perspective on Nome.",
-        "contentReviewScope": "Follow this local or regional source for another perspective on Nome.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "annotation": "The regional Indigenous nonprofit describes Nome’s coastal setting, prior Iñupiaq occupation and role as a regional hub.",
+        "contentReviewScope": "The regional Indigenous nonprofit describes Nome’s coastal setting, prior Iñupiaq occupation and role as a regional hub.",
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       },
       {
         "id": "ak-nome-3-20261212",
@@ -272968,6 +273922,116 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-nome-nomefood",
+        "type": "Government",
+        "publisher": "Alaska Department of Fish and Game",
+        "title": "Subsistence Salmon Fishing by Residents of Nome, Alaska, 2001",
+        "url": "https://www.adfg.alaska.gov/TechPap/TP274.pdf#page=22",
+        "annotation": "The technical paper situates Sitnasuak, other coastal settlements and the effects of gold mining, then describes salmon harvest and sharing.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The technical paper situates Sitnasuak, other coastal settlements and the effects of gold mining, then describes salmon harvest and sharing.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-nome-nomemap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "Nome, Norton Sound and the mouth of the Nome River — 1950, USGS file copy stamped 1970",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Nome%20B-1_358057_1950_63360_geo.pdf",
+        "annotation": "The Nome B-1 sheet follows the coastline past Nome and the mouth of the Nome River. The neighboring Nome C-1 sheet covers more of the land north of the mapped shoreline.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Nome B-1 sheet follows the coastline past Nome and the mouth of the Nome River. The neighboring Nome C-1 sheet covers more of the land north of the mapped shoreline.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-nome-nomeking",
+        "type": "Indigenous-led",
+        "publisher": "Kawerak, Inc.",
+        "title": "King Island",
+        "url": "https://kawerak.org/our-region/king-island/",
+        "annotation": "Documents King Islanders’ summer trade in carvings and the changes brought by school closure and relocation to Nome.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Documents King Islanders’ summer trade in carvings and the changes brought by school closure and relocation to Nome.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-nome-nomebeach",
+        "type": "Museum / archive",
+        "publisher": "Library of Congress",
+        "title": "Beach, Nome, Alaska",
+        "url": "https://www.loc.gov/item/99614903/",
+        "annotation": "Frank and Frances Carpenter Collection photograph LC-DIG-ppmsc-02178, dated approximately 1900–1916, with no known publication restrictions.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Frank and Frances Carpenter Collection photograph LC-DIG-ppmsc-02178, dated approximately 1900–1916, with no known publication restrictions.",
+        "countsTowardMinimum": false,
+        "accessNotes": "The Library of Congress catalogue description, full use advisory and original digital file were checked. The catalogue raised a browser check for the link checker."
+      },
+      {
+        "id": "d3-nome-nometribe",
+        "type": "Indigenous-led",
+        "publisher": "Nome Eskimo Community",
+        "title": "About the Nome Eskimo Community",
+        "url": "https://www.necalaska.org/about/",
+        "annotation": "The tribal government dates its organization to 1939 and describes its contemporary family, youth, environmental and housing programs.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The tribal government dates its organization to 1939 and describes its contemporary family, youth, environmental and housing programs.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-nome-nomecorp",
+        "type": "Indigenous-led",
+        "publisher": "Sitnasuak Native Corporation",
+        "title": "Sitnasuak Native Corporation",
+        "url": "https://www.snc.org/",
+        "annotation": "The Alaska Native village corporation describes its founding under the Alaska Native Claims Settlement Act and its work with shareholders.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Alaska Native village corporation describes its founding under the Alaska Native Claims Settlement Act and its work with shareholders.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-nome-nomearch",
+        "type": "Indigenous-led",
+        "publisher": "Kawerak, Inc.",
+        "title": "Eskimo Heritage Program",
+        "url": "https://kawerak.org/cultural-development/eskimo-heritage-program/",
+        "annotation": "Describes regional recordings and publications under the oversight of the Kawerak Elders Advisory Committee.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Describes regional recordings and publications under the oversight of the Kawerak Elders Advisory Committee.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "sections": [
@@ -272976,6 +274040,40 @@
         "text": "In 2018, Alaska’s transportation inventory recorded an airport, a harbor or dock, and barge freight for Nome.",
         "sourceIds": [
           "ak-nome-4-20261212"
+        ]
+      },
+      {
+        "title": "Sitnasuak before the gold rush",
+        "text": "Before the gold rush, Sitnasuak was a seasonal Iñupiaq place at the mouth of the Snake River on Norton Sound. The state subsistence study describes a wider coast of settlements and travel routes, including one at the mouth of the Nome River. The USGS sheet follows the shore from the town to the mouth of the Nome River. Sitnasuak remains in use in the name of the village corporation.",
+        "sourceIds": [
+          "ak-nome-2-20261212",
+          "d3-nome-nomefood",
+          "d3-nome-nomemap"
+        ],
+        "imageIds": [
+          "d3-nome-b1-1950"
+        ]
+      },
+      {
+        "title": "Mining, trade and moves to Nome",
+        "text": "The gold rush brought a town of tents, stores and waterfront buildings to the shore around 1900. Alaska Native families continued to live and work in and around Nome through the changes to the coast. Kawerak’s history of King Island describes Ugiuvaŋmiut traveling to Nome in summer to sell ivory carvings. It also recounts how the closing of the school on King Island contributed to forced relocation to Nome.",
+        "sourceIds": [
+          "d3-nome-nomefood",
+          "d3-nome-nomeking",
+          "d3-nome-nomebeach"
+        ],
+        "imageIds": [
+          "d3-nome-beach-ca-1900"
+        ]
+      },
+      {
+        "title": "Tribal government, food and public history",
+        "text": "Nome Eskimo Community is a tribal government organized in 1939 under the Indian Reorganization Act. It operates family, youth, housing and resource programs. Sitnasuak Native Corporation serves shareholders under the Alaska Native Claims Settlement Act. Kawerak’s elder-guided heritage program makes regional recordings and publications available for education. State fisheries research documents the continued importance of catching, processing and sharing salmon in Nome.",
+        "sourceIds": [
+          "d3-nome-nometribe",
+          "d3-nome-nomecorp",
+          "d3-nome-nomearch",
+          "d3-nome-nomefood"
         ]
       }
     ],
@@ -272992,11 +274090,20 @@
       }
     ],
     "searchTerms": [
-      "Nome"
+      "Nome",
+      "Sitnasuak",
+      "Sitŋasuaq",
+      "Norton Sound",
+      "Snake River",
+      "Seward Peninsula",
+      "Nome River"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
-      "nome-eskimo-community"
+      "nome-eskimo-community",
+      "king-island-native-community",
+      "council",
+      "solomon"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -273004,9 +274111,13 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ak-nome-3-20261212"
+      "ak-nome-2-20261212",
+      "d3-nome-nomefood",
+      "d3-nome-nometribe",
+      "d3-nome-nomecorp",
+      "d3-nome-nomeking"
     ],
-    "readingPrompt": "Compare the account of Nome from Kawerak with the state history. Which names and events does each source emphasize?"
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Savoonga",
@@ -274587,8 +275698,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal council or organization",
     "region": "Alaska",
-    "overview": "Historical records spell the Alutiiq village name in several ways, including Kaguiak. The tsunami following the 1964 earthquake devastated the village site.",
-    "relationshipNote": "The local history describes Kaguyak. The place name alone does not establish citizenship or the extent of Tribal lands.",
+    "overview": "The Kaguyak Tribal Council continues the government of the Alutiiq community of Kangiyaq on southern Kodiak Island. After the 1964 tsunami, many families made homes in nearby communities and continued seasonal ties to Kaguyak Bay.",
+    "relationshipNote": "The Council serves Kaguyak Village. Akhiok-Kaguyak, Inc. is the Native village corporation for Kaguyak and Akhiok.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -274617,14 +275728,14 @@
         "publisher": "Akhiok-Kaguyak, Inc.",
         "type": "Indigenous-led",
         "topics": [
-          "Alaska",
-          "Tribal council or organization"
+          "History and community"
         ],
-        "annotation": "Follow this local or regional source for another perspective on Kaguyak.",
-        "contentReviewScope": "Follow this local or regional source for another perspective on Kaguyak.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "annotation": "The corporation describes its formation and shareholder representation for the two Kodiak communities.",
+        "contentReviewScope": "The corporation describes its formation and shareholder representation for the two Kodiak communities.",
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       },
       {
         "id": "ak-kaguyak-tribal-council-3-20261212",
@@ -274641,6 +275752,69 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-kaguyak-tribal-council-kagmuseum",
+        "type": "Indigenous-led",
+        "publisher": "Alutiiq Museum",
+        "title": "Kaguyak — Kangiyaq",
+        "url": "https://alutiiqmuseum.org/collection/Detail/word/301",
+        "annotation": "The Museum connects the historic Kodiak settlement, trades and fisheries, the tsunami, relocation, seasonal return and the ongoing Tribal Council.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Museum connects the historic Kodiak settlement, trades and fisheries, the tsunami, relocation, seasonal return and the ongoing Tribal Council.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-kaguyak-tribal-council-kagnill",
+        "type": "Indigenous-led",
+        "publisher": "Native American Rights Fund, National Indian Law Library",
+        "title": "Kaguyak Village — Tribal Law",
+        "url": "https://www.narf.org/nill/tribes/kaguyak.html",
+        "annotation": "NILL identifies Kaguyak Village as the federally recognized entity and provides its current tribal-law catalogue entry.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "NILL identifies Kaguyak Village as the federally recognized entity and provides its current tribal-law catalogue entry.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-kaguyak-tribal-council-kagreport",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey",
+        "title": "Effects of the March 1964 Alaska Earthquake on the Kodiak Island Area",
+        "url": "https://dggs.alaska.gov/webpubs/usgs/p/text/p0542f.pdf#page=43",
+        "annotation": "The report’s Kaguyak section and figures 29–30 compare the earlier aerial view with the damage documented after the tsunami.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The report’s Kaguyak section and figures 29–30 compare the earlier aerial view with the damage documented after the tsunami.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-kaguyak-tribal-council-kaglanguage",
+        "type": "Indigenous-led",
+        "publisher": "Alutiiq Museum",
+        "title": "Alutiiq Language",
+        "url": "https://alutiiqmuseum.org/alutiiq-people/language/",
+        "annotation": "Introduces Sugt’stun, spelling and dialects, and links to publicly shared learning resources.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Introduces Sugt’stun, spelling and dialects, and links to publicly shared learning resources.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "sections": [
@@ -274650,6 +275824,38 @@
         "sourceIds": [
           "ak-kaguyak-tribal-council-1-20261212",
           "ak-kaguyak-tribal-council-3-20261212"
+        ]
+      },
+      {
+        "title": "A Tribal Council with roots in Kangiyaq",
+        "text": "The Kaguyak Tribal Council carries forward the government of a community rooted in Kangiyaq on southern Kodiak Island. The National Indian Law Library catalogues the federally recognized entity as Kaguyak Village. The Alutiiq Museum identifies the Council’s ongoing role. Akhiok-Kaguyak, Inc. is the Alaska Native corporation representing shareholders from both Kaguyak and Akhiok.",
+        "sourceIds": [
+          "d3-kaguyak-tribal-council-kagmuseum",
+          "d3-kaguyak-tribal-council-kagnill",
+          "ak-kaguyak-tribal-council-2-20261212"
+        ]
+      },
+      {
+        "title": "Kaguyak Bay before the 1964 tsunami",
+        "text": "The Alutiiq Museum traces the historic village to the return of families in the 1860s after a smallpox epidemic displaced people from nearby Old Kaguyak. The settlement grew around a spit between Kaguyak Bay and a freshwater lake. People fished, hunted and traded furs for household supplies. The 1962 aerial mosaic lets readers see the relationship between the bay, the spit and the lake before the tsunami.",
+        "sourceIds": [
+          "d3-kaguyak-tribal-council-kagmuseum",
+          "d3-kaguyak-tribal-council-kagreport"
+        ],
+        "imageIds": [
+          "p2-kaguyak-aerial-1962"
+        ]
+      },
+      {
+        "title": "Relocation and continued use of the bay",
+        "text": "The 1964 tsunami destroyed the village and contaminated its freshwater supply with saltwater. Families spent time in Anchorage and Kodiak before many settled in Old Harbor and Akhiok, where families already had ties. People continued to return seasonally, and the Alutiiq name Kangiyaq remains part of the Museum’s Sugt’stun language and history resources. The linked Kaguyak Village profile follows the settlement and the people who lived there in greater detail.",
+        "sourceIds": [
+          "d3-kaguyak-tribal-council-kagmuseum",
+          "d3-kaguyak-tribal-council-kagreport",
+          "d3-kaguyak-tribal-council-kaglanguage"
+        ],
+        "imageIds": [
+          "p2-kaguyak-houses-after-1964"
         ]
       }
     ],
@@ -274666,7 +275872,13 @@
       }
     ],
     "searchTerms": [
-      "Kaguyak"
+      "Kaguyak",
+      "Kangiyaq",
+      "Kaguyak Village",
+      "Kaguyak Bay",
+      "Kodiak",
+      "Alutiiq",
+      "Sugt’stun"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
@@ -274680,9 +275892,11 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ak-kaguyak-tribal-council-3-20261212"
+      "d3-kaguyak-tribal-council-kagmuseum",
+      "d3-kaguyak-tribal-council-kagnill",
+      "d3-kaguyak-tribal-council-kagreport"
     ],
-    "readingPrompt": "Compare the spellings used in the directory and the state history. Why might a search using only one spelling miss older sources?"
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Karluk IRA Traditional Council",
@@ -277691,8 +278905,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Alaska Native community or place",
     "region": "Alaska",
-    "overview": "Old Tyonek Creek, Robert Creek, Timber Camp and Beluga all appear in the history of Dena’ina settlement around Tyonek.",
-    "relationshipNote": "The local history describes Tyonek. The place name alone does not establish citizenship or the extent of Tribal lands.",
+    "overview": "Tyonek is a Dena’ina community on the west shore of Cook Inlet. Tebughna families have long fished, hunted and shared food across this coast. Today the Native Village of Tyonek works with local partners on food growing and salmon habitat.",
+    "relationshipNote": "Tyonek is the village. The tribal government and the Tyonek Native Corporation are partners in the Tyonek Tribal Conservation District.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -277761,6 +278975,113 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-tyonek-tyharvest",
+        "type": "Government",
+        "publisher": "Alaska Department of Fish and Game",
+        "title": "Harvest and Uses of Wild Resources in Tyonek and Beluga, 2005–2006",
+        "url": "https://www.adfg.alaska.gov/TechPap/TP321.pdf#page=17",
+        "annotation": "The Tyonek history in Technical Paper 321 describes moves between village sites, commercial fishing and local resource use.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Tyonek history in Technical Paper 321 describes moves between village sites, commercial fishing and local resource use.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-tyonek-tydistrict",
+        "type": "Indigenous-led",
+        "publisher": "Tyonek Tribal Conservation District",
+        "title": "About the Tyonek Tribal Conservation District",
+        "url": "https://ttcd.org/about/",
+        "annotation": "The District describes its founding agreement, Tribal leadership and scope of work on the west side of Cook Inlet.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The District describes its founding agreement, Tribal leadership and scope of work on the west side of Cook Inlet.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-tyonek-tymap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "Tyonek and Old Tyonek on Cook Inlet — 1958, minor revision 1966",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Tyonek%20A-4_359998_1958_63360_geo.pdf",
+        "annotation": "The Tyonek A-4 sheet shows Tyonek, Old Tyonek Creek and the western shore of Cook Inlet as surveyed in the mid-twentieth century.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Tyonek A-4 sheet shows Tyonek, Old Tyonek Creek and the western shore of Cook Inlet as surveyed in the mid-twentieth century.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-tyonek-tybeluga",
+        "type": "Government",
+        "publisher": "NOAA Fisheries",
+        "title": "Relationship between the Native Village of Tyonek and Beluga Whales in Cook Inlet",
+        "url": "https://www.fisheries.noaa.gov/s3/dam-migration/tyonek-belugas0611-akr.pdf#page=21",
+        "annotation": "A collaborative report documents local knowledge of belugas and interviews about hunting, sharing and changes in the inlet.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "A collaborative report documents local knowledge of belugas and interviews about hunting, sharing and changes in the inlet.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-tyonek-tyfood",
+        "type": "Indigenous-led",
+        "publisher": "Tyonek Tribal Conservation District",
+        "title": "Tyonek Grown — Community Agriculture",
+        "url": "https://ttcd.org/community-agriculture/",
+        "annotation": "Describes the Tyonek Community Garden, youth training and partnerships that improve fish passage.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Describes the Tyonek Community Garden, youth training and partnerships that improve fish passage.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-tyonek-tyhabitat",
+        "type": "Government",
+        "publisher": "U.S. Fish and Wildlife Service",
+        "title": "Restoring Access to Tyonek Creek",
+        "url": "https://www.fws.gov/project/restoring-access-tyonek-creek-subsistence-salmon-restoration-project",
+        "annotation": "Describes the fish passage barrier and the role of tribal and federal partners in the Tyonek Creek project.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Describes the fish passage barrier and the role of tribal and federal partners in the Tyonek Creek project.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-tyonek-tyculvert",
+        "type": "Museum / archive",
+        "publisher": "U.S. Fish and Wildlife Service",
+        "title": "Fish-Friendly in Tyonek, Alaska",
+        "url": "https://www.fws.gov/media/fish-friendly-tyonek-ak-ash-adams",
+        "annotation": "Photograph of a Tyonek fish passage project by Ash Adams with a public-domain release in the agency record.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Photograph of a Tyonek fish passage project by Ash Adams with a public-domain release in the agency record.",
+        "countsTowardMinimum": false
       }
     ],
     "sections": [
@@ -277769,6 +279090,47 @@
         "text": "In 2018, Alaska’s transportation inventory recorded an airport and barge freight for Tyonek.",
         "sourceIds": [
           "ak-tyonek-4-20261212"
+        ]
+      },
+      {
+        "title": "West Cook Inlet, from Old Tyonek to Indian Creek",
+        "text": "Tyonek is a Dena’ina community on a bluff above the west shore of Cook Inlet. The Tribal Conservation District uses Tebughna for the local Dena’ina people. The state subsistence history describes more than one village site, including a move to the mouth of Old Tyonek Creek and another move in the early 1930s after flooding. The USGS sheet places Tyonek and Old Tyonek Creek on the same coast, which helps explain how the place names fit together.",
+        "sourceIds": [
+          "d3-tyonek-tyharvest",
+          "d3-tyonek-tydistrict",
+          "d3-tyonek-tymap"
+        ],
+        "imageIds": [
+          "d3-tyonek-a4-1958"
+        ]
+      },
+      {
+        "title": "Salmon, beluga and sharing food",
+        "text": "The Tribal and agency interviews behind these studies describe how fishing and hunting are organized through households and shared across families. Fish camps and work on commercial fishing boats were part of the twentieth-century economy. The beluga study records residents’ memories of watching whales in Cook Inlet, hunting them and sharing the meat. It also records changing conditions in the inlet from the perspective of the people who know it.",
+        "sourceIds": [
+          "d3-tyonek-tyharvest",
+          "d3-tyonek-tybeluga"
+        ]
+      },
+      {
+        "title": "Growing food and restoring salmon streams",
+        "text": "The Native Village of Tyonek helped establish a community garden in 2012. The Tribal Conservation District describes raised beds and high tunnels at the garden and offers young people training in growing and distributing food. The Tribe, the Tyonek Native Corporation and the conservation district also work to reconnect salmon streams divided by road crossings. A fish-friendly culvert gives returning fish a route upstream to habitat they can use for spawning.",
+        "sourceIds": [
+          "d3-tyonek-tydistrict",
+          "d3-tyonek-tyfood",
+          "d3-tyonek-tyhabitat",
+          "d3-tyonek-tyculvert"
+        ],
+        "imageIds": [
+          "d3-tyonek-fish-passage"
+        ]
+      },
+      {
+        "title": "Tribal government and village corporation",
+        "text": "The Native Village of Tyonek is the tribal government. The Tyonek Native Corporation is an Alaska Native village corporation. The two are partners in the Tribal Conservation District, which describes its work across a wider area than the village itself. The District’s account is a starting point for following how local stewardship extends from the community garden to salmon habitat and land management.",
+        "sourceIds": [
+          "d3-tyonek-tydistrict",
+          "d3-tyonek-tyharvest"
         ]
       }
     ],
@@ -277785,11 +279147,18 @@
       }
     ],
     "searchTerms": [
-      "Tyonek"
+      "Tyonek",
+      "Tebughna",
+      "Tubughna",
+      "Old Tyonek",
+      "Indian Creek",
+      "Cook Inlet"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
-      "native-village-of-tyonek"
+      "native-village-of-tyonek",
+      "salamatof",
+      "eklutna"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -277797,9 +279166,12 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ak-tyonek-3-20261212"
+      "d3-tyonek-tyharvest",
+      "d3-tyonek-tybeluga",
+      "d3-tyonek-tydistrict",
+      "d3-tyonek-tyfood"
     ],
-    "readingPrompt": "Compare the account of Tyonek from Tyonek Native Corporation with the state history. Which names and events does each source emphasize?"
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Seldovia",
@@ -279038,8 +280410,8 @@
     "compiledAt": "2026-12-12",
     "kind": "Alaska Native community or place",
     "region": "Alaska",
-    "overview": "Trade through Chickaloon brought copper and mountain game from the north into exchange with salmon and marine products from the south.",
-    "relationshipNote": "The local history describes Chickaloon. The place name alone does not establish citizenship or the extent of Tribal lands.",
+    "overview": "Chickaloon lies near the confluence of the Chickaloon and Matanuska rivers. Ahtna families maintained ties across the valley as coal mines and a railroad reshaped it. The Chickaloon Village Traditional Council teaches language and works to restore salmon streams in the region.",
+    "relationshipNote": "This entry follows the named place. The Chickaloon Native Village profile follows the Tribal government, school and archive.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
@@ -279092,6 +280464,113 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-chickaloon-chickintro",
+        "type": "Indigenous-led",
+        "publisher": "Chickaloon Village Traditional Council",
+        "title": "Nay’dini’aa Na’ Kayax History — Introduction",
+        "url": "https://www.chickaloon.org/introduction/",
+        "annotation": "The Tribe explains why it tells its own history and includes a 2018 record of Larraine Wade sharing stories at culture camp.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Tribe explains why it tells its own history and includes a 2018 record of Larraine Wade sharing stories at culture camp.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-chickaloon-chicktown",
+        "type": "Museum / archive",
+        "publisher": "University of Washington Libraries, Special Collections",
+        "title": "Chickaloon, Alaska, between 1915 and 1925",
+        "url": "https://commons.wikimedia.org/wiki/File:Chickaloon,_Alaska,_between_1915_and_1925_(AL%2BCA_964).jpg",
+        "annotation": "The archived postcard documents the town and river during the railroad and coal-mining era.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The archived postcard documents the town and river during the railroad and coal-mining era.",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "d3-chickaloon-chickmap",
+        "type": "Government",
+        "publisher": "U.S. Geological Survey, Historical Topographic Map Collection",
+        "title": "Chickaloon and the Matanuska River — 1948, minor revision 1962",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Anchorage%20D-4_354040_1948_63360_geo.pdf",
+        "annotation": "The Anchorage D-4 sheet labels Chickaloon and shows where the Chickaloon River meets the Matanuska River, near the Glenn Highway.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The Anchorage D-4 sheet labels Chickaloon and shows where the Chickaloon River meets the Matanuska River, near the Glenn Highway.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-chickaloon-chickschool",
+        "type": "Indigenous-led",
+        "publisher": "Chickaloon Village Traditional Council",
+        "title": "Ya Ne Dah Ah Dats’ehwdeldiixden",
+        "url": "https://www.chickaloon.org/ya-ne-dah-ah-school/",
+        "annotation": "The school’s founding history and public account of its Ahtna language and culture curriculum.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The school’s founding history and public account of its Ahtna language and culture curriculum.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "d3-chickaloon-chickarchive",
+        "type": "Museum / archive",
+        "publisher": "Anchorage Museum",
+        "title": "Working Together to Virtually Repatriate Chickaloon’s Tribal Images and Cultural Materials",
+        "url": "https://www.anchoragemuseum.org/about-us/stories-and-voices/anchorage-museum-blog/2024/working-together-to-virtually-repatriate-chickaloon-s-tribal-images-and-cultural-materials/",
+        "annotation": "Selena Ortega, Lisa Wade and Angela Wade describe identifying family photographs and gaining greater control over access and use.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Selena Ortega, Lisa Wade and Angela Wade describe identifying family photographs and gaining greater control over access and use.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-chickaloon-chickfws",
+        "type": "Government",
+        "publisher": "U.S. Fish and Wildlife Service",
+        "title": "Upper Moose Creek Watershed Fish Passage Project",
+        "url": "https://www.fws.gov/project/upper-moose-creek-watershed-fish-passage-project",
+        "annotation": "The agency describes the effects of mines and railroad construction on the watershed and identifies the Council as project lead. Project goals are distinguished from results.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "The agency describes the effects of mines and railroad construction on the watershed and identifies the Council as project lead. Project goals are distinguished from results.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "d3-chickaloon-chickbridge",
+        "type": "Museum / archive",
+        "publisher": "U.S. Fish and Wildlife Service",
+        "title": "Moose Creek Bridge, Alaska",
+        "url": "https://www.fws.gov/media/moose-creek-bridge-alaska",
+        "annotation": "Mary Price’s public-domain photograph identifies Chickaloon fish biologist Brian Winnestaffer surveying a former railroad crossing.",
+        "topics": [
+          "History and community"
+        ],
+        "accessed": "2026-12-15",
+        "contentReviewedAt": "2026-12-15",
+        "contentReviewScope": "Mary Price’s public-domain photograph identifies Chickaloon fish biologist Brian Winnestaffer surveying a former railroad crossing.",
+        "countsTowardMinimum": false
       }
     ],
     "sections": [
@@ -279100,6 +280579,39 @@
         "text": "In 2018, Alaska’s transportation inventory recorded an airport and a road connection for Chickaloon.",
         "sourceIds": [
           "ak-chickaloon-3-20261212"
+        ]
+      },
+      {
+        "title": "Ahtna place and the coal railroad",
+        "text": "Chickaloon lies in the upper Matanuska Valley near the river that shares its English name. Nay’dini’aa Na’ Kayax is the name that the Ahtna Tribe uses for itself. The village’s own history records the disruption of established family and cultural life during the expansion of coal mining, logging and transport infrastructure. The circa 1920 photograph and the USGS map show the landscape shaped by that industrial period.",
+        "sourceIds": [
+          "d3-chickaloon-chickintro",
+          "d3-chickaloon-chicktown",
+          "d3-chickaloon-chickmap"
+        ],
+        "imageIds": [
+          "d3-chickaloon-town-c1920",
+          "d3-chickaloon-d4-1948"
+        ]
+      },
+      {
+        "title": "Stories and names across the valley",
+        "text": "The Tribe’s public history describes how colonization and forced acculturation separated some citizens from ancestral stories, places and the Ahtna language. It also preserves a picture of Clan Grandmother Larraine Wade telling stories at the Tribe’s 2018 culture camp. The school history names the Matanuska River Ts’itonhtna’ and Moose Creek Tsidek’etna’. It places the school between Palmer and Sutton, west of the settlement marked Chickaloon on the survey map.",
+        "sourceIds": [
+          "d3-chickaloon-chickintro",
+          "d3-chickaloon-chickschool",
+          "d3-chickaloon-chickarchive"
+        ]
+      },
+      {
+        "title": "A salmon stream reshaped by mining",
+        "text": "At Moose Creek, upstream work by the Chickaloon Village Traditional Council addresses the legacy of mines and a railroad that altered a stream important to salmon. The public project describes work to improve the channel and floodplain and to replace barriers on tributaries. Mary Price’s photo shows the former rail crossing during a field survey by a Chickaloon Village fish biologist.",
+        "sourceIds": [
+          "d3-chickaloon-chickfws",
+          "d3-chickaloon-chickbridge"
+        ],
+        "imageIds": [
+          "d3-moose-creek-rail-bridge"
         ]
       }
     ],
@@ -279116,11 +280628,18 @@
       }
     ],
     "searchTerms": [
-      "Chickaloon"
+      "Chickaloon",
+      "Nay’dini’aa Na’ Kayax",
+      "Ts’itonhtna’",
+      "Tsidek’etna’",
+      "Matanuska River",
+      "Moose Creek"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
-      "chickaloon-native-village"
+      "chickaloon-native-village",
+      "ahtna",
+      "knik"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -279128,9 +280647,12 @@
       "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
     },
     "overviewSourceIds": [
-      "ak-chickaloon-2-20261212"
+      "d3-chickaloon-chickintro",
+      "d3-chickaloon-chicktown",
+      "d3-chickaloon-chickmap",
+      "d3-chickaloon-chickfws"
     ],
-    "readingPrompt": "Choose an event in the account of Chickaloon. Which source tells you when it happened, and what else would you like to learn from people who know the place?"
+    "profileContentReviewedAt": "2026-12-15"
   },
   {
     "name": "Seldovia Village Tribe",
