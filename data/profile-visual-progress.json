@@ -15827,20 +15827,173 @@
               "url": "https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&srs=EPSG%3A4326&bbox=-107.09748%2C29.41993%2C-106.66252%2C29.68007&width=960&height=660&format=image%2Fjpeg"
             }
           }
+        },
+        {
+          "id": "p100-comanche-allotment-map",
+          "title": "Comanche, Kiowa, Apache and Wichita reservations in Oklahoma Territory",
+          "alt": "Property map marking allotments and administrative boundaries in the Oklahoma Territory, with an inset of Washita County.",
+          "scope": "The Library of Congress identifies the sheet as a quarter-sectional map showing allotments, county and district boundaries, and reserves. This is an administrative map of distinct communities’ lands in the allotment era.",
+          "creator": "H. K. Tate and Company · Library of Congress",
+          "date": "Late nineteenth century",
+          "sourceUrl": "https://www.loc.gov/resource/g4021e.ct011164/",
+          "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4021:g4021e:ct011164/full/2000,/0/default.jpg",
+          "rightsUrl": "https://www.loc.gov/resource/g4021e.ct011164/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Complete digitized map proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Wichitas, Kiowas, Comanches and Apaches, Oklahoma Territory",
+              "url": "https://www.loc.gov/resource/g4021e.ct011164/"
+            },
+            {
+              "title": "History",
+              "url": "https://www.comanchenation.com/about/page/history"
+            },
+            {
+              "title": "History",
+              "url": "https://apachetribe.org/history/"
+            }
+          ],
+          "profileSlugs": [
+            "comanche",
+            "apache"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "H. K. Tate and Company · Library of Congress · U.S. public domain",
+          "cardCredit": "H. K. Tate and Company · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1711,
+              "height": 2050,
+              "bytes": 1088568,
+              "sha256": "9c0e05bbaa57a7575bbca64100b11d9d30dbe886542058383ac610b590f754ed",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4021:g4021e:ct011164/full/2000,/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 409,
+              "height": 490,
+              "bytes": 80738,
+              "sha256": "58124f9d7f2e72d8ed947e711f85e50e235966bffc22bbb9049385b74fa34b79",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4021:g4021e:ct011164/full/2000,/0/default.jpg"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-comanche-allotment-map.jpg",
+          "cardAsset": "assets/profile-visuals/p100-comanche-allotment-map-card.jpg"
+        },
+        {
+          "id": "p100-southwest-1883",
+          "title": "Federal map of Southwest reservations, 1883",
+          "alt": "A portion of an 1883 United States map showing shaded reservations and routes in Arizona, New Mexico and neighboring states.",
+          "scope": "This federal sheet shows named Apache reservations in part of the Southwest. The Tribal sources explain the distinct communities and their histories.",
+          "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+          "date": "1883",
+          "sourceUrl": "https://www.loc.gov/item/2009579475/",
+          "sourceImageUrl": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf",
+          "rightsUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Detail from the Library of Congress teaching file, with its white margin trimmed and the map proportionally resized.",
+          "contextSources": [
+            {
+              "title": "Map showing Indian reservations within the limits of the United States, 1883",
+              "url": "https://www.loc.gov/item/2009579475/"
+            },
+            {
+              "title": "History",
+              "url": "https://fortsillapache-nsn.gov/history-and-traditional-culture/history/"
+            },
+            {
+              "title": "Our Culture",
+              "url": "https://mescaleroapachetribe.com/our-culture/"
+            }
+          ],
+          "profileSlugs": [
+            "apache"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "cardCredit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1393,
+              "height": 881,
+              "bytes": 260116,
+              "sha256": "7c3919bd433efe7faa5d53b3bb0b07e75a7895ac05b08f87d010f2bf3c8d50a8",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 310,
+              "bytes": 45161,
+              "sha256": "d826e55ae983f03db61d1dc458cee89fe75db6d081fbcf8a335bf460bb1f7585",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-southwest-1883.jpg",
+          "cardAsset": "assets/profile-visuals/p100-southwest-1883-card.jpg"
+        },
+        {
+          "id": "p100-apache-basket-met",
+          "title": "Apache storage basket, about 1890",
+          "alt": "Tall woven storage basket with a narrow opening and dark geometric weaving on a light background.",
+          "scope": "The Metropolitan Museum of Art identifies this basket as Apache work and dates it to about 1890. The artist’s name and more specific Apache community are unrecorded.",
+          "creator": "Apache artist, name unrecorded · The Metropolitan Museum of Art, Diker Collection",
+          "date": "Circa 1890",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/751527",
+          "sourceImageUrl": "https://www.metmuseum.org/art/collection/search/751527",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "rightsLabel": "CC0 / Public domain",
+          "reproduction": "From the Atlas’s existing Metropolitan Museum of Art image, proportionally resized for this passage.",
+          "contextSources": [
+            {
+              "title": "Storage basket, Apache artist",
+              "url": "https://www.metmuseum.org/art/collection/search/751527"
+            },
+            {
+              "title": "Cultural Museum",
+              "url": "https://www.scat-nsn.gov/cultural-museum/"
+            }
+          ],
+          "profileSlugs": [
+            "apache"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Apache artist, name unrecorded · The Metropolitan Museum of Art, Diker Collection · CC0 / Public domain",
+          "cardCredit": "Apache artist, name unrecorded · The Metropolitan Museum of Art, Diker Collection · CC0 / Public domain",
+          "mediaType": "museum-object photograph",
+          "derivatives": {
+            "asset": {
+              "width": 851,
+              "height": 1200,
+              "bytes": 221170,
+              "sha256": "d630871d8c1c346d9fa5d26f25894a83d655057d7a23c6e9dbb315dd5c82ee9f",
+              "url": "https://www.metmuseum.org/art/collection/search/751527"
+            },
+            "cardAsset": {
+              "width": 347,
+              "height": 490,
+              "bytes": 37383,
+              "sha256": "9af51ecac31f503d32ef76f0dd9c573b80d6c3b8d5fbb6d974513db3a6f235bf",
+              "url": "https://www.metmuseum.org/art/collection/search/751527"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-apache-basket-met.jpg",
+          "cardAsset": "assets/profile-visuals/p100-apache-basket-met-card.jpg"
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Existing Apache collage retained",
-        "available": 1,
-        "used": 1
+        "available": 5,
+        "used": 4
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:275;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/mxx-apache-m17-2016-17.jpg\")",
       "preserveExistingApache": true,
       "treatmentStatus": "Existing custom treatment retained",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 12
+      "substantiveInspectedSources": 18
     },
     {
       "slug": "apache-incarceration-at-fort-marion-and-fort-pickens",
@@ -52783,20 +52936,168 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lake_Keowee_%28reservoir%29_in_South_Carolina.jpg/500px-Lake_Keowee_%28reservoir%29_in_South_Carolina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
             }
           }
+        },
+        {
+          "id": "ok-p25x1-2007",
+          "title": "A street sign in the Cherokee syllabary and English",
+          "creator": "Uyvsdi",
+          "date": "2007",
+          "alt": "A white parking sign with Cherokee lettering above the English words No Parking",
+          "scope": "Everyday writing in two languages on a street in Tahlequah. The Atlas displays this Wikimedia Commons photograph cropped to fit the card.",
+          "credit": "Uyvsdi · Public domain, released by the photographer",
+          "cardCredit": "Uyvsdi · Public domain, released by the photographer",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cwy_no_parking.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.cherokee.gov/about-the-nation/history/",
+              "title": "The History of the Cherokee Nation — selected movement and rebuilding account"
+            },
+            {
+              "url": "https://www.nps.gov/articles/000/trail-of-tears-western-arkansas-oklahoma-itinerary.htm",
+              "title": "Trail of Tears · Western Arkansas and Oklahoma"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "cherokee"
+          ],
+          "reviewedAt": "2026-12-12",
+          "rightsLabel": "Public domain, released by the photographer",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/ok-p25x1-2007.jpg",
+          "cardAsset": "assets/profile-visuals/ok-p25x1-2007-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 1378,
+              "bytes": 150457,
+              "sha256": "4f5830e075f76257677766b424e4258c464f3570db63c186b8081e017fe063ad",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Cwy_no_parking.jpg/960px-Cwy_no_parking.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 718,
+              "bytes": 62531,
+              "sha256": "f169ca6e7b6e7d754c1837696bc0d41de361d24edbabf7b23507dbf50aabcf25",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Cwy_no_parking.jpg/500px-Cwy_no_parking.jpg"
+            }
+          }
+        },
+        {
+          "id": "c10-cherokee-photo",
+          "profileSlugs": [
+            "cherokee"
+          ],
+          "mediaType": "photograph",
+          "title": "Cherokee National Capitol exterior, 2008",
+          "creator": "Caleb Long",
+          "archive": "Wikimedia Commons; photographer’s own work / explicit author license",
+          "date": "2008",
+          "credit": "Caleb Long / Wikimedia Commons. CC BY-SA 2.5 Generic.",
+          "cardCredit": "Photo: Caleb Long · CC BY-SA 2.5 Generic",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherokee_National_Capitol.jpg",
+          "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Cherokee_National_Capitol.jpg/960px-Cherokee_National_Capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20091012181532",
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cherokee_National_Capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "rightsLabel": "CC BY-SA 2.5 Generic",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "reviewedAt": "2026-10-28",
+          "alt": "A red-brick historic capitol behind leafless trees, with an entrance path and an incidental monument in the grounds.",
+          "scope": "One Cherokee Nation historic government-building setting at Tahlequah, not all Cherokee governments or citizens. The 2008 photograph predates later museum renovations. The full exterior frame retains an incidental grounds monument; it is not isolated, newly licensed as separate art, endorsed or presented as a traditional motif. The record’s former judicial-use description is not asserted as current. Complete available retrieved JPEG imported unchanged. Background/card CSS crops and overlays affect presentation; the opened page retains the complete available frame proportionally.",
+          "contextSources": [
+            {
+              "title": "The History of the Cherokee Nation — selected movement and rebuilding account",
+              "url": "https://www.cherokee.gov/about-the-nation/history/",
+              "inspectionScope": "Selected complete units European Contact, Settlement, and Land Cessions; Conflicts with the State of Georgia; Forced Removal, Internal Conflict, and Reunification, ending before The Civil War Comes to the Indian Territory. Present legal/citizenship conclusions later on the page excluded."
+            },
+            {
+              "title": "New Cherokee National History Museum — short excerpt/site identification only",
+              "url": "https://visitcherokeenation.com/news/new-cherokee-national-history-museum/",
+              "inspectionScope": "Actual short Nation-business tourism excerpt identifies the 1869 capitol and museum renovation; underlying linked newspaper article uninspected. This is photo/place context, not a counted substantive work."
+            }
+          ],
+          "asset": "assets/profile-visuals/c10-cherokee-photo.jpg",
+          "cardAsset": "assets/profile-visuals/c10-cherokee-photo.jpg",
+          "recordInspection": "Exact item description, creator, capture/upload distinction, original/preview links and media-specific licensing body read in actual normal HTTP 200 record HTML. Footer metadata CC 0 is not the reuse basis.",
+          "reproductionNote": "Root retrieved the exact record-listed 960 px preview normallyHTTP 200. Root and this researcher individually viewed the complete available preview frame. Service resizing/compression is retained; no new pixel crop, retouching, colorization or generation. Larger original pixels were not retrieved or inspected. Card/background CSS crops and overlays must be disclosed, while opened-page image preserves the full available frame proportionally. Complete available retrieved JPEG imported unchanged.",
+          "status": "actual-preview-inspected-ready",
+          "width": 960,
+          "height": 720,
+          "retrievedSourceSha256": "37f34d120f6b2a06e5315d1cc542cc9ec402e287bd8425c30f6c9af31baeae23",
+          "inputFileSha256": "37f34d120f6b2a06e5315d1cc542cc9ec402e287bd8425c30f6c9af31baeae23",
+          "assetSha256": "37f34d120f6b2a06e5315d1cc542cc9ec402e287bd8425c30f6c9af31baeae23",
+          "fileInspection": {
+            "decoded": true,
+            "visuallyInspected": true,
+            "tool": "view_image",
+            "date": "2026-10-28",
+            "width": 960,
+            "height": 720,
+            "fullAvailableFrame": true,
+            "sha256": "37f34d120f6b2a06e5315d1cc542cc9ec402e287bd8425c30f6c9af31baeae23"
+          },
+          "accessLimits": "Item-specific rights, identification and complete 960 pxpreview inspected. Larger original-resolution pixels, camera-original date where unsupplied, underlying records, interiors, objects, visitor identities and current conditions remain uninspected. Photo reuse does not imply government/photographer endorsement or separately owned art permission."
+        },
+        {
+          "id": "p100-cherokee-towns-1760",
+          "title": "Cherokee towns and rivers, 1760",
+          "alt": "Eighteenth-century engraving showing Cherokee settlements and waterways in the mountains and foothills.",
+          "scope": "Thomas Kitchin credits an unidentified Indigenous draught. This copy comes from the University of Georgia Libraries and gives historical context for Cherokee towns before the removal era.",
+          "creator": "Thomas Kitchin · University of Georgia Libraries",
+          "date": "1760",
+          "sourceUrl": "https://dlg.usg.edu/record/guan_hmap_hmap1760k5",
+          "sourceImageUrl": "https://dlg.usg.edu/images/iiif/2/dlg%2Fguan%2Fhmap%2Fguan_hmap_hmap1760k5%2Fguan_hmap_hmap1760k5-00001.jp2/full/full/0/default.jpg?download=true",
+          "rightsUrl": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+          "rightsLabel": "No Copyright — United States",
+          "reproduction": "Existing full archival scan proportionally resized and recompressed for inline reading.",
+          "contextSources": [
+            {
+              "title": "A New Map of the Cherokee Nation, 1760",
+              "url": "https://dlg.usg.edu/record/guan_hmap_hmap1760k5"
+            },
+            {
+              "title": "History",
+              "url": "https://www.cherokee.gov/about-the-nation/history/"
+            }
+          ],
+          "profileSlugs": [
+            "cherokee"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Thomas Kitchin · University of Georgia Libraries · No Copyright — United States",
+          "cardCredit": "Thomas Kitchin · University of Georgia Libraries · No Copyright — United States",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 2050,
+              "height": 1586,
+              "bytes": 714512,
+              "sha256": "f92e990fc745e680fb7e67359f6536b2ebf7628fd5703481af080224d821b0bd",
+              "url": "https://dlg.usg.edu/images/iiif/2/dlg%2Fguan%2Fhmap%2Fguan_hmap_hmap1760k5%2Fguan_hmap_hmap1760k5-00001.jp2/full/full/0/default.jpg?download=true"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 379,
+              "bytes": 51053,
+              "sha256": "6349c8d992f750550170eece53c153f93d0612f8360a19c2ec500e37f9c71ee0",
+              "url": "https://dlg.usg.edu/images/iiif/2/dlg%2Fguan%2Fhmap%2Fguan_hmap_hmap1760k5%2Fguan_hmap_hmap1760k5-00001.jp2/full/full/0/default.jpg?download=true"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-cherokee-towns-1760.jpg",
+          "cardAsset": "assets/profile-visuals/p100-cherokee-towns-1760-card.jpg"
         }
       ],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 5,
-        "used": 3
+        "status": "Verified images with scoped credits",
+        "available": 6,
+        "used": 6
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:341;--profile-angle:-73deg;--profile-photo:url(\"../../assets/profile-visuals/arx-western-cherokee-communities-in-arkansas-p17-2019.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 7
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 16
     },
     {
       "slug": "cherokee-boundary-treaties-and-west-virginia",
@@ -63390,20 +63691,72 @@
             "sha256": "ced3cf60d126a09f120bc173ba194583f32d7e1ea913f0a9e47092a1b572130c"
           },
           "accessLimits": "Item-specific rights, identification and complete 960 pxpreview inspected. Larger original-resolution pixels, camera-original date where unsupplied, underlying records, interiors, objects, visitor identities and current conditions remain uninspected. Photo reuse does not imply government/photographer endorsement or separately owned art permission."
+        },
+        {
+          "id": "p100-choctaw-nation-1900",
+          "title": "Choctaw Nation in Indian Territory, 1900",
+          "alt": "Federal map of Choctaw Nation in Indian Territory, with a survey grid, railroad routes, waterways and marks for coal claims.",
+          "scope": "R. L. McAlpine compiled this map from federal records. It shows a later chapter of Choctaw history in Oklahoma, through the federal offices that recorded land and coal claims.",
+          "creator": "R. L. McAlpine, U.S. Department of the Interior · Library of Congress",
+          "date": "1900",
+          "sourceUrl": "https://www.loc.gov/item/2007627519/",
+          "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4022:g4022c:ct002096/full/2000,/0/default.jpg",
+          "rightsUrl": "https://www.loc.gov/item/2007627519/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Complete digitized map proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Map of Choctaw Nation, Indian Territory, 1900",
+              "url": "https://www.loc.gov/item/2007627519/"
+            },
+            {
+              "title": "A New Chahta Homeland, 1830–1840",
+              "url": "https://www.choctawnation.com/news/iti-fabvssa/a-new-chahta-homeland-a-history-by-the-decade-1830-1840/"
+            },
+            {
+              "title": "Treaty with the Choctaw, 1830",
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1830-0310"
+            }
+          ],
+          "profileSlugs": [
+            "choctaw"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "R. L. McAlpine, U.S. Department of the Interior · Library of Congress · U.S. public domain",
+          "cardCredit": "R. L. McAlpine, U.S. Department of the Interior · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1848,
+              "height": 2050,
+              "bytes": 1091575,
+              "sha256": "745b015cc922fcd1a9a489b1314d86dc4aaaf78b18213c2ed3b96ded3a7a6a0b",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4022:g4022c:ct002096/full/2000,/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 442,
+              "height": 490,
+              "bytes": 80211,
+              "sha256": "cb4544f107a00ebc4630cebd5f9fc1b500550cb2d8f824405f5644023336140d",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4022:g4022c:ct002096/full/2000,/0/default.jpg"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-choctaw-nation-1900.jpg",
+          "cardAsset": "assets/profile-visuals/p100-choctaw-nation-1900-card.jpg"
         }
       ],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 2,
-        "used": 2
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:232;--profile-angle:-76deg;--profile-photo:url(\"../../assets/profile-visuals/arx-arkansas-post-and-quapaw-diplomacy-p01-2014.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 4
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 9
     },
     {
       "slug": "choctaw-removal-through-memphis",
@@ -70260,20 +70613,73 @@
           "reproductionNote": "Complete 3000x1979 delivered museum source JPEG preserved. Proposed web copy resized proportionally to 1800x1187 and recompressed at JPEG quality 88; no pixel crop, retouching, recoloring, generated content or added detail. Card/page CSS crops and overlays must be disclosed.",
           "researchSourceCountIncrement": 0,
           "canonicalFilesModified": false
+        },
+        {
+          "id": "p100-comanche-allotment-map",
+          "title": "Comanche, Kiowa, Apache and Wichita reservations in Oklahoma Territory",
+          "alt": "Property map marking allotments and administrative boundaries in the Oklahoma Territory, with an inset of Washita County.",
+          "scope": "The Library of Congress identifies the sheet as a quarter-sectional map showing allotments, county and district boundaries, and reserves. This is an administrative map of distinct communities’ lands in the allotment era.",
+          "creator": "H. K. Tate and Company · Library of Congress",
+          "date": "Late nineteenth century",
+          "sourceUrl": "https://www.loc.gov/resource/g4021e.ct011164/",
+          "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4021:g4021e:ct011164/full/2000,/0/default.jpg",
+          "rightsUrl": "https://www.loc.gov/resource/g4021e.ct011164/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Complete digitized map proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Wichitas, Kiowas, Comanches and Apaches, Oklahoma Territory",
+              "url": "https://www.loc.gov/resource/g4021e.ct011164/"
+            },
+            {
+              "title": "History",
+              "url": "https://www.comanchenation.com/about/page/history"
+            },
+            {
+              "title": "History",
+              "url": "https://apachetribe.org/history/"
+            }
+          ],
+          "profileSlugs": [
+            "comanche",
+            "apache"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "H. K. Tate and Company · Library of Congress · U.S. public domain",
+          "cardCredit": "H. K. Tate and Company · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1711,
+              "height": 2050,
+              "bytes": 1088568,
+              "sha256": "9c0e05bbaa57a7575bbca64100b11d9d30dbe886542058383ac610b590f754ed",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4021:g4021e:ct011164/full/2000,/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 409,
+              "height": 490,
+              "bytes": 80738,
+              "sha256": "58124f9d7f2e72d8ed947e711f85e50e235966bffc22bbb9049385b74fa34b79",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4021:g4021e:ct011164/full/2000,/0/default.jpg"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-comanche-allotment-map.jpg",
+          "cardAsset": "assets/profile-visuals/p100-comanche-allotment-map-card.jpg"
         }
       ],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 3,
-        "used": 3
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:285;--profile-angle:-10deg;--profile-photo:url(\"../../assets/profile-visuals/co-bent2-2012.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 10
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 13
     },
     {
       "slug": "comanche-nation-oklahoma",
@@ -124432,20 +124838,72 @@
               "sha256": "a56d461686cf666de6a28a32dcf1451b1d4e3908e36ccab989ebe6c0ff54db32"
             }
           }
+        },
+        {
+          "id": "p100-haudenosaunee-six-nations-1771",
+          "title": "Country of the Six Nations, 1771",
+          "alt": "Historical map showing lakes, rivers, settlements and Six Nations place names along the New York and Great Lakes borderlands.",
+          "scope": "This is British official Guy Johnson’s 1771 map, reproduced in an 1851 collection. The Confederacy’s public history gives its own account of the nations and their relationships.",
+          "creator": "Guy Johnson · New York Public Library, via Wikimedia Commons",
+          "date": "1771 original · 1851 reproduction",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Guy_Johnson%2C_Map_of_the_Country_of_the_VI_Nations%2C_1771_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg",
+          "rightsLabel": "Public domain",
+          "reproduction": "Proportional web copy of the cropped and rotated archival scan documented on Wikimedia Commons.",
+          "contextSources": [
+            {
+              "title": "Map of the Country of the VI Nations, 1771",
+              "url": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg"
+            },
+            {
+              "title": "Who We Are",
+              "url": "https://www.haudenosauneeconfederacy.com/who-we-are/"
+            },
+            {
+              "title": "Confederacy’s Creation",
+              "url": "https://www.haudenosauneeconfederacy.com/confederacys-creation/"
+            }
+          ],
+          "profileSlugs": [
+            "haudenosaunee"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Guy Johnson · New York Public Library, via Wikimedia Commons · Public domain",
+          "cardCredit": "Guy Johnson · New York Public Library, via Wikimedia Commons · Public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1920,
+              "height": 1272,
+              "bytes": 747861,
+              "sha256": "a30ac946db73446067a28d355f62f86579458e95e834cdbe60372de8dfd755b9",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Guy_Johnson%2C_Map_of_the_Country_of_the_VI_Nations%2C_1771_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 325,
+              "bytes": 50027,
+              "sha256": "bf16094201eb6d3e4fe5bc6e5b46dd1acbc67513d90e73d4e9c21b440707233a",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Guy_Johnson%2C_Map_of_the_Country_of_the_VI_Nations%2C_1771_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-haudenosaunee-six-nations-1771.jpg",
+          "cardAsset": "assets/profile-visuals/p100-haudenosaunee-six-nations-1771-card.jpg"
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:176;--profile-angle:57deg;--profile-photo:url(\"../../assets/profile-visuals/pax-lancaster-treaty-of-1744-sentinel-2025-08-22.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "haudenosaunee-environmental-task-force",
@@ -141015,20 +141473,120 @@
               "countsTowardMinimum": false
             }
           ]
+        },
+        {
+          "id": "p100-inuit-arctic-overview",
+          "title": "Inuit homelands across the Arctic",
+          "alt": "Polar map marking Alaska, Chukotka, Greenland, and the four Inuit land-claim regions of Canada by their general locations.",
+          "scope": "Locator drawn for this profile from public-domain Natural Earth coastlines. Points show geographic context. Inuit Tapiriit Kanatami publishes detailed maps of the four Canadian Inuit land-claim regions.",
+          "creator": "Robey’s Atlas, using Natural Earth data",
+          "date": "2026",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "sourceImageUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "rightsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "rightsLabel": "Natural Earth public-domain data",
+          "reproduction": "Atlas locator rendered as a JPEG from Natural Earth land outlines and place labels.",
+          "contextSources": [
+            {
+              "title": "Arctic locator map",
+              "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/"
+            },
+            {
+              "title": "About ICC",
+              "url": "https://www.inuitcircumpolar.com/about-icc/"
+            },
+            {
+              "title": "Inuit Nunangat Map",
+              "url": "https://itk.ca/inuit-nunangat-map/"
+            }
+          ],
+          "profileSlugs": [
+            "inuit"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Robey’s Atlas, using Natural Earth data · Natural Earth public-domain data",
+          "cardCredit": "Robey’s Atlas, using Natural Earth data · Natural Earth public-domain data",
+          "mediaType": "modern map",
+          "derivatives": {
+            "asset": {
+              "width": 1640,
+              "height": 1080,
+              "bytes": 136031,
+              "sha256": "b4206ed79a463226c726abd16da9bb1cde96ec000168e1daf7546eb3b29c8565",
+              "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 323,
+              "bytes": 19900,
+              "sha256": "5d3130ca2738dc76dafea98d65d9a566c8ecdc1919976d76bbd0c77cd1b86766",
+              "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-inuit-arctic-overview.jpg",
+          "cardAsset": "assets/profile-visuals/p100-inuit-arctic-overview-card.jpg"
+        },
+        {
+          "id": "p100-inuit-qayaq",
+          "title": "Greenlandic hunting kayak, circa 1830",
+          "alt": "Engraving showing a Greenlandic kayak from the side and above, with a hunter seated in it.",
+          "scope": "This engraving follows a drawing by Wilhelm August Graah from a Greenland expedition. Inuvialuit Living History separately explains examples from the western Canadian Arctic.",
+          "creator": "Holm engraving after Wilhelm August Graah",
+          "date": "Around 1830",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fangerkajak.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Fangerkajak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:Fangerkajak.jpg",
+          "rightsLabel": "Public domain",
+          "reproduction": "Source image proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Greenlandic hunting kayak, around 1830",
+              "url": "https://commons.wikimedia.org/wiki/File:Fangerkajak.jpg"
+            },
+            {
+              "title": "MacFarlane Collection",
+              "url": "https://inuvialuitlivinghistory.ca/macfarlane-collection/"
+            }
+          ],
+          "profileSlugs": [
+            "inuit"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Holm engraving after Wilhelm August Graah · Public domain",
+          "cardCredit": "Holm engraving after Wilhelm August Graah · Public domain",
+          "mediaType": "historical illustration",
+          "derivatives": {
+            "asset": {
+              "width": 1260,
+              "height": 647,
+              "bytes": 327869,
+              "sha256": "b90bb1e9365fcb8c24727f314ca7c1c739dd81ab9d923b28bb800187c78722c5",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Fangerkajak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 252,
+              "bytes": 47220,
+              "sha256": "9eb3bd217c3c8201046c608b4fe83e421f6c9b44f8cd546e4f29680e49d04c8f",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Fangerkajak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-inuit-qayaq.jpg",
+          "cardAsset": "assets/profile-visuals/p100-inuit-qayaq-card.jpg"
         }
       ],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:244;--profile-angle:30deg;--profile-photo:url(\"../../assets/profile-visuals/inuit195-iqaluit-general-view.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 5
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 12
     },
     {
       "slug": "inuit-circumpolar-council-greenland",
@@ -170604,20 +171162,132 @@
               "sha256": "7206c69fed74c3e2172bbb30871879fcd2f7e1f4e8faf8393da0ddaa7629465c"
             }
           }
+        },
+        {
+          "id": "p100-northern-plains-1883",
+          "title": "Northern Plains reservation geography, 1883",
+          "alt": "Detail from an 1883 federal map with shaded reservation areas across the Northern Plains and Rocky Mountains.",
+          "scope": "This map shows federal reservation administration after the 1868 treaty and seizure of the Black Hills. Read it with the treaty text and Lakota accounts of that history.",
+          "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+          "date": "1883",
+          "sourceUrl": "https://www.loc.gov/item/2009579475/",
+          "sourceImageUrl": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf",
+          "rightsUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Detail from the Library of Congress teaching file, with its white margin trimmed and the map proportionally resized.",
+          "contextSources": [
+            {
+              "title": "Map showing Indian reservations within the limits of the United States, 1883",
+              "url": "https://www.loc.gov/item/2009579475/"
+            },
+            {
+              "title": "Treaty of Fort Laramie, 1868",
+              "url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty"
+            },
+            {
+              "title": "Fort Laramie Treaty Case Study",
+              "url": "https://americanindian.si.edu/nk360/plains-treaties-fort-laramie/index.html"
+            }
+          ],
+          "profileSlugs": [
+            "lakota"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "cardCredit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1702,
+              "height": 997,
+              "bytes": 389161,
+              "sha256": "6b36229ebfbd829c33f5074d7fd858a2c0e3a16d362764ecfddafe424ea043dc",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 287,
+              "bytes": 47562,
+              "sha256": "5414b02b976daac433810a0dd5972254c71d75d16801d8546d401396a668e2bd",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-northern-plains-1883.jpg",
+          "cardAsset": "assets/profile-visuals/p100-northern-plains-1883-card.jpg"
+        },
+        {
+          "id": "p100-federal-reservations-full-1883",
+          "title": "United States reservation map, 1883",
+          "alt": "Full 1883 Library of Congress map with the outlines of the United States, river systems and reservations shaded across several regions.",
+          "scope": "Paul Brodie’s federal map shows nineteenth-century reservation administration. The details in linked profiles place different communities on the sheet.",
+          "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+          "date": "1883",
+          "sourceUrl": "https://www.loc.gov/item/2009579475/",
+          "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701g:ct002649/full/2000,/0/default.jpg",
+          "rightsUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Complete digitized map proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Map showing Indian reservations within the limits of the United States, 1883",
+              "url": "https://www.loc.gov/item/2009579475/"
+            },
+            {
+              "title": "Treaty of Fort Laramie, 1868",
+              "url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty"
+            },
+            {
+              "title": "The Osage Nation Reservation",
+              "url": "https://www.osagenation-nsn.gov/node/10632"
+            },
+            {
+              "title": "Navajo Treaty of 1868",
+              "url": "https://americanindian.si.edu/nk360/navajo/treaty/treaty.cshtml"
+            }
+          ],
+          "profileSlugs": [
+            "ojibwe",
+            "lakota",
+            "osage-nation",
+            "navajo-dine",
+            "apache"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "cardCredit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 2000,
+              "height": 1245,
+              "bytes": 579042,
+              "sha256": "22e9e7ad1fbe32085f74372aa209fc19eac67a812a9398bf49caf089ef59e532",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701g:ct002649/full/2000,/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 305,
+              "bytes": 54384,
+              "sha256": "190e1194553d3b85822a0bad93374898222a41e126ca99076d74d0ff7010c9aa",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701g:ct002649/full/2000,/0/default.jpg"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-federal-reservations-full-1883.jpg",
+          "cardAsset": "assets/profile-visuals/p100-federal-reservations-full-1883-card.jpg"
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:263;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/lakota-red-cloud-delegation-nara.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "lakota-funds",
@@ -195836,20 +196506,72 @@
               "sha256": "3276369ab16566775176ee98ad7e060d96c56bb02c08ea6a4cf48ef379d988e3"
             }
           }
+        },
+        {
+          "id": "p100-metis-red-river-1817",
+          "title": "The Red River and the Selkirk agreement, 1817",
+          "alt": "Historical map of the Red and Assiniboine Rivers with handwritten names and notes about the land agreement.",
+          "scope": "The 1969 Manitoba Historical Atlas reproduces a map drawn or copied by Peter Fidler in 1817. It records the Selkirk settlement’s land agreement around the rivers central to Red River Métis history.",
+          "creator": "Peter Fidler, attributed · Manitoba Historical Atlas",
+          "date": "1817 original · 1969 facsimile",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_%281817%29_%282182564833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg",
+          "rightsLabel": "Public domain",
+          "reproduction": "Source image proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Map of Red River land conveyed to the Earl of Selkirk, 1817",
+              "url": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg"
+            },
+            {
+              "title": "Red River Métis History",
+              "url": "https://www.mmf.mb.ca/the-red-river-metis-la-nouvelle-nation"
+            },
+            {
+              "title": "Manitoba Métis Federation Inc. v. Canada, 2013",
+              "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do"
+            }
+          ],
+          "profileSlugs": [
+            "metis"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Peter Fidler, attributed · Manitoba Historical Atlas · Public domain",
+          "cardCredit": "Peter Fidler, attributed · Manitoba Historical Atlas · Public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 2050,
+              "height": 1537,
+              "bytes": 470151,
+              "sha256": "758baa93c59960e0f0e763fd9b1bcc4218c70ddc3df3bd36652cf028e4acc7ab",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_%281817%29_%282182564833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 367,
+              "bytes": 36935,
+              "sha256": "f6868f2d68fe630fd555304d682fd345fb05d43511b98a66bc893fc9e002778b",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_%281817%29_%282182564833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-metis-red-river-1817.jpg",
+          "cardAsset": "assets/profile-visuals/p100-metis-red-river-1817-card.jpg"
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:217;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/metis-red-river-provisional-government-c1870.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "metis-nation-british-columbia",
@@ -233017,20 +233739,132 @@
               "sha256": "22c8636e4dff2e988ee3a86eef171e50485ba7a7f43783ae87bdfedfa7e72083"
             }
           }
+        },
+        {
+          "id": "p100-navajo-reservation-1883",
+          "title": "Navajo reservation and the Southwest, 1883",
+          "alt": "Detail of an 1883 federal map with the Navajo reservation shaded in present-day Arizona and New Mexico.",
+          "scope": "The 1883 federal map marks the Navajo reservation after the 1868 return. The treaty text linked nearby gives the geography and obligations set out at Bosque Redondo.",
+          "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+          "date": "1883",
+          "sourceUrl": "https://www.loc.gov/item/2009579475/",
+          "sourceImageUrl": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf",
+          "rightsUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Detail from the Library of Congress teaching file, with its white margin trimmed and the map proportionally resized.",
+          "contextSources": [
+            {
+              "title": "Map showing Indian reservations within the limits of the United States, 1883",
+              "url": "https://www.loc.gov/item/2009579475/"
+            },
+            {
+              "title": "Navajo Treaty of 1868",
+              "url": "https://americanindian.si.edu/nk360/navajo/treaty/treaty.cshtml"
+            },
+            {
+              "title": "The Long Walk",
+              "url": "https://www.navajo-nsn.gov/History/Pages/The-Long-Walk"
+            }
+          ],
+          "profileSlugs": [
+            "navajo-dine"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "cardCredit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1702,
+              "height": 997,
+              "bytes": 355700,
+              "sha256": "83bbfacfd230fb0a5417c3c7313661844ff900c8fa91c7ac0e8b7e23aec304b8",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 287,
+              "bytes": 44011,
+              "sha256": "e24c124ca83cb2ddb84766d34171f14317cfce31e5c1c1d519dcc1f714bf1298",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-navajo-reservation-1883.jpg",
+          "cardAsset": "assets/profile-visuals/p100-navajo-reservation-1883-card.jpg"
+        },
+        {
+          "id": "p100-federal-reservations-full-1883",
+          "title": "United States reservation map, 1883",
+          "alt": "Full 1883 Library of Congress map with the outlines of the United States, river systems and reservations shaded across several regions.",
+          "scope": "Paul Brodie’s federal map shows nineteenth-century reservation administration. The details in linked profiles place different communities on the sheet.",
+          "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+          "date": "1883",
+          "sourceUrl": "https://www.loc.gov/item/2009579475/",
+          "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701g:ct002649/full/2000,/0/default.jpg",
+          "rightsUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Complete digitized map proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Map showing Indian reservations within the limits of the United States, 1883",
+              "url": "https://www.loc.gov/item/2009579475/"
+            },
+            {
+              "title": "Treaty of Fort Laramie, 1868",
+              "url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty"
+            },
+            {
+              "title": "The Osage Nation Reservation",
+              "url": "https://www.osagenation-nsn.gov/node/10632"
+            },
+            {
+              "title": "Navajo Treaty of 1868",
+              "url": "https://americanindian.si.edu/nk360/navajo/treaty/treaty.cshtml"
+            }
+          ],
+          "profileSlugs": [
+            "ojibwe",
+            "lakota",
+            "osage-nation",
+            "navajo-dine",
+            "apache"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "cardCredit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 2000,
+              "height": 1245,
+              "bytes": 579042,
+              "sha256": "22e9e7ad1fbe32085f74372aa209fc19eac67a812a9398bf49caf089ef59e532",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701g:ct002649/full/2000,/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 305,
+              "bytes": 54384,
+              "sha256": "190e1194553d3b85822a0bad93374898222a41e126ca99076d74d0ff7010c9aa",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701g:ct002649/full/2000,/0/default.jpg"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-federal-reservations-full-1883.jpg",
+          "cardAsset": "assets/profile-visuals/p100-federal-reservations-full-1883-card.jpg"
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:167;--profile-angle:-50deg;--profile-photo:url(\"../../assets/lyle-harvey-weaving-2022.webp\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "navajo-mountain-chapter",
@@ -251254,20 +252088,124 @@
             }
           ],
           "cardCredit": "Saint Louis Art Museum · Ojibwe artist unrecorded"
+        },
+        {
+          "id": "p100-ojibwe-winnowing",
+          "title": "An Ojibwe woman winnowing wild rice",
+          "alt": "Historic photograph of an Ojibwe woman holding a tray above a cloth outdoors while winnowing rice.",
+          "scope": "Hennepin County Library identifies the subject as an Ojibwe woman winnowing rice. The date and the woman’s name are unrecorded. The published Ojibwe People’s Dictionary entry gives readers related language examples.",
+          "creator": "Attributed to Edward A. Bromley · Hennepin County Library via DPLA",
+          "date": "Undated",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Ojibwe_Woman_Winnowing_Wild_Rice_-_DPLA_-_fc085b7d3ddbf1871c7c7fd2ec727a59.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/An_Ojibwe_Woman_Winnowing_Wild_Rice_-_DPLA_-_fc085b7d3ddbf1871c7c7fd2ec727a59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:An_Ojibwe_Woman_Winnowing_Wild_Rice_-_DPLA_-_fc085b7d3ddbf1871c7c7fd2ec727a59.jpg",
+          "rightsLabel": "Public domain",
+          "reproduction": "Source image proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Manoomin",
+              "url": "https://ojibwe.lib.umn.edu/main-entry/manoomin-ni"
+            },
+            {
+              "title": "Ojibwe People’s Dictionary",
+              "url": "https://ojibwe.lib.umn.edu/"
+            },
+            {
+              "title": "Manoomin",
+              "url": "https://ojibwe.lib.umn.edu/main-entry/manoomin-ni"
+            }
+          ],
+          "profileSlugs": [
+            "ojibwe"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Attributed to Edward A. Bromley · Hennepin County Library via DPLA · Public domain",
+          "cardCredit": "Attributed to Edward A. Bromley · Hennepin County Library via DPLA · Public domain",
+          "mediaType": "photograph",
+          "derivatives": {
+            "asset": {
+              "width": 1260,
+              "height": 1007,
+              "bytes": 300440,
+              "sha256": "906e02580190eaa7507a1a7683dea805acc8dcd0dc41882e78eb707c86a85691",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/An_Ojibwe_Woman_Winnowing_Wild_Rice_-_DPLA_-_fc085b7d3ddbf1871c7c7fd2ec727a59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 392,
+              "bytes": 51212,
+              "sha256": "dd38777ba73c464f36ee4ef10d94f9ccc389131dcd787769c50a1a1b2b23705c",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/An_Ojibwe_Woman_Winnowing_Wild_Rice_-_DPLA_-_fc085b7d3ddbf1871c7c7fd2ec727a59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-ojibwe-winnowing.jpg",
+          "cardAsset": "assets/profile-visuals/p100-ojibwe-winnowing-card.jpg"
+        },
+        {
+          "id": "p100-great-lakes-1883",
+          "title": "Great Lakes and nearby reservations, 1883",
+          "alt": "Detail of an 1883 federal map showing the Great Lakes and shaded reservation areas in the upper Midwest.",
+          "scope": "The Library of Congress’s Great Lakes detail shows one period of federal Indian land administration. The separate treaty book identifies the specific agreements to which Ojibwe nations were parties.",
+          "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+          "date": "1883",
+          "sourceUrl": "https://www.loc.gov/item/2009579475/",
+          "sourceImageUrl": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf",
+          "rightsUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Detail from the Library of Congress teaching file, with its white margin trimmed and the map proportionally resized.",
+          "contextSources": [
+            {
+              "title": "Map showing Indian reservations within the limits of the United States, 1883",
+              "url": "https://www.loc.gov/item/2009579475/"
+            },
+            {
+              "title": "Pocket Treaties, treaty texts and treaty-area map",
+              "url": "https://glifwc.org/sites/default/files/uploads/documents/2025-01/Pocket%20Treaties%20no%20lines.pdf#page=24"
+            },
+            {
+              "title": "About the Commission",
+              "url": "https://glifwc.org/index.php/about-us"
+            }
+          ],
+          "profileSlugs": [
+            "ojibwe"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "cardCredit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1702,
+              "height": 997,
+              "bytes": 436256,
+              "sha256": "8171209892275b1a8732dbbeba12d189954c1557615885544799d5044f1d6b07",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 287,
+              "bytes": 52790,
+              "sha256": "4c564ccaa4a07ba2ead3ea11d5b4875fd2267a53f42355fdc33258e47440125b",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-great-lakes-1883.jpg",
+          "cardAsset": "assets/profile-visuals/p100-great-lakes-1883-card.jpg"
         }
       ],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 4,
+        "used": 3
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:247;--profile-angle:-25deg;--profile-photo:url(\"../../assets/profile-visuals/anishinaabe-bandolier-bag-slam.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 19
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 25
     },
     {
       "slug": "ojibwe-peoples-dictionary",
@@ -256561,20 +257499,68 @@
               "sha256": "0f29dcaba50aac4e2b594384876b9ae4ac364c7c38641f1591d143d099f02c1c"
             }
           }
+        },
+        {
+          "id": "p100-indian-territory-1883",
+          "title": "Indian Territory and neighboring states, 1883",
+          "alt": "Detail of an 1883 federal map with shaded lands labelled Osage and nearby nations in Indian Territory.",
+          "scope": "The map labels the Osage reserve after the Nation’s move to Indian Territory. It gives a federal administrative view of the region.",
+          "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+          "date": "1883",
+          "sourceUrl": "https://www.loc.gov/item/2009579475/",
+          "sourceImageUrl": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf",
+          "rightsUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+          "rightsLabel": "U.S. public domain",
+          "reproduction": "Detail from the Library of Congress teaching file, with its white margin trimmed and the map proportionally resized.",
+          "contextSources": [
+            {
+              "title": "Indian Territory, maps and historical context",
+              "url": "https://guides.loc.gov/native-american-spaces/cartographic-resources/indian-territory"
+            },
+            {
+              "title": "The Osage Nation Reservation",
+              "url": "https://www.osagenation-nsn.gov/node/10632"
+            }
+          ],
+          "profileSlugs": [
+            "osage-nation"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "cardCredit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1702,
+              "height": 997,
+              "bytes": 459291,
+              "sha256": "7786d49713f17e204cab7b99e69e292895cd72a59f7a81b4bc0950c05f062f90",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 287,
+              "bytes": 55813,
+              "sha256": "7471733faf45c2311eef302ede65f1db0c21ded42613b3573c6ad80c8d9a8dec",
+              "url": "https://www.loc.gov/static/classroom-materials/westward-expansion-encounters-at-a-cultural-crossroads/documents/reservations.pdf"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-indian-territory-1883.jpg",
+          "cardAsset": "assets/profile-visuals/p100-indian-territory-1883-card.jpg"
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 2,
-        "used": 2
+        "status": "Verified images with scoped credits",
+        "available": 4,
+        "used": 3
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:150;--profile-angle:23deg;--profile-photo:url(\"../../assets/profile-visuals/arx-osage-and-the-arkansas-river-valley-p05-2016.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "osage-nation-museum",
@@ -329457,20 +330443,72 @@
               "url": "https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&srs=EPSG%3A4326&bbox=-67.40727%2C17.63708%2C-65.65273%2C18.78292&width=960&height=660&format=image%2Fjpeg"
             }
           }
+        },
+        {
+          "id": "p100-hispaniola-puerto-rico-1639",
+          "title": "Hispaniola and Puerto Rico, circa 1639",
+          "alt": "Seventeenth-century map of Hispaniola and Puerto Rico with smaller islands, coastal features and settlements.",
+          "scope": "Attributed by the Library of Congress to Joan Vinckeboons. The map depicts the eastern Caribbean after more than a century of colonization. It gives the geographic setting of two islands discussed in the Taíno profile.",
+          "creator": "Joan Vinckeboons, attributed · Library of Congress",
+          "date": "Circa 1639",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Map_of_the_islands_of_Hispaniola_and_Puerto_Rico)._LOC_2003623402.jpg",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%28Map_of_the_islands_of_Hispaniola_and_Puerto_Rico%29._LOC_2003623402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "rightsUrl": "https://commons.wikimedia.org/wiki/File:(Map_of_the_islands_of_Hispaniola_and_Puerto_Rico)._LOC_2003623402.jpg",
+          "rightsLabel": "Public domain",
+          "reproduction": "Source image proportionally resized and recompressed for the web.",
+          "contextSources": [
+            {
+              "title": "Map of the islands of Hispaniola and Puerto Rico",
+              "url": "https://www.loc.gov/item/2003623402/"
+            },
+            {
+              "title": "Taíno: Native Heritage and Identity in the Caribbean",
+              "url": "https://americanindian.si.edu/explore/exhibitions/item?id=966"
+            },
+            {
+              "title": "Taíno exhibition gallery guide",
+              "url": "https://americanindian.si.edu/nk360/pdf/Taino-Gallery-Guide-English.pdf"
+            }
+          ],
+          "profileSlugs": [
+            "taino"
+          ],
+          "reviewedAt": "2026-12-16",
+          "credit": "Joan Vinckeboons, attributed · Library of Congress · Public domain",
+          "cardCredit": "Joan Vinckeboons, attributed · Library of Congress · Public domain",
+          "mediaType": "historical map",
+          "derivatives": {
+            "asset": {
+              "width": 1920,
+              "height": 1369,
+              "bytes": 1193440,
+              "sha256": "a7ea4a5b8f7d297101539346accabb655428062453321ca3d0d380adfe27e986",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%28Map_of_the_islands_of_Hispaniola_and_Puerto_Rico%29._LOC_2003623402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            },
+            "cardAsset": {
+              "width": 490,
+              "height": 349,
+              "bytes": 79128,
+              "sha256": "00c01abe7ac3d62a6cd17d49d35069e27625e3bc6c6e520c316ba8d0a8e844ae",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%28Map_of_the_islands_of_Hispaniola_and_Puerto_Rico%29._LOC_2003623402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+            }
+          },
+          "asset": "assets/profile-visuals/p100-hispaniola-puerto-rico-1639.jpg",
+          "cardAsset": "assets/profile-visuals/p100-hispaniola-puerto-rico-1639-card.jpg"
         }
       ],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:122;--profile-angle:50deg;--profile-photo:url(\"../../assets/profile-visuals/carib-taino-bowl.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 4
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "takalik-abaj",

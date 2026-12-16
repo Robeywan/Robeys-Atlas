@@ -423,12 +423,12 @@
       "archive": "Library of Congress, Geography and Map Division",
       "recordUrl": "https://www.loc.gov/item/2007627519/",
       "viewerUrl": "http://hdl.loc.gov/loc.gmd/g4022c.ct002096",
-      "credit": "Library of Congress, Geography and Map Division.",
+      "credit": "R. L. McAlpine, U.S. Department of the Interior · Library of Congress · U.S. public domain",
       "rights": {
-        "statement": "LOC permits reuse of its digitized Geography and Map collections unless an item advisory restricts it.",
-        "url": "https://www.loc.gov/item/2007627519/"
+        "statement": "R. L. McAlpine, U.S. Department of the Interior · Library of Congress · U.S. public domain",
+        "url": "https://www.loc.gov/item/2007627519/#rights-and-access"
       },
-      "annotation": "McAlpine compiled this federal map from United States Geological Survey records. The catalog identifies approved coal leases and claims, while the LOC guide places it among Commission to the Five Civilized Tribes reports. Read its land-administration context without treating it as a present-day jurisdiction map.",
+      "annotation": "R. L. McAlpine compiled this map from federal records. It shows a later chapter of Choctaw history in Oklahoma, through the federal offices that recorded land and coal claims.",
       "perspective": "Federal survey / administration",
       "regions": [
         "Indian Territory",
@@ -437,29 +437,48 @@
       "subjects": [
         "Land administration"
       ],
-      "preview": null,
+      "preview": {
+        "path": "assets/profile-visuals/p100-choctaw-nation-1900.jpg",
+        "width": 1848,
+        "height": 2050,
+        "alt": "Federal map of Choctaw Nation in Indian Territory, with a survey grid, railroad routes, waterways and marks for coal claims.",
+        "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4022:g4022c:ct002096/full/2000,/0/default.jpg",
+        "licenseUrl": "https://www.loc.gov/item/2007627519/#rights-and-access",
+        "licenseLabel": "U.S. public domain",
+        "changes": "Complete digitized map proportionally resized and recompressed for the web.",
+        "visualInspection": {
+          "scope": "R. L. McAlpine compiled this map from federal records. It shows a later chapter of Choctaw history in Oklahoma, through the federal offices that recorded land and coal claims. Image, catalogue provenance and copy terms checked.",
+          "reviewedAt": "2026-12-16"
+        }
+      },
       "inspection": {
-        "scope": "Read full indexed LOC item and relevant LOC guide entry. Direct item/viewer requests returned 403.",
-        "reviewedAt": "2026-10-21"
+        "scope": "R. L. McAlpine compiled this map from federal records. It shows a later chapter of Choctaw history in Oklahoma, through the federal offices that recorded land and coal claims. Image, catalogue provenance and copy terms checked.",
+        "reviewedAt": "2026-12-16"
       },
       "profileLinks": [
         {
-          "originalId": 65,
-          "relationship": "Named historical subject; federal land administration",
+          "profileSlug": "choctaw",
+          "relationship": "Historical geography in the profile",
           "period": "1900",
-          "relevance": "The archive identifies Choctaw Nation as the subject and describes allotments, selections and coal leases. This provides historical administrative context, not present-day jurisdiction.",
+          "relevance": "R. L. McAlpine compiled this map from federal records. It shows a later chapter of Choctaw history in Oklahoma, through the federal offices that recorded land and coal claims.",
+          "reviewedAt": "2026-12-16",
           "evidence": [
             {
-              "url": "https://guides.loc.gov/native-american-spaces/cartographic-resources/indian-territory",
-              "label": "LOC guide: Map of Choctaw Nation, 1900",
-              "pageReference": "Digitized Maps, Map of Choctaw Nation, 1900; item caption and accompanying paragraph",
-              "detail": "Actual guide names Choctaw Nation and identifies allotment and lease context."
+              "url": "https://www.loc.gov/item/2007627519/",
+              "label": "Map of Choctaw Nation, Indian Territory, 1900",
+              "detail": "The federal map records townships and coal claims in Indian Territory after removal and before Oklahoma statehood."
+            },
+            {
+              "url": "https://www.choctawnation.com/news/iti-fabvssa/a-new-chahta-homeland-a-history-by-the-decade-1830-1840/",
+              "label": "A New Chahta Homeland, 1830–1840",
+              "detail": "Choctaw historians follow earlier land exchanges, the 1830 treaty, removal and government rebuilding."
+            },
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1830-0310",
+              "label": "Treaty with the Choctaw, 1830",
+              "detail": "The transcribed original treaty includes the cessions and Article XIV’s terms for families who intended to stay east of the Mississippi."
             }
           ],
-          "reviewedAt": "2026-10-22",
-          "inspectionScope": "Actual archive guide and saved indexed record metadata; map image remains uninspected.",
-          "uncertainty": "No image-label transcription or present government boundaries asserted.",
-          "profileSlug": "choctaw",
           "profileName": "Choctaw"
         }
       ],
@@ -4182,6 +4201,481 @@
           "profileName": "Mary’s Igloo"
         }
       ]
+    },
+    {
+      "id": "hist-p100-hispaniola-puerto-rico-1639",
+      "title": "Hispaniola and Puerto Rico, circa 1639",
+      "creator": "Joan Vinckeboons, attributed · Library of Congress",
+      "year": 1639,
+      "dateLabel": "Circa 1639",
+      "archive": "Library of Congress · Geography and Map Division",
+      "recordUrl": "https://www.loc.gov/item/2003623402/",
+      "viewerUrl": "https://commons.wikimedia.org/wiki/File:(Map_of_the_islands_of_Hispaniola_and_Puerto_Rico)._LOC_2003623402.jpg",
+      "credit": "Joan Vinckeboons, attributed · Library of Congress · Public domain",
+      "rights": {
+        "statement": "Joan Vinckeboons, attributed · Library of Congress · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:(Map_of_the_islands_of_Hispaniola_and_Puerto_Rico)._LOC_2003623402.jpg"
+      },
+      "annotation": "Attributed by the Library of Congress to Joan Vinckeboons. The map depicts the eastern Caribbean after more than a century of colonization. It gives the geographic setting of two islands discussed in the Taíno profile.",
+      "perspective": "Historical cartography",
+      "regions": [
+        "Caribbean",
+        "Hispaniola",
+        "Puerto Rico"
+      ],
+      "subjects": [
+        "Taíno"
+      ],
+      "profileLinks": [
+        {
+          "profileSlug": "taino",
+          "relationship": "Historical geography in the profile",
+          "period": "Circa 1639",
+          "relevance": "Attributed by the Library of Congress to Joan Vinckeboons. The map depicts the eastern Caribbean after more than a century of colonization. It gives the geographic setting of two islands discussed in the Taíno profile.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2003623402/",
+              "label": "Map of the islands of Hispaniola and Puerto Rico",
+              "detail": "The archive gives the map’s date, creator and colonial context. The sheet’s coastlines show two neighboring islands discussed in the profile. The Library of Congress attributes the map to Joan Vinckeboons, circa 1639."
+            },
+            {
+              "url": "https://americanindian.si.edu/explore/exhibitions/item?id=966",
+              "label": "Taíno: Native Heritage and Identity in the Caribbean",
+              "detail": "The exhibition frames Taíno cultural continuity and the modern movement in the Caribbean and its diaspora."
+            },
+            {
+              "url": "https://americanindian.si.edu/nk360/pdf/Taino-Gallery-Guide-English.pdf",
+              "label": "Taíno exhibition gallery guide",
+              "detail": "The exhibition guide reviews the islands, colonial labor and displacement, and named contemporary participants."
+            }
+          ],
+          "profileName": "Taíno"
+        }
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/p100-hispaniola-puerto-rico-1639.jpg",
+        "width": 1920,
+        "height": 1369,
+        "alt": "Seventeenth-century map of Hispaniola and Puerto Rico with smaller islands, coastal features and settlements.",
+        "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%28Map_of_the_islands_of_Hispaniola_and_Puerto_Rico%29._LOC_2003623402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:(Map_of_the_islands_of_Hispaniola_and_Puerto_Rico)._LOC_2003623402.jpg",
+        "licenseLabel": "Public domain",
+        "changes": "Source image proportionally resized and recompressed for the web.",
+        "visualInspection": {
+          "scope": "Attributed by the Library of Congress to Joan Vinckeboons. The map depicts the eastern Caribbean after more than a century of colonization. It gives the geographic setting of two islands discussed in the Taíno profile. Image, catalogue provenance and copy terms checked.",
+          "reviewedAt": "2026-12-16"
+        }
+      },
+      "inspection": {
+        "scope": "Attributed by the Library of Congress to Joan Vinckeboons. The map depicts the eastern Caribbean after more than a century of colonization. It gives the geographic setting of two islands discussed in the Taíno profile. Image, catalogue provenance and copy terms checked.",
+        "reviewedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "hist-p100-comanche-allotment-era",
+      "title": "Comanche, Kiowa, Apache and Wichita reservations in Oklahoma Territory",
+      "creator": "H. K. Tate and Company · Library of Congress",
+      "year": 1890,
+      "dateLabel": "Late nineteenth century",
+      "archive": "Library of Congress · Geography and Map Division",
+      "recordUrl": "https://www.loc.gov/resource/g4021e.ct011164/",
+      "viewerUrl": "https://www.loc.gov/resource/g4021e.ct011164/",
+      "credit": "H. K. Tate and Company · Library of Congress · U.S. public domain",
+      "rights": {
+        "statement": "H. K. Tate and Company · Library of Congress · U.S. public domain",
+        "url": "https://www.loc.gov/resource/g4021e.ct011164/#rights-and-access"
+      },
+      "annotation": "The Library of Congress identifies the sheet as a quarter-sectional map showing allotments, county and district boundaries, and reserves. This is an administrative map of distinct communities’ lands in the allotment era.",
+      "perspective": "Historical federal or commercial land administration",
+      "regions": [
+        "Oklahoma",
+        "Indian Territory",
+        "Southern Plains"
+      ],
+      "subjects": [
+        "Comanche",
+        "Apache"
+      ],
+      "profileLinks": [
+        {
+          "profileSlug": "comanche",
+          "relationship": "Historical geography in the profile",
+          "period": "Late nineteenth century",
+          "relevance": "The Library of Congress identifies the sheet as a quarter-sectional map showing allotments, county and district boundaries, and reserves. This is an administrative map of distinct communities’ lands in the allotment era.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/resource/g4021e.ct011164/",
+              "label": "Wichitas, Kiowas, Comanches and Apaches, Oklahoma Territory",
+              "detail": "The H. K. Tate and Company sheet shows land allotments, county and district lines, and reservations. The catalogue places it in the 1890s; the map includes federal surveying and allotment geography."
+            },
+            {
+              "url": "https://www.comanchenation.com/about/page/history",
+              "label": "History",
+              "detail": "The Nation recounts the name Nʉmʉnʉʉ, Plains migrations, horses and bison, and contemporary government."
+            },
+            {
+              "url": "https://apachetribe.org/history/",
+              "label": "History",
+              "detail": "The Plains Apache tribal government explains its own history, relationships, schooling and the effects of the bison’s near destruction."
+            }
+          ],
+          "profileName": "Comanche"
+        },
+        {
+          "profileSlug": "apache",
+          "relationship": "Historical geography in the profile",
+          "period": "Late nineteenth century",
+          "relevance": "The Library of Congress identifies the sheet as a quarter-sectional map showing allotments, county and district boundaries, and reserves. This is an administrative map of distinct communities’ lands in the allotment era.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/resource/g4021e.ct011164/",
+              "label": "Wichitas, Kiowas, Comanches and Apaches, Oklahoma Territory",
+              "detail": "The H. K. Tate and Company sheet shows land allotments, county and district lines, and reservations. The catalogue places it in the 1890s; the map includes federal surveying and allotment geography."
+            },
+            {
+              "url": "https://www.comanchenation.com/about/page/history",
+              "label": "History",
+              "detail": "The Nation recounts the name Nʉmʉnʉʉ, Plains migrations, horses and bison, and contemporary government."
+            },
+            {
+              "url": "https://apachetribe.org/history/",
+              "label": "History",
+              "detail": "The Plains Apache tribal government explains its own history, relationships, schooling and the effects of the bison’s near destruction."
+            }
+          ],
+          "profileName": "Apache"
+        }
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/p100-comanche-allotment-map.jpg",
+        "width": 1711,
+        "height": 2050,
+        "alt": "Property map marking allotments and administrative boundaries in the Oklahoma Territory, with an inset of Washita County.",
+        "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd402:g4021:g4021e:ct011164/full/2000,/0/default.jpg",
+        "licenseUrl": "https://www.loc.gov/resource/g4021e.ct011164/#rights-and-access",
+        "licenseLabel": "U.S. public domain",
+        "changes": "Complete digitized map proportionally resized and recompressed for the web.",
+        "visualInspection": {
+          "scope": "The Library of Congress identifies the sheet as a quarter-sectional map showing allotments, county and district boundaries, and reserves. This is an administrative map of distinct communities’ lands in the allotment era. Image, catalogue provenance and copy terms checked.",
+          "reviewedAt": "2026-12-16"
+        }
+      },
+      "inspection": {
+        "scope": "The Library of Congress identifies the sheet as a quarter-sectional map showing allotments, county and district boundaries, and reserves. This is an administrative map of distinct communities’ lands in the allotment era. Image, catalogue provenance and copy terms checked.",
+        "reviewedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "hist-p100-federal-reservations-1883",
+      "title": "Map showing Indian reservations within the limits of the United States, 1883",
+      "creator": "Paul Brodie, Office of Indian Affairs · Library of Congress",
+      "year": 1883,
+      "dateLabel": "1883",
+      "archive": "Library of Congress · Geography and Map Division",
+      "recordUrl": "https://www.loc.gov/item/2009579475/",
+      "viewerUrl": "https://www.loc.gov/item/2009579475/",
+      "credit": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+      "rights": {
+        "statement": "Paul Brodie, Office of Indian Affairs · Library of Congress · U.S. public domain",
+        "url": "https://www.loc.gov/item/2009579475/#rights-and-access"
+      },
+      "annotation": "Paul Brodie’s 1883 federal map covers reservation administration from the Great Lakes to the Southwest. The Atlas profiles show different details of the full sheet and identify where the governments’ own histories are relevant.",
+      "perspective": "Historical federal or commercial land administration",
+      "regions": [
+        "Great Lakes",
+        "Indian Territory",
+        "Northern Plains",
+        "Southwest"
+      ],
+      "subjects": [
+        "Ojibwe",
+        "Osage Nation",
+        "Lakota",
+        "Navajo (Diné)",
+        "Apache"
+      ],
+      "profileLinks": [
+        {
+          "profileSlug": "ojibwe",
+          "relationship": "Historical geography in the profile",
+          "period": "1883",
+          "relevance": "The Library of Congress’s Great Lakes detail shows one period of federal Indian land administration. The separate treaty book identifies the specific agreements to which Ojibwe nations were parties.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2009579475/",
+              "label": "Map showing Indian reservations within the limits of the United States, 1883",
+              "detail": "This government map records administration in the late nineteenth century. The Great Lakes detail shows several reservation labels in their wider geographic setting."
+            },
+            {
+              "url": "https://glifwc.org/sites/default/files/uploads/documents/2025-01/Pocket%20Treaties%20no%20lines.pdf#page=24",
+              "label": "Pocket Treaties, treaty texts and treaty-area map",
+              "detail": "The booklet records texts and maps for treaty areas in 1836, 1837, 1842 and 1854. The maps concern specific treaties."
+            },
+            {
+              "url": "https://glifwc.org/index.php/about-us",
+              "label": "About the Commission",
+              "detail": "Member Tribes explain the commission’s role in treaty rights, natural resources and cultural preservation in the Great Lakes."
+            }
+          ],
+          "profileName": "Ojibwe"
+        },
+        {
+          "profileSlug": "osage-nation",
+          "relationship": "Historical geography in the profile",
+          "period": "1883",
+          "relevance": "The map labels the Osage reserve after the Nation’s move to Indian Territory. It gives a federal administrative view of the region.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://guides.loc.gov/native-american-spaces/cartographic-resources/indian-territory",
+              "label": "Indian Territory, maps and historical context",
+              "detail": "The archive describes maps containing the Osage reserve. The late nineteenth-century map evidence concerns federal administration."
+            },
+            {
+              "url": "https://www.osagenation-nsn.gov/node/10632",
+              "label": "The Osage Nation Reservation",
+              "detail": "The Nation connects the land base in present-day Osage County to its own earlier history and legal records."
+            }
+          ],
+          "profileName": "Osage Nation"
+        },
+        {
+          "profileSlug": "lakota",
+          "relationship": "Historical geography in the profile",
+          "period": "1883",
+          "relevance": "This map shows federal reservation administration after the 1868 treaty and seizure of the Black Hills. Read it with the treaty text and Lakota accounts of that history.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2009579475/",
+              "label": "Map showing Indian reservations within the limits of the United States, 1883",
+              "detail": "A federal map made 15 years after the 1868 treaty and subsequent Black Hills seizure. It records one period of federal mapping."
+            },
+            {
+              "url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty",
+              "label": "Treaty of Fort Laramie, 1868",
+              "detail": "The treaty text and archive introduction give the named signatories, the Black Hills and the Great Sioux Reservation, and the history of the agreement’s breach."
+            },
+            {
+              "url": "https://americanindian.si.edu/nk360/plains-treaties-fort-laramie/index.html",
+              "label": "Fort Laramie Treaty Case Study",
+              "detail": "The study includes the 1868 text and a published statement by Red Cloud in 1870 about differences in interpretation."
+            }
+          ],
+          "profileName": "Lakota"
+        },
+        {
+          "profileSlug": "navajo-dine",
+          "relationship": "Historical geography in the profile",
+          "period": "1883",
+          "relevance": "The 1883 federal map marks the Navajo reservation after the 1868 return. The treaty text linked nearby gives the geography and obligations set out at Bosque Redondo.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2009579475/",
+              "label": "Map showing Indian reservations within the limits of the United States, 1883",
+              "detail": "The 1883 federal map labels the Navajo reservation in the Southwest and provides context for the earlier 1868 treaty."
+            },
+            {
+              "url": "https://americanindian.si.edu/nk360/navajo/treaty/treaty.cshtml",
+              "label": "Navajo Treaty of 1868",
+              "detail": "The exhibit includes the text of the treaty and discusses Diné negotiations and the right to return home."
+            },
+            {
+              "url": "https://www.navajo-nsn.gov/History/Pages/The-Long-Walk",
+              "label": "The Long Walk",
+              "detail": "The Nation traces Diné homelands, imprisonment at Bosque Redondo and the return after the 1868 treaty."
+            }
+          ],
+          "profileName": "Navajo (Diné)"
+        },
+        {
+          "profileSlug": "apache",
+          "relationship": "Historical geography in the profile",
+          "period": "1883",
+          "relevance": "This federal sheet shows named Apache reservations in part of the Southwest. The Tribal sources explain the distinct communities and their histories.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2009579475/",
+              "label": "Map showing Indian reservations within the limits of the United States, 1883",
+              "detail": "The western detail illustrates a federal view of reservation administration and its historical names across part of the Southwest."
+            },
+            {
+              "url": "https://fortsillapache-nsn.gov/history-and-traditional-culture/history/",
+              "label": "History",
+              "detail": "The Tribe traces Chiricahua confinement, the transfer to Fort Sill, and the later choices made by different families."
+            },
+            {
+              "url": "https://mescaleroapachetribe.com/our-culture/",
+              "label": "Our Culture",
+              "detail": "The Tribe explains Mescalero, Lipan and Chiricahua relationships, foods and publicly shared cultural traditions."
+            }
+          ],
+          "profileName": "Apache"
+        }
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/p100-federal-reservations-full-1883.jpg",
+        "width": 2000,
+        "height": 1245,
+        "alt": "Full 1883 Library of Congress map with the outlines of the United States, river systems and reservations shaded across several regions.",
+        "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701g:ct002649/full/2000,/0/default.jpg",
+        "licenseUrl": "https://www.loc.gov/item/2009579475/#rights-and-access",
+        "licenseLabel": "U.S. public domain",
+        "changes": "Complete digitized map proportionally resized and recompressed for the web.",
+        "visualInspection": {
+          "scope": "Compared the full map scan and the four Library of Congress teaching details used in the profiles. Image, catalogue provenance and copy terms checked.",
+          "reviewedAt": "2026-12-16"
+        }
+      },
+      "inspection": {
+        "scope": "Compared the full map scan and the four Library of Congress teaching details used in the profiles. Image, catalogue provenance and copy terms checked.",
+        "reviewedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "hist-p100-metis-red-river-1817",
+      "title": "The Red River and the Selkirk agreement, 1817",
+      "creator": "Peter Fidler, attributed · Manitoba Historical Atlas",
+      "year": 1817,
+      "dateLabel": "1817 original · 1969 facsimile",
+      "archive": "Manitoba Historical Atlas · via Wikimedia Commons",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg",
+      "viewerUrl": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg",
+      "credit": "Peter Fidler, attributed · Manitoba Historical Atlas · Public domain",
+      "rights": {
+        "statement": "Peter Fidler, attributed · Manitoba Historical Atlas · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg"
+      },
+      "annotation": "The 1969 Manitoba Historical Atlas reproduces a map drawn or copied by Peter Fidler in 1817. It records the Selkirk settlement’s land agreement around the rivers central to Red River Métis history.",
+      "perspective": "Historical cartography",
+      "regions": [
+        "Manitoba",
+        "Red River"
+      ],
+      "subjects": [
+        "Métis"
+      ],
+      "profileLinks": [
+        {
+          "profileSlug": "metis",
+          "relationship": "Historical geography in the profile",
+          "period": "1817 original · 1969 facsimile",
+          "relevance": "The 1969 Manitoba Historical Atlas reproduces a map drawn or copied by Peter Fidler in 1817. It records the Selkirk settlement’s land agreement around the rivers central to Red River Métis history.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg",
+              "label": "Map of Red River land conveyed to the Earl of Selkirk, 1817",
+              "detail": "The map depicts a colonial land transaction around the Red River and the location of rivers and settlements near the Forks."
+            },
+            {
+              "url": "https://www.mmf.mb.ca/the-red-river-metis-la-nouvelle-nation",
+              "label": "Red River Métis History",
+              "detail": "The Federation traces Red River Métis nationhood and political organizing in the Red River region."
+            },
+            {
+              "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do",
+              "label": "Manitoba Métis Federation Inc. v. Canada, 2013",
+              "detail": "The Court’s historical background and conclusions explain the Métis land-grant promise in section 31 of the Manitoba Act, 1870."
+            }
+          ],
+          "profileName": "Métis"
+        }
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/p100-metis-red-river-1817.jpg",
+        "width": 2050,
+        "height": 1537,
+        "alt": "Historical map of the Red and Assiniboine Rivers with handwritten names and notes about the land agreement.",
+        "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_%281817%29_%282182564833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:A_Map_Showing_Lands_at_Red_River_Conveyed_by_Indian_Chiefs_to_the_Earl_of_Selkirk_(1817)_(2182564833).jpg",
+        "licenseLabel": "Public domain",
+        "changes": "Source image proportionally resized and recompressed for the web.",
+        "visualInspection": {
+          "scope": "The 1969 Manitoba Historical Atlas reproduces a map drawn or copied by Peter Fidler in 1817. It records the Selkirk settlement’s land agreement around the rivers central to Red River Métis history. Image, catalogue provenance and copy terms checked.",
+          "reviewedAt": "2026-12-16"
+        }
+      },
+      "inspection": {
+        "scope": "The 1969 Manitoba Historical Atlas reproduces a map drawn or copied by Peter Fidler in 1817. It records the Selkirk settlement’s land agreement around the rivers central to Red River Métis history. Image, catalogue provenance and copy terms checked.",
+        "reviewedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "hist-p100-haudenosaunee-six-nations-1771",
+      "title": "Country of the Six Nations, 1771",
+      "creator": "Guy Johnson · New York Public Library, via Wikimedia Commons",
+      "year": 1771,
+      "dateLabel": "1771 original · 1851 reproduction",
+      "archive": "New York Public Library · via Wikimedia Commons",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg",
+      "viewerUrl": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg",
+      "credit": "Guy Johnson · New York Public Library, via Wikimedia Commons · Public domain",
+      "rights": {
+        "statement": "Guy Johnson · New York Public Library, via Wikimedia Commons · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg"
+      },
+      "annotation": "This is British official Guy Johnson’s 1771 map, reproduced in an 1851 collection. The Confederacy’s public history gives its own account of the nations and their relationships.",
+      "perspective": "Historical cartography",
+      "regions": [
+        "New York",
+        "Great Lakes",
+        "Haudenosaunee country"
+      ],
+      "subjects": [
+        "Haudenosaunee"
+      ],
+      "profileLinks": [
+        {
+          "profileSlug": "haudenosaunee",
+          "relationship": "Historical geography in the profile",
+          "period": "1771 original · 1851 reproduction",
+          "relevance": "This is British official Guy Johnson’s 1771 map, reproduced in an 1851 collection. The Confederacy’s public history gives its own account of the nations and their relationships.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg",
+              "label": "Map of the Country of the VI Nations, 1771",
+              "detail": "A British Indian Department official’s map showing how the Six Nations’ country was represented in 1771."
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/who-we-are/",
+              "label": "Who We Are",
+              "detail": "The Confederacy’s public overview describes the Six Nations, Grand Council and councils of the member Nations."
+            },
+            {
+              "url": "https://www.haudenosauneeconfederacy.com/confederacys-creation/",
+              "label": "Confederacy’s Creation",
+              "detail": "The Confederacy publishes its account of the Peacemaker and the adoption of the Great Law."
+            }
+          ],
+          "profileName": "Haudenosaunee"
+        }
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/p100-haudenosaunee-six-nations-1771.jpg",
+        "width": 1920,
+        "height": 1272,
+        "alt": "Historical map showing lakes, rivers, settlements and Six Nations place names along the New York and Great Lakes borderlands.",
+        "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Guy_Johnson%2C_Map_of_the_Country_of_the_VI_Nations%2C_1771_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Guy_Johnson,_Map_of_the_Country_of_the_VI_Nations,_1771_(cropped).jpg",
+        "licenseLabel": "Public domain",
+        "changes": "Proportional web copy of the cropped and rotated archival scan documented on Wikimedia Commons.",
+        "visualInspection": {
+          "scope": "This is British official Guy Johnson’s 1771 map, reproduced in an 1851 collection. The Confederacy’s public history gives its own account of the nations and their relationships. Image, catalogue provenance and copy terms checked.",
+          "reviewedAt": "2026-12-16"
+        }
+      },
+      "inspection": {
+        "scope": "This is British official Guy Johnson’s 1771 map, reproduced in an 1851 collection. The Confederacy’s public history gives its own account of the nations and their relationships. Image, catalogue provenance and copy terms checked.",
+        "reviewedAt": "2026-12-16"
+      }
     }
   ]
 }
