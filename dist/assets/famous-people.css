@@ -1,0 +1,31 @@
+.famous-people-page .people-controls{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin:0 0 1.35rem}
+.famous-people-page .people-filters,.famous-people-page .people-pages{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:0}
+.famous-people-page .people-filters a,.famous-people-page .people-pages a{display:inline-flex;justify-content:center;align-items:center;min-height:2.5rem;padding:.4rem .85rem;border:1px solid #627c70;border-radius:.35rem;background:#f8f3e7;color:#244e44;font-weight:650;text-decoration:none}
+.famous-people-page .people-filters [aria-current],.famous-people-page .people-pages [aria-current]{background:#244e44;color:#fff}
+.famous-people-page .people-filters a:hover,.famous-people-page .people-pages a:hover{background:#dceade;text-decoration:none;color:#173a30}
+.famous-people-page :is(.people-filters,.people-pages,.guide-row) a:focus-visible{outline:3px solid #20736c;outline-offset:3px}
+.famous-people-page .people-count{margin:.15rem 0;color:#3c534a;font-size:.95rem}
+.famous-people-page .guide-row{grid-template-columns:105px minmax(0,1fr);align-items:start;gap:1rem}
+.famous-people-page .guide-thumb{width:105px;height:112px;overflow:hidden;border-radius:.28rem;background:#e9e0cc}
+.famous-people-page .guide-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.famous-people-page .guide-row .person-community{color:#42584e;margin:.12rem 0 .45rem;font-size:.92rem}
+.famous-people-page .guide-row h2{margin-top:0;overflow-wrap:anywhere}
+.famous-people-page .people-guide-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(12rem,18rem);align-items:start;gap:clamp(1rem,4vw,2.6rem)}
+.famous-people-page .person-picture{margin:0;background:#f5efdf;border:1px solid #b7b6a2;border-radius:.42rem;padding:.85rem;line-height:1.55}
+.famous-people-page .person-picture img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;background:#e8dfc9}
+.famous-people-page .person-picture figcaption{margin-top:.65rem;font-size:.87rem;overflow-wrap:anywhere;color:#36473e}
+.famous-people-page .person-picture figcaption strong{display:block}
+.famous-people-page .people-study-question{padding:1rem 1.15rem;background:#edf2e9;border-left:3px solid #426c59;margin:1.25rem 0}
+.famous-people-page .people-study-question h2{margin-top:0}
+.famous-people-page .people-study-question p{margin-bottom:0}
+.famous-people-page .people-references li{margin-bottom:.65rem;overflow-wrap:anywhere}
+.famous-people-page .person-facts{color:#334d42;font-weight:600}
+@media(max-width:640px){
+  .famous-people-page .people-guide-body{grid-template-columns:1fr}
+  .famous-people-page .person-picture{max-width:27rem}
+  .famous-people-page .guide-row{grid-template-columns:76px minmax(0,1fr);gap:.75rem}
+  .famous-people-page .guide-thumb{width:76px;height:85px}
+  .famous-people-page .guide-row h2{font-size:1.14rem}
+  .famous-people-page .person-picture img{max-height:360px}
+}
+@media print{.famous-people-page .people-pages,.famous-people-page .people-filters{display:none}}

@@ -1,5 +1,6 @@
 import {renderNavigation} from './site-navigation.mjs';
 import {createTreatyCollection, buildTreaties, treatyLegacyPage} from './treaties-page.mjs';
+import {buildFamousPeople} from './famous-people-page.mjs';
 import fs from 'node:fs';
 import {atlasAppHead, atlasAppLink} from './pwa-shell.mjs';
 import {renderContactForm, renderContactThanks} from './contact-form.mjs';
@@ -280,6 +281,7 @@ for (const guide of studyGuides) write('studies/'+guide.route+'/index.html', stu
 write('study-guides/guides.json', studyIndexJSON(studyGuides));
 write('about/index.html',about);write('language-map/index.html',document('North American language map','A zoomable Smithsonian PDF map of Native North American languages and language families, with a clear explanation of its approximate and non-synchronous first-contact scope.',languageMapPage,'../','directory'));
 buildTreaties({collection:treatyCollection,document,write,profilePage});
+buildFamousPeople({cwd,dist,profiles,document,write});
 for(const p of profiles){
   const page = profilePage(p);
   write('nations/'+p.slug+'/index.html',treatyCollection.records.has(p.slug) ? treatyLegacyPage(page,p.slug) : page);
