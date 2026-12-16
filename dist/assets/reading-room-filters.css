@@ -16,3 +16,9 @@
 @media(forced-colors:active){.source-page-layout>.filters::before{display:none}.source-page-layout .filter-group select:focus-visible{outline:3px solid Highlight;box-shadow:none}}
 
 .source-page-layout>.filters:focus-visible{outline:3px solid #184e52;outline-offset:4px}
+
+.search-box[data-source-control][hidden],.source-page-layout>.filters[data-source-control][hidden],.source-pager[hidden]{display:none}
+.source-pager{display:flex;align-items:center;justify-content:space-between;gap:.65rem;margin:.75rem 0;font-size:.9rem}
+.source-pager button,#source-retry{min-height:42px;padding:.4rem .8rem;border:1px solid #47736a;border-radius:4px;background:#fffaf0;color:#203f37}
+.source-pager button:not(:disabled):hover,#source-retry:hover{background:#fff1d5}
+.source-result-count:focus-visible{outline:3px solid #184e52;outline-offset:4px}
