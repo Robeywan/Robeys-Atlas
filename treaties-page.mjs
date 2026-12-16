@@ -14,6 +14,7 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
   ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
 const absolute = route => new URL(route, site).href;
 const guidePath = slug => root + slug + '/';
+const sourceId = index => 'source-' + index;
 const recordPath = slug => root + 'records/' + slug + '/';
 const pathToRoot = route => '../'.repeat(route.split('/').length - 1);
 const listingPath = (group, n) => root + (group ? group + '/' : '') + (n === 1 ? '' : 'page/' + n + '/');
@@ -61,6 +62,15 @@ function attachVisuals(cwd, guides) {
   }
 }
 
+function hasCitedParagraphs(paragraphs, sourceCount) {
+  return Array.isArray(paragraphs) && paragraphs.length > 0 && paragraphs.every(paragraph => {
+    const { text, citations } = paragraph ?? {};
+    return typeof text === 'string' && text.trim() && Array.isArray(citations) && citations.length > 0 &&
+      new Set(citations).size === citations.length &&
+      citations.every(index => Number.isSafeInteger(index) && index >= 1 && index <= sourceCount);
+  });
+}
+
 export function createTreatyCollection(cwd, profiles) {
   const names = read(cwd, 'treaty-records.json');
   const records = new Set(names);
@@ -75,7 +85,9 @@ export function createTreatyCollection(cwd, profiles) {
         ['page','records','index'].includes(guide.slug) || !guide.name || !guide.date ||
         !guide.parties || !guide.region || !guide.summary || !guide.context || !guide.question ||
         guide.sources.length < 2 || new Set(guide.sources.map(source => source.url)).size !== guide.sources.length ||
-        !guide.sources.every(source => source.title && new URL(source.url).protocol === 'https:') ||
+        !guide.sources.every(source => source.title && isHttps(source.url)) ||
+        !hasCitedParagraphs(guide.background, guide.sources.length) ||
+        !hasCitedParagraphs(guide.aftermath, guide.sources.length) ||
         guide.records.some(slug => !records.has(slug))) throw Error('Invalid treaty guide ' + guide.slug);
     unique.add(guide.slug);
   }
@@ -90,7 +102,7 @@ function htmlPage(document, route, title, description, body, schema, prev, next)
   const head = '<link rel="canonical" href="' + absolute(route) + '">' +
     '<meta property="og:url" content="' + absolute(route) + '">' +
     '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=1">' +
-    '<link rel="stylesheet" href="' + base + 'assets/treaties.css?v=2">' +
+    '<link rel="stylesheet" href="' + base + 'assets/treaties.css?v=3">' +
     '<link rel="alternate" type="application/json" title="Treaties data" href="' + base + root + 'guides.json">' +
     (prev ? '<link rel="prev" href="' + absolute(prev) + '">' : '') +
     (next ? '<link rel="next" href="' + absolute(next) + '">' : '') +
@@ -147,38 +159,42 @@ function visualFigure(image, base) {
     (image.reproduction ? ' · ' + esc(image.reproduction) : '') + '</p></figcaption></figure>';
 }
 
-function readingSection(title, text, figures, base) {
+function readingSection(id, title, text, figures, base) {
   const [first, ...others] = figures;
   const lead = first && !first.kind.endsWith('map');
   const group = lead ? others : figures;
-  return '<section class="treaty-reading"><h2>' + title + '</h2>' +
-    (lead ? '<div class="treaty-reading-split"><p>' + text + '</p>' + visualFigure(first, base) + '</div>' :
-      '<p>' + text + '</p>') +
+  return '<section class="treaty-reading" id="' + id + '"><h2>' + title + '</h2>' +
+    (lead ? '<div class="treaty-reading-split"><div>' + text + '</div>' + visualFigure(first, base) + '</div>' : text) +
     group.map(image => visualFigure(image, base)).join('') + '</section>';
 }
 
 function guidePage(document, guide, bySlug) {
   const route = guidePath(guide.slug);
   const base = pathToRoot(route);
-  const links = guide.sources.map((source,index) => '<li id="source-' + (index+1) + '"><a href="' + esc(source.url) + '">' +
+  const links = guide.sources.map((source,index) => '<li id="' + sourceId(index+1) + '"><a href="' + esc(source.url) + '">' +
     esc(source.title) + '</a></li>').join('');
   const records = guide.records.map(slug => '<li><a href="' + base + recordPath(slug) + '">' +
     esc(bySlug.get(slug).name) + '</a></li>').join('');
-  const footnote = index => '<sup><a href="#source-' + index + '" aria-label="Source ' + index + '">[' + index + ']</a></sup>';
+  const footnotes = indices => indices.map(index =>
+    '<sup><a href="#' + sourceId(index) + '" aria-label="Source ' + index + '">[' + index + ']</a></sup>').join(' ');
+  const prose = paragraphs => paragraphs.map(({ text, citations }) =>
+    '<p>' + esc(text) + ' ' + footnotes(citations) + '</p>').join('');
   const body = '<main id="main" class="wrap study-guides-page treaties-page"><div class="breadcrumb"><a href="' + base +
     root + '">Treaties</a><span>/</span><span>' + esc(guide.name) + '</span></div>' +
     '<section class="page-hero"><h1>' + esc(guide.name) + '</h1><p>' + esc(guide.date + ' · ' + guide.region) + '</p></section>' +
     '<article class="prose guide-library"><dl class="treaty-parties"><dt>Parties</dt><dd>' + esc(guide.parties) + '</dd></dl>' +
-    readingSection('What the Treaty Said', esc(guide.summary) + ' ' + footnote(1),
+    readingSection('background', 'What Led to the Treaty', prose(guide.background), [], base) +
+    readingSection('terms', 'What the Treaty Said', prose([{ text: guide.summary, citations: [1] }]),
       guide.visuals.filter(image => image.section === 'terms'), base) +
-    readingSection('Historical Context', esc(guide.context) + ' ' + footnote(2),
+    readingSection('aftermath', 'What Happened Afterward', prose(guide.aftermath),
       guide.visuals.filter(image => image.section === 'context'), base) +
     '<section class="treaty-question"><h2>Study Question</h2><p>' + esc(guide.question) + '</p></section>' +
     (records ? '<section><h2>Related Atlas Records</h2><ul>' + records + '</ul></section>' : '') +
     '<section id="sources"><h2>Sources</h2><ol>' + links + '</ol></section></article></main>';
   const schema = {'@context':'https://schema.org','@type':'LearningResource',url:absolute(route),name:guide.name,
     description:guide.summary,inLanguage:'en',learningResourceType:'Study guide',isAccessibleForFree:true,
-    isPartOf:{'@type':'CollectionPage',url:absolute(root),name:'Treaties'},text:[guide.summary,guide.context,guide.question].join('\n\n'),
+    isPartOf:{'@type':'CollectionPage',url:absolute(root),name:'Treaties'},
+    text:[...guide.background.map(p=>p.text),guide.summary,...guide.aftermath.map(p=>p.text),guide.question].join('\n\n'),
     citation:guide.sources.map(source=>({'@type':'CreativeWork',name:source.title,url:source.url})),
     image:guide.visuals.map(image => ({'@type':'ImageObject',name:image.title,description:image.alt,
       caption:image.caption,contentUrl:image.url,width:image.width,height:image.height,

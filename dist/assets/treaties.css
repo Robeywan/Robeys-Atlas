@@ -14,7 +14,9 @@
 .treaties-page .treaty-parties dd { margin:0 }
 .treaties-page .treaty-reading { margin-block:1.65rem }
 .treaties-page .treaty-reading-split { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:1.6rem; align-items:start }
-.treaties-page .treaty-reading-split > p { margin:0 }
+.treaties-page .treaty-reading p { max-width:74ch }
+.treaties-page .treaty-reading-split > div > p:first-child { margin-top:0 }
+.treaties-page .treaty-reading-split > div > p:last-child { margin-bottom:0 }
 .treaties-page .treaty-figure { margin:1rem 0 0; overflow:hidden; border:1px solid #bdc3ac; border-radius:.38rem; background:#fcf7ec }
 .treaties-page .treaty-reading-split > .treaty-figure { margin:0 }
 .treaties-page .treaty-image { display:block; background:#e8e0cf }
