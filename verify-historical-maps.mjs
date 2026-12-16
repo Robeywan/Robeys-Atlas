@@ -82,7 +82,8 @@ const earlierProfiles=JSON.parse(execFileSync('git',['show','HEAD:data/profiles.
 const currentRawProfiles=read('data/profiles.json');
 const startingRows=fs.readdirSync('data').filter(name=>/^twenty-profile-batch-\d+\.json$/.test(name)).flatMap(name=>read('data/'+name).profiles);
 const visualImages=read('data/profile-visual-assets.json').images;
-const supplementaryGuides=[read('research/caribbean-source-expansion-20261029.json'),read('research/caribbean-media-completion-20261029.json'),read('research/caribbean-community-expansion-20261029.json'),read('research/pit-river-175-20261030.json'),read('research/atsugewi-document-176-20261031.json'),read('research/virginia-research-20261102.json'),read('research/virginia-followup-guides-20261102.json'),read('research/virginia-guide-180-20261102.json'),read('research/virginia-guide-181-20261102.json'),read('research/virginia-guide-182-20261102.json'),read('research/virginia-guide-183-20261102.json'),read('research/virginia-resume-187-20261103.json'),read('research/virginia-state-deep-188-20261103.json'),read('research/virginia-state-depth-190-20261103.json'),read('research/shawnee-depth-191-20261103.json'),read('research/virginia-queued-depth-198-20261104.json')].flatMap(record=>record.publicGuideUpdates);
+const islandGuideUpdates=read('research/caribbean-island-guides-20261215.json').publicGuideUpdates;
+const supplementaryGuides=[read('research/caribbean-source-expansion-20261029.json'),read('research/caribbean-media-completion-20261029.json'),read('research/caribbean-community-expansion-20261029.json'),read('research/pit-river-175-20261030.json'),read('research/atsugewi-document-176-20261031.json'),read('research/virginia-research-20261102.json'),read('research/virginia-followup-guides-20261102.json'),read('research/virginia-guide-180-20261102.json'),read('research/virginia-guide-181-20261102.json'),read('research/virginia-guide-182-20261102.json'),read('research/virginia-guide-183-20261102.json'),read('research/virginia-resume-187-20261103.json'),read('research/virginia-state-deep-188-20261103.json'),read('research/virginia-state-depth-190-20261103.json'),read('research/shawnee-depth-191-20261103.json'),read('research/virginia-queued-depth-198-20261104.json')].flatMap(record=>record.publicGuideUpdates).concat(islandGuideUpdates);
 for(const item of queued.profiles){
  const p=profiles.find(p=>p.slug===item.slug);
  assert(p&&p.name===item.name);
@@ -126,7 +127,7 @@ for(const item of queued.profiles){
   const supplemental=supplementaryGuides.find(row=>row.slug===p.slug&&row.name===p.name);
   if(supplemental&&(!p.startingGuide||['pit-river-175-20261030','atsugewi-document-176-20261031','virginia-research-20261102','virginia-followup-guides-20261102','virginia-guide-180-20261102','virginia-guide-181-20261102','virginia-guide-182-20261102','virginia-guide-183-20261102','virginia-resume-187-20261103','virginia-state-deep-188-20261103','virginia-state-depth-190-20261103','shawnee-depth-191-20261103','virginia-queued-depth-198-20261104'].includes(supplemental.batchId))){
    // A reviewed supplementary guide is not a fictitious completed twenty-guide cohort.
-   assert(['hopkins-belize','dangriga-belize','punta-gorda-belize','barranco-belize','seine-bight-belize','santa-rosa-first-peoples-community-trinidad','moruga-first-peoples','lucayan','guaiqueri','atsuge','pit-river-tribe','hewisedawi-band-pit-river-tribe','atsugewi-band-pit-river-tribe','mattaponi-indian-tribe','chickahominy-indian-tribe','chickahominy-indian-tribe-eastern-division','upper-mattaponi-indian-tribe','nansemond-indian-nation','cheroenhaka-nottoway-indian-tribe','nottoway-indian-tribe-of-virginia','patawomeck-indian-tribe-of-virginia','saponi','occaneechi','manahoac','tutelo','paspahegh','kecoughtan','warraskoyack','appamattuck','chiskiack','eastern-shawnee-tribe-of-oklahoma','shawnee-tribe','quiyoughcohannock'].includes(p.slug));
+   assert(islandGuideUpdates.includes(supplemental)||['hopkins-belize','dangriga-belize','punta-gorda-belize','barranco-belize','seine-bight-belize','santa-rosa-first-peoples-community-trinidad','moruga-first-peoples','lucayan','guaiqueri','atsuge','pit-river-tribe','hewisedawi-band-pit-river-tribe','atsugewi-band-pit-river-tribe','mattaponi-indian-tribe','chickahominy-indian-tribe','chickahominy-indian-tribe-eastern-division','upper-mattaponi-indian-tribe','nansemond-indian-nation','cheroenhaka-nottoway-indian-tribe','nottoway-indian-tribe-of-virginia','patawomeck-indian-tribe-of-virginia','saponi','occaneechi','manahoac','tutelo','paspahegh','kecoughtan','warraskoyack','appamattuck','chiskiack','eastern-shawnee-tribe-of-oklahoma','shawnee-tribe','quiyoughcohannock'].includes(p.slug));
    assert(supplemental.selectedReadingPath.length);
    for(const pick of supplemental.selectedReadingPath){
     const source=p.sources.find(s=>s.id===(pick.sourceId||pick.id));
@@ -177,8 +178,23 @@ for(const file of ['data/owner-reading-leads.json','data/region-associations.jso
    if(a.identityOnly)assert(queued.profiles.some(p=>p.name===a.name));
    else {
     const p=profiles.find(p=>p.name===a.name);
-    assert(p&&p.sources.some(s=>s.url===a.sourceUrl&&s.contentReviewedAt&&s.contentReviewScope&&s.countsTowardMinimum!==false),'New research route cites actual inspected profile content');
+    assert(p&&p.sources.some(s=>s.url===a.sourceUrl&&s.contentReviewedAt&&s.contentReviewScope&&(s.countsTowardMinimum!==false||a.navigationOnly===true&&a.countsTowardMinimum===false&&!s.identityOnly&&!s.identificationOnly)),'New research route cites actual inspected profile content');
     assert(a.associationType&&a.reviewedScope,'New research route states association and inspection scope');
+   }
+  }
+ }else if(file==='data/map-regions.geojson'){
+  assert.equal(currentData.type,priorData.type);
+  assert.deepEqual(currentData.features.slice(0,priorData.features.length),priorData.features,'Earlier region outlines preserved');
+  const added=currentData.features.slice(priorData.features.length);
+  const registered=read('data/map-provenance.json').sources.flatMap(source=>source.regionIds||[]);
+  assert.deepEqual(added.map(feature=>feature.id),registered,'Additional region outlines have pinned provenance');
+  for(const feature of added){
+   assert.equal(feature.properties.code,feature.id);
+   assert.equal(feature.properties.group,'Caribbean');
+   assert.equal(feature.geometry.type,'MultiPolygon');
+   for(const ring of feature.geometry.coordinates.flat()){
+    assert(ring.length>=4&&ring.every(point=>point.length===2&&point.every(Number.isFinite)));
+    assert.deepEqual(ring[0],ring.at(-1));
    }
   }
  }else if(file==='data/owner-reading-leads.json'){

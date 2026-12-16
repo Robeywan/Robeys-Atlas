@@ -6,9 +6,9 @@
   "repository": "https://github.com/nvkelso/natural-earth-vector",
   "repositoryCommit": "ca96624a56bd078437bca8184e78163e5039ad19",
   "repositoryCommitDate": "2022-06-02T07:25:00Z",
-  "scale": "1:50 million",
+  "scale": "1:50 million, with 1:10 million outlines for three additional island regions",
   "coordinates": "Longitude, latitude in decimal degrees (WGS84)",
-  "processing": "Selected US/Canada admin1 and North America admin0 map units; removed unused attributes; rounded coordinates to four decimals without line simplification; merged Antigua/Barbuda polygons into one AG click target.",
+  "processing": "Selected US/Canada admin1 and North America admin0 map units; removed unused attributes; rounded coordinates to four decimals without line simplification; merged Antigua/Barbuda polygons into one AG click target. Added three island regions from the pinned 1:10 million admin-1 theme, rounding to four decimal places. Los Roques uses only the polygons within the archipelago from the Dependencias Federales feature. Small cays and islands may be generalized or omitted at either map scale.",
   "sources": [
     {
       "file": "ne_50m_admin_1_states_provinces.geojson",
@@ -21,6 +21,17 @@
       "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_map_units.geojson",
       "sha256": "b8d421aca6e9e08e8cdf09cc26af111cc3e0deba4fe915611d58ade71e8a4db0",
       "pinnedContentVerified": true
+    },
+    {
+      "file": "ne_10m_admin_1_states_provinces.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson",
+      "sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+      "pinnedContentVerified": true,
+      "regionIds": [
+        "CO-SAP",
+        "VE-O",
+        "VE-LOS-ROQUES"
+      ]
     }
   ],
   "limits": [

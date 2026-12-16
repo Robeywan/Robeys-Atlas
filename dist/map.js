@@ -141,6 +141,14 @@ function zoom(factor,position){
 const reset=()=>setView(original[0],original[1],original[2]);
 section.querySelectorAll('[data-map-zoom]').forEach(b=>b.addEventListener('click',()=>zoom(b.dataset.mapZoom==='in'?.7:1/.7)));
 section.querySelector('[data-map-reset]').addEventListener('click',reset);
+section.querySelector('[data-map-caribbean-zoom]')?.addEventListener('click',()=>{
+ const boxes=Array.from(svg.querySelectorAll('[data-caribbean-region] path'),path=>path.getBBox());
+ const left=Math.min(...boxes.map(box=>box.x)), right=Math.max(...boxes.map(box=>box.x+box.width));
+ const top=Math.min(...boxes.map(box=>box.y)), bottom=Math.max(...boxes.map(box=>box.y+box.height));
+ const aspect=original[2]/original[3];
+ const width=clamp(Math.max(right-left,(bottom-top)*aspect)*1.18,minWidth,original[2]);
+ setView((left+right-width)/2,(top+bottom-width/aspect)/2,width);
+});
 svg.addEventListener('wheel',event=>{
  if(!event.deltaY||(event.deltaY>0&&!isZoomed()))return;
  event.preventDefault();
