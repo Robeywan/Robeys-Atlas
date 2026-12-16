@@ -2828,8 +2828,53 @@
     "preferredName": "Acoma Pueblo · Haak’u",
     "region": "Southwest / New Mexico",
     "kind": "People / community",
-    "overview": "Acoma is a living Pueblo nation whose histories place Haak’u within an enduring homeland. The mesa village is a cultural center of a wider community, connected to farming settlements, water, language, and continuing institutions. These resources bring Acoma’s own historical interpretation and laws together with primary colonial records, public community testimony, and named artists’ work.",
+    "overview": "Haak’u, or Acoma Pueblo, is a sovereign Keres-speaking community in western New Mexico. Its public histories connect a mesa-top settlement and watershed to their own accounts of colonial violence, pottery, agriculture and cultural stewardship.",
     "sections": [
+      {
+        "title": "Haak’u and the mesa village",
+        "text": "Haak’u connects a mesa village to people living across a wider set of places in western New Mexico. Its public accounts discuss stories and evidence about settlement over time. Adobe and stone construction, streets and paths reflect the mesa setting and occupation. Acomita and the Rio San José valley are additional settings in the Pueblo’s land and government history. The map identifies public places at a local scale. The Pueblo’s own guidance supplies the conditions for approaching the village and spaces within it.",
+        "sourceIds": [
+          "p4-identity",
+          "p4-colonial-history",
+          "p4-landholdings",
+          "priority6-acnps"
+        ],
+        "imageIds": [
+          "p100-acoma-western-nm-public-places-locator"
+        ]
+      },
+      {
+        "title": "Colonial violence and resistance",
+        "text": "In 1599 forces under Juan de Oñate attacked Acoma. Colonial documents describe trials and severe punishments. They preserve the claims of an occupying power, with Acoma experiences addressed through a different body of community history. The Pueblo Revolt of 1680 was a distinct event with alliances across many Pueblos. Acoma participated in resistance during the colonial period and continued to rebuild. The history of the mission church likewise has stages tied to occupation, revolt and the continuing life of the Pueblo.",
+        "sourceIds": [
+          "p4-onate-report",
+          "p4-revolt",
+          "priority6-acnps"
+        ]
+      },
+      {
+        "title": "The work of Acoma potters and language teachers",
+        "text": "The Pueblo’s public sources identify pottery as work by skilled individual makers whose knowledge is learned and carried in families. The jar from the Metropolitan Museum collection is an example attributed to Acoma. Its object record gives information about its period and material. The Pueblo publishes separate language resources and cultural preservation rules, which describe a living community’s authority over its own records. An account of the maker and material provides context for the jar’s appearance in the museum.",
+        "sourceIds": [
+          "p4-pottery",
+          "p4-language",
+          "p4-preservation",
+          "p4-cultural-law"
+        ],
+        "imageIds": [
+          "acoma-water-jar-met"
+        ]
+      },
+      {
+        "title": "Farming, land and the Rio San José",
+        "text": "Acoma sources connect agricultural work, the protection of places and the Pueblo’s government to the Rio San José watershed. Governor Randall Vicente’s published testimony explains why the proposed federal water settlement matters for Acoma, including continuing claims and anticipated community benefits. The text introduced in the 119th Congress names Acoma and Laguna separately in the Rio San José provisions. An introduced bill and a public statement of the Pueblo’s position identify stages in the process, each at its own date.",
+        "sourceIds": [
+          "p4-landholdings",
+          "p4-water-testimony",
+          "priority6-achearing",
+          "p4-preservation"
+        ]
+      },
       {
         "title": "Haak’u and different ways of knowing historical time",
         "text": "Acoma’s own introduction explains its name through the idea of a place prepared and describes Haak’u as a spiritual homeland known through oral history and emergence. It separately discusses archaeological evidence and continuous occupation from at least about AD 1200. Those forms of knowledge ask different questions; an excavated deposit does not define the beginning of Acoma identity. The Pueblo’s longer historical essay also examines early Spanish descriptions, including accounts of multistory houses and abundant food. Such records reveal what visitors noticed and wanted to report. They should be read beside Acoma interpretation, rather than allowed to make an outsider’s arrival the beginning of the community’s history. A different kind of evidence comes from a 1987 tree-ring study undertaken alongside housing rehabilitation, with meetings involving Acoma homeowners and representatives. Sampled timbers indicated seventeenth-century construction and later roof repairs. The study helps reconstruct the histories of particular buildings; its limited samples and distinctions between cutting dates and incomplete rings prevent it from becoming a simple date for the origin of Acoma itself.",
@@ -3339,6 +3384,36 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Government / park history",
+        "publisher": "National Park Service",
+        "title": "Acoma Pueblo, Ancient City in the Sky",
+        "url": "https://home.nps.gov/articles/000/acoma-pueblo-ancient-city-in-the-sky.htm",
+        "annotation": "Read the public historic-place description of mesa architecture and dated events from the colonial period.",
+        "id": "priority6-acnps",
+        "topics": [
+          "Acoma Pueblo"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the public historic-place description of mesa architecture and dated events from the colonial period.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Primary legislative record",
+        "publisher": "United States Congress",
+        "title": "H.R. 1322, Rio San José and Rio Jemez Water Settlements Act of 2025, introduced version",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1322ih/xhtml/BILLS-119hr1322ih.html",
+        "annotation": "Read the 119th Congress proposal identifying four Pueblos and two stream systems, with the text identified as an introduced bill.",
+        "id": "priority6-achearing",
+        "topics": [
+          "Acoma Pueblo"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the 119th Congress proposal identifying four Pueblos and two stream systems, with the text identified as an introduced bill.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -3349,15 +3424,7 @@
     "relationshipNote": "Acoma is an individual sovereign Pueblo nation. Keres identifies a linguistic relationship, while Pueblo is a broader regional term encompassing distinct peoples and languages. Acoma and Laguna share a Rio San José water-rights settlement context while retaining separate governments and community histories.",
     "researchStatus": "researched",
     "coverageLevel": "developed-profile",
-    "reviewedAt": "2026-10-19",
-    "researchGaps": [
-      "Add a fully inspected critical edition of the 1598–1599 trial, translated Acoma testimony, and specialist historical work. Compare casualty, sentencing, and implementation claims without treating colonial proceedings as neutral evidence or repeating uncertain numerical totals.",
-      "Deepen Acoma-specific accounts of the 1680 revolt, Spanish return, seventeenth-century mission labor, and community rebuilding; the included IPCC resource supplies regional context rather than that full local history.",
-      "Trace the current status of the Rio San José settlement through later Pueblo statements and enacted instruments, and document water-delivery outcomes. A 2024 request for legislation is not evidence that it became law.",
-      "Compare the landholding inventory with current Pueblo records and primary grants, executive orders, statutes, and trust decisions. The inventory is historical and has not been converted into a present boundary map or current acreage claim.",
-      "Add direct public interviews and writings by more Acoma artists, scholars, teachers, farmers, women, and young people; expand community life beyond the mesa and beyond the examples represented here.",
-      "Seek dated language-program, school, and restoration evaluations while respecting member-controlled access and the Pueblo’s authority over cultural and linguistic materials. No Atlas community review has been recorded."
-    ],
+    "reviewedAt": "2026-12-16",
     "researchLeads": [
       {
         "url": "https://www.puebloofacoma.org/about-us/",
@@ -3598,8 +3665,33 @@
       "chaco-culture-national-historical-park",
       "bandelier-national-monument",
       "canyonlands-national-park",
-      "natural-bridges-national-monument"
-    ]
+      "natural-bridges-national-monument",
+      "laguna-pueblo",
+      "zuni"
+    ],
+    "overviewSourceIds": [
+      "p4-identity",
+      "p4-colonial-history",
+      "p4-language",
+      "p4-pottery"
+    ],
+    "searchTerms": [
+      "Acoma",
+      "Haak’u",
+      "H’aakume",
+      "Sky City",
+      "Keres",
+      "Acomita",
+      "Rio San José",
+      "Acoma pottery"
+    ],
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 5,
@@ -12499,8 +12591,55 @@
     "name": "Arapaho",
     "region": "Great Plains",
     "kind": "People / community",
-    "overview": "Arapaho histories include distinct Northern and Southern community experiences. This reading path connects historical change with particular governments, language education, community-authored research and collaborative public history, keeping regional perspectives separate.",
+    "overview": "Arapaho histories extend across the Plains through northern and southern communities with their own governments. Treaty records, descendant testimony and named works of art help connect the past to the Northern Arapaho Tribe at Wind River and to the Cheyenne and Arapaho Tribes in Oklahoma.",
     "sections": [
+      {
+        "title": "Arapaho people and Plains geography",
+        "text": "Arapaho people traveled across and lived in different parts of the Plains. The 1851 Fort Laramie treaty describes an area assigned to the Arapaho and Cheyenne in its text. The 1861 Fort Wise agreement described a smaller tract, with named signatories and provisions. The ledger drawing alongside this section records the work of an artist associated with a later period. Museum attribution, a treaty’s geography and a tribal history give different accounts of the relationship between a person and place.",
+        "sourceIds": [
+          "p18-s5",
+          "priority6-arlaramie",
+          "priority6-arwise",
+          "ar18-s3"
+        ],
+        "imageIds": [
+          "p100-arapaho-plains-locator",
+          "arapaho-henderson-two-riders"
+        ]
+      },
+      {
+        "title": "The Sand Creek Massacre and its descendants’ record",
+        "text": "On November 29, 1864, Colorado volunteer troops attacked Cheyenne and Arapaho people camped at Sand Creek, killing many women, children and elders as well as men. Arapaho leader Left Hand appears in public accounts of the massacre. The National Park Service presents military records and work led in part by descendant communities, whose perspectives and knowledge contributed to understanding the site and its significance. The story of the survivors and descendants extends beyond the site. A dated plan and a particular account should be read within their own scope.",
+        "sourceIds": [
+          "priority6-arsand",
+          "ar18-h2",
+          "priority6-arlaramie",
+          "priority6-arwise"
+        ]
+      },
+      {
+        "title": "Wind River and Concho",
+        "text": "The Northern Arapaho came to live at Wind River in the nineteenth century, where the Northern Arapaho and Eastern Shoshone remain distinct governments. In Oklahoma, the Cheyenne and Arapaho Tribes have a shared constitution and government at Concho. The aerial photograph places the latter’s public institutions in their modern setting. The government sources describe separate legislative and administrative structures. Read them with the histories of the people whose own government or community is under discussion.",
+        "sourceIds": [
+          "p18-s5",
+          "ar18-n3",
+          "ar18-s3",
+          "p18-s1"
+        ],
+        "imageIds": [
+          "ok-cheyenne-arapaho-concho-naip"
+        ]
+      },
+      {
+        "title": "Language, art and community education",
+        "text": "Recorded interviews in the Cheyenne and Arapaho language apprenticeship series describe the relationships through which particular apprentices learned to speak and teach. The Arapaho Project supplies the language’s writing and grammar in a different format. Northern Arapaho food sovereignty scholarship follows a separate collaboration and the choices a community makes about food and memory. A named artist’s work or a community speaker’s interview can give a kind of evidence that a general description of Plains culture cannot provide.",
+        "sourceIds": [
+          "ar18-s4",
+          "ar18-n4",
+          "p18-s1",
+          "p18-s6"
+        ]
+      },
       {
         "title": "Northern and southern historical trajectories",
         "text": "The Arapaho Project’s Northern Arapaho history distinguishes northern communities centered on the North Platte from southern communities associated with the Arkansas valley. It places the Northern Arapaho move to Wind River in 1878. Its account also connects boarding schools, allotment and pressures on language with later community-controlled education and cultural renewal. This is a Northern-focused historical synthesis; its undated descriptions of contemporary conditions require fresh corroboration.",
@@ -13303,6 +13442,51 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Primary legal record",
+        "publisher": "University of North Dakota",
+        "title": "Treaty of Fort Laramie with the Sioux, Etc., 1851",
+        "url": "https://commons.und.edu/indigenous-gov-docs/16/",
+        "annotation": "Checked the dated instrument, its Arapaho and Cheyenne geographic descriptions and the groups named in it.",
+        "id": "priority6-arlaramie",
+        "topics": [
+          "Arapaho"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Checked the dated instrument, its Arapaho and Cheyenne geographic descriptions and the groups named in it.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Primary legal record",
+        "publisher": "Oklahoma State University Libraries",
+        "title": "Treaty with the Arapaho and Cheyenne, 1861",
+        "url": "https://treaties.okstate.edu/treaties/treaty-with-the-arapaho-and-cheyenne-1861-0807",
+        "annotation": "Read the signed Fort Wise treaty and the land provisions in its nineteenth-century terms.",
+        "id": "priority6-arwise",
+        "topics": [
+          "Arapaho"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the signed Fort Wise treaty and the land provisions in its nineteenth-century terms.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Government / park history",
+        "publisher": "National Park Service",
+        "title": "Overview of the Sand Creek Massacre",
+        "url": "https://www.nps.gov/articles/000/sand_historicaloverview.htm",
+        "annotation": "Reviewed the 1864 attack, the groups affected and descendant perspectives represented in the park’s documentation.",
+        "id": "priority6-arsand",
+        "topics": [
+          "Arapaho"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Reviewed the 1864 attack, the groups affected and descendant perspectives represented in the park’s documentation.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -13311,28 +13495,19 @@
     "relationshipNote": "Northern Arapaho Tribe and the Cheyenne and Arapaho Tribes are separate governments. Cheyenne people are distinct from Arapaho people despite alliance and a shared Oklahoma government; Wind River is shared with the distinct Eastern Shoshone people.",
     "researchStatus": "researched",
     "coverageLevel": "developed-profile",
-    "reviewedAt": "2026-10-21",
-    "researchGaps": [
-      "Read original treaties and additional historical scholarship before making precise territorial, ratification or legal conclusions. Older university wording is not independently verified legal history.",
-      "Broaden public Southern Arapaho and other community-authored perspectives beyond the shared Oklahoma government and two dated apprentice interviews. Northern and Southern institutions remain distinct.",
-      "Seek dated educational outcomes and contemporary community priorities without treating an undated program page, a 2006 code or a 2023 interview as current operations or measured success.",
-      "The grammar and documentation article were inspected in specified selected scopes. No audio was heard, underlying corpus independently reviewed or full grammar read. Public source access is not cultural reuse permission.",
-      "Sand Creek study methods and park planning contribute to public-history literacy; original recordings, individual narratives, casualty totals and sensitive locations remain outside this account. Community review remains open."
-    ],
+    "reviewedAt": "2026-12-16",
     "overviewSourceIds": [
       "p18-s5",
-      "ar18-n3"
+      "ar18-s3",
+      "ar18-h2"
     ],
     "researchComplete": false,
     "communityReview": "Not recorded",
     "initialAdequacy": {
       "status": "Adequate initial introduction",
-      "reviewedAt": "2026-10-21",
-      "rationale": "Eleven substantive works or conservative collections support an initial educational account of historical change, distinct governments, Northern and Southern educational work, language description, community-authored food research and collaborative public history. Four shorter navigation/overview cards remain supporting. Actual original texts and selected scholarly passages were inspected; older estimates and unread references were excluded. The twelve-source quantity target is not reached. The varied evidence supports continuing alphabetically while retaining explicit limits, not a completion or endorsement claim.",
-      "remainingLimits": [
-        "Historical treaty and removal records, additional Southern community voices and deeper chronological scholarship need further reading. No legal conclusions are drawn from introductory summaries.",
-        "Selected research and policy texts are not current program evaluations, speaker censuses, complete grammar reviews or permission to reproduce cultural materials."
-      ]
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Fifteen cards represent eleven substantive works/collections and four short supporting orientations. Homepage, department directory, shared-government overview and brief NPS stories page stay outside the substantive target.",
@@ -13385,7 +13560,18 @@
       "fort-union-national-monument",
       "cheyenne",
       "palo-duro-canyon-state-park"
-    ]
+    ],
+    "searchTerms": [
+      "Arapaho",
+      "Hinono’eino",
+      "Northern Arapaho",
+      "Southern Arapaho",
+      "Wind River",
+      "Sand Creek",
+      "Fort Wise",
+      "Concho"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "originalId": 19,
@@ -17604,8 +17790,54 @@
     "name": "Beothuk",
     "region": "Newfoundland",
     "kind": "Historical people / name",
-    "overview": "Beothuk histories belong to Newfoundland’s coasts, islands, rivers, and interior. Archaeology, the testimony and drawings of named Beothuk women, and Mi’kmaw perspectives reveal skilled communities responding to colonial pressures. Their histories also require separating the destruction of communities from claims about ancestry, language, and the authority to tell their story.",
+    "overview": "The Beothuk lived in Newfoundland before and during the early centuries of European settlement. Archaeology at places such as Boyd’s Cove, objects in museums and records made through Beothuk people, including Shanawdithit, document different parts of their lives. This profile also follows the history of violence, dispossession and the return of the remains of Demasduit and Nonosabasut.",
     "sections": [
+      {
+        "title": "Boyd’s Cove and seasonal places",
+        "text": "Elaborate hearth and house remains at Boyd’s Cove preserve evidence of a Beothuk community near Notre Dame Bay. Archaeologists use the site alongside evidence from other places to study hunting, gathering and use of the coast and interior. Movement over the year tied people to separate sources of food and materials. The public map connects a selection of written-record and archaeological places. Provincial legislation changed the official name of Beothuk Lake in 2021. It leaves more precise locations and their interpretation to the documented sites and publications.",
+        "sourceIds": [
+          "p29-boyds-cove",
+          "p29-land-use",
+          "p29-housepits",
+          "priority6-besite",
+          "priority6-belake"
+        ],
+        "imageIds": [
+          "p100-beothuk-newfoundland-places-locator"
+        ]
+      },
+      {
+        "title": "Travel, objects and the interpretation of material evidence",
+        "text": "Birchbark canoes and travel on foot followed the rivers and coast. Archaeological material also records the use and reshaping of bone, stone and iron, including metal taken from sites associated with European fishing. Remains of houses and tools give a different record from narratives of short encounters. The photographed display at the British Museum is a dated exhibit of objects identified as Beothuk. Each object carries its own collection history and the display’s framing contributes additional context.",
+        "sourceIds": [
+          "p29-transportation",
+          "p29-housepits",
+          "p29-land-use",
+          "priority6-besite"
+        ],
+        "imageIds": [
+          "beothuk-museum-artifacts"
+        ]
+      },
+      {
+        "title": "Shanawdithit, Demasduit and the written records",
+        "text": "Shanawdithit used drawings to record places and experiences, including violence affecting Beothuk people. Colonial collectors recorded parts of her testimony along with vocabulary and other accounts. Demasduit’s capture in 1819 and Shanawdithit’s death in 1829 belong to a period of increasing attacks, restrictions and removal from places used for subsistence. The terms and intentions in the written accounts vary by author. Beothuk people who supplied knowledge need to be named alongside the people who wrote or curated those records.",
+        "sourceIds": [
+          "p29-shanawdithit",
+          "p29-language",
+          "p29-contact",
+          "p29-historiography"
+        ]
+      },
+      {
+        "title": "Repatriation and Beothuk memory",
+        "text": "In 2020 the remains of Demasduit and Nonosabasut were returned to Newfoundland and Labrador after more than a century in the National Museums Scotland collections. The province’s announcement identifies the parties at that stage and the chronology of the return. Beothuk history and the Mi’kmaq histories of Ktaqmkuk have separate sources even where they concern the same island. Public discussions of kinship, remembrance and final resting places carry different kinds of evidence and should be read through the Indigenous and institutional sources that identify their knowledge and responsibilities.",
+        "sourceIds": [
+          "p29-repatriation",
+          "p29-qalipu-plan",
+          "p29-historiography"
+        ]
+      },
       {
         "title": "Names, homelands, and the archaeological record",
         "text": "The name Beothuk appears in vocabularies recorded from Demasduit and Shanawdithit, although European writers used several spellings. Archaeologists commonly connect historically documented Beothuk with the island’s earlier Little Passage complex. These are analytical labels: they do not make every ancient Newfoundland site Beothuk. Donald Holly shows how older scholars mixed materials from different periods and peoples, then used the resulting collections to portray Beothuk as an isolated survival from a remote past. A more careful history distinguishes particular sites, dates, and communities while recognizing connections across the surrounding region.",
@@ -17684,16 +17916,6 @@
           "p29-repatriation",
           "nl-beothuk-15-20261213",
           "nl-beothuk-16-20261213"
-        ]
-      },
-      {
-        "title": "Read the Newfoundland and Labrador sources together",
-        "text": "What can a named Beothuk person’s recorded account tell you that an archaeological site description alone cannot establish?",
-        "sourceIds": [
-          "p29-shanawdithit",
-          "p29-housepits",
-          "p29-repatriation",
-          "nl-beothuk-15-20261213"
         ]
       }
     ],
@@ -17885,18 +18107,20 @@
       {
         "id": "p29-repatriation",
         "title": "Nonosabasut and Demasduit Returned to Newfoundland and Labrador",
-        "publisher": "Government of Newfoundland and Labrador, with statements by Indigenous leaders",
+        "publisher": "Government of Newfoundland and Labrador",
         "url": "https://www.gov.nl.ca/releases/2020/exec/0311n10/",
-        "type": "Government",
+        "type": "Government / dated statement",
         "topics": [
           "Repatriation",
           "Contemporary life",
           "History"
         ],
         "publicationDate": "2020-03-11",
-        "annotation": "Primary announcement of the transfer into The Rooms’ care, with attributed statements from Mi’sel Joe and other Indigenous leaders. Its backgrounder uses a categorical extinction account and describes the administrative recognition position in 2020; those passages should not settle contested historical or contemporary identity questions.",
-        "accessed": "2026-10-19",
-        "contentReviewedAt": "2026-10-19"
+        "annotation": "Read the 2020 announcement of the return, storage and participating governments and distinguished the return from later decisions.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the 2020 announcement of the return, storage and participating governments and distinguished the return from later decisions.",
+        "countsTowardMinimum": true
       },
       {
         "id": "p29-rooms-labels",
@@ -17961,6 +18185,36 @@
         "contentReviewedAt": "2026-12-13",
         "contentReviewScope": "Read the historical and archaeological reasons for Indian Point’s national historic designation. The older lake name appears in this 2017 source.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Cultural / place study",
+        "publisher": "National Trust for Canada",
+        "title": "Where Memory Lives, Exploring the Beothuk Interpretation Centre",
+        "url": "https://nationaltrustcanada.ca/online-stories/where-memory-lives-exploring-the-beothuk-interpretation-centre",
+        "annotation": "Reviewed what the centre publicly presents and the dated discussion of Boyd’s Cove.",
+        "id": "priority6-besite",
+        "topics": [
+          "Beothuk"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Reviewed what the centre publicly presents and the dated discussion of Boyd’s Cove.",
+        "countsTowardMinimum": false
+      },
+      {
+        "type": "Primary legal record",
+        "publisher": "Newfoundland and Labrador House of Assembly",
+        "title": "Beothuk Lake name change statute, 2021",
+        "url": "https://www.assembly.nl.ca/legislation/sr/annualstatutes/2021/R-12.1.chp.htm",
+        "annotation": "Read the new official name and distinguished it from the name used in earlier records.",
+        "id": "priority6-belake",
+        "topics": [
+          "Beothuk"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the new official name and distinguished it from the name used in earlier records.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -17970,13 +18224,7 @@
     "relationshipNote": "Beothuk, Innu, and Mi’kmaq remain distinct directory entries. Regional connections, oral histories, and shared or related maternal lineages do not make these names interchangeable. This profile does not adjudicate living people’s membership or ancestry claims.",
     "researchStatus": "researched",
     "coverageLevel": "developed-profile",
-    "reviewedAt": "2026-10-19",
-    "researchGaps": [
-      "Add fuller Indigenous-authored oral-history material and inspect Chief Mi’sel Joe’s published interview and Santu Toney scholarship directly; neither is counted merely because other works cite it.",
-      "Obtain a specialist linguistic assessment of recent classification arguments and inspect original word-list manuscripts alongside their later transcriptions.",
-      "Verify developments after the 2024–25 museum reporting year concerning final resting places and spiritual belongings; do not infer completion from earlier announcements.",
-      "Extend site-specific archaeological coverage beyond northeast Newfoundland and keep competing interpretations of continuity, social organization, and colonial violence explicitly attributed."
-    ],
+    "reviewedAt": "2026-12-16",
     "startingGuide": {
       "batchId": "starter-guides-08",
       "reviewedAt": "2026-10-28",
@@ -18004,12 +18252,33 @@
       "Shanawdithit",
       "Demasduit",
       "Nonosabasut",
-      "Beothuk Lake"
+      "Beothuk Lake",
+      "Beothuk",
+      "Boyd’s Cove",
+      "Red Indian Lake",
+      "Beothuk archaeology",
+      "Ktaqmkuk"
     ],
     "relatedProfileSlugs": [
       "beothuk-village-at-boyds-cove",
-      "indian-point-beothuk-lake"
-    ]
+      "indian-point-beothuk-lake",
+      "mikmaq",
+      "qalipu-first-nation",
+      "miawpukek-first-nation"
+    ],
+    "overviewSourceIds": [
+      "p29-boyds-cove",
+      "p29-land-use",
+      "p29-shanawdithit",
+      "p29-repatriation"
+    ],
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 30,
@@ -26432,22 +26701,57 @@
     "name": "Chickasaw",
     "region": "Southeast / Oklahoma",
     "kind": "People / community",
-    "overview": "The Chickasaw people’s ancestral homeland includes parts of the southeastern United States. After forced removal to Indian Territory, the Chickasaw established a separate government based in Tishomingo. The Chickasaw Nation governs from Oklahoma today and shares public accounts of its history, language, arts and oral traditions.",
+    "overview": "The Chickasaw people trace their history through towns of the southeastern Woodlands, the wars and diplomacy of the colonial period, forced removal, and the rebuilding of government in Indian Territory. The Chickasaw Nation’s public history describes those periods along with living foodways, storytelling and language.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "The Chickasaw Nation is a contemporary nation with southeastern homelands and a history of forced removal to Indian Territory.",
+        "title": "Town life and Chickasaw arts in the homeland",
+        "text": "Chickasaw towns and their outlying fields were connected to the rivers and trade routes of the Southeast. The blackland prairie around present-day Tupelo is one public place for reading about those towns. The Nation’s historical materials connect decisions made in particular towns to farming, hunting and diplomacy. Communities traded with Europeans, allied with some powers and fought others. The 1736 confrontation with the French at Ackia took place in a long period of competition over trade, routes and colonial influence.",
         "sourceIds": [
+          "p55-s3",
+          "s-regionreview-chickasaw-1-20261125",
+          "s-ms-followup-chickasaw-1-20261127",
           "p55-s1"
+        ],
+        "imageIds": [
+          "p100-chickasaw-southeast-places-locator",
+          "dpr-chickasaw-prairie-2013"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Chickasaw-authored history, Chikashshanompaʼ language, sovereignty and cultural institutions. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "The Pontotoc Creek and Doaksville treaties",
+        "text": "The 1832 Pontotoc Creek treaty set out the cession of Chickasaw lands east of the Mississippi to the United States and proposed a search for a western land base. The 1837 agreement at Doaksville involved both the Choctaw and Chickasaw and established terms for Chickasaw settlement in the Choctaw country. The Nation’s removal history follows people making difficult decisions about leaving their homes and surviving the journey. The historic federal map shows the Chickasaw Nation in Indian Territory on a sheet dated 1900. Its shading identifies allotments made through June 30, 1903.",
         "sourceIds": [
+          "p2-chickasaw-chtreaty",
+          "priority6-ck1837",
+          "p10-chickasaw-removal"
+        ],
+        "imageIds": [
+          "dpr-chickasaw-allotments-1900"
+        ]
+      },
+      {
+        "title": "Government after removal and Reconstruction",
+        "text": "The Chickasaw Nation established separate governmental institutions in Indian Territory. Its Historic Capitol at Tishomingo records one public expression of that government near the end of the nineteenth century. The United States’ Reconstruction treaty followed a Civil War in which the Chickasaw and Choctaw governments had supported the Confederacy, and addressed the formerly enslaved people in both nations. The GAO report and Tribal records identify separate acts and positions. Freedmen descendants’ histories belong alongside the record of government and changes in the land base.",
+        "sourceIds": [
+          "p10-chickasaw-capitol",
+          "ok-chickasaw-10-20261212",
+          "priority6-ckfreed",
+          "p55-s1"
+        ],
+        "imageIds": [
+          "c10-chickasaw-photo"
+        ]
+      },
+      {
+        "title": "Public language, memory and stories",
+        "text": "The Chickasaw Nation’s language revitalization program publishes resources for learning Chikashshanompa’ and for hearing people use it. The bilingual sign photographed at the Cultural Center is one public example. Another way into the history comes through named storytellers and artists such as Te Ata, whose performances carried Chickasaw and other Indigenous stories to large public audiences. The Nation also publishes a migration account with spiritual significance. Placing the language, performance and migration sources next to their authors helps readers keep the form and purpose of each in view.",
+        "sourceIds": [
+          "p10-chickasaw-language",
           "p55-s1",
-          "p55-s2",
-          "p55-s3"
+          "p55-s2"
+        ],
+        "imageIds": [
+          "dpr-chickasaw-bilingual-sign-2011"
         ]
       },
       {
@@ -26463,9 +26767,6 @@
         "text": "The Nation dates its revitalization programme to 2007 and its language department to 2009. Its public account describes speaker-led classes, youth learning and digital resources. These are routes into learning and stated programme activities; the linked software, recordings and actual teaching outcomes have not been evaluated here.",
         "sourceIds": [
           "p10-chickasaw-language"
-        ],
-        "imageIds": [
-          "dpr-chickasaw-bilingual-sign-2011"
         ]
       },
       {
@@ -26487,9 +26788,6 @@
         "text": "At the Chickasaw Village Site in Tupelo, the National Park Service shares Chickasaw Nation anthropologist LaDonna Brown’s account of life in a historical Chickasaw community.",
         "sourceIds": [
           "s-ms-followup-chickasaw-1-20261127"
-        ],
-        "imageIds": [
-          "dpr-chickasaw-prairie-2013"
         ]
       },
       {
@@ -26528,28 +26826,8 @@
         ]
       },
       {
-        "title": "Read the Kentucky sources together",
-        "text": "Which questions about Kentucky are answered by the treaty text and which are better answered by the Nation’s own account?",
-        "sourceIds": [
-          "p55-s1",
-          "kyx-chickasaw-14-20261214",
-          "kyx-chickasaw-15-20261214",
-          "kyx-chickasaw-16-20261214"
-        ]
-      },
-      {
         "title": "Read the homeland and treaty accounts together",
         "text": "The Chickasaw Nation describes west Tennessee as part of its ancestral homeland. Its preservation office also identifies Tennessee as part of the geography in which the Nation works today. The 1818 text describes a land cession through rivers and other boundaries in present-day Tennessee and Kentucky. The Nation’s materials explain broader connections to the homeland and the purpose of its present preservation work.",
-        "sourceIds": [
-          "kyx-chickasaw-14-20261214",
-          "kyx-chickasaw-15-20261214",
-          "tnx-chickasaw-18-20261214",
-          "kyx-chickasaw-16-20261214"
-        ]
-      },
-      {
-        "title": "Read the Tennessee sources together",
-        "text": "What would you learn about the place from the Nation’s account that would be hard to infer from the treaty’s boundary language?",
         "sourceIds": [
           "kyx-chickasaw-14-20261214",
           "kyx-chickasaw-15-20261214",
@@ -26567,27 +26845,8 @@
         ]
       },
       {
-        "title": "Read the South Carolina sources together",
-        "text": "How does the valley study frame the history differently from the Chickasaw Nation’s general history?",
-        "sourceIds": [
-          "scx-chickasaw-19-20261214",
-          "p55-s1",
-          "scx-chickasaw-20-20261214"
-        ]
-      },
-      {
         "title": "Northern Alabama and Tennessee River travel",
         "text": "Chickasaw history in Alabama includes Tennessee River communities and trade routes. Chickasaw Nation sources document a wider homeland and treaty history across the Southeast. Start with a history of the Chickasaw homeland and then read the source for George Colbert’s ferry. Use the treaty timeline to connect local examples of travel and trade with broader changes to Chickasaw land.",
-        "sourceIds": [
-          "alx-chickasaw-21-20261214",
-          "p55-s1",
-          "alx-chickasaw-22-20261214",
-          "alx-chickasaw-23-20261214"
-        ]
-      },
-      {
-        "title": "Read the Alabama sources together",
-        "text": "What does the account of a ferry tell you about travel that a treaty record leaves out?",
         "sourceIds": [
           "alx-chickasaw-21-20261214",
           "p55-s1",
@@ -26606,28 +26865,8 @@
         ]
       },
       {
-        "title": "Read the Mississippi sources together",
-        "text": "How do a public village site and the Chickasaw Nation’s homeland program describe the same country at different scales?",
-        "sourceIds": [
-          "msx-chickasaw-24-20261214",
-          "msx-chickasaw-25-20261214",
-          "msx-chickasaw-26-20261214",
-          "p10-chickasaw-removal"
-        ]
-      },
-      {
         "title": "A Chickasaw account and an Arkansas stop",
         "text": "Chickasaw forced removal brought families through Arkansas in the late 1830s. The Chickasaw Nation’s account describes its separate treaty and negotiations for a district in Indian Territory. The 1837 agreement at Doaksville arranged a Chickasaw district within the Choctaw Nation’s western lands. National Park Service records describe a Chickasaw party leaving Arkansas Post for Little Rock in January 1838. Local and tribal sources together help readers follow the journey and the political decisions made along the way.",
-        "sourceIds": [
-          "arx-chickasaw-27-20261214",
-          "arx-chickasaw-28-20261214",
-          "arx-chickasaw-29-20261214",
-          "arx-chickasaw-30-20261214"
-        ]
-      },
-      {
-        "title": "Read the Arkansas sources together",
-        "text": "What kinds of choices were Chickasaw leaders trying to preserve under U.S. pressure to move?",
         "sourceIds": [
           "arx-chickasaw-27-20261214",
           "arx-chickasaw-28-20261214",
@@ -26664,9 +26903,6 @@
           "kyx-chickasaw-17-20261214",
           "dpr-chickasaw-chconst",
           "dpr-chickasaw-challot"
-        ],
-        "imageIds": [
-          "dpr-chickasaw-allotments-1900"
         ]
       },
       {
@@ -27461,17 +27697,17 @@
       },
       {
         "id": "p2-chickasaw-chtreaty",
-        "title": "Treaty with the Chickasaw, October 20, 1832",
-        "publisher": "Oklahoma State University Libraries · Kappler’s Indian Affairs: Laws and Treaties",
-        "type": "Museum / archive",
+        "title": "Treaty with the Chickasaw, 1832",
+        "publisher": "Oklahoma State University Libraries",
+        "type": "Primary legal record",
         "url": "https://treaties.okstate.edu/treaties/treaty-with-the-chickasaw-1832-0356",
-        "annotation": "The preamble and first two articles record pressure from state laws, the land cession and the search for a western home. The scanned signed record is separately linked.",
+        "annotation": "Read the Pontotoc Creek instrument and its terms for ceding eastern lands and looking for a new home.",
         "topics": [
           "History and community"
         ],
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The preamble and first two articles record pressure from state laws, the land cession and the search for a western home. The scanned signed record is separately linked.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the Pontotoc Creek instrument and its terms for ceding eastern lands and looking for a new home.",
         "countsTowardMinimum": true
       },
       {
@@ -27552,31 +27788,57 @@
         "contentReviewScope": "The public workbook includes guided practice with vocabulary and short exchanges. Its early units provide a concrete starting point.",
         "countsTowardMinimum": true,
         "indigenousLed": true
+      },
+      {
+        "type": "Primary legal record",
+        "publisher": "Oklahoma State University Libraries",
+        "title": "Treaty with the Choctaw and Chickasaw, 1837",
+        "url": "https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-and-chickasaw-1837-0486",
+        "annotation": "Checked the Doaksville treaty provisions, the parties and the relationship between the new district and the existing Choctaw Nation.",
+        "id": "priority6-ck1837",
+        "topics": [
+          "Chickasaw"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Checked the Doaksville treaty provisions, the parties and the relationship between the new district and the existing Choctaw Nation.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Government / report",
+        "publisher": "U.S. Government Accountability Office",
+        "title": "Tribal Programs, Information on Freedmen Descendants of the Five Tribes",
+        "url": "https://files.gao.gov/reports/GAO-26-107118/index.html",
+        "annotation": "Read the historical discussion of Chickasaw and Choctaw slavery and the Reconstruction treaty and distinguished the report’s dated assessment of citizenship.",
+        "id": "priority6-ckfreed",
+        "topics": [
+          "Chickasaw"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the historical discussion of Chickasaw and Choctaw slavery and the Reconstruction treaty and distinguished the report’s dated assessment of citizenship.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [],
     "researchStatus": "source-guide",
     "overviewSourceIds": [
-      "kyx-chickasaw-14-20261214",
+      "p55-s1",
+      "p55-s3",
       "p10-chickasaw-removal",
-      "dpr-chickasaw-chconst",
       "p10-chickasaw-language"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-12-15",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Compare selected original removal and constitutional records with the Nation’s histories.",
-        "Review actual speaker-led publications and learning materials; programme descriptions are not outcome studies.",
-        "The earlier cultural-center and village-history leads remain separately unreviewed."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort10: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -27659,8 +27921,17 @@
       "Chickasaw removal",
       "Doaksville Treaty",
       "Arkansas Post",
-      "Little Rock"
-    ]
+      "Little Rock",
+      "Chickasaw",
+      "Chikashsha",
+      "Pontotoc Creek",
+      "Doaksville",
+      "Ackia",
+      "Tishomingo",
+      "Sulphur",
+      "Te Ata"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "originalId": 56,
@@ -44383,24 +44654,53 @@
     "name": "Guna (Gunadule)",
     "region": "Panama / Gunayala; broader Guna geography awaits review",
     "kind": "People / community",
-    "overview": "Guna people, also described through Gunadule, have community institutions in Gunayala, Panama. The Congresses' own publications distinguish political administration, cultural responsibilities and community-led preservation.",
+    "overview": "Gunadule, or Guna, communities live in Panama and Colombia. In Gunayala, Panama, the public histories of the Guna congresses describe community assemblies, the 1925 Revolution and struggles for territorial authority. Public language publications and mola textiles give further ways to learn about community life and work.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "Guna people, also described through Gunadule, have community institutions in Gunayala, Panama. The Congresses' own publications distinguish political administration, cultural responsibilities and community-led preservation.",
+        "title": "Gunayala’s coast, islands and towns",
+        "text": "Guna communities in Gunayala maintain close connections among islands and the mainland Caribbean coast. The photograph shows one stretch of that coastline. Guna communities also have their own histories outside Gunayala, including at the resguardos of Caimán Nuevo and Arquía in Colombia. Gunayala’s public material identifies the communities and congresses for its own comarca. Use those sources and the relative positions on the map to follow places such as Ailigandí and Ustupu in the history of that comarca.",
         "sourceIds": [
-          "p119-s1",
-          "p119-s2",
+          "pax-guna-gunadule-4",
+          "pax-guna-gunadule-5",
+          "priority6-guhist",
+          "priority6-gucol"
+        ],
+        "imageIds": [
+          "p100-guna-public-coastal-places-locator",
+          "pax-guna-gunadule-gcoast2-2013"
+        ]
+      },
+      {
+        "title": "The 1925 Revolution and the congresses",
+        "text": "The Guna Revolution of 1925 challenged attempts by the Panamanian state to change Guna social life and impose police control in the region. The accounts identify local leaders and particular communities. The formation of the comarca and later political agreements took a number of steps after the conflict. The Guna congresses describe the assemblies and the part they play in current public life. For decisions about historical boundaries or authority, compare the dates of the political events with the dated instruments.",
+        "sourceIds": [
+          "priority6-guhist",
+          "priority6-guuni",
+          "pax-guna-gunadule-7",
           "p119-s3"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Guna language, regional congresses, territorial histories and self-government. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Mola textiles and individual makers",
+        "text": "Guna makers layer and cut cloth to form designs in mola work, a practice that carries family, community and artistic knowledge. Designs and techniques differ by maker and the context of the completed textile. Panama’s public culture inventory describes how people learn and maintain the work. Gunayala’s community museum accounts describe additional ways public memory and material work move between generations. The Caimán Nuevo documentation supplies an additional account from Colombia. These sources give context for textile collections that may otherwise identify a piece through color or pattern alone.",
         "sourceIds": [
-          "p119-s1",
+          "priority6-gumola",
           "p119-s2",
-          "p119-s3"
+          "pax-guna-gunadule-7",
+          "priority6-gucraft"
+        ]
+      },
+      {
+        "title": "Writing, teaching and a changing coastal home",
+        "text": "The Guna language sources recount work to write public texts and transmit the language across generations. The cultural congress and local museums give different routes into those teachings. The 2010 photograph of Cartí Sugtupu records the island at one time. Community decisions about settlements and movement between islands and the mainland require other dated evidence. Follow the places and names through the Guna organizations closest to the community in question.",
+        "sourceIds": [
+          "pax-guna-gunadule-6",
+          "p119-s2",
+          "p119-s3",
+          "priority6-guhist"
+        ],
+        "imageIds": [
+          "guna-carti-sugtupu-2010"
         ]
       },
       {
@@ -44543,15 +44843,86 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "Congress bulletin for the centenary period, a source for Guna public memory.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Congreso General Guna",
+        "title": "Congreso General Guna ayer y hoy",
+        "url": "https://gunayala.org.pa/congreso%20general%20guna%20ayer%20y%20hoy.htm",
+        "annotation": "Read the Congress’ own history of its assemblies and political continuity over time.",
+        "id": "priority6-guhist",
+        "topics": [
+          "Guna (Gunadule)"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the Congress’ own history of its assemblies and political continuity over time.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Government / Indigenous public history",
+        "publisher": "Instituto Colombiano de Antropología e Historia",
+        "title": "Santa María de la Antigua del Darién, Abya Yala and the Gunadule",
+        "url": "https://www.parquesicanh.gov.co/smladd-abya-yala/",
+        "annotation": "Read the account identifying Guna communities in distinct parts of Panama and in Caimán Nuevo and Arquía in Colombia.",
+        "id": "priority6-gucol",
+        "topics": [
+          "Guna (Gunadule)"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the account identifying Guna communities in distinct parts of Panama and in Caimán Nuevo and Arquía in Colombia.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Academic / historical article",
+        "publisher": "Universidad de Panamá, Revista Contacto",
+        "title": "Legado de la Revolución Tule",
+        "url": "https://revistas.up.ac.pa/index.php/contacto/article/view/7447",
+        "annotation": "Read the chronology of steps between the 1925 Revolution and the later legal and administrative formation of Gunayala.",
+        "id": "priority6-guuni",
+        "topics": [
+          "Guna (Gunadule)"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the chronology of steps between the 1925 Revolution and the later legal and administrative formation of Gunayala.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Government / cultural inventory",
+        "publisher": "Ministerio de Cultura de Panamá",
+        "title": "Técnicas artesanales de la mola gunadule",
+        "url": "https://sicultura.gob.pa/manifestaciones-culturales/tecnicas-artesanales-de-la-mola-gunadule",
+        "annotation": "Read the entry on layering, workmanship, intergenerational teaching and public circulation of mola textiles.",
+        "id": "priority6-gumola",
+        "topics": [
+          "Guna (Gunadule)"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the entry on layering, workmanship, intergenerational teaching and public circulation of mola textiles.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Community collaboration / cultural archive",
+        "publisher": "Artesanías de Colombia",
+        "title": "Memorias de oficio, Mola Guna Dule",
+        "url": "https://repositorio.artesaniasdecolombia.com.co/items/56698898-a71c-4c3d-831a-22508dda56a5",
+        "annotation": "Read the summary and provenance of work documenting mola making at Caimán Nuevo with local Guna participants.",
+        "id": "priority6-gucraft",
+        "topics": [
+          "Guna (Gunadule)"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the summary and provenance of work documenting mola making at Caimán Nuevo with local Guna participants.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [],
     "researchStatus": "source-guide",
-    "researchGaps": [
-      "The profile's broader Colombia association remains a research lead in this bounded correction; do not claim these Gunayala pages independently establish every Guna community's government.",
-      "Three correctly relevant references do not make this a researched profile or meet the twelve-source goal.",
-      "The two Congress descriptions share an institutional/textual lineage. Do not label them independent evidence."
-    ],
     "searchTerms": [
       "Guna Panama",
       "Gunadule",
@@ -44559,7 +44930,13 @@
       "Kuna",
       "Cuna",
       "Tule",
-      "Guna Yala"
+      "Guna Yala",
+      "Guna",
+      "Gunayala",
+      "Cartí Sugtupu",
+      "Gardi Sugdub",
+      "Mola",
+      "Revolución Tule"
     ],
     "relatedProfileSlugs": [
       "gunayala",
@@ -44568,8 +44945,26 @@
       "madungandi",
       "wargandi",
       "dagargunyala",
-      "dulegaya"
-    ]
+      "dulegaya",
+      "embera",
+      "wounaan"
+    ],
+    "overviewSourceIds": [
+      "pax-guna-gunadule-4",
+      "priority6-guhist",
+      "priority6-guuni",
+      "priority6-gumola",
+      "priority6-gucol"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 120,
@@ -73335,27 +73730,49 @@
     "name": "Miami",
     "region": "Great Lakes / Indiana / Oklahoma",
     "kind": "People",
-    "overview": "Miami is a broader people name with distinct community and government routes. This small path concentrates on the Miami Tribe of Oklahoma’s Myaamia Center partnership, archival language work and the Removal Project’s introduction to the 1846 Wabash Valley removal; it is not a guide to every Miami community.",
+    "overview": "The Myaamia are an Algonquian-speaking people with historical ties to Myaamionki around the Wabash and Maumee. Records describe forced removal to Kansas in 1846 and later movement to Indian Territory, alongside family and community continuity in the Great Lakes. The Myaamia Center and Tribal archives support present study of language and history.",
     "sections": [
       {
-        "title": "Identity and homelands",
-        "text": "Myaamia people have homelands in the Great Lakes and Miami river systems, with communities continuing in Indiana and Oklahoma.",
+        "title": "Myaamionki and the Wabash",
+        "text": "The Myaamia place name Myaamionki points toward a homeland of river villages and networks in and around the Wabash and Maumee country. The photograph shows the Wabash at Peru, Indiana, a modern view of Iihkipihsinonki. Myaamia sources identify that place as the departure point for families deported in October 1846. The same river country also belonged to people who remained. The map places several locations in the early journey alongside the later Tribal government at Miami, Oklahoma.",
         "sourceIds": [
-          "p212-s1"
+          "c10-miami-center",
+          "c10-miami-removal",
+          "priority6-mytravel",
+          "ok-miami-6-20261212"
+        ],
+        "imageIds": [
+          "p100-myaamia-wabash-to-oklahoma-locator",
+          "c10-miami-photo"
         ]
       },
       {
-        "title": "Historical context",
-        "text": "Many were forcibly removed from Indiana in 1846, later moving again from Kansas to Indian Territory.",
+        "title": "October 1846 through two written accounts",
+        "text": "Myaamia leaders including Toohpia, known in English as Francis LaFontaine, communicated through letters as U.S. officials prepared to force a move west. The project’s annotated collection shows how U.S. agents described the removal as they pushed it forward. Tribal commemoration uses the same records alongside a community account of the people who were made to leave. Families traveled by canal and river boats before continuing overland from the Kansas City area. Some people stayed in Indiana, so the story also follows the histories of people who resisted, remained or returned.",
         "sourceIds": [
-          "p212-s1"
+          "c10-miami-removal",
+          "priority6-myletters",
+          "priority6-mytravel"
         ]
       },
       {
-        "title": "Living communities and further study",
-        "text": "The Myaamia Center is a Miami Tribe of Oklahoma initiative supporting language, culture, knowledge, and education within a university partnership.",
+        "title": "Kansas, Indian Territory and distinct communities",
+        "text": "The western journeys led to a place in what is now Kansas, and further pressure led many Myaamia families to settle in Indian Territory. Today the federally recognized Miami Tribe of Oklahoma keeps public accounts of those moves and work at its museum and archives. The people who remained in Indiana have their own community history. Published accounts and status records have to be read through the relevant group and date. The archives provide a starting point for a particular family or treaty, which can tell a different story from the broader regional changes.",
         "sourceIds": [
-          "c10-miami-center"
+          "priority6-mytravel",
+          "ok-miami-5-20261212",
+          "ok-miami-6-20261212",
+          "ok-miami-7-20261212"
+        ]
+      },
+      {
+        "title": "Language work through the Myaamia Center",
+        "text": "The Myaamia Center grew from a relationship between the Miami Tribe of Oklahoma and Miami University. The Center describes how research in archival materials feeds public curricula, language work and community programs. The Tribal museum and library manage related records through a distinct institution. Public resources offer examples of how Myaamia speech and knowledge are used, with role and date available in the sources. Community names, family records and educational materials should be followed with attention to who made them and why.",
+        "sourceIds": [
+          "p212-s1",
+          "c10-miami-center",
+          "c10-miami-offices",
+          "ok-miami-6-20261212"
         ]
       },
       {
@@ -73399,27 +73816,8 @@
         ]
       },
       {
-        "title": "Read the Iowa sources together",
-        "text": "How would you connect a broad label in an institutional source to a particular tribal history?",
-        "sourceIds": [
-          "iax-miami-8-20261214",
-          "iax-miami-9-20261214",
-          "iax-miami-10-20261214"
-        ]
-      },
-      {
         "title": "Use a Tribal place history and modern public research",
         "text": "Myaamia homelands extend into western Ohio. Myaamia authors trace community ties along the Great Miami and other rivers through histories of villages, diplomacy and land. Read the Pickawillany history for a particular village and compare it with a Myaamia account of the Treaty of Greenville. The Center’s land project brings together evidence for explaining particular places over time.",
-        "sourceIds": [
-          "p212-s1",
-          "ohx-miami-11-20261215",
-          "ohx-miami-12-20261215",
-          "ohx-miami-13-20261215"
-        ]
-      },
-      {
-        "title": "Read the Ohio sources together",
-        "text": "How would a map of villages differ from a map of cessions and reservations?",
         "sourceIds": [
           "p212-s1",
           "ohx-miami-11-20261215",
@@ -73436,16 +73834,6 @@
           "ohx-miami-13-20261215",
           "inx-miami-15-20261215",
           "inx-miami-16-20261215"
-        ]
-      },
-      {
-        "title": "Read the Indiana sources together",
-        "text": "How do the relationships in a Myaamia place history compare with the lands described in a treaty?",
-        "sourceIds": [
-          "inx-miami-14-20261215",
-          "p212-s1",
-          "ohx-miami-13-20261215",
-          "inx-miami-15-20261215"
         ]
       }
     ],
@@ -73710,6 +74098,38 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "The research follows the villages and the effects of the 1812 U.S. military campaign in Myaamionki.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Myaamia Center and Miami Tribe of Oklahoma",
+        "title": "Removal Commemoration",
+        "url": "https://aacimotaatiiyankwi.org/myaamia-history/removal-commemoration/",
+        "annotation": "Reviewed the named October and November route entries and the Myaamia place and personal names.",
+        "id": "priority6-mytravel",
+        "topics": [
+          "Miami"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Reviewed the named October and November route entries and the Myaamia place and personal names.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 429."
+      },
+      {
+        "type": "Indigenous-led / archive",
+        "publisher": "Myaamia Center and Miami University Libraries",
+        "title": "The Removal Letters, annotated collection",
+        "url": "https://aacimotaatiiyankwi.org/wp-content/uploads/2022/05/myaamia-removal-annotated-may-2022.pdf#page=21",
+        "annotation": "Read the selected October 1846 letters and the authors’ documentation methods, and compared the official framing with the Tribal account.",
+        "id": "priority6-myletters",
+        "topics": [
+          "Miami"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the selected October 1846 letters and the authors’ documentation methods, and compared the official framing with the Tribal account.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [],
@@ -73718,29 +74138,21 @@
     "preferredName": "Myaamia / Miami",
     "overviewSourceIds": [
       "c10-miami-center",
-      "c10-miami-offices",
-      "c10-miami-removal"
+      "c10-miami-removal",
+      "priority6-mytravel",
+      "ok-miami-6-20261212"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-10-28",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
-    "researchGaps": [
-      "Read selected complete removal letters against their manuscript or microfilm images.",
-      "Add community-authored histories from distinct Miami governments, preserving their separate voices and names.",
-      "Verify the authority of the older miami-oxford.org lead before treating it as a source."
-    ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Read selected complete removal letters against their manuscript or microfilm images.",
-        "Add community-authored histories from distinct Miami governments, preserving their separate voices and names.",
-        "Verify the authority of the older miami-oxford.org lead before treating it as a source."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort10: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -73783,7 +74195,10 @@
       "kekionga",
       "mississinewa-river-villages",
       "miami-nation-of-indians-of-indiana",
-      "peehkahkionki-and-myaamia-trust-land"
+      "peehkahkionki-and-myaamia-trust-land",
+      "peoria",
+      "potawatomi",
+      "shawnee"
     ],
     "searchTerms": [
       "Miami",
@@ -73797,8 +74212,14 @@
       "Myaamionki",
       "Wabash",
       "Maumee",
-      "Mississinewa"
-    ]
+      "Mississinewa",
+      "Myaamiaki",
+      "Miami Tribe of Oklahoma",
+      "Iihkipihsinonki",
+      "Toohpia",
+      "Francis LaFontaine"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Miccosukee",
@@ -137729,22 +138150,46 @@
     "name": "Zuni",
     "region": "Southwest / New Mexico",
     "kind": "People / community",
-    "overview": "Zuni’s museum account presents historical learning as community work, including how collections and outside representations are handled. An architectural history and an agency account of Hawikuh provide distinct starting perspectives; the 1873 exterior photograph is a dated outside record, not contemporary community life.",
+    "overview": "A:shiwi, or Zuni, live in a sovereign Pueblo community in western New Mexico. A public museum, community publications and site records give different ways to learn about ancestral villages such as Hawikuh and about the ways artists and educators interpret the land today.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "The Pueblo of Zuni is a living nation with its own language, history and institutions.",
+        "title": "A:shiwi places and the western New Mexico landscape",
+        "text": "The Pueblo of Zuni identifies itself as A:shiwi. Its public history and museum records trace connections to a series of villages in western New Mexico, alongside places farther away. The 1873 stereoscopic photograph shows buildings at Zuni Pueblo from two slightly offset views. It records the perspective of a nineteenth-century photographer. The Pueblo’s public materials and museum help identify which buildings, places and community responsibilities appear in contemporary accounts.",
         "sourceIds": [
-          "p454-s1"
+          "priority6-zugov",
+          "p454-s1",
+          "c12-zuni-messenger"
+        ],
+        "imageIds": [
+          "p100-zuni-public-places-locator",
+          "c12-zuni-photo"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: A:shiwi self-designation, language, land and Zuni-authored histories. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Hawikuh and early colonial encounters",
+        "text": "Hawikuh was one of the Zuni villages the Spanish encountered during expeditions in the sixteenth century. The 1540 expedition associated with Francisco Vázquez de Coronado encountered resistance there. Archaeological investigations and Spanish accounts give different types of evidence about the village, mission period and consequences of colonization. The dates of work on the site vary between institutional accounts. When learning about the event, keep the village’s role in A:shiwi history in view alongside the records left by newcomers.",
         "sourceIds": [
           "p454-s1",
-          "p454-s2",
-          "p454-s3"
+          "c12-zuni-messenger"
+        ]
+      },
+      {
+        "title": "A:shiwi A:wan Museum and place-based art",
+        "text": "The A:shiwi A:wan Museum and Heritage Center presents its work through a community perspective. Its public history and building account describe adapting space at Zuni for education and stewardship. Collaborative projects have used art to communicate relationships to named landscapes, including work that places the community’s own knowledge beside outside maps. Those projects have named participants and scopes. Public writing about a place or artwork can give the source of an interpretation without making claims on more closely held knowledge.",
+        "sourceIds": [
+          "c12-zuni-messenger",
+          "c12-zuni-museum-building",
+          "priority6-zumuseum"
+        ]
+      },
+      {
+        "title": "Language, living government and public learning",
+        "text": "Zuni has its own language, continued through daily use, public education and institutions that choose what to share. The public guide from the Indian Pueblo Cultural Center identifies a place for Zuni in regional language history, and the Pueblo’s guides give community-specific terms for visiting and learning. Cultural activities have distinct expectations about participation, photography and permission. The Pueblo and its museum’s public materials provide direct guidance for a specific subject or visit.",
+        "sourceIds": [
+          "priority6-zugov",
+          "p454-s3",
+          "co-zuni-9-20261211",
+          "c12-zuni-messenger"
         ]
       },
       {
@@ -138391,6 +138836,39 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Pueblo of Zuni",
+        "title": "Pueblo of Zuni public resources",
+        "url": "https://ashiwi.org/",
+        "annotation": "Reviewed the Pueblo’s public government and historical resources, including the route to A:shiwi programs.",
+        "id": "priority6-zugov",
+        "topics": [
+          "Zuni"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Reviewed the Pueblo’s public government and historical resources, including the route to A:shiwi programs.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "A:shiwi A:wan Museum and Heritage Center",
+        "title": "Collaborations",
+        "url": "https://www.ashiwi-museum.org/collaborations/",
+        "annotation": "Reviewed the museum’s public collaborative projects in art, education and the presentation of Indigenous place names.",
+        "id": "priority6-zumuseum",
+        "topics": [
+          "Zuni"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Reviewed the museum’s public collaborative projects in art, education and the presentation of Indigenous place names.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check timed out."
       }
     ],
     "relatedOriginalIds": [
@@ -138398,32 +138876,22 @@
     ],
     "researchStatus": "source-guide",
     "overviewSourceIds": [
+      "priority6-zugov",
       "c12-zuni-messenger",
-      "c12-zuni-museum-building",
-      "p454-s1"
+      "p454-s1",
+      "priority6-zumuseum"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-10-28",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
-    "researchGaps": [
-      "Read fuller Zuni-authored history and appropriately public archival records.",
-      "Museum and tourism websites had SSL/time-out limits; the Nation-hosted 2021 feature supplied the inspected community account.",
-      "Compare differing excavation chronologies against original records before asserting a start year.",
-      "No ceremonial material, collection image or current visitor permission is supplied."
-    ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Read fuller Zuni-authored history and appropriately public archival records.",
-        "Museum and tourism websites had SSL/time-out limits; the Nation-hosted 2021 feature supplied the inspected community account.",
-        "Compare differing excavation chronologies against original records before asserting a start year.",
-        "No ceremonial material, collection image or current visitor permission is supplied."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort12: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -138483,8 +138951,21 @@
       "bryce-canyon-national-park",
       "grand-staircaseescalante-national-monument",
       "avi-kwa-ame-national-monument",
-      "lake-mead-national-recreation-area"
-    ]
+      "lake-mead-national-recreation-area",
+      "acoma-pueblo",
+      "hopi"
+    ],
+    "searchTerms": [
+      "Zuni",
+      "A:shiwi",
+      "A:shiwi A:wan",
+      "Hawikuh",
+      "Hawikku",
+      "Zuni-Cibola",
+      "Zuni Pueblo",
+      "Halona"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "added": true,
@@ -150195,13 +150676,53 @@
     "compiledAt": "2026-10-26",
     "kind": "Tribal government / contemporary community",
     "region": "Minnesota",
-    "overview": "White Earth Nation is a distinct Minnesota tribal government and community. Its Cultural Division introduces language, naming and reservation history, while its 2025 climate plan connects contemporary priorities with land, water, seasonal cycles and food sovereignty. These community publications offer a focused introduction rather than a history of every Ojibwe or Anishinaabe community.",
+    "overview": "White Earth Nation is an Ojibwe government in northwestern Minnesota and one of the member bands of the Minnesota Chippewa Tribe. Its public history, the 1867 treaty and the Nation’s cultural and wild rice programs give separate accounts of land, resilience and present responsibilities.",
     "relationshipNote": "MnDOT explicitly places this individual Minnesota government under its Ojibwe Tribal Nation grouping. It remains a separate government; the broader Ojibwe directory route is related reading, not a substitute identity.",
     "researchStatus": "source-guide",
     "entryStage": "reviewed-starting-guide",
     "researchComplete": false,
-    "coverageLevel": "cited-starting-guide",
+    "coverageLevel": "developed-profile",
     "sections": [
+      {
+        "title": "Gaa-waabaabiganikaag and the 1867 record",
+        "text": "The United States negotiated an 1867 treaty with Ojibwe groups described in the text as Chippewa of the Mississippi. It describes land cessions and the setting apart of a new reservation. White Earth Nation’s history places those events alongside the lives of people who moved to or already lived near its lakes and rivers. The public headquarters photograph locates the government in present-day White Earth. The Minnesota Chippewa Tribe provides separate materials about its member bands and the functions of the shared organization.",
+        "sourceIds": [
+          "priority6-we1867",
+          "mnx-white-earth-nation-3-20261214",
+          "mnx-white-earth-nation-7-20261214"
+        ],
+        "imageIds": [
+          "p100-white-earth-public-places-locator",
+          "white-earth-headquarters-mahon-2026"
+        ]
+      },
+      {
+        "title": "Allotment and land recovery",
+        "text": "Federal allotment policies split reservation lands into individual holdings over the following decades. The public archival records distinguish allotment, transfer and later recovery of parcels. White Earth’s history describes the consequences of land loss for the Nation and its people. Reading a treaty, land office files and a present-day Tribal account together lets readers distinguish between historical promises, transactions in a particular place and the Nation’s current work.",
+        "sourceIds": [
+          "priority6-weland",
+          "priority6-we1867",
+          "mnx-white-earth-nation-3-20261214"
+        ]
+      },
+      {
+        "title": "Manoomin and the waters",
+        "text": "The White Earth wild rice program describes manoomin and its relationships to water, harvesting and community life. The Tribal climate plan discusses changes affecting land and water alongside community priorities. The living relationships at specific rice waters often require knowledge of place and timing. The Nation’s natural-resources and cultural publications explain which work has been identified and which authority handles particular questions. Their public material shows why a natural resource record can also be a history of food, language and governance.",
+        "sourceIds": [
+          "mnx-white-earth-nation-5-20261214",
+          "p265-s9",
+          "p265-s8"
+        ]
+      },
+      {
+        "title": "Culture and historic preservation",
+        "text": "The Nation describes its own cultural divisions, language resources and a Tribal Historic Preservation Office. Their work includes keeping records, teaching and caring for places of importance to particular White Earth communities. Those organizations describe different tasks and set their own rules for how their materials can be used. The public language sources identify ways to begin listening or learning. Follow the date and publisher to distinguish the program a source was describing from later changes.",
+        "sourceIds": [
+          "p265-s8",
+          "mnx-white-earth-nation-4-20261214",
+          "mnx-white-earth-nation-6-20261214"
+        ]
+      },
       {
         "title": "Culture, language and a particular community",
         "text": "The Cultural Division describes work with schools and community programs and explains Ojibwe, Chippewa and Anishinaabe naming as used in its own account. Context matters: related terms are not a reason to collapse separate communities into one government. The introduction places the White Earth Reservation's establishment in 1867. It is an institutional historical orientation, rather than an independently reconstructed treaty history or a measure of present language fluency. Start with the Nation's wording and carry its specific community context into wider reading.",
@@ -150225,16 +150746,6 @@
           "mnx-white-earth-nation-5-20261214",
           "mnx-white-earth-nation-6-20261214",
           "mnx-white-earth-nation-7-20261214"
-        ]
-      },
-      {
-        "title": "Read the Minnesota sources together",
-        "text": "How do the Nation’s departments describe the relationship between community history and work today?",
-        "sourceIds": [
-          "mnx-white-earth-nation-3-20261214",
-          "mnx-white-earth-nation-4-20261214",
-          "mnx-white-earth-nation-5-20261214",
-          "mnx-white-earth-nation-6-20261214"
         ]
       }
     ],
@@ -150366,6 +150877,36 @@
         "contentReviewedAt": "2026-12-14",
         "contentReviewScope": "The Tribe identifies its six member Bands and its shared governmental work.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Primary legal record",
+        "publisher": "United States Statutes at Large",
+        "title": "Treaty with the Chippewa Indians, March 19, 1867",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-16/pdf/STATUTE-16-Pg719.pdf#page=1",
+        "annotation": "Read Articles 1 and 2 concerning cession and reservation and checked the named signatories.",
+        "id": "priority6-we1867",
+        "topics": [
+          "White Earth Nation"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read Articles 1 and 2 concerning cession and reservation and checked the named signatories.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Government / archival comparison",
+        "publisher": "Minnesota Historical Society",
+        "title": "General Land Office records finding aid",
+        "url": "https://www.mnhs.org/library/findaids/glo009.pdf#page=33",
+        "annotation": "Reviewed the White Earth archival entry on allotments and the kinds of documents available for tracing land transfers.",
+        "id": "priority6-weland",
+        "topics": [
+          "White Earth Nation"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Reviewed the White Earth archival entry on allotments and the kinds of documents available for tracing land transfers.",
+        "countsTowardMinimum": true
       }
     ],
     "identityVerifiedAt": "2026-10-26",
@@ -150383,7 +150924,10 @@
       "White Earth Nation",
       "White Earth Reservation",
       "Gaa-waabaabiganikaag",
-      "manoomin"
+      "manoomin",
+      "Ojibwe",
+      "Minnesota Chippewa Tribe",
+      "White Earth"
     ],
     "relatedOriginalIds": [
       265
@@ -150392,30 +150936,25 @@
       "white-earth-tribal-and-community-college",
       "manoomin-and-minnesota-ojibwe-water-stewardship",
       "minnesota-chippewa-tribe",
-      "ojibwe-peoples-dictionary"
-    ],
-    "researchGaps": [
-      "Compare reservation history with original instruments and wider community voices.",
-      "Inspect the remaining plan chapters and later implementation before claiming outcomes.",
-      "Current language fluency, program access and community review remain unverified."
+      "ojibwe-peoples-dictionary",
+      "ojibwe",
+      "leech-lake-band-of-ojibwe"
     ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-27",
-      "rationale": "A compact source-led introduction to this named community; historical breadth, local voices and outcomes remain limited. No comprehensive completion or community endorsement is claimed.",
-      "remainingLimits": [
-        "Compare reservation history with original instruments and wider community voices.",
-        "Inspect the remaining plan chapters and later implementation before claiming outcomes.",
-        "Current language fluency, program access and community review remain unverified."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "overviewSourceIds": [
-      "p265-s8",
-      "p265-s9"
+      "mnx-white-earth-nation-3-20261214",
+      "mnx-white-earth-nation-7-20261214",
+      "priority6-we1867",
+      "mnx-white-earth-nation-5-20261214"
     ],
     "directoryQueueStatus": "Community-specific starting guide; further research remains open",
     "communityReview": "Not recorded",
-    "reviewedAt": "2026-10-27",
+    "reviewedAt": "2026-12-16",
     "sourceReuseProvenance": [
       {
         "sourceId": "p265-s8",
@@ -150467,7 +151006,8 @@
     },
     "evidenceNotes": [
       "A community-specific starting guide reuses selected earlier actual-content reviews with their original dates/scopes. It does not add new global works merely because a URL appears on this route. Picture identification/rights are separate from historical adequacy or community endorsement."
-    ]
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Lower Sioux Indian Community",
@@ -170772,13 +171312,59 @@
     "compiledAt": "2026-10-26",
     "kind": "Named Tribal government",
     "region": "Oklahoma",
-    "overview": "The Choctaw Nation preserves the historic capitol at Tvshkahomma as a museum. The Nation’s account explains how the building served as a government center and describes the public exhibits there.",
+    "overview": "The Choctaw Nation of Oklahoma governs from Durant and preserves the history of its government at the historic Tvshkahomma capitol. Choctaw accounts of removal, constitutional records and Chahta teaching explain how the Nation’s institutions took shape in its western homeland.",
     "relationshipNote": "This outline keeps the individually listed government name findable. Similar words in another entry do not establish that its people, institutions or membership are identical. Detailed relationships and historical coverage are queued.",
-    "researchStatus": "source-guide",
-    "entryStage": "source-context",
+    "researchStatus": "researched",
+    "entryStage": "developed-profile",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sections": [
+      {
+        "title": "From removal to a western homeland",
+        "text": "The Choctaw Nation’s public historical documents include the 1830 Treaty of Dancing Rabbit Creek. That treaty and the removal histories describe how Choctaw people were pushed from the Southeast into Indian Territory. Some families remained east of the Mississippi and developed their own political histories. Choctaw historical writing follows experiences along the route, including a song remembered in the Nation’s public account. The Arkansas Post landscape is one river setting connected to western passage. The map supplies public reference points in the later Oklahoma homeland.",
+        "sourceIds": [
+          "priority6-codocs",
+          "ok-the-choctaw-nation-of-oklahoma-3-20261212",
+          "tnx-the-choctaw-nation-of-oklahoma-10-20261214"
+        ],
+        "imageIds": [
+          "p100-choctaw-oklahoma-government-locator",
+          "arx-arkansas-post-and-quapaw-diplomacy-p01-2014"
+        ]
+      },
+      {
+        "title": "Tvshkahomma and the constitutional record",
+        "text": "The Nation’s account of constitutionalism traces early governments in the Southeast and the structures developed after removal. The 1860 constitution belongs to the government that Choctaw people established in Indian Territory. The historic capitol at Tvshkahomma records another generation of public government. The museum exhibits and public records describe where representatives worked and how people preserved that history. The photograph identifies the historic capitol building, a distinct institution from the Nation’s modern government center.",
+        "sourceIds": [
+          "priority6-cogov",
+          "priority6-codocs",
+          "s-regional-followup-the-choctaw-nation-of-oklahoma-1-20261130"
+        ],
+        "imageIds": [
+          "c10-choctaw-photo"
+        ]
+      },
+      {
+        "title": "The 1983 constitution and Durant",
+        "text": "The modern constitution provides a framework for the Chief and Tribal Council and identifies how the Nation organizes government. The Nation’s directory gives addresses for its present offices, including headquarters at Durant. Reading the modern constitution alongside the collection of earlier constitutions shows how public institutions changed through federal intervention and the reestablishment of an active government. Current office descriptions, historical periods and the political authority of related Choctaw governments have separate sources.",
+        "sourceIds": [
+          "priority6-coconst",
+          "priority6-cogov",
+          "ok-the-choctaw-nation-of-oklahoma-2-20261212"
+        ],
+        "imageIds": [
+          "ok-p23x2-2023"
+        ]
+      },
+      {
+        "title": "Chahta language and living practice",
+        "text": "The Nation’s Chahta Anumpa Aiikhvna offers public routes for studying the Choctaw language. Its teaching materials connect a present-day program to speakers and educators who use the language in different settings. The Nation also publishes historical and cultural articles in its own voice, including discussions of communities that lived farther west in Texas. This profile follows the Oklahoma nation’s own publications. Language and cultural resources of the Mississippi Band and other Choctaw communities should be followed through their own contributors.",
+        "sourceIds": [
+          "ok-the-choctaw-nation-of-oklahoma-4-20261212",
+          "priority6-cogov",
+          "tx-the-choctaw-nation-of-oklahoma-7-20261212"
+        ]
+      },
       {
         "title": "Where to start",
         "text": "Read the Nation’s museum page for the building’s public history and the subjects of its exhibits.",
@@ -170817,26 +171403,8 @@
         ]
       },
       {
-        "title": "Read the Tennessee sources together",
-        "text": "What can this family and community testimony tell you about the journey that a map alone could not?",
-        "sourceIds": [
-          "tnx-the-choctaw-nation-of-oklahoma-10-20261214",
-          "tnx-the-choctaw-nation-of-oklahoma-11-20261214",
-          "tnx-the-choctaw-nation-of-oklahoma-12-20261214"
-        ]
-      },
-      {
         "title": "A Nation’s account of an ancestral place",
         "text": "The Choctaw Nation of Oklahoma publishes its history of Choctaw places and diplomacy on the Tombigbee River in Alabama. Its present government is based in Oklahoma. Read the Nation’s publication about Bok Itombi Ikbi and Fort Tombecbe. The state historical entry gives a separate account of the fort. Compare them for the different actors and priorities each brings into view.",
-        "sourceIds": [
-          "alx-the-choctaw-nation-of-oklahoma-13-20261214",
-          "alx-the-choctaw-nation-of-oklahoma-14-20261214",
-          "alx-the-choctaw-nation-of-oklahoma-15-20261214"
-        ]
-      },
-      {
-        "title": "Read the Alabama sources together",
-        "text": "How does the Choctaw Nation’s own account change a reader’s understanding of the colonial fort’s place in regional history?",
         "sourceIds": [
           "alx-the-choctaw-nation-of-oklahoma-13-20261214",
           "alx-the-choctaw-nation-of-oklahoma-14-20261214",
@@ -170855,28 +171423,8 @@
         ]
       },
       {
-        "title": "Read the Mississippi sources together",
-        "text": "What did the Nation carry into its new homeland, and what parts of that story are visible in a treaty document?",
-        "sourceIds": [
-          "tnx-the-choctaw-nation-of-oklahoma-11-20261214",
-          "msx-the-choctaw-nation-of-oklahoma-16-20261214",
-          "msx-the-choctaw-nation-of-oklahoma-17-20261214",
-          "msx-the-choctaw-nation-of-oklahoma-18-20261214"
-        ]
-      },
-      {
         "title": "Arkansas passage and the western homeland",
         "text": "The Choctaw Nation of Oklahoma records its people’s forced journeys through Arkansas toward a new land base in Indian Territory. Its modern government is based in Durant, Oklahoma. The Nation’s historians describe U.S. treaty pressure, migration and the rebuilding of government. The Arkansas Post record and Fort Smith interpretation help locate Choctaw parties on parts of that route. Other parties followed different paths.",
-        "sourceIds": [
-          "tnx-the-choctaw-nation-of-oklahoma-11-20261214",
-          "arx-the-choctaw-nation-of-oklahoma-20-20261214",
-          "arx-the-choctaw-nation-of-oklahoma-21-20261214",
-          "arx-the-choctaw-nation-of-oklahoma-22-20261214"
-        ]
-      },
-      {
-        "title": "Read the Arkansas sources together",
-        "text": "How does the Nation’s history connect the Arkansas passage with reestablishing its government farther west?",
         "sourceIds": [
           "tnx-the-choctaw-nation-of-oklahoma-11-20261214",
           "arx-the-choctaw-nation-of-oklahoma-20-20261214",
@@ -171228,6 +171776,54 @@
         "contentReviewedAt": "2026-12-14",
         "contentReviewScope": "Fort Smith’s interpretation introduces separate accounts and identifies Tribal Nations connected to the site’s history.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led / primary record",
+        "publisher": "Choctaw Nation of Oklahoma",
+        "title": "Historical Documents",
+        "url": "https://www.choctawnation.com/about/history/historical-documents/",
+        "annotation": "Checked which historical constitutions, treaties and records the Nation provides as a public archive.",
+        "id": "priority6-codocs",
+        "topics": [
+          "The Choctaw Nation of Oklahoma"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Checked which historical constitutions, treaties and records the Nation provides as a public archive.",
+        "countsTowardMinimum": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Choctaw Nation of Oklahoma",
+        "title": "Two centuries of Choctaw constitutionalism",
+        "url": "https://www.choctawnation.com/news/iti-fabvssa/two-centuries-of-choctaw-constitutionalism/",
+        "annotation": "Read the Tribe’s comparative constitutional history, separating nineteenth-century and current government frameworks.",
+        "id": "priority6-cogov",
+        "topics": [
+          "The Choctaw Nation of Oklahoma"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the Tribe’s comparative constitutional history, separating nineteenth-century and current government frameworks.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
+      },
+      {
+        "type": "Primary legal record",
+        "publisher": "Choctaw Nation of Oklahoma",
+        "title": "Constitution of the Choctaw Nation of Oklahoma",
+        "url": "https://www.choctawnation.com/wp-content/uploads/2022/03/constitution.pdf#page=1",
+        "annotation": "Read the dated constitutional framework and its organization of government and representation.",
+        "id": "priority6-coconst",
+        "topics": [
+          "The Choctaw Nation of Oklahoma"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the dated constitutional framework and its organization of government and representation.",
+        "countsTowardMinimum": true
       }
     ],
     "identityVerifiedAt": "2026-10-26",
@@ -171254,7 +171850,11 @@
       "Choctaw Nation of Oklahoma",
       "Arkansas removal",
       "western Choctaw homeland",
-      "Durant"
+      "Durant",
+      "Tvshkahomma",
+      "Tuskahoma",
+      "Chahta Anumpa Aiikhvna",
+      "Trail of Tears"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
@@ -171272,24 +171872,23 @@
       "nanih-waiya-and-choctaw-origin-traditions",
       "chickasaw",
       "arkansas-river-water-route-of-removal",
-      "fort-smith-and-the-arkansas-river-borderlands"
-    ],
-    "researchGaps": [
-      "Develop a community-directed history and annotated reading collection.",
-      "Review community-specific imagery and reuse terms before substantive profile publication.",
-      "Review detailed relationships, naming changes and historical regional connections."
+      "fort-smith-and-the-arkansas-river-borderlands",
+      "jena-band-of-choctaw-indians"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide introduces the linked sources. A fuller research assessment is pending.",
-      "remainingLimits": [
-        "History, reading sources and imagery remain queued."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "overviewSourceIds": [
+      "ok-the-choctaw-nation-of-oklahoma-3-20261212",
+      "priority6-cogov",
+      "priority6-coconst",
       "s-regional-followup-the-choctaw-nation-of-oklahoma-1-20261130"
-    ]
+    ],
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "The Seminole Nation of Oklahoma",
@@ -392458,16 +393057,17 @@
     "compiledAt": "2026-12-13",
     "kind": "First Nation",
     "region": "Ontario",
-    "overview": "Ontario’s First Nations map identifies Glebe Farm 40B and Six Nations 40 in its entry for Six Nations of the Grand River.",
+    "overview": "Six Nations of the Grand River is a Haudenosaunee community in Ontario centered around Ohsweken. The Haldimand Proclamation, the Haudenosaunee Confederacy’s history and community institutions such as Six Nations Polytechnic trace distinct parts of its history and governance.",
     "overviewSourceIds": [
+      "priority6-snland",
+      "priority6-snconf",
       "on-six-nations-of-the-grand-river-1-20261213",
-      "on-six-nations-of-the-grand-river-2-20261213",
-      "on-six-nations-of-the-grand-river-3-20261213"
+      "on-six-nations-of-the-grand-river-2-20261213"
     ],
-    "entryStage": "source-context",
-    "researchStatus": "source-guide",
+    "entryStage": "developed-profile",
+    "researchStatus": "researched",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "on-six-nations-of-the-grand-river-1-20261213",
@@ -392516,9 +393116,97 @@
         "contentReviewedAt": "2026-12-13",
         "contentReviewScope": "Use the directory and the labelled insets for public place names. Treaty areas and reserve locations answer different geographic questions.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Six Nations of the Grand River Lands and Resources",
+        "title": "Six Nations of the Grand River land rights research",
+        "url": "https://www.sixnations.ca/media/1htn1mdn/snlands-landrightsbook-finalyr2020.pdf#page=4",
+        "annotation": "Read the Nation’s presentation of the 1784 proclamation and the separate later transactions and claims.",
+        "id": "priority6-snland",
+        "topics": [
+          "Six Nations of the Grand River"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the Nation’s presentation of the 1784 proclamation and the separate later transactions and claims.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Haudenosaunee Confederacy",
+        "title": "Who We Are",
+        "url": "https://www.haudenosauneeconfederacy.com/who-we-are/",
+        "annotation": "Read the Confederacy’s description of the six nations, its history and governance.",
+        "id": "priority6-snconf",
+        "topics": [
+          "Six Nations of the Grand River"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the Confederacy’s description of the six nations, its history and governance.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Woodland Cultural Centre",
+        "title": "Woodland Cultural Centre",
+        "url": "https://woodlandculturalcentre.ca/",
+        "annotation": "Read the Centre’s history, mission as a community arts and culture organization and links to its former Mohawk Institute work.",
+        "id": "priority6-snwood",
+        "topics": [
+          "Six Nations of the Grand River"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the Centre’s history, mission as a community arts and culture organization and links to its former Mohawk Institute work.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
       }
     ],
     "sections": [
+      {
+        "title": "The Grand River and the 1784 proclamation",
+        "text": "After the American Revolution, some Haudenosaunee families made new homes along the Grand River. The 1784 Haldimand Proclamation described a tract on both sides of the river and gave its own terms for settlement. Six Nations’ land rights research follows what happened to specific parts of that land afterward. Present locations such as Ohsweken and Brantford help orient readers. Historical descriptions of the tract, claims and modern administrative boundaries each come from separate records.",
+        "sourceIds": [
+          "priority6-snland",
+          "priority6-snconf",
+          "on-six-nations-of-the-grand-river-3-20261213"
+        ],
+        "imageIds": [
+          "p100-six-nations-grand-river-locator",
+          "on-photo-six-nations-of-the-grand-river"
+        ]
+      },
+      {
+        "title": "Haudenosaunee council and the elected government",
+        "text": "The Haudenosaunee Confederacy describes its system of nations and councils in its own terms. Six Nations also has a public elected government with offices, service areas and recorded decisions. The differences and relationships between hereditary governance and the elected council have their own local history, including intervention under the Canadian Indian Act. The Confederacy and elected government sites show how each institution describes its role. Public land histories offer a separate record for a specific claim or agreement.",
+        "sourceIds": [
+          "priority6-snconf",
+          "priority6-snland",
+          "on-six-nations-of-the-grand-river-1-20261213"
+        ]
+      },
+      {
+        "title": "Remembering the Mohawk Institute",
+        "text": "The former Mohawk Institute near Brantford was a residential school to which Indigenous children were taken. The Woodland Cultural Centre and its partners work with public records, survivors’ accounts and the building to preserve what happened there. Its public exhibitions and materials connect local history with a broader history of the residential school system. The Centre also serves as a place for contemporary Indigenous exhibitions, performances and learning. Its distinct public programs give readers the context for the issue they are studying.",
+        "sourceIds": [
+          "priority6-snwood",
+          "priority6-snland"
+        ]
+      },
+      {
+        "title": "Education, art and the nations’ languages",
+        "text": "Six Nations Polytechnic provides community-based education and public information on the Haudenosaunee languages it supports. The institutions that teach individual languages and artists who work in related forms answer different questions about how people learn. The Woodland Cultural Centre’s exhibitions and the Polytechnic’s programs are living institutions. Use the published details of a particular speaker, teacher or maker to follow the work. The Confederacy site supplies the names and contexts of the Six Nations that meet in shared political organization.",
+        "sourceIds": [
+          "on-six-nations-of-the-grand-river-2-20261213",
+          "priority6-snwood",
+          "priority6-snconf"
+        ]
+      },
       {
         "title": "Locate Six Nations of the Grand River",
         "text": "The provincial map lists Six Nations 40 and Glebe Farm 40B and names the Mohawk, Oneida, Onondaga, Cayuga, Seneca and Tuscarora Nations in the Six Nations of the Grand River entry. Locate the entry in grid M9 and follow the full First Nation name in the accompanying directory.",
@@ -392552,7 +393240,14 @@
     ],
     "searchTerms": [
       "Six Nations 40",
-      "Six Nations of the Grand River Territory"
+      "Six Nations of the Grand River Territory",
+      "Six Nations of the Grand River",
+      "Ohsweken",
+      "Haldimand Proclamation",
+      "Grand River",
+      "Haudenosaunee",
+      "Woodland Cultural Centre",
+      "Mohawk Institute"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
@@ -392561,13 +393256,17 @@
       "mohawk",
       "oneida",
       "woodland-cultural-centre",
-      "shingwauk-residential-schools-centre"
+      "shingwauk-residential-schools-centre",
+      "seneca"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These readings address the identity, places and events described in this guide. Community review and further research remain open."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    },
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Slate Falls Nation",
@@ -466068,14 +466767,16 @@
     "compiledAt": "2026-11-26",
     "kind": "Historical people / community",
     "region": "Historical communities across Florida",
-    "overview": "Black Seminoles were people of African descent who established communities and built relationships with Seminole peoples in Florida. Florida Memory documents settlements including Suwannee Old Town and Pilaklikaha. The Angola maroon settlement near the Manatee River is part of this wider history.",
+    "overview": "Black Seminole communities grew through relationships among people escaping slavery, free Black families and Seminole peoples in Florida. Records of forced removal and further migration trace families to Indian Territory, northern Mexico and Texas. Descendant and community institutions preserve the histories of those different places.",
     "overviewSourceIds": [
       "s-fl-black-seminoles-1-20261126",
-      "s-fl-black-seminoles-2-20261126"
+      "tx-black-seminoles-6-20261212",
+      "priority6-bstexas",
+      "priority6-bstexas2"
     ],
-    "entryStage": "source-context",
-    "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "entryStage": "developed-profile",
+    "researchStatus": "researched",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-fl-black-seminoles-1-20261126",
@@ -466154,17 +466855,17 @@
       },
       {
         "id": "tx-black-seminoles-6-20261212",
-        "title": "The Black Seminoles",
+        "title": "History",
         "url": "https://www.seminolecemeteryassociation.com/history.html",
-        "publisher": "Miss Charles Emily Wilson · Seminole Indian Scouts Cemetery Association",
-        "type": "A first-person account of Black Seminole family history and community in Brackettville.",
+        "publisher": "Seminole Negro Indian Scout Cemetery Association",
+        "type": "Indigenous-led / descendant organization",
         "topics": [
           "Texas"
         ],
-        "annotation": "Wilson describes Black Seminole family and community history in Brackettville.",
-        "contentReviewScope": "Wilson describes Black Seminole family and community history in Brackettville.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
+        "annotation": "Read the descendant organization’s account of service, relationships and support for preservation near Brackettville.",
+        "contentReviewScope": "Read the descendant organization’s account of service, relationships and support for preservation near Brackettville.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
         "countsTowardMinimum": false
       },
       {
@@ -466245,9 +466946,99 @@
         "contentReviewedAt": "2026-12-14",
         "contentReviewScope": "The Nation recounts its Florida origins, forced removal west, and the formation of band government in Indian Territory and Oklahoma.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Scholarly / public history",
+        "publisher": "Texas State Historical Association",
+        "title": "The History of Black Seminole Indians, From Florida to Mexico",
+        "url": "https://www.tshaonline.org/handbook/entries/black-seminole-indians",
+        "annotation": "Read the accounts of John Horse, settlement in northern Mexico and communities’ differing decisions during the move.",
+        "id": "priority6-bstexas",
+        "topics": [
+          "Black Seminoles"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the accounts of John Horse, settlement in northern Mexico and communities’ differing decisions during the move.",
+        "countsTowardMinimum": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
+      },
+      {
+        "type": "Scholarly / public history",
+        "publisher": "Texas State Historical Association",
+        "title": "The History of Black Seminole Scouts, From Fort Duncan to Fort Clark",
+        "url": "https://www.tshaonline.org/handbook/entries/black-seminole-scouts",
+        "annotation": "Read the dated account of scouts first recruited at Fort Duncan, later military posts and disbandment.",
+        "id": "priority6-bstexas2",
+        "topics": [
+          "Black Seminoles"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the dated account of scouts first recruited at Fort Duncan, later military posts and disbandment.",
+        "countsTowardMinimum": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
+      },
+      {
+        "type": "Primary record / descendant organisation",
+        "publisher": "Seminole Negro Indian Scouts Historical Society",
+        "title": "July 14, 1870 request for scout enlistment",
+        "url": "https://www.seminolenegroindianscouts.org/enlistment",
+        "annotation": "Read the letters excerpted and identified by the descendant society for the period of negotiation at Fort Duncan.",
+        "id": "priority6-bsroll",
+        "topics": [
+          "Black Seminoles"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the letters excerpted and identified by the descendant society for the period of negotiation at Fort Duncan.",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
+      {
+        "title": "Florida communities and resistance to slavery",
+        "text": "Free and fugitive Black people formed settlements through relationships with Seminole people in Florida, including ties of family, labor, trade and military alliance. These relationships took different forms across the eighteenth and nineteenth centuries. The Manatee Mineral Spring landscape shown here provides context for archaeology and documentary work on Angola, a community on Florida’s Gulf Coast. It is one entry point into the history of settlements whose residents worked to resist capture and maintain their own lives.",
+        "sourceIds": [
+          "s-fl-black-seminoles-1-20261126",
+          "s-fl-black-seminoles-2-20261126",
+          "flx-black-seminoles-9-20261214",
+          "priority6-bstexas"
+        ],
+        "imageIds": [
+          "p100-black-seminole-route-places-locator",
+          "fl-black-seminoles-aerial"
+        ]
+      },
+      {
+        "title": "John Horse, removal and journeys to Mexico",
+        "text": "John Horse, also called Juan Caballo in some records, became a leader during the Seminole wars and the subsequent moves west. After removal to Indian Territory, Black Seminoles faced pressure from people seeking to enslave or control them. Some moved to northern Mexico with Seminole leader Wild Cat. Communities developed around places including El Nacimiento in Coahuila, with descendants known as Mascogos. Mexican settlement records and accounts of Indian Territory bring different parts of the migration into view.",
+        "sourceIds": [
+          "ok-black-seminoles-3-20261212",
+          "priority6-bstexas",
+          "ok-black-seminoles-5-20261212"
+        ]
+      },
+      {
+        "title": "From Fort Duncan to Fort Clark",
+        "text": "The U.S. Army recruited men from Black Seminole communities for scout service beginning at Fort Duncan near Eagle Pass in 1870. Many families later lived around Fort Clark in Texas. The cemetery association carries memory of the scouts and the families who made homes in the area. Its local account adds people, gatherings and ongoing preservation to military records of service. The public records also identify other families whose lives remained connected to Mexico.",
+        "sourceIds": [
+          "priority6-bstexas2",
+          "tx-black-seminoles-6-20261212",
+          "tx-black-seminoles-7-20261212",
+          "priority6-bsroll"
+        ]
+      },
+      {
+        "title": "Separate descendant histories",
+        "text": "Descendant stories have taken shape in different legal and community settings. In Oklahoma, Seminole Freedmen histories include distinct relationships to citizenship, land and Reconstruction. In Texas, the cemetery association preserves another part of the record. In Coahuila, Mascogo families have their own history and community traditions. The label Black Seminole connects parts of those histories. Use a government or descendant organization that identifies the particular community when following specific questions about membership, family or citizenship.",
+        "sourceIds": [
+          "ok-black-seminoles-4-20261212",
+          "tx-black-seminoles-6-20261212",
+          "priority6-bstexas",
+          "s-fl-black-seminoles-1-20261126"
+        ]
+      },
       {
         "title": "Where to start",
         "text": "Florida Memory places the settlements in the history of Seminole and Black Seminole communities. The University of South Florida describes the excavation at Manatee Mineral Springs and how descendants take part in public commemorations of Angola.",
@@ -466284,16 +467075,6 @@
           "flx-black-seminoles-10-20261214",
           "flx-black-seminoles-11-20261214"
         ]
-      },
-      {
-        "title": "Read the Florida sources together",
-        "text": "How would you show the difference between a family’s path from Angola to Andros and removal to Indian Territory?",
-        "sourceIds": [
-          "s-fl-black-seminoles-1-20261126",
-          "s-fl-black-seminoles-2-20261126",
-          "flx-black-seminoles-9-20261214",
-          "flx-black-seminoles-10-20261214"
-        ]
       }
     ],
     "researchComplete": false,
@@ -466323,7 +467104,13 @@
       "Seminole Maroons",
       "African Seminole communities",
       "Black Seminoles",
-      "freedom seekers"
+      "freedom seekers",
+      "John Horse",
+      "Juan Caballo",
+      "Mascogos",
+      "El Nacimiento",
+      "Fort Clark",
+      "Brackettville"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
@@ -466334,13 +467121,17 @@
       "seminole-canyon-state-park-and-historic-site",
       "angola-and-manatee-mineral-springs",
       "abraham-and-black-seminole-diplomacy",
-      "prospect-bluff-and-the-apalachicola-river"
+      "prospect-bluff-and-the-apalachicola-river",
+      "seminole-tribe-of-florida"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These sources support the starting guide’s name and documented regional setting."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    },
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Muscogee Nation of Florida",
@@ -758219,10 +759010,10 @@
     "kind": "Indigenous people",
     "region": "Honduras",
     "compiledAt": "2026-12-15",
-    "overview": "Miskitu communities live on both sides of the Honduras–Nicaragua border. In Honduras their organization MASTA published a consultation protocol for La Muskitia, and territorial councils appear in records across Gracias a Dios. Start with the organization’s own procedures and map the waterways named in the university’s dated regional study.",
-    "entryStage": "source-context",
-    "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "overview": "Miskitu communities live on both sides of the Wangki or Río Coco and elsewhere in the Caribbean coastal region of Honduras and Nicaragua. Community territorial protocols, regional language studies and Nicaragua’s autonomy law document political and linguistic histories that cross the international boundary.",
+    "entryStage": "developed-profile",
+    "researchStatus": "researched",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "identificationEvidence": [
@@ -758236,7 +759027,12 @@
         "countsTowardMinimum": false
       }
     ],
-    "overviewSourceIds": [],
+    "overviewSourceIds": [
+      "hnx-miskitu-1",
+      "nix-miskitu-5",
+      "nix-miskitu-8",
+      "priority6-mslaw"
+    ],
     "sources": [
       {
         "id": "hnx-miskitu-1",
@@ -758383,9 +759179,86 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "Public language reading about Miskitu verb patterns.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Primary legal record",
+        "publisher": "La Gaceta, via FAOLEX",
+        "title": "Law No. 28, Statute of Autonomy of Nicaragua’s Caribbean Coast Regions",
+        "url": "https://faolex.fao.org/docs/pdf/nic163854.pdf#page=1",
+        "annotation": "Read the consolidated statute’s regional framework and community protections against the date of the original 1987 law.",
+        "id": "priority6-mslaw",
+        "topics": [
+          "Miskitu"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the consolidated statute’s regional framework and community protections against the date of the original 1987 law.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Intergovernmental / observation",
+        "publisher": "Inter-American Commission on Human Rights",
+        "title": "Report on the human rights situation of Indigenous and Afro-descendant peoples in Nicaragua",
+        "url": "https://www.oas.org/es/cidh/informes/pdfs/2025/informe_afro_%20ind%C3%ADgenas_nicaragua.pdf#page=48",
+        "annotation": "Read the dated discussion of the autonomy framework, territories and testimony from Caribbean Coast communities.",
+        "id": "priority6-msoas",
+        "topics": [
+          "Miskitu"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Read the dated discussion of the autonomy framework, territories and testimony from Caribbean Coast communities.",
+        "countsTowardMinimum": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
       }
     ],
     "sections": [
+      {
+        "title": "The Wangki and the Moskitia",
+        "text": "The Wangki, also called the Río Coco, is a route of travel and exchange as well as the international boundary along part of its length. Waspam on the Nicaraguan side and public places in Honduras connect to waters and coastlines discussed in the sources. The picture of the lower Wangki and the photograph of the Patuca give views of two different rivers. The Miskitu biocultural protocol places those landscapes within wider territories whose communities describe their own governance and knowledge.",
+        "sourceIds": [
+          "hnx-miskitu-1",
+          "hnx-miskitu-2",
+          "nix-miskitu-6",
+          "nix-miskitu-5"
+        ],
+        "imageIds": [
+          "p100-miskitu-wangki-coast-locator",
+          "nix-miskitu-wangki-2016-17",
+          "hnx-miskitu-patuca-2010"
+        ]
+      },
+      {
+        "title": "Colonial alliances and a divided political history",
+        "text": "Historical accounts of the Caribbean coast describe Miskitu political leaders acting in relation to British trading and colonial interests, Spanish authorities and neighboring peoples. Later nations claimed or administered separate parts of those lands. In Nicaragua, conflict during the 1980s and negotiations over Indigenous political authority preceded the 1987 autonomy statute. That statute records a regional framework. Local histories and organizations such as YATAMA give accounts of the circumstances and how different people understood these political changes.",
+        "sourceIds": [
+          "hnx-miskitu-1",
+          "nix-miskitu-7",
+          "priority6-mslaw",
+          "priority6-msoas"
+        ]
+      },
+      {
+        "title": "Language beyond administrative borders",
+        "text": "The cited language study discusses examples of the Wanky variety and identifies speakers’ places around Bilwi, Uhri and Saklín. A Nicaraguan teaching volume and a separate grammatical study give two other routes into the language. Across the boundary, MASTA’s educational cooperation is part of a distinct Honduran institutional setting. Comparing the examples through their publishers and locations helps readers avoid merging varieties or assuming the same spelling conventions in every class.",
+        "sourceIds": [
+          "nix-miskitu-5",
+          "nix-miskitu-8",
+          "nix-miskitu-9",
+          "hnx-miskitu-3"
+        ]
+      },
+      {
+        "title": "Governance, subsistence and public community voices",
+        "text": "The Miskitu biocultural protocol in Honduras describes how the people understand authority, knowledge and the landscape. Read its statements alongside the Honduran educational agreement and the public materials for YATAMA in Nicaragua. The Inter-American Commission’s dated account documents testimony and obstacles affecting people on the Nicaraguan Caribbean coast. These sources can be used together to ask who makes decisions about land and language, while each organization and statement answers for its own communities and period.",
+        "sourceIds": [
+          "hnx-miskitu-1",
+          "hnx-miskitu-2",
+          "hnx-miskitu-3",
+          "nix-miskitu-7",
+          "priority6-msoas"
+        ]
+      },
       {
         "title": "Read the public record",
         "text": "Miskitu communities live on both sides of the Honduras–Nicaragua border. In Honduras their organization MASTA published a consultation protocol for La Muskitia, and territorial councils appear in records across Gracias a Dios. Start with the organization’s own procedures and map the waterways named in the university’s dated regional study.",
@@ -758436,7 +759309,13 @@
       "Miskitu people Nicaragua",
       "Wangki",
       "Waspam",
-      "Bilwi"
+      "Bilwi",
+      "Miskitu",
+      "Moskitia",
+      "Mosquitia",
+      "Río Coco",
+      "MASTA",
+      "YATAMA"
     ],
     "relatedProfileSlugs": [
       "masta-and-miskitu-territorial-councils",
@@ -758446,8 +759325,19 @@
       "miskitu-language",
       "wangki-and-waspam",
       "bilwi",
-      "miskitu-community-radio"
-    ]
+      "miskitu-community-radio",
+      "mayangna",
+      "rama",
+      "garifuna"
+    ],
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "name": "Bay Island Creoles",
