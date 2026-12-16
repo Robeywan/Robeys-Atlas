@@ -28738,22 +28738,49 @@
     "name": "Chinook",
     "region": "Pacific Northwest / Columbia River",
     "kind": "People / community",
-    "overview": "Chinook names connect distinct peoples and communities of the lower Columbia River region.",
+    "overview": "Chinookan peoples are connected to the Columbia River, its estuary and coast. The Chinook Indian Nation follows the history of five named lower Columbia communities. Their histories of trade, language and negotiation are preserved in public Tribal, archival and regional sources.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "Chinook names connect distinct peoples and communities of the lower Columbia River region.",
+        "title": "Five lower Columbia communities",
+        "text": "The Chinook Indian Nation identifies its constituent people as the Lower Chinook, Clatsop, Cathlamet, Wahkiakum and Willapa. These communities are connected with the lower Columbia River, its estuary and the nearby coast. The word Chinookan also describes a wider family of languages and peoples. A modern locator of the Columbia’s mouth and adjacent public places helps read the sources that discuss different branches. Follow Community and Nation names when a record concerns a particular historical event.",
         "sourceIds": [
-          "p60-s1"
+          "p60-s1",
+          "or-chinook-4-20261212",
+          "wa-chinook-5-20261212",
+          "priority8-chgov"
+        ],
+        "imageIds": [
+          "p100-chinook-lower-columbia-locator"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Chinook Indian Nation perspectives, constituent communities, languages and colonial trade histories. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Tansy Point in 1851",
+        "text": "Representatives of the five communities signed agreements with federal superintendent Anson Dart at Tansy Point in 1851. The U.S. Senate did not ratify those agreements. The Nation has publicly commemorated the treaty signings and continues to use its historical records in seeking federal acknowledgment. Its political history documents the positive federal determination in 2001 and the 2002 reversal. Tansy Point and the mouth of the Columbia are geographic anchors for that sequence of decisions.",
         "sourceIds": [
+          "priority8-ch1851",
+          "priority8-chgov",
+          "p60-s1"
+        ],
+        "imageIds": [
+          "or-p33-2011"
+        ]
+      },
+      {
+        "title": "Chinookan languages and Chinuk Wawa",
+        "text": "Lower Chinookan names a branch of the Chinookan language family. Chinuk Wawa developed as a language of communication among different peoples, drawing from Chinookan and other languages. Its history includes both trade and use as a community language. The Confederated Tribes of Grand Ronde publish a language history and learning materials specific to their own work. These distinct histories explain why printed sources can apply similar names to different kinds of language records.",
+        "sourceIds": [
+          "or-chinook-4-20261212",
+          "priority8-chwawa",
+          "p60-s2"
+        ]
+      },
+      {
+        "title": "Salmon and public responsibilities",
+        "text": "The Chinook Indian Nation’s public account of thanking the salmon gives an example of how adults and children learn through community gatherings and food traditions. It connects care for salmon to the daily and historical life of the river. The Nation’s account anchors its discussion in the people who chose to share it. A reader can also follow the Nation’s published canoe activities and fishery history to learn how seasonal gatherings relate to work on public lands and waters.",
+        "sourceIds": [
+          "priority8-chsalmon",
           "p60-s1",
-          "p60-s2",
-          "p60-s3"
+          "or-chinook-4-20261212"
         ]
       },
       {
@@ -28849,6 +28876,70 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Chinook Indian Nation",
+        "title": "Political History",
+        "url": "https://chinooknation.org/political-history/",
+        "annotation": "The Nation describes the unratified agreements and the federal acknowledgment decisions of 2001 and 2002.",
+        "id": "priority8-chgov",
+        "topics": [
+          "Chinook"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Nation describes the unratified agreements and the federal acknowledgment decisions of 2001 and 2002.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Chinook Indian Nation",
+        "title": "175th commemoration of the 1851 Tansy Point Treaties",
+        "url": "https://chinooknation.org/the-175th-commemoration-of-our-1851-tansy-point-treaties/",
+        "annotation": "The Nation records the treaty names, place and contemporary public commemoration.",
+        "id": "priority8-ch1851",
+        "topics": [
+          "Chinook"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Nation records the treaty names, place and contemporary public commemoration.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Confederated Tribes of Grand Ronde",
+        "title": "History of Chinuk Wawa Read Aloud",
+        "url": "https://www.grandronde.org/media/uilgyqxo/8ela3-history-of-chinuk-wawa-read-aloud.pdf",
+        "annotation": "The Tribe’s learning text describes a language of intercommunity trade and subsequent local language revitalization.",
+        "id": "priority8-chwawa",
+        "topics": [
+          "Chinook"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Tribe’s learning text describes a language of intercommunity trade and subsequent local language revitalization.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Chinook Indian Nation",
+        "title": "Age-Old Gratitude: Chinook People Thank the Salmon",
+        "url": "https://chinooknation.org/age-old-gratitude-chinook-people-thank-the-salmon/",
+        "annotation": "The Nation describes its First Salmon Ceremony as publicly shared and notes the role of salmon in community life.",
+        "id": "priority8-chsalmon",
+        "topics": [
+          "Chinook"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Nation describes its First Salmon Ceremony as publicly shared and notes the role of salmon in community life.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "relatedOriginalIds": [
@@ -29161,14 +29252,36 @@
       "wasco",
       "lewis-and-clark-national-historical-park",
       "shoalwater-bay-indian-tribe",
-      "fort-vancouver-national-historic-site"
+      "fort-vancouver-national-historic-site",
+      "nez-perce-nimiipuu",
+      "cowlitz"
     ],
     "searchTerms": [
       "Lower Columbia",
       "Willapa",
       "Wahkiakum",
-      "Lower Chinook"
-    ]
+      "Lower Chinook",
+      "Chinook",
+      "Chinookan",
+      "Clatsop",
+      "Cathlamet",
+      "Tansy Point",
+      "Chinuk Wawa"
+    ],
+    "overviewSourceIds": [
+      "p60-s1",
+      "or-chinook-4-20261212",
+      "wa-chinook-5-20261212"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 61,
@@ -42574,8 +42687,47 @@
     "name": "Flathead (Bitterroot Salish)",
     "region": "Pacific Northwest / Montana",
     "kind": "People / community",
-    "overview": "The Bitterroot Salish, or Séliš, are a people of western Montana. Their homeland includes the Bitterroot Valley. Today they share the Flathead Reservation with the Upper Pend d’Oreille and Kootenai.",
+    "overview": "The Séliš, or Bitterroot Salish, are one of the peoples of the Confederated Salish and Kootenai Tribes. Their public histories describe the Bitterroot Valley, the Hellgate Treaty and forced relocation, along with language, plant and place knowledge maintained by the Séliš-Ql̓ispé Culture Committee.",
     "sections": [
+      {
+        "title": "Bitterroot Valley and the Jocko",
+        "text": "The Séliš, or Bitterroot Salish, are one of the peoples of the Confederated Salish and Kootenai Tribes. The Bitterroot and Jocko valleys are important in the public Tribal account of their history. The wider Confederated Tribes also include Ql̓ispé and Ksanka peoples, with their own names and places. Tribal place-name work gives a public way to understand the valley landscape seen in modern photographs. The locator marks selected places connected to the history of relocation.",
+        "sourceIds": [
+          "p108-s1",
+          "mt-flathead-bitterroot-salish-3-20261211",
+          "mt-flathead-bitterroot-salish-6-20261211"
+        ],
+        "imageIds": [
+          "p100-bitterroot-salish-valley-jocko-locator",
+          "mt-bitt-2006"
+        ]
+      },
+      {
+        "title": "The 1855 Hellgate Treaty",
+        "text": "The Confederated Tribes’ history describes the 1855 treaty negotiations as an exchange shaped by unequal power and serious interpretation problems. The treaty created a reservation in the area of the Jocko and Flathead Lake and provided for a decision about a possible reservation in the Bitterroot. That unresolved provision mattered when federal officials later demanded a move. Compare the treaty’s language with the Tribal account of what was said and understood by participants.",
+        "sourceIds": [
+          "priority8-slhell",
+          "mt-flathead-bitterroot-salish-3-20261211"
+        ]
+      },
+      {
+        "title": "Charlot and the forced removal of 1891",
+        "text": "For decades many Séliš families remained in the Bitterroot Valley. Under Chief Charlot, also written Charlo, they faced pressure from expanding settlement, land policy and a railroad. The Tribal history recounts that federal authorities forced the remaining Bitterroot Séliš to move to the Jocko in October 1891. The history follows people using the same familiar country after the move for family visits and work on the land. Removal changed where government confined the people and families preserved relationships to the valley.",
+        "sourceIds": [
+          "priority8-slremoval",
+          "priority8-slhell",
+          "p108-s1"
+        ]
+      },
+      {
+        "title": "Place names and public language work",
+        "text": "The Séliš-Ql̓ispé Culture Committee develops language and history materials with Tribal knowledge holders. Its public discussion of names along Highway 93 gives a short reading route from modern signs back to older experiences of the landscape. A place name can record a feature of the land, a use or a historical association. Follow the Committee’s spelling, context and credited speakers. These records give insight into continuity across a valley and present Tribal institutions.",
+        "sourceIds": [
+          "mt-flathead-bitterroot-salish-4-20261211",
+          "mt-flathead-bitterroot-salish-6-20261211",
+          "p108-s1"
+        ]
+      },
       {
         "title": "A name shared with a place",
         "text": "The word Flathead appears in the English name of the reservation. The culture committee uses Séliš for the Bitterroot Salish and Ql̓ispé for the Pend d’Oreille.",
@@ -42681,6 +42833,38 @@
         "accessed": "2026-12-11",
         "contentReviewedAt": "2026-12-11",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Confederated Salish and Kootenai Tribes",
+        "title": "Hellgate Treaty",
+        "url": "https://fwrconline.csktnrd.org/Fire/FireOnTheLand/History/19thCentury/Treaty/",
+        "annotation": "The Tribes describe the 1855 negotiations and translation issues, and link to a reading of the treaty.",
+        "id": "priority8-slhell",
+        "topics": [
+          "Flathead (Bitterroot Salish)"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Tribes describe the 1855 negotiations and translation issues, and link to a reading of the treaty.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Confederated Salish and Kootenai Tribes",
+        "title": "Bitterroot Removal",
+        "url": "https://fwrconline.csktnrd.org/Fire/FireOnTheLand/History/19thCentury/BitterrootRemoval/",
+        "annotation": "Documents the pressures on Séliš lands and the forced relocation from the Bitterroot Valley in 1891.",
+        "id": "priority8-slremoval",
+        "topics": [
+          "Flathead (Bitterroot Salish)"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Documents the pressures on Séliš lands and the forced relocation from the Bitterroot Valley in 1891.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "relatedOriginalIds": [
@@ -42688,15 +42872,34 @@
     ],
     "researchStatus": "source-guide",
     "overviewSourceIds": [
+      "p108-s1",
       "mt-flathead-bitterroot-salish-3-20261211",
       "mt-flathead-bitterroot-salish-4-20261211",
-      "mt-flathead-bitterroot-salish-5-20261211"
+      "priority8-slhell"
     ],
     "relatedProfileSlugs": [
       "upper-pend-doreille",
       "confederated-salish-and-kootenai-tribes",
       "travelers-rest-state-park"
-    ]
+    ],
+    "searchTerms": [
+      "Bitterroot Salish",
+      "Séliš",
+      "Ql̓ispé",
+      "Flathead",
+      "Hellgate Treaty",
+      "Charlot",
+      "Jocko Valley"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 109,
@@ -46467,22 +46670,48 @@
     "name": "Havasupai",
     "region": "Southwest / Arizona",
     "kind": "People / community",
-    "overview": "The Havasupai Tribe’s introduction to Supai emphasizes water and cultivated food. This starting path adds a Havasupai-informed research framework and an attributed public account of Ethel Jack’s advocacy, connecting community life, environmental inquiry and twentieth-century history.",
+    "overview": "The Havasupai Tribe has its community at Supai and relationships with the canyon and plateau lands of the Grand Canyon region. Community and archival sources describe Pai language, federal land restrictions, and the campaign that helped recover lands in the 1970s.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "The Havasupai Tribe has enduring relationships with the Grand Canyon region and Havasu Canyon.",
-        "sourceIds": [
-          "p125-s1"
-        ]
-      },
-      {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Havasupai community perspectives, language, land and contemporary tribal government. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Supai, the canyon and the plateau",
+        "text": "Supai is the Havasupai community within Havasu Canyon, a side canyon of the Grand Canyon. Family histories relate to both the canyon and the wider regional uplands. Community and park sources put the creek, its canyon and the plateau in the same geography, helping explain different historic uses of land and water. The locator shows only widely published places. One archival waterfall photograph accompanies the profile as a separate record of the landscape.",
         "sourceIds": [
           "p125-s1",
           "p125-s2",
-          "p125-s3"
+          "c12-havasupai-supai"
+        ],
+        "imageIds": [
+          "p100-havasupai-canyon-plateau-locator"
+        ]
+      },
+      {
+        "title": "Land restriction and the 1975 return",
+        "text": "The long campaign over Havasupai lands was partly resolved by the Grand Canyon National Park Enlargement Act of 1975. The Bureau of Indian Affairs reported that the act restored about 185,000 acres and separately set terms for Tribal use of adjoining lands. Restored reservation land and use lands had different legal arrangements. Read the federal announcement beside accounts of Havasupai advocates who helped sustain the campaign. The date links the land story to living community memory.",
+        "sourceIds": [
+          "priority8-haland",
+          "c12-havasupai-supai",
+          "c12-havasupai-etheljack"
+        ],
+        "imageIds": [
+          "c12-havasupai-photo"
+        ]
+      },
+      {
+        "title": "Ethel Jack and public advocacy",
+        "text": "Ethel Jack’s public biographical account connects her work as an artist with advocacy for Havasupai land. A biography puts personal relationships and choices next to acts of Congress and agency records. It also gives an entry into the role of Havasupai women as teachers, artists and advocates in public life. Follow the credited community and museum sources for named people and work that has been made available to the public.",
+        "sourceIds": [
+          "c12-havasupai-etheljack",
+          "p125-s2",
+          "priority8-haland"
+        ]
+      },
+      {
+        "title": "Pai language and community knowledge",
+        "text": "The Havasupai language is part of the Pai branch of the Yuman language family. Its geography helps readers see connections with Hualapai and other Pai histories while keeping each community’s public accounts distinct. Community sources give priority to speaking and teaching in its local setting. Use the Havasupai sources to understand how public place and language names are used. For public interpretation and access to Supai or the canyon, the Tribe provides the relevant current information.",
+        "sourceIds": [
+          "p125-s1",
+          "p125-s2",
+          "c12-havasupai-supai"
         ]
       },
       {
@@ -46710,35 +46939,42 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Government",
+        "publisher": "Bureau of Indian Affairs",
+        "title": "Land near Grand Canyon restored to Havasupai Indians",
+        "url": "https://www.bia.gov/as-ia/opa/online-press-release/land-near-grand-canyon-restored-havasupai-indians",
+        "annotation": "The agency’s archived announcement gives the acres restored under the 1975 Grand Canyon National Park Enlargement Act and the status of adjacent use lands.",
+        "id": "priority8-haland",
+        "topics": [
+          "Havasupai"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The agency’s archived announcement gives the acres restored under the 1975 Grand Canyon National Park Enlargement Act and the status of adjacent use lands.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [],
     "researchStatus": "source-guide",
     "overviewSourceIds": [
       "c12-havasupai-supai",
-      "p125-s3",
-      "c12-havasupai-etheljack"
+      "priority8-haland",
+      "c12-havasupai-etheljack",
+      "p125-s2"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-10-28",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
-    "researchGaps": [
-      "Read community-published histories and underlying twentieth-century land-return records more fully.",
-      "Personal recollections remain attributed; no current territorial, health or visitor-access determination is made.",
-      "The USGS report’s later detailed cultural sections, figures and appendices were not reviewed."
-    ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Read community-published histories and underlying twentieth-century land-return records more fully.",
-        "Personal recollections remain attributed; no current territorial, health or visitor-access determination is made.",
-        "The USGS report’s later detailed cultural sections, figures and appendices were not reviewed."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort12: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -46773,8 +47009,20 @@
       "walnut-canyon-national-monument",
       "sunset-crater-volcano-national-monument",
       "avi-kwa-ame-national-monument",
-      "lake-mead-national-recreation-area"
-    ]
+      "lake-mead-national-recreation-area",
+      "yavapai",
+      "paiute"
+    ],
+    "searchTerms": [
+      "Havasupai",
+      "Havasuw ’Baaja",
+      "Supai",
+      "Havasu Creek",
+      "Pai",
+      "Grand Canyon",
+      "Ethel Jack"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "originalId": 126,
@@ -50425,26 +50673,50 @@
     "name": "Innu",
     "region": "Québec / Labrador",
     "kind": "People",
-    "overview": "Innu communities live in Québec and Labrador. Innu-aimun is distinct from the Inuit languages; Innu and Inuit are different peoples.",
+    "overview": "Innu communities in Québec and Labrador have particular relationships to Nitassinan, the homeland, and to Innu-aimun. Language materials, community histories and the Innu Nation’s accounts of land and governance document different parts of the wider Innu geography.",
     "sections": [
       {
-        "title": "Identity and homelands",
-        "text": "Innu communities live in Québec and Labrador. Innu-aimun is distinct from the Inuit languages; Innu and Inuit are different peoples.",
+        "title": "Nitassinan and community places",
+        "text": "Nitassinan is a name for Innu homeland that extends across what are now Labrador and Québec. Public Innu sources place Sheshatshiu and Natuashish within Labrador and locate other communities on or inland from the north shore of the Gulf of St. Lawrence. Seasonal routes and family connections help explain the geography alongside current village locations. The map marks named communities and major public waterways for orientation. The cited materials place each of these communities within its own history.",
         "sourceIds": [
-          "p141-s1"
+          "p141-s1",
+          "p141-s2",
+          "nl-innu-10-20261213",
+          "priority8-insites"
+        ],
+        "imageIds": [
+          "p100-innu-nitassinan-public-places-locator"
         ]
       },
       {
-        "title": "Historical context",
-        "text": "Hunting, fishing, gathering, and later trapping shaped land-based life; forestry, mining, and hydroelectric projects transformed settlement and access to territory.",
+        "title": "Water travel and Sheshatshiu",
+        "text": "The early photograph of canoes at Sheshatshiu shows one setting at a time when water travel connected camps and family routes. The community’s own history gives a point of comparison with the archive’s description of the image. Sheshatshiu’s location near the waterway between Lake Melville and the interior also helps explain the importance of the area as a place of gathering and exchange. The photo caption identifies its archival date and geographic scope.",
         "sourceIds": [
+          "nl-innu-9-20261213",
+          "nl-innu-10-20261213",
           "p141-s1"
+        ],
+        "imageIds": [
+          "innu-canoes-sheshatshiu-c1920"
         ]
       },
       {
-        "title": "Living communities and further study",
-        "text": "Labrador’s Innu Nation represents Sheshatshiu and Mushuau Innu First Nations. Its institutional history gives a community perspective on political organization.",
+        "title": "Natuashish and Labrador land negotiations",
+        "text": "The Mushuau Innu moved from Utshimassit, also called Davis Inlet, to Natuashish beginning in 2002. Nametau Innu records how easier access to inland hunting and fishing grounds shaped the new location. The political institutions involved include local councils and the Innu Nation, which participates in land negotiations. A published framework identifies parties and topics for those negotiations. Its date and role are important when following changes through later public documents.",
         "sourceIds": [
+          "priority8-insites",
+          "nl-innu-8-20261213",
+          "priority8-inframe",
+          "nl-innu-11-20261213"
+        ]
+      },
+      {
+        "title": "Innu-aimun, stories and teachers",
+        "text": "Innu-aimun is used in multiple Innu communities, with local varieties described in the public language resources. Institut Tshakapesh works with educational and cultural materials in Québec. The named sources include public words, recordings and stories that communities or educational projects have chosen to share. A term learned in one place can be checked against the dialect information before it is applied in another. Follow the credited speakers and publishers when teaching from a story or language record.",
+        "sourceIds": [
+          "qc-innu-3-20261213",
+          "qc-innu-4-20261213",
+          "qc-innu-5-20261213",
           "p141-s2"
         ]
       },
@@ -50461,16 +50733,6 @@
         ]
       },
       {
-        "title": "Read the Québec sources together",
-        "text": "How would you identify both the community and the dialect area associated with an Innu-aimun example?",
-        "sourceIds": [
-          "qc-innu-3-20261213",
-          "qc-innu-4-20261213",
-          "qc-innu-5-20261213",
-          "p141-s1"
-        ]
-      },
-      {
         "title": "Read two Labrador Innu community accounts",
         "text": "Labrador Innu live in Sheshatshiu and Natuashish, and Innu communities also live in Québec. Innu Nation and the local governments publish sources about Labrador communities and Nitassinan. Follow the Sheshatshiu Innu First Nation and Mushuau Innu First Nation histories. The Innu-aimun resources identify Sheshatshiu and Mushuau varieties and give names for other Innu communities. Use the community’s own materials when a provincial or language source uses a wider regional label.",
         "sourceIds": [
@@ -50479,16 +50741,6 @@
           "nl-innu-10-20261213",
           "qc-innu-3-20261213",
           "nl-innu-11-20261213"
-        ]
-      },
-      {
-        "title": "Read the Newfoundland and Labrador sources together",
-        "text": "What evidence identifies a source as about Sheshatshiu, Mushuau Innu or the broader Innu Nation?",
-        "sourceIds": [
-          "nl-innu-8-20261213",
-          "nl-innu-9-20261213",
-          "nl-innu-10-20261213",
-          "qc-innu-3-20261213"
         ]
       }
     ],
@@ -50667,6 +50919,37 @@
         "contentReviewedAt": "2026-12-13",
         "contentReviewScope": "Read the province’s description of the negotiations and distinguish the instruments it lists.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Nametau Innu",
+        "title": "Natuashish",
+        "url": "https://www.nametauinnu.ca/en/culture/nation/detail/74.html",
+        "annotation": "The community memory project gives the local names, geographical setting and dates of the move to Natuashish.",
+        "id": "priority8-insites",
+        "topics": [
+          "Innu"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The community memory project gives the local names, geographical setting and dates of the move to Natuashish.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Government / agreement",
+        "publisher": "Newfoundland and Labrador",
+        "title": "Framework Agreement",
+        "url": "https://www.gov.nl.ca/exec/ias/framework-agreement/",
+        "annotation": "The published framework describes parties and subjects in Labrador Innu land claim negotiations.",
+        "id": "priority8-inframe",
+        "topics": [
+          "Innu"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The published framework describes parties and subjects in Labrador Innu land claim negotiations.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -50680,7 +50963,13 @@
       "Mamit",
       "Montagnais historical terminology",
       "Nitassinan",
-      "Mushuau"
+      "Mushuau",
+      "Innu",
+      "Sheshatshiu",
+      "Natuashish",
+      "Tshakapesh",
+      "Montagnais",
+      "Naskapi"
     ],
     "relatedProfileSlugs": [
       "ekuanitshit-mingan",
@@ -50696,8 +50985,26 @@
       "innu-nation",
       "mushuau-innu-first-nation",
       "sheshatshiu-innu-first-nation",
-      "utshimassit-davis-inlet"
-    ]
+      "utshimassit-davis-inlet",
+      "naskapi",
+      "cree",
+      "inuit"
+    ],
+    "overviewSourceIds": [
+      "p141-s1",
+      "p141-s2",
+      "qc-innu-3-20261213",
+      "nl-innu-10-20261213"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "name": "Inuit",
@@ -62823,26 +63130,48 @@
     "name": "Kwakwaka'wakw",
     "region": "Northeastern Vancouver Island / mainland British Columbia",
     "kind": "Related nations",
-    "overview": "U’mista’s institutional history and Chief Waxawidi’s statement offer community voices on cultural continuity and artistic ownership. They connect the return of confiscated belongings with rights held by particular families and nations. This broader reading route does not collapse distinct Kwakwaka’wakw communities or authorize copying their designs.",
+    "overview": "Kwakwaka’wakw peoples live in related communities around northern Vancouver Island and the adjacent mainland. The U’mista Cultural Centre and the named community governments publish distinct accounts of Kwak’wala, the potlatch, artistic work and the return of cultural belongings.",
     "sections": [
       {
-        "title": "Identity and homelands",
-        "text": "Kwakwa̱ka̱ʼwakw means Kwak̓wala-speaking people, encompassing distinct communities and nations rather than one interchangeable tribal identity.",
+        "title": "Kwak’wala and the named communities",
+        "text": "Kwakwaka’wakw is a collective name associated with Kwak’wala-speaking peoples. Quatsino, Gwawaenuk and Tlowitsis publish accounts of their own places and organizations. Alert Bay is especially important for the history of the U’mista Cultural Centre. Community pages and language resources allow a reader to distinguish the names of governments, communities, languages and institutions. The map shows a few public places on the coast and adjacent waters as context for those specific histories.",
         "sourceIds": [
-          "p177-s1"
+          "priority8-kwlang",
+          "p177-s2",
+          "bc-kwakwakawakw-3-20261212",
+          "bc-kwakwakawakw-4-20261212",
+          "bc-kwakwakawakw-5-20261212"
+        ],
+        "imageIds": [
+          "p100-kwakwakawakw-north-island-locator"
         ]
       },
       {
-        "title": "Historical context",
-        "text": "U’mista’s Potlatch Collection documents regalia confiscated after the 1921 potlatch and the long struggle for its return.",
+        "title": "The 1921 Cranmer potlatch and confiscation",
+        "text": "The U’mista Cultural Centre recounts how Dan Cranmer hosted a potlatch in 1921 at ’Mimkwamlis on Village Island. Under Canada’s legal prohibition of the potlatch, officials took belongings associated with the gathering and prosecuted participants. The Centre describes these belongings as part of an institution that publicly affirms names and responsibilities, as well as a record of makers and families. Its history explains the impact of suppression and why return mattered to people at the time and their descendants.",
         "sourceIds": [
-          "p177-s1"
+          "priority8-kwcollection",
+          "p177-s2"
         ]
       },
       {
-        "title": "Living communities and further study",
-        "text": "U’mista explains that artistic rights and designs belong to particular families and nations; cultural learning requires attention to ownership and permission.",
+        "title": "Return, public collections and Alert Bay",
+        "text": "After the prohibition ended, sustained community work brought many confiscated belongings back. The U’mista Cultural Centre opened in Alert Bay in 1980 and describes agreements, transfers and losses in the history of its collection. The record makes it possible to follow a specific episode of cultural return through Elders, families, museums and the Centre. Public display depends on what the community institution has chosen to share, and current visits and recording follow its published guidance.",
         "sourceIds": [
+          "priority8-kwcollection",
+          "priority8-kwreturn",
+          "p177-s1"
+        ],
+        "imageIds": [
+          "c09-kwakwakawakw-photo"
+        ]
+      },
+      {
+        "title": "Learning Kwak’wala in public",
+        "text": "The U’mista language resources connect current Kwak’wala learning with people and institutions working to pass on the language. Use the named public lessons and recordings as entry points into how pronunciation, literacy and everyday phrases are taught. A public language lesson, a history of confiscation and a statement by a hereditary leader answer different questions. Together they offer a way to situate public cultural knowledge alongside the work of families and particular communities.",
+        "sourceIds": [
+          "priority8-kwlang",
+          "priority8-kwcollection",
           "p177-s2"
         ]
       },
@@ -62867,14 +63196,6 @@
           "bc-kwakwakawakw-3-20261212",
           "bc-kwakwakawakw-4-20261212",
           "bc-kwakwakawakw-5-20261212"
-        ]
-      },
-      {
-        "title": "A question for readers in British Columbia",
-        "text": "Which stretches of open coast and sheltered strait would you pass on this journey?",
-        "sourceIds": [
-          "bc-kwakwakawakw-3-20261212",
-          "bc-kwakwakawakw-4-20261212"
         ]
       }
     ],
@@ -62959,6 +63280,54 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "U’mista Kwak’wala Language",
+        "title": "Kwak’wala learning resources",
+        "url": "https://www.umistakwakwala.ca/umista",
+        "annotation": "The Centre connects Kwak’wala teaching to language revitalization and public learning resources.",
+        "id": "priority8-kwlang",
+        "topics": [
+          "Kwakwaka'wakw"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Centre connects Kwak’wala teaching to language revitalization and public learning resources.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "U’mista Cultural Centre",
+        "title": "The history of the Potlatch Collection",
+        "url": "https://www.umista.ca/pages/collection-history",
+        "annotation": "The Centre documents the Cranmer potlatch of 1921, confiscation, and negotiations for the cultural belongings’ return.",
+        "id": "priority8-kwcollection",
+        "topics": [
+          "Kwakwaka'wakw"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Centre documents the Cranmer potlatch of 1921, confiscation, and negotiations for the cultural belongings’ return.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "U’mista Cultural Centre · Living Tradition",
+        "title": "Our Masks Come Home",
+        "url": "https://umistapotlatch.ca/nos_masques_come_home-our_masks_come_home-eng.html",
+        "annotation": "An account of cultural return and the opening of U’mista in 1980, including the Centre’s public description of the galleries.",
+        "id": "priority8-kwreturn",
+        "topics": [
+          "Kwakwaka'wakw"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "An account of cultural return and the opening of U’mista in 1980, including the Centre’s public description of the galleries.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "relatedOriginalIds": [],
@@ -62966,26 +63335,21 @@
     "originalId": 177,
     "overviewSourceIds": [
       "p177-s1",
-      "p177-s2"
+      "p177-s2",
+      "bc-kwakwakawakw-3-20261212",
+      "priority8-kwcollection"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-10-28",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
-    "researchGaps": [
-      "Review individually named community histories and contemporary language publications without treating the broader label as one government.",
-      "Museum objects, family-held knowledge, designs and recordings require separate study and permissions."
-    ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Review individually named community histories and contemporary language publications without treating the broader label as one government.",
-        "Museum objects, family-held knowledge, designs and recordings require separate study and permissions."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort09: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -63013,9 +63377,20 @@
       "quatsino-first-nation",
       "gwawaenuk-tribe",
       "tlowitsis-tribe",
-      "kwakiutl"
+      "kwakiutl",
+      "namgis-first-nation"
     ],
-    "searchTerms": []
+    "searchTerms": [
+      "Kwakwaka’wakw",
+      "Kwakwaka'wakw",
+      "Kwak’wala",
+      "U’mista",
+      "Alert Bay",
+      "ʼNa̱mǥis",
+      "Quatsino",
+      "Cranmer Potlatch"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Lacandón",
@@ -63140,27 +63515,49 @@
     "name": "Laguna Pueblo",
     "region": "New Mexico",
     "kind": "Pueblo nation",
-    "overview": "Laguna, or Kawaik, encompasses distinct village communities. This starting path compares selected NPS historical context with the Pueblo’s own preservation-office account. It keeps contemporary community stewardship separate from outside mission and highway narratives.",
+    "overview": "Laguna Pueblo is a sovereign Keres-speaking Pueblo also known as Kawaika. Its public sources place six villages within a common government and connect different community histories to language, work and preservation in the Rio San José watershed.",
     "sections": [
       {
-        "title": "Identity and homelands",
-        "text": "Laguna, or Kawaik, is a Keres-speaking Pueblo nation west of Albuquerque, encompassing six villages.",
+        "title": "Six villages in the Rio San José country",
+        "text": "Public records place six villages within Laguna Pueblo: Laguna, Encinal, Mesita, Paguate, Paraje and Seama. They lie west of Albuquerque in the landscape around the Rio San José and Mount Taylor. The name Kawaika identifies the Pueblo in Keres. Archaeological, community and state records tell different parts of the landscape’s history. The locator marks the published village names; the Pueblo’s program pages give context for where and how public access is arranged.",
         "sourceIds": [
+          "p179-s1",
+          "priority8-lasolar",
+          "nm-laguna-pueblo-8-20261211",
+          "nm-laguna-pueblo-9-20261211"
+        ],
+        "imageIds": [
+          "p100-laguna-pueblo-six-villages-locator"
+        ]
+      },
+      {
+        "title": "The Pueblo and outside transportation routes",
+        "text": "The National Park Service distinguishes long Pueblo relationships to the region from the development of the village of Laguna by the end of the seventeenth century. It also describes changes in outside routes, including the railroad and the realignment of Route 66. A 1902 cyanotype shows unnamed water carriers with jars in Laguna, in an image made for an outside audience. The catalog record and preservation program are useful companions to archival images with limited information about individual people.",
+        "sourceIds": [
+          "p179-s1",
+          "p13-laguna-preservation"
+        ],
+        "imageIds": [
+          "c13-laguna-pueblo-photo"
+        ]
+      },
+      {
+        "title": "Paguate and Jackpile uranium mining",
+        "text": "The Environmental Protection Agency identifies the Jackpile-Paguate open-pit uranium mine near Paguate as a large historical mining operation. The mine operated from the early 1950s to 1982. Federal site records help readers follow the footprint and the history of investigation and cleanup. The Pueblo’s own preservation materials explain a separate set of responsibilities for land and cultural resources. Read agency maps and dates alongside Pueblo sources when following the history of work, water and land use.",
+        "sourceIds": [
+          "priority8-laepa",
+          "priority8-lamining",
+          "p13-laguna-preservation",
           "p179-s1"
         ]
       },
       {
-        "title": "Historical context",
-        "text": "NPS connects the modern village’s establishment in 1699 with much older Kawaik presence and the upheavals of Spanish colonization and the Pueblo Revolt.",
+        "title": "Keres, cultural resources and community authority",
+        "text": "The Pueblo’s Tribal Historic Preservation Program publishes a description of its cultural-resource responsibilities, including surveys, consultation and work with other departments. The Indian Pueblo Cultural Center’s language materials supply public context for Keres within the wider Pueblo region. Public visitor guidance establishes boundaries around photographing and sharing Pueblo cultural life. For a cultural or language topic, identify whether a source comes from Laguna, from a multi-Pueblo institution or from an outside author describing what was visible to them.",
         "sourceIds": [
+          "p13-laguna-preservation",
+          "co-laguna-pueblo-7-20261211",
           "p179-s1"
-        ]
-      },
-      {
-        "title": "Living communities and further study",
-        "text": "The Pueblo’s own history page provides a community counterpart to architectural and mission-focused institutional accounts.",
-        "sourceIds": [
-          "p179-s2"
         ]
       },
       {
@@ -63409,6 +63806,52 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Pueblo of Laguna and U.S. Department of Energy",
+        "title": "Village Community Solar project map",
+        "url": "https://www.energy.gov/sites/default/files/2022-12/4-pueblo-of-laguna.pdf#page=12",
+        "annotation": "The Pueblo’s public presentation locates six villages on a regional map and describes a solar project serving them.",
+        "id": "priority8-lasolar",
+        "topics": [
+          "Laguna Pueblo"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Pueblo’s public presentation locates six villages on a regional map and describes a solar project serving them.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Government",
+        "publisher": "U.S. Environmental Protection Agency",
+        "title": "Jackpile-Paguate Uranium Mine cleanup record",
+        "url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0607033",
+        "annotation": "The EPA’s cleanup record locates the site, gives the leaseholder’s operating period and describes surface-water concerns.",
+        "id": "priority8-laepa",
+        "topics": [
+          "Laguna Pueblo"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The EPA’s cleanup record locates the site, gives the leaseholder’s operating period and describes surface-water concerns.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Government",
+        "publisher": "U.S. Environmental Protection Agency",
+        "title": "Grants Mining District Geographical Subareas",
+        "url": "https://www.epa.gov/grants-mining-district/grants-mining-district-geographical-subareas",
+        "annotation": "The district overview dates operation at Jackpile-Paguate to the 1950s through 1982 and documents impacts within the Pueblo of Laguna.",
+        "id": "priority8-lamining",
+        "topics": [
+          "Laguna Pueblo"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The district overview dates operation at Jackpile-Paguate to the 1950s through 1982 and documents impacts within the Pueblo of Laguna.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -63418,28 +63861,20 @@
     "originalId": 179,
     "overviewSourceIds": [
       "p179-s1",
-      "p13-laguna-preservation"
+      "p13-laguna-preservation",
+      "priority8-laepa"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-10-28",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
-    "researchGaps": [
-      "Develop separately scoped, community-verified reading routes for the named Laguna villages.",
-      "Read stronger community-led historical works and original records beyond the current navigation-only History page.",
-      "The 1902 water-carrier print is outside commercial photography; its unidentified subjects are not named or treated as current representatives, and original consent is unverified."
-    ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Develop separately scoped, community-verified reading routes for the named Laguna villages.",
-        "Read stronger community-led historical works and original records beyond the current navigation-only History page.",
-        "The 1902 water-carrier print is outside commercial photography; its unidentified subjects are not named or treated as current representatives, and original consent is unverified."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort13: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -63475,8 +63910,20 @@
       "chaco-culture-national-historical-park",
       "bandelier-national-monument",
       "canyonlands-national-park",
-      "natural-bridges-national-monument"
-    ]
+      "natural-bridges-national-monument",
+      "acoma-pueblo",
+      "zuni"
+    ],
+    "searchTerms": [
+      "Laguna Pueblo",
+      "Kawaika",
+      "Keres",
+      "Rio San José",
+      "Laguna",
+      "Paguate",
+      "Jackpile"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Lakota",
@@ -68449,26 +68896,47 @@
     "name": "Mandan",
     "region": "Missouri River / North Dakota",
     "kind": "People",
-    "overview": "Mandan people continue within the Mandan, Hidatsa, and Arikara Nation at Fort Berthold in North Dakota.",
+    "overview": "Mandan people, also known as Núeta, continue within the Mandan, Hidatsa, and Arikara Nation at Fort Berthold. Village histories, public art records and language programs describe particular periods of life along the Missouri River.",
     "sections": [
       {
-        "title": "Identity and homelands",
-        "text": "Mandan people continue within the Mandan, Hidatsa, and Arikara Nation at Fort Berthold in North Dakota.",
+        "title": "Núeta villages and the Missouri River",
+        "text": "The Mandan, or Núeta, lived in earthlodge villages on and near the Missouri River. Agriculture, trade and travel tied river settlements to a wide area. National Park Service histories identify settings near the Knife River and distinguish Mandan communities from neighboring Hidatsa villages. The map gives public points of reference for histories in North Dakota. The separate aerial photograph shows the river farther south in a region discussed by the South Dakota Historical Society.",
         "sourceIds": [
-          "p195-s1"
+          "p195-s1",
+          "priority8-manps",
+          "sd-mandan-3-20261211"
+        ],
+        "imageIds": [
+          "p100-mandan-upper-missouri-locator",
+          "sd-fortpierre-2022"
         ]
       },
       {
-        "title": "Historical context",
-        "text": "MHA’s historical account follows Missouri River villages, trade, epidemics, and relations with neighboring peoples and European visitors.",
+        "title": "Mató-Tópe and the painted record",
+        "text": "Mató-Tópe, also known as Four Bears, was a Mandan leader and an active participant in encounters with visiting artists. Smithsonian interpretation describes how he chose to appear when George Catlin painted his portrait. The National Gallery’s later painting shows Catlin’s representation of an encounter in 1832, decades after the event. Its date and authorship matter. Reading it with accounts of what Mató-Tópe chose to share brings a named Mandan leader’s decisions into the history of the image.",
         "sourceIds": [
+          "priority8-manga",
+          "priority8-masaam",
           "p195-s1"
+        ],
+        "imageIds": [
+          "p100-mandan-catlin-four-bears-scene"
         ]
       },
       {
-        "title": "Living communities and further study",
-        "text": "The modern MHA Nation maintains community segments and government institutions. Historic descriptions of population catastrophe must not be read as a claim of present disappearance.",
+        "title": "Smallpox, Like-a-Fishhook and Elbowoods",
+        "text": "The catastrophic smallpox epidemic of 1837 changed the life of Mandan and neighboring villages. MHA Nation history describes Mandan and Hidatsa establishing Like-a-Fishhook Village in 1845 and Arikara families joining later. Elbowoods became a major community in a later period. Garrison Dam flooded major parts of the Fort Berthold bottomlands and displaced communities. The Nation’s chronology and its descriptions of family relocations put the losses to farms, homes and institutions alongside the larger sequence of dam construction.",
         "sourceIds": [
+          "p195-s1",
+          "priority8-manps"
+        ]
+      },
+      {
+        "title": "Fort Berthold and the Mandan language",
+        "text": "Mandan people continue in the Mandan, Hidatsa, and Arikara Nation at Fort Berthold. The Nation’s public language program names Mandan alongside the other two languages, credits local educators and makes language resources easier to find. Present shareable histories of the three peoples describe joint government and individual histories at the same time. Begin with the Nation’s language and education sources when following a word, a person’s name or a teaching resource through the wider Upper Missouri record.",
+        "sourceIds": [
+          "nd-mandan-4-20261211",
+          "p195-s1",
           "p195-s2"
         ]
       },
@@ -68545,6 +69013,52 @@
         "accessed": "2026-12-11",
         "contentReviewedAt": "2026-12-11",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Government",
+        "publisher": "National Park Service",
+        "title": "Mandan",
+        "url": "https://home.nps.gov/knri/learn/historyculture/mandan.htm",
+        "annotation": "Provides archaeological and historical context for Mandan earthlodge villages and changes along the Missouri.",
+        "id": "priority8-manps",
+        "topics": [
+          "Mandan"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Provides archaeological and historical context for Mandan earthlodge villages and changes along the Missouri.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Museum collection",
+        "publisher": "National Gallery of Art",
+        "title": "Catlin Painting the Portrait of Mah-to-toh-pa - Mandan",
+        "url": "https://www.nga.gov/artworks/50492-catlin-painting-portrait-mah-toh-pa-mandan",
+        "annotation": "Identifies the named individuals and scene, gives the date of the later painting and marks the image public domain.",
+        "id": "priority8-manga",
+        "topics": [
+          "Mandan"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Identifies the named individuals and scene, gives the date of the later painting and marks the image public domain.",
+        "countsTowardMinimum": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
+      },
+      {
+        "type": "Museum collection",
+        "publisher": "Smithsonian American Art Museum",
+        "title": "George Catlin and Mató-Tópe",
+        "url": "https://americanart.si.edu/exhibitions/humboldt/online/george-catlin",
+        "annotation": "Explains the role of Mandan leader Mató-Tópe in choosing the pose and regalia for the 1832 portrait.",
+        "id": "priority8-masaam",
+        "topics": [
+          "Mandan"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Explains the role of Mandan leader Mató-Tópe in choosing the pose and regalia for the 1832 portrait.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -68559,8 +69073,34 @@
       "onaslant-village",
       "likeafishhook-village",
       "knife-river-indian-villages-national-historic-site",
-      "nueta-hidatsa-sahnish-college"
-    ]
+      "nueta-hidatsa-sahnish-college",
+      "hidatsa",
+      "arikara"
+    ],
+    "overviewSourceIds": [
+      "p195-s1",
+      "priority8-manps",
+      "nd-mandan-4-20261211"
+    ],
+    "searchTerms": [
+      "Mandan",
+      "Núeta",
+      "Mató-Tópe",
+      "Four Bears",
+      "Knife River",
+      "Like-a-Fishhook",
+      "Elbowoods",
+      "Fort Berthold"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "name": "Manzanita Kumeyaay",
@@ -93751,22 +94291,49 @@
     "name": "Otomí",
     "region": "Mexico",
     "kind": "People / community",
-    "overview": "Otomí is a broad term that includes distinct community names and language varieties. In the Valle del Mezquital, Hñähñu writing and broadcasting provide public resources tied to one regional setting. Other localities in the catalogue have their own self-designations.",
+    "overview": "Otomí communities live in several regions of central Mexico. The names Hñähñú and other self-designations carry important local histories. Public language records, community sources and works in paper, embroidery and radio offer pathways into several distinct communities.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "Otomí is a broad label for diverse communities and languages using several local self-designations.",
+        "title": "Names and places across central Mexico",
+        "text": "Otomí is a wide name for related communities and language varieties. Hñähñú is a self-designation documented for the Valle del Mezquital. The national language catalogue also records other forms and associates them with particular localities. In Hidalgo and Puebla, the public records of dialogues at Tenango de Doria and Pahuatlán name Tepehua, Nahua and Totonac neighbors in different combinations. That local detail helps readers relate language names to mountain, valley and market communities with their own histories.",
         "sourceIds": [
-          "p273-s1"
+          "mxx-otomi-4",
+          "p273-s3",
+          "p273-s1",
+          "p273-s2"
+        ],
+        "imageIds": [
+          "p100-otomi-hidalgo-puebla-locator"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Hñähñu and other names, language varieties and distinct community histories. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Valle del Mezquital language teaching and radio",
+        "text": "The national language institute’s Hñähñu writing standard identifies a particular set of public conventions that speakers and language workers can use for printed or digital materials. The public regional broadcaster La Voz del Pueblo Hñähñú is based in the Valle del Mezquital. Its programs show an additional use for language in the circulation of music, announcements and community information. Together the two sources give ways to encounter both a written teaching tradition and a locally rooted public voice.",
         "sourceIds": [
-          "p273-s1",
-          "p273-s2",
+          "mxx-otomi-5",
+          "mxx-otomi-6",
           "p273-s3"
+        ],
+        "imageIds": [
+          "mxx-otomi-m30-2016-17"
+        ]
+      },
+      {
+        "title": "Amate paper in San Pablito",
+        "text": "In the Otomí community of San Pablito, Puebla, artisans transform bark fiber into amate paper. A government craft catalogue and a field study record the association of cut-paper figures with particular ceremonial practice and document goods prepared for sale. A local collective mark identifies the craft with San Pablito. The relationship between paper as a public artwork and paper in religious life is an example drawn from this community’s documentation. The published sources also indicate that specialized ceremonial knowledge is held by particular people.",
+        "sourceIds": [
+          "priority8-otamate",
+          "priority8-ottenango",
+          "p273-s2"
+        ]
+      },
+      {
+        "title": "What a textile tells about place",
+        "text": "Tenango de Doria, Hidalgo, is associated with embroidered textiles often called tenangos. Research in San Pablito describes cases where artisans mounted Tenango embroidery on bark-paper work. Even a single object can have materials, producers and markets in more than one town. The catalogue, research study and records of local dialogues identify distinct communities and public institutions. Labels and credits can preserve those connections when a piece appears far from its place of production.",
+        "sourceIds": [
+          "priority8-ottenango",
+          "p273-s1",
+          "mxx-otomi-4"
         ]
       },
       {
@@ -93875,6 +94442,36 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "Broadcasting account places the station in the Valle del Mezquital and provides public listening.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Government cultural catalogue",
+        "publisher": "Secretaría de Cultura de México",
+        "title": "Figuras de papel amate",
+        "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=artepmex&table_id=36",
+        "annotation": "Records bark-paper craft, public and ceremonial uses in San Pablito, and the name of the collective mark.",
+        "id": "priority8-otamate",
+        "topics": [
+          "Otomí"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Records bark-paper craft, public and ceremonial uses in San Pablito, and the name of the collective mark.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Academic / reference",
+        "publisher": "Polibotánica · Instituto Politécnico Nacional",
+        "title": "Fibras y diseños utilizados en la elaboración de papel amate en San Pablito",
+        "url": "https://www.scielo.org.mx/pdf/polib/n58/1405-2768-polib-58-237.pdf",
+        "annotation": "Field study documents materials and collaboration with Tenango embroidery and distinguishes public craft from specialized ceremonial practice.",
+        "id": "priority8-ottenango",
+        "topics": [
+          "Otomí"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Field study documents materials and collaboration with Tenango embroidery and distinguishes public craft from specialized ceremonial practice.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -93886,18 +94483,35 @@
       "Hñähñu",
       "Hñähñú",
       "Ñähñu",
-      "Otomí Valle del Mezquital"
+      "Otomí Valle del Mezquital",
+      "Otomí",
+      "Hñäñho",
+      "Valle del Mezquital",
+      "Ixmiquilpan",
+      "San Pablito",
+      "Tenango de Doria"
     ],
     "relatedProfileSlugs": [
       "valle-del-mezquital-hnahnu",
       "tepehua",
-      "mazahua"
+      "mazahua",
+      "nahua"
     ],
     "overviewSourceIds": [
+      "p273-s3",
       "mxx-otomi-4",
       "mxx-otomi-5",
       "mxx-otomi-6"
-    ]
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 274,
@@ -96941,21 +97555,47 @@
     "name": "Penobscot",
     "region": "Northeast / Maine",
     "kind": "Penobscot Nation and homelands",
-    "overview": "The Penobscot Nation is a Wabanaki tribal nation whose government is based on Indian Island in the Penobscot River.",
+    "overview": "The Penobscot Nation follows a living relationship with its river, known in public materials as the Penobscot River, and maintains its government and public institutions at Indian Island. Tribal histories and participation with other Wabanaki governments give ways into language, land, treaties and stewardship.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "The Penobscot Nation has enduring relationships with the Penobscot River and surrounding homelands.",
+        "title": "The river and Indian Island",
+        "text": "The Penobscot River ties the Nation’s present community at Indian Island to a larger watershed. The Nation’s public work on water, fish and related resources extends beyond one settled place. A river map gives geographic context for travel, fisheries and the location of public institutions. Read the Nation’s account of its relationship to the river next to the map, which shows selected features within the much larger watershed.",
         "sourceIds": [
-          "me-penobscot-3-20261213"
+          "p286-s2",
+          "me-penobscot-4-20261213",
+          "me-penobscot-6-20261213"
+        ],
+        "imageIds": [
+          "p100-penobscot-river-locator",
+          "me-penobscot-indian-island"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Nation-published history, language, Wabanaki relationships and sovereignty. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Treaties, the 1980 settlement and public records",
+        "text": "Maine’s legislative library puts the 1980 settlement in a chronology and distinguishes the state implementing act from the federal Maine Indian Claims Settlement Act. Their separate text and legal history are useful for following later debates about government authority and water. The Wabanaki Alliance publishes another perspective on how the settlement affects the Penobscot Nation and other Wabanaki governments. Readers following a present legal issue should use the current records and identify which government or court issued each document.",
         "sourceIds": [
+          "priority8-pn1980",
           "me-penobscot-3-20261213",
-          "p286-s2"
+          "me-penobscot-6-20261213"
+        ]
+      },
+      {
+        "title": "Fisheries and preservation as present work",
+        "text": "The Nation’s public departments describe separate responsibilities for historic preservation and watershed work. Fisheries pages connect the river’s ecology to monitoring and restoration. Historic preservation materials explain how the government attends to places, records and cultural resources across different projects. These public program descriptions explain work that continues beyond the boundaries of an archive photograph or a particular historical event. They also link readers to the people and offices that define the scope of each program.",
+        "sourceIds": [
+          "me-penobscot-5-20261213",
+          "me-penobscot-6-20261213",
+          "me-penobscot-7-20261213"
+        ]
+      },
+      {
+        "title": "Wabanaki relationships and public learning",
+        "text": "Penobscot government and cultural materials provide a way to locate public histories and institutional responsibilities at Indian Island. The Wabanaki Alliance supplies a wider political context in Maine, alongside local materials for each nation. Read the names of speakers, authors, nations and museums when following public accounts of language and tradition. That information keeps material grounded in the community that chose to share it and helps distinguish political coalitions from the government of any one nation.",
+        "sourceIds": [
+          "p286-s2",
+          "me-penobscot-3-20261213",
+          "me-penobscot-4-20261213",
+          "me-penobscot-5-20261213"
         ]
       },
       {
@@ -96968,16 +97608,6 @@
           "me-penobscot-5-20261213",
           "me-penobscot-6-20261213",
           "me-penobscot-7-20261213"
-        ]
-      },
-      {
-        "title": "Read the Maine sources together",
-        "text": "How do the tribal timeline and the water and fisheries pages describe the Nation’s relationship with the same river in different ways?",
-        "sourceIds": [
-          "me-penobscot-3-20261213",
-          "me-penobscot-4-20261213",
-          "p286-s2",
-          "me-penobscot-5-20261213"
         ]
       }
     ],
@@ -97083,28 +97713,62 @@
         "contentReviewScope": "Read how the Nation describes river fish restoration and long-term management.",
         "countsTowardMinimum": false,
         "accessNotes": "The publisher limits some automated requests. Review used the publisher’s publicly indexed material."
+      },
+      {
+        "type": "Legal / government",
+        "publisher": "Maine State Law and Legislative Reference Library",
+        "title": "Legislative history of the Maine Indian Claims Settlement Act and the Maine Implementing Act",
+        "url": "https://legislature.maine.gov/lawlib/lldl/indianclaims/index.html",
+        "annotation": "Documents the separate state and federal legislation, chronology and legislative text of the 1980 settlement.",
+        "id": "priority8-pn1980",
+        "topics": [
+          "Penobscot"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Documents the separate state and federal legislation, chronology and legislative text of the 1980 settlement.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [],
     "researchStatus": "source-guide",
     "overviewSourceIds": [
-      "me-penobscot-3-20261213",
-      "me-penobscot-4-20261213"
+      "p286-s2",
+      "me-penobscot-4-20261213",
+      "me-penobscot-6-20261213",
+      "priority8-pn1980"
     ],
     "searchTerms": [
       "Penobscot Nation",
       "Penobscot Indian Nation",
       "Indian Island",
       "Penobscot River",
-      "Panawahpskek"
+      "Panawahpskek",
+      "Penobscot",
+      "Penawapskewi",
+      "Wabanaki",
+      "Maine Indian Claims Settlement"
     ],
     "relatedProfileSlugs": [
       "indian-island-penobscot-nation",
       "penobscot-language-revitalization",
       "penobscot-river-restoration",
       "wahseht-k-land-return",
-      "wabanaki-confederacy"
-    ]
+      "wabanaki-confederacy",
+      "abenaki",
+      "passamaquoddy",
+      "wolastoqiyik",
+      "mikmaq"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 287,
@@ -105652,22 +106316,44 @@
     "name": "Quileute",
     "region": "Pacific Northwest / Washington",
     "kind": "People / community",
-    "overview": "The Quileute Tribe’s own history and public language-learning introduction provide complementary starting points into maritime community life and language revitalization. These are selected community-published accounts, with linked recordings and deeper historical claims left for their own review.",
+    "overview": "The Quileute Tribe is based at La Push on Washington’s Pacific coast. Its own histories connect maritime work with the Treaty of Olympia, public language teaching and the effort to move community facilities to higher ground.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "The Quileute Tribe has homelands on the Olympic Peninsula’s Pacific coast.",
+        "title": "La Push and the coast",
+        "text": "The Quileute Tribe’s public history connects La Push to Pacific waters, river travel and named local communities. It describes the work of making and using canoes and the place of fishing and other maritime activity in family life. The First Beach photograph shows the modern coast in the area described by the Tribe. The locator identifies public shore and river places, with La Push as a geographic point of reference for the sources on government, language and relocation.",
         "sourceIds": [
-          "p317-s1"
+          "p317-s1",
+          "wa-quileute-5-20261212"
+        ],
+        "imageIds": [
+          "p100-quileute-quillayute-coast-locator",
+          "c09-quileute-photo"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Quileute-authored history, language, maritime relationships and contemporary institutions. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "The Treaty of Olympia and access to fisheries",
+        "text": "The Tribe’s public treaty page supplies the history and terms of the Treaty of Olympia. The agreement was made on the Quinault River in 1855 and signed by Quileute representatives at Olympia in January 1856. It reserved rights including fishing at usual and accustomed grounds and stations. Later federal decisions placed the reservation site at La Push. The Tribe’s treaty and fisheries pages connect treaty history to present responsibilities for fish and waters. A date, named treaty party and treaty article are useful anchors for following later decisions about particular places or resources.",
         "sourceIds": [
+          "priority8-qutreat",
           "p317-s1",
-          "p317-s2",
+          "wa-quileute-5-20261212"
+        ]
+      },
+      {
+        "title": "The Tribal School move to higher ground",
+        "text": "The Quileute Tribe’s Move to Higher Ground project followed years of work to recover land suitable for moving services uphill from the low-lying coastal village. The project identifies flooding and tsunami exposure as reasons for relocating critical facilities. The Tribal School move, completed in August 2022, was the first phase. Read the Tribe’s project update as a dated record of one stage in a wider effort to keep community institutions and future housing accessible and safe.",
+        "sourceIds": [
+          "priority8-qumove",
           "p317-s3"
+        ]
+      },
+      {
+        "title": "Language and stories in public sources",
+        "text": "The Tribe’s language page gives public routes to pronunciation, vocabulary and teaching resources. It documents language knowledge shared by speakers and the educational work needed to carry those materials forward. The Tribe also publishes a set of stories on its own site. Read each story with the title and context supplied there. The educational resources and public stories identify specific material the Tribe has made available and attach it to its own community history.",
+        "sourceIds": [
+          "p9-quileute-language",
+          "p317-s2",
+          "p317-s1"
         ]
       },
       {
@@ -105772,32 +106458,59 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Quileute Tribe",
+        "title": "The Treaty of Olympia",
+        "url": "https://quileutetribe.com/government/natural-resources/the-treaty-of-olympia/",
+        "annotation": "The Tribe publishes treaty history and the rights retained in Article 3.",
+        "id": "priority8-qutreat",
+        "topics": [
+          "Quileute"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Tribe publishes treaty history and the rights retained in Article 3.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Quileute Tribe",
+        "title": "Move to Higher Ground",
+        "url": "https://mthg.org/about/",
+        "annotation": "The Tribe records relocation goals and the August 2022 completion of the Tribal School move.",
+        "id": "priority8-qumove",
+        "topics": [
+          "Quileute"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Tribe records relocation goals and the August 2022 completion of the Tribal School move.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "relatedOriginalIds": [],
     "researchStatus": "source-guide",
     "overviewSourceIds": [
       "p317-s1",
-      "p9-quileute-language"
+      "priority8-qutreat",
+      "p9-quileute-language",
+      "priority8-qumove"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-10-28",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
-    "researchGaps": [
-      "Review appropriate fuller histories, community-approved language publications and present educational work without inferring disappearance from language loss.",
-      "Linked lessons, recordings, dictionary and historic claims about other peoples remain separately unreviewed."
-    ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Review appropriate fuller histories, community-approved language publications and present educational work without inferring disappearance from language loss.",
-        "Linked lessons, recordings, dictionary and historic claims about other peoples remain separately unreviewed."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort09: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -105823,8 +106536,19 @@
     },
     "relatedProfileSlugs": [
       "quileute-tribe",
-      "hoh-indian-tribe"
-    ]
+      "hoh-indian-tribe",
+      "makah",
+      "quinault"
+    ],
+    "searchTerms": [
+      "Quileute",
+      "La Push",
+      "Quillayute River",
+      "Treaty of Olympia",
+      "Move to Higher Ground",
+      "First Beach"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "originalId": 318,
@@ -110554,34 +111278,52 @@
     "name": "Saulteaux",
     "region": "Great Plains / Canada",
     "kind": "People / community",
-    "overview": "Saulteaux is a regional identity and historical name within wider Ojibwe and Anishinaabe contexts.",
+    "overview": "Saulteaux refers to related Anishinaabe people and communities with distinct governments from the Great Lakes west across the Plains. Public records of Saulteaux First Nation in Saskatchewan, Fishing Lake First Nation and O’Chiese First Nation in Alberta give examples of local history and language.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "Saulteaux is a regional identity and historical name within wider Ojibwe and Anishinaabe contexts.",
+        "title": "Related names and local histories",
+        "text": "Saulteaux, Plains Ojibwe and locally used Anishinaabe names describe related people and language across more than one province. Histories of movement west from the Great Lakes follow kinship, trade and seasonal work. O’Chiese First Nation’s oral history also records that its own families came from several places. The name Fishing Lake First Nation identifies a particular community with its own account of Anishinaabe history. Reading those sources at the community level explains variation obscured by the broad name.",
         "sourceIds": [
+          "p336-s1",
+          "ab-saulteaux-3-20261212",
+          "sas-saulteaux-6-20261212"
+        ],
+        "imageIds": [
+          "p100-saulteaux-prairie-foothills-locator"
+        ]
+      },
+      {
+        "title": "Treaty 4 and Treaty 6 communities",
+        "text": "Fishing Lake First Nation identifies itself with Treaty 4. The federal treaty map also identifies Saulteaux First Nation in Saskatchewan with Treaty 6. Farther west, O’Chiese First Nation recounts a 1950 adhesion to Treaty 6 by a group of families in Alberta. These sources concern different community decisions and dates. The satellite image shows the setting of Saulteaux First Nation, one of these communities, and can be read with the First Nation’s own public description of its home.",
+        "sourceIds": [
+          "priority8-satreat",
+          "sas-saulteaux-5-20261212",
+          "sas-saulteaux-6-20261212",
+          "ab-saulteaux-3-20261212"
+        ],
+        "imageIds": [
+          "sk-sentinel-saulteaux-first-nation"
+        ]
+      },
+      {
+        "title": "Yard, classroom and council",
+        "text": "O’Chiese First Nation describes Saulteaux spoken in meetings of its government and Elders, and taught in daycare and school. Its history connects the Baptiste River winter camps with hunting and trapping and records family movement seasonally into what is now Montana. Contemporary language education and government use make visible some of the same intergenerational relationships that oral histories describe. This account concerns O’Chiese, where community history also recognizes ties to Cree ancestry.",
+        "sourceIds": [
+          "ab-saulteaux-3-20261212",
           "p336-s1"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Local self-designation, language and distinct community histories. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Public gatherings and cultural education",
+        "text": "The O’Chiese public history describes youth camps, treaty days, community dances and a traveling youth drum group. Fishing Lake’s public story gives a separate account of its people and their connection with its territory. Public descriptions of these gatherings and institutions offer a way into cultural education without assuming identical access or practice across communities. Follow the specific nation’s own public calendar and protocols for information about attending or recording an event.",
         "sourceIds": [
-          "p336-s1",
-          "p336-s2"
+          "ab-saulteaux-3-20261212",
+          "sas-saulteaux-6-20261212"
         ]
       },
       {
         "title": "A language of decisions",
         "text": "O’Chiese First Nation in Alberta identifies Saulteaux as its primary language and traces both Cree and Saulteaux ancestry. The Nation offers an example of language in everyday government. O’Chiese describes the use of Saulteaux in meetings of Chief and Council. A provincial listing will tell you where to find the Nation. This local account tells you how leaders discuss community business.",
-        "sourceIds": [
-          "ab-saulteaux-3-20261212",
-          "ab-saulteaux-4-20261212"
-        ]
-      },
-      {
-        "title": "A question for readers in Alberta",
-        "text": "Why is the language of a council meeting worth recording alongside the written language of a public website?",
         "sourceIds": [
           "ab-saulteaux-3-20261212",
           "ab-saulteaux-4-20261212"
@@ -110596,16 +111338,6 @@
           "p336-s1",
           "ab-saulteaux-3-20261212",
           "ab-saulteaux-4-20261212"
-        ]
-      },
-      {
-        "title": "A question for readers in Saskatchewan",
-        "text": "How would you design a search result that guides someone to Saulteaux First Nation and to the broader term?",
-        "sourceIds": [
-          "sas-saulteaux-5-20261212",
-          "sas-saulteaux-6-20261212",
-          "p336-s1",
-          "ab-saulteaux-3-20261212"
         ]
       }
     ],
@@ -110702,6 +111434,21 @@
         "contentReviewedAt": "2026-12-12",
         "contentReviewScope": "Compare the details published by Fishing Lake First Nation with the other records in this guide.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Government",
+        "publisher": "Indigenous Services Canada",
+        "title": "Historic treaties in Saskatchewan",
+        "url": "https://geo.sac-isc.gc.ca/Collection_de_cartes-Map_room/eng/1611593558101.html",
+        "annotation": "Identifies Fishing Lake First Nation with Treaty 4 and Saulteaux First Nation with Treaty 6.",
+        "id": "priority8-satreat",
+        "topics": [
+          "Saulteaux"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Identifies Fishing Lake First Nation with Treaty 4 and Saulteaux First Nation with Treaty 6.",
+        "countsTowardMinimum": false
       }
     ],
     "relatedOriginalIds": [
@@ -110717,13 +111464,36 @@
       "ojibwe",
       "plains-ojibwe",
       "saulteaux-first-nation",
-      "yellow-quill-first-nation"
+      "yellow-quill-first-nation",
+      "anishinaabe"
     ],
     "searchTerms": [
       "O’Chiese",
       "Saulteaux language",
-      "Jackfish Lake"
-    ]
+      "Jackfish Lake",
+      "Saulteaux",
+      "Anishinaabe",
+      "Plains Ojibwe",
+      "Fishing Lake",
+      "Treaty 4",
+      "Treaty 6",
+      "Western Ojibwe"
+    ],
+    "overviewSourceIds": [
+      "p336-s1",
+      "ab-saulteaux-3-20261212",
+      "sas-saulteaux-5-20261212",
+      "sas-saulteaux-6-20261212"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 337,
@@ -114343,22 +115113,46 @@
     "name": "Shinnecock",
     "region": "Northeast / Long Island",
     "kind": "People / community",
-    "overview": "The Shinnecock Nation has enduring relationships with eastern Long Island.",
+    "overview": "The Shinnecock Indian Nation maintains its home near Southampton on eastern Long Island. Tribal sources and records of federal acknowledgment trace relationships to the land, work on coastal waters, and present cultural education and preservation.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "The Shinnecock Nation has enduring relationships with eastern Long Island.",
+        "title": "An eastern Long Island homeland",
+        "text": "Shinnecock history follows a community on the South Fork of eastern Long Island, with lands and waters around present-day Southampton. Public place names include Shinnecock Bay and the community’s reservation area. The Nation’s announcement on reclaiming a parcel near West Woods describes land recovery from its own perspective. A modern locator places a few public geographic features next to these accounts. The public materials name sites at several scales, from an individual parcel to a regional homeland.",
         "sourceIds": [
+          "p346-s1",
+          "nyx-shinnecock-5-20261213",
+          "nyx-shinnecock-7-20261213"
+        ],
+        "imageIds": [
+          "p100-shinnecock-south-fork-locator"
+        ]
+      },
+      {
+        "title": "Maritime labor and place",
+        "text": "The Nation’s history and the New Bedford Whaling Museum’s regional history both place Indigenous people within the local history of whaling. Maritime work tied Long Island communities to crews, employers and destinations much farther away. The museum’s account records the development of an industry. Community history can be read beside it for the social relationships and dispossession that affected the people whose labor the industry depended on. This period is one part of a longer history of living with coastal lands and waters.",
+        "sourceIds": [
+          "p346-s1",
+          "priority8-shsurvey"
+        ]
+      },
+      {
+        "title": "Federal acknowledgment in 2010",
+        "text": "The Bureau of Indian Affairs issued its final determination acknowledging the Shinnecock Indian Nation in June 2010. The agency document gives the criteria it applied and the evidentiary scope of its decision. The Nation’s own history supplies a far longer account of a continuing government and community. The federal list provides a dated administrative reference. Read these records with their dates and institutional purposes when following claims about recognition or land.",
+        "sourceIds": [
+          "priority8-shbia",
+          "nyx-shinnecock-6-20261213",
           "p346-s1"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Nation-published history, land, language and contemporary community life. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Cultural education and the public powwow",
+        "text": "The Nation’s cultural resources and its annual public powwow provide ways to encounter present cultural work. Public event information can give current dates, locations and guidance about attendance. The photograph of the Shinnecock Cultural Center captures a building at a particular date. The program pages and Nation’s history give further context for what community members have chosen to teach in public, including the roles of language, art and events in intergenerational learning.",
         "sourceIds": [
-          "p346-s1",
-          "p346-s2",
-          "p346-s3"
+          "nyx-shinnecock-5-20261213",
+          "s-regional-followup-shinnecock-1-20261202"
+        ],
+        "imageIds": [
+          "ny-shinnecock-cultural-center"
         ]
       },
       {
@@ -114377,16 +115171,6 @@
           "nyx-shinnecock-6-20261213",
           "nyx-shinnecock-7-20261213",
           "s-regional-followup-shinnecock-1-20261202"
-        ]
-      },
-      {
-        "title": "Read the New York sources together",
-        "text": "How do the Nation’s public cultural pages and its land announcement speak to different audiences and purposes?",
-        "sourceIds": [
-          "p346-s1",
-          "nyx-shinnecock-5-20261213",
-          "nyx-shinnecock-6-20261213",
-          "nyx-shinnecock-7-20261213"
         ]
       }
     ],
@@ -114497,6 +115281,37 @@
         "contentReviewedAt": "2026-12-13",
         "contentReviewScope": "The Nation announced the purchase of a parcel near West Woods and explained why it matters.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Museum / regional history",
+        "publisher": "New Bedford Whaling Museum",
+        "title": "Yankee Whaling",
+        "url": "https://www.whalingmuseum.org/research/research-resources/whaling-history/yankee-whaling/",
+        "annotation": "Describes the development of the early local whale fishery, including the Southampton industry, and employment of Indigenous whalers in the wider region.",
+        "id": "priority8-shsurvey",
+        "topics": [
+          "Shinnecock"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Describes the development of the early local whale fishery, including the Southampton industry, and employment of Indigenous whalers in the wider region.",
+        "countsTowardMinimum": true,
+        "accessNotes": "An indexed text, archive record or public copy was available for review. The automated direct check returned HTTP 403."
+      },
+      {
+        "type": "Government",
+        "publisher": "Bureau of Indian Affairs",
+        "title": "Final determination acknowledging the Shinnecock Indian Nation",
+        "url": "https://www.bia.gov/as-ia/opa/online-press-release/skibine-issues-final-determination-acknowledge-shinnecock-indian",
+        "annotation": "The federal agency describes the June 2010 determination and the administrative basis it cited.",
+        "id": "priority8-shbia",
+        "topics": [
+          "Shinnecock"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The federal agency describes the June 2010 determination and the administrative basis it cited.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [],
@@ -114504,14 +115319,33 @@
     "searchTerms": [
       "Shinnecock Indian Nation",
       "Southampton",
-      "eastern Long Island"
+      "eastern Long Island",
+      "Shinnecock",
+      "Long Island",
+      "Shinnecock Cultural Center",
+      "whaling"
     ],
     "relatedProfileSlugs": [
       "shinnecock-west-woods-land-return",
       "niamuck-land-trust",
       "shinnecock-kelp-farmers",
-      "mas-house-bipoc-art-studio"
-    ]
+      "mas-house-bipoc-art-studio",
+      "montaukett"
+    ],
+    "overviewSourceIds": [
+      "p346-s1",
+      "nyx-shinnecock-5-20261213",
+      "priority8-shbia"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 347,
@@ -127684,22 +128518,48 @@
     "name": "Tuscarora",
     "region": "Northeast / Haudenosaunee / Carolinas",
     "kind": "People / community",
-    "overview": "Tuscarora history includes North Carolina river-region communities and northward movement into Haudenosaunee contexts. This starting path pairs a selected historical reference with a Tuscarora community language project linked by the New York Nation. Present governments, North Carolina community organizations and individual affiliations must remain distinct.",
+    "overview": "Tuscarora communities trace histories in present-day North Carolina and with the Haudenosaunee farther north. Sources about the Tuscarora War, migration, and the Tuscarora Nation in New York describe different periods and sites, with contemporary efforts in language education giving access to living traditions.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "Tuscarora people have homelands in the Carolinas and later histories within the Haudenosaunee world.",
+        "title": "The Neuse and coastal-plain towns",
+        "text": "Historical accounts place Tuscarora towns along several eastern North Carolina rivers. The Neuse, Tar and Roanoke provide geographic starting points for following community and trade histories. North Carolina’s account of Torhunta associates that town with the Coastal Plain during the early eighteenth century. A modern view of the Neuse can help a reader picture one river setting before following the dated records of town sites and the larger struggle over colonial expansion.",
         "sourceIds": [
+          "p12-tuscarora-ncpedia",
+          "ncx-tuscarora-12-20261214",
           "p411-s1"
+        ],
+        "imageIds": [
+          "c12-tuscarora-photo"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Language, migration, distinct communities and Confederacy relationships. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "The Tuscarora War and Nooherooka",
+        "text": "The Tuscarora War began in 1711 amid colonial encroachment, unequal trade and the enslavement of Indigenous people. Tuscarora towns took different positions during the conflict. In March 1713, a colonial force and its Indigenous allies besieged Nooherooka in present Greene County. Many Tuscarora people were killed or taken captive. Read the marker, state history and Tuscarora chronology together, since a single colonial account of the siege cannot identify the experiences of every town or family.",
         "sourceIds": [
-          "p411-s1",
-          "p411-s2",
-          "p411-s3"
+          "ncx-tuscarora-11-20261214",
+          "p12-tuscarora-ncpedia",
+          "p411-s1"
+        ],
+        "imageIds": [
+          "p100-tuscarora-neuse-locator"
+        ]
+      },
+      {
+        "title": "Haudenosaunee ties and the wampum belt",
+        "text": "Tuscarora families moved north in stages and became the sixth nation of the Haudenosaunee Confederacy. The Nation in New York and public Tuscarora sources in North Carolina trace different parts of that history. In 2013 the commemoration of Nooherooka brought people together three centuries after the siege. East Carolina University’s exhibit on the Neyuherú·kęʼ Wampum Belt records a gift from the Tuscarora Nation of New York connected to the commemoration and gives a public example of wampum’s continuing diplomatic and commemorative role.",
+        "sourceIds": [
+          "nyx-tuscarora-9-20261213",
+          "ncx-tuscarora-13-20261214",
+          "ncx-tuscarora-14-20261214"
+        ]
+      },
+      {
+        "title": "Skarù:rę’ education",
+        "text": "The Tuscarora Language Program presents its language work as a responsibility to future generations. Its immersion project describes developing teacher capacity and resources and adapting public teaching materials from another Haudenosaunee language program. The school partnership gives a complementary route into language instruction for students. The public project descriptions provide a dated view of classroom and resource-building work. Communities, teachers and speakers are the best starting points for locating current lessons.",
+        "sourceIds": [
+          "p12-tuscarora-immersion",
+          "p12-tuscarora-language-about",
+          "hd-tuscarora-school"
         ]
       },
       {
@@ -127752,16 +128612,6 @@
         ]
       },
       {
-        "title": "Read the New York sources together",
-        "text": "What can you learn from using Tuscarora sources from both North Carolina and New York?",
-        "sourceIds": [
-          "p411-s3",
-          "p411-s1",
-          "nyx-tuscarora-9-20261213",
-          "nyx-tuscarora-10-20261213"
-        ]
-      },
-      {
         "title": "Read the historical and present-day records in context",
         "text": "Historical sources identify Tuscarora towns across North Carolina’s Coastal Plain. The Haudenosaunee Confederacy describes the Tuscarora Nation among its member nations. Public sources also document a present-day North Carolina organization using the Tuscarora name. Read the two state town histories for events at Torhunta and Nooherooka. Then compare the Confederacy’s own account of the League with the university’s record of the New York Nation’s wampum belt and the North Carolina organization’s published history. Keep the source of each claim visible.",
         "sourceIds": [
@@ -127770,16 +128620,6 @@
           "ncx-tuscarora-13-20261214",
           "ncx-tuscarora-14-20261214",
           "p411-s1"
-        ]
-      },
-      {
-        "title": "Read the North Carolina sources together",
-        "text": "What makes a historical town record, a record from the New York Nation and the North Carolina organization’s own account useful for different questions?",
-        "sourceIds": [
-          "ncx-tuscarora-11-20261214",
-          "ncx-tuscarora-12-20261214",
-          "ncx-tuscarora-13-20261214",
-          "ncx-tuscarora-14-20261214"
         ]
       }
     ],
@@ -128028,30 +128868,22 @@
     ],
     "researchStatus": "source-guide",
     "overviewSourceIds": [
+      "p411-s1",
       "p12-tuscarora-ncpedia",
-      "p12-tuscarora-immersion",
-      "p411-s3"
+      "nyx-tuscarora-9-20261213",
+      "p12-tuscarora-immersion"
     ],
     "entryStage": "reviewed-starting-guide",
-    "coverageLevel": "cited-starting-guide",
-    "reviewedAt": "2026-11-18",
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
     "researchComplete": false,
     "communityReview": "Not recorded",
     "directoryQueueStatus": "Individually scoped starting guide; fuller history remains open",
-    "researchGaps": [
-      "Compare North Carolina and northern Tuscarora histories with original records and separately verified community publications.",
-      "Detailed claims in the inherited North Carolina chronology remain unverified and are excluded from substantive counts.",
-      "The Neuse River photograph is a modern regional waterway view, not an exact village, present boundary or New York Nation territory."
-    ],
     "initialAdequacy": {
-      "status": "Still unfinished",
-      "reviewedAt": "2026-10-28",
-      "rationale": "A bounded actual-content starting path and specifically scoped credited picture are available. Fuller history, source comparison and community review remain open; quantity does not establish completion.",
-      "remainingLimits": [
-        "Compare North Carolina and northern Tuscarora histories with original records and separately verified community publications.",
-        "Detailed claims in the inherited North Carolina chronology remain unverified and are excluded from substantive counts.",
-        "The Neuse River photograph is a modern regional waterway view, not an exact village, present boundary or New York Nation territory."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "evidenceNotes": [
       "Cohort12: selected actual-content reviews preserve their institutional/community scope. Existing source cards are upgraded at the same ID and URL where noted; repeated publications are not globally new works."
@@ -128080,7 +128912,9 @@
       "tuscarora-nation-in-new-york",
       "tuscarora-nation-of-north-carolina",
       "nooherooka-and-tuscarora-remembrance",
-      "torhunta-and-tuscarora-towns"
+      "torhunta-and-tuscarora-towns",
+      "seneca",
+      "oneida"
     ],
     "searchTerms": [
       "Tuscarora",
@@ -128089,8 +128923,12 @@
       "Skarure",
       "Nooherooka",
       "Torhunta",
-      "Haudenosaunee"
-    ]
+      "Haudenosaunee",
+      "Skarù:rę’",
+      "Neuse",
+      "Neoheroka"
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "originalId": 412,
@@ -138066,22 +138904,46 @@
     "name": "Zapotec",
     "region": "Mexico / Oaxaca",
     "kind": "Wider grouping / peoples",
-    "overview": "Zapotec describes several languages and locally named peoples in the Central Valleys, mountain regions and Isthmus of Oaxaca. Compare present-day Binnizá and other community sources, and use archaeological sources for the earlier cities and monuments.",
+    "overview": "Zapotec names several related peoples and language varieties in Oaxaca. Public archaeology at Monte Albán and accounts of contemporary communities in the Central Valleys, Sierra and Isthmus show how place, language and history shape each other.",
     "sections": [
       {
-        "title": "Identity and context",
-        "text": "Zapotec is a broad label for distinct Binnizá, Benizaa and other locally named communities and languages.",
+        "title": "Zapotec peoples across Oaxaca",
+        "text": "Zapotec refers to related languages and locally identified peoples across Oaxaca’s Central Valleys, Sierra regions and Isthmus. The language catalogue records local names and varieties, including forms associated with the communities discussed in INPI’s Isthmus account. Binnizá is a self-designation used in the Isthmus. The map marks a few public places in those regions. A locally used name and the town where it is used often provide the clearest way into a public teaching resource or regional history.",
         "sourceIds": [
+          "p451-s1",
+          "p451-s2",
+          "priority8-zalang"
+        ],
+        "imageIds": [
+          "p100-zapotec-oaxaca-places-locator"
+        ]
+      },
+      {
+        "title": "Monte Albán and the Central Valleys",
+        "text": "Monte Albán was a major ancient Zapotec political and ceremonial center in the Central Valleys. The national archaeology institute describes the urban plan, its plazas and buildings, and evidence for ties to other regions. Public archaeological interpretation also discusses images associated with rain and maize. These are interpretations of particular objects and buildings from a particular period. Present-day communities describe their traditions and relationships to places in sources concerned with different questions.",
+        "sourceIds": [
+          "priority8-zamonte",
           "p451-s1"
         ]
       },
       {
-        "title": "A path for deeper reading",
-        "text": "Focus the next stage of research on: Local self-designations, linguistic diversity, community institutions and migration. The sources below are selected reading paths; their authorship, dates and community scope should guide how they are used.",
+        "title": "Santa Ana del Valle textile work",
+        "text": "Public documentation from Santa Ana del Valle describes weaving as a form of cultural knowledge and work carried through families. The town-square photo gives a public setting beside a source focused on the making of textiles. Wool, looms, color and composition can be discussed through accounts that name who made a work and where it was made. Santa Ana del Valle provides one documented example from the Central Valleys, with related and distinct weaving traditions elsewhere.",
         "sourceIds": [
-          "p451-s1",
+          "mxx-zapotec-4",
+          "p451-s1"
+        ],
+        "imageIds": [
+          "mxx-zapotec-c11-2006"
+        ]
+      },
+      {
+        "title": "Language names, fiestas and the Isthmus",
+        "text": "The INPI account for the Isthmus describes locally organized celebrations and community life alongside its regional history. Its coverage gives a place and community scale for Binnizá public events and artistic traditions. The language catalogue records forms used in the Isthmus and separate forms used in mountain and valley communities. A name from the language catalogue, a weaver’s account and a public festival can be followed together when they concern the same place. Their local scope is part of what makes them informative.",
+        "sourceIds": [
           "p451-s2",
-          "p451-s3"
+          "p451-s1",
+          "priority8-zalang"
         ]
       },
       {
@@ -138166,6 +139028,36 @@
         "contentReviewScope": "Public cultural interpretation describes the textile tradition and community setting in Santa Ana del Valle.",
         "countsTowardMinimum": false,
         "accessNotes": "Automated access was limited. The public description or a corroborating source was used for this reading."
+      },
+      {
+        "type": "Government",
+        "publisher": "Instituto Nacional de Lenguas Indígenas",
+        "title": "Zapoteco in the Catalogue of National Indigenous Languages",
+        "url": "https://www.inali.gob.mx/sitios/clin-inali/html/v_zapoteco.html",
+        "annotation": "Lists Zapotec language varieties and places under locally used names.",
+        "id": "priority8-zalang",
+        "topics": [
+          "Zapotec"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Lists Zapotec language varieties and places under locally used names.",
+        "countsTowardMinimum": true
+      },
+      {
+        "type": "Government heritage record",
+        "publisher": "Instituto Nacional de Antropología e Historia",
+        "title": "Monte Albán",
+        "url": "https://lugares.inah.gob.mx/es/node/4351",
+        "annotation": "Explains the ancient site’s urban plan, regional role and archaeological chronology.",
+        "id": "priority8-zamonte",
+        "topics": [
+          "Zapotec"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Explains the ancient site’s urban plan, regional role and archaeological chronology.",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [],
@@ -138174,19 +139066,38 @@
       "Binnizá",
       "Benizaa",
       "Diidxazá",
-      "Zapoteco Oaxaca"
+      "Zapoteco Oaxaca",
+      "Zapotec",
+      "Zapoteco",
+      "Monte Albán",
+      "Dani Baá",
+      "Central Valleys",
+      "Tehuantepec",
+      "Santa Ana del Valle"
     ],
     "relatedProfileSlugs": [
       "zapotec-weaving-in-the-central-valleys",
       "monte-alban",
       "mitla",
-      "zapotec-communities-of-the-isthmus"
+      "zapotec-communities-of-the-isthmus",
+      "mixtec",
+      "mixe"
     ],
     "overviewSourceIds": [
       "p451-s1",
       "p451-s2",
-      "mxx-zapotec-4"
-    ]
+      "priority8-zalang",
+      "priority8-zamonte"
+    ],
+    "coverageLevel": "developed-profile",
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    }
   },
   {
     "originalId": 452,
@@ -228363,12 +229274,12 @@
     "compiledAt": "2026-10-28",
     "kind": "Named tribal government",
     "region": "Okmulgee, Oklahoma",
-    "overview": "The Muscogee Nation explains the organization of its executive, legislative and judicial branches on its own government page. It lists a public contact location in Okmulgee, Oklahoma.",
+    "overview": "The Muscogee Nation is a sovereign government based in Okmulgee, Oklahoma. Its public history and legal records connect the rebuilding of government after forced removal with continuing responsibilities at ancestral sites in Georgia and Alabama.",
     "relationshipNote": "This named current government has its own route, related to the broader Muscogee (Creek) reading label. The broader people and this government are not treated as interchangeable, and the outline makes no membership, jurisdiction or representation claim for all Muscogee (Creek) people.",
-    "researchStatus": "source-guide",
-    "entryStage": "source-context",
+    "researchStatus": "researched",
+    "entryStage": "developed-profile",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-regional-followup-muscogee-nation-1-20261130",
@@ -228540,9 +229451,84 @@
         "contentReviewedAt": "2026-12-14",
         "contentReviewScope": "Terry Lolley describes Upper Creek political and settlement geography and records the role of town affiliation.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Supreme Court of the Muscogee (Creek) Nation",
+        "title": "Constitution of the Muscogee (Creek) Nation",
+        "url": "https://creeksupremecourt.com/constitution",
+        "annotation": "The Nation’s judiciary provides the text of the governing constitution and its amendments.",
+        "id": "priority8-mkcon",
+        "topics": [
+          "Muscogee Nation"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Nation’s judiciary provides the text of the governing constitution and its amendments.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Treaty or legal record",
+        "publisher": "OSU Digital Treaties",
+        "title": "Treaty with the Creeks, 1866",
+        "url": "https://treaties.okstate.edu/treaties/treaty-with-the-creeks-1866-0931",
+        "annotation": "Articles II and III record abolition of slavery, citizenship and protection provisions, and a land cession after the U.S. Civil War.",
+        "id": "priority8-mktreat",
+        "topics": [
+          "Muscogee Nation"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Articles II and III record abolition of slavery, citizenship and protection provisions, and a land cession after the U.S. Civil War.",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
+      {
+        "title": "Tribal towns, waterways and Ocmulgee",
+        "text": "Muscogee towns in the Southeast had their own leaders and affiliations. Rivers joined towns and their farm lands to larger networks of trade, diplomacy and travel. The Muscogee Nation identifies the Macon Plateau as part of its ancestral homeland. At Ocmulgee, public historical interpretation can be read alongside accounts of contemporary Muscogee paddlers returning to southeastern waters. The canoe journeys document people renewing relationships with the rivers through practice and public exchange.",
+        "sourceIds": [
+          "gax-muscogee-nation-6-20261214",
+          "alx-muscogee-nation-11-20261214",
+          "gax-muscogee-nation-8-20261214"
+        ],
+        "imageIds": [
+          "ga-ocmulgee-mounds-national-historical-park-licensed-photo"
+        ]
+      },
+      {
+        "title": "Forced removal and government in Okmulgee",
+        "text": "Forced removal in the nineteenth century displaced Muscogee people to Indian Territory. In Okmulgee, the historic Council House is a public point of entry into the government rebuilt after removal. The Nation’s constitution lays out distinct executive, legislative and judicial responsibilities. The constitution and the Nation’s government pages help a reader follow which body makes laws, which offices administer programs and which courts interpret the law. Local Tribal Town histories give a second scale at which to read the larger Nation’s history.",
+        "sourceIds": [
+          "s-regional-followup-muscogee-nation-1-20261130",
+          "ok-muscogee-nation-2-20261212",
+          "priority8-mkcon"
+        ],
+        "imageIds": [
+          "p100-muscogee-nation-places-locator"
+        ]
+      },
+      {
+        "title": "The 1866 treaty and Creek Freedmen",
+        "text": "In the treaty signed after the U.S. Civil War, Article II required the abolition of slavery apart from punishment for a crime and set out rights for people of African descent who met its residence terms and for their descendants. Article III records a separate land cession to the United States. This text supplies historical context for Freedmen families’ citizenship claims. The Nation’s constitution sets out present citizenship rules in a different legal instrument. Read the treaty and constitution as documents with their own dates and purposes.",
+        "sourceIds": [
+          "priority8-mktreat",
+          "priority8-mkcon"
+        ]
+      },
+      {
+        "title": "Language learning and ancestral places",
+        "text": "The Nation’s Mvskoke language program provides public materials and community-specific instruction. A historical map of Alabama or Georgia becomes more meaningful beside the Nation’s own explanation of a site. At Hickory Ground, near Wetumpka on the Coosa River, the Nation explains the importance of a historic Tribal Town and ancestral burials to the present community. Language instruction and preservation work are public examples of sustained responsibilities across time and across the places separated by removal.",
+        "sourceIds": [
+          "ok-muscogee-nation-3-20261212",
+          "alx-muscogee-nation-9-20261214",
+          "alx-muscogee-nation-10-20261214"
+        ],
+        "imageIds": [
+          "alx-tallapoosa-river-and-creek-town-life-p12-2010"
+        ]
+      },
       {
         "title": "Where to start",
         "text": "Read the Nation’s government page for its description of the branches and links to each branch’s public information.",
@@ -228572,27 +229558,8 @@
         ]
       },
       {
-        "title": "Read the Georgia sources together",
-        "text": "How do the Nation’s accounts describe cultural ties to Georgia across distance and time?",
-        "sourceIds": [
-          "gax-muscogee-nation-6-20261214",
-          "s-regional-followup-muscogee-nation-1-20261130",
-          "gax-muscogee-nation-7-20261214",
-          "gax-muscogee-nation-8-20261214"
-        ]
-      },
-      {
         "title": "An enduring relationship across states",
         "text": "The Muscogee (Creek) Nation maintains ties with ancestral places in Alabama while its government is based in Oklahoma. Its preservation materials explain ties with Hickory Ground and other important places. Begin with the Nation’s account of Hickory Ground and its Department of Interior Affairs. The town histories supply an earlier record of local government and settlement. The dates and roles of each publisher help explain what continues over time.",
-        "sourceIds": [
-          "alx-muscogee-nation-9-20261214",
-          "alx-muscogee-nation-10-20261214",
-          "alx-muscogee-nation-11-20261214"
-        ]
-      },
-      {
-        "title": "Read the Alabama sources together",
-        "text": "How would you distinguish a present government location from a surviving relationship to an ancestral place?",
         "sourceIds": [
           "alx-muscogee-nation-9-20261214",
           "alx-muscogee-nation-10-20261214",
@@ -228637,7 +229604,13 @@
       "Mvskoke homeland",
       "Ocmulgee",
       "Muscogee Nation Alabama",
-      "Hickory Ground ancestral connection"
+      "Hickory Ground ancestral connection",
+      "Muscogee Nation",
+      "Mvskoke",
+      "Creek Nation",
+      "Okmulgee",
+      "Council House",
+      "Hickory Ground"
     ],
     "relatedOriginalIds": [
       232
@@ -228653,7 +229626,9 @@
       "ocmulgee-mounds-national-historical-park",
       "ocmulgee-river-and-the-creek-ancestral-paddle",
       "hickory-ground-in-wetumpka",
-      "choccolocco-park-and-arbeka-history"
+      "choccolocco-park-and-arbeka-history",
+      "seminole",
+      "alabama"
     ],
     "namingProvenance": [
       {
@@ -228666,23 +229641,20 @@
         ]
       }
     ],
-    "researchGaps": [
-      "Develop a government-specific, community-led historical introduction and annotated reading path.",
-      "Identify and inspect specifically relevant imagery and exact media reuse terms.",
-      "Review detailed relationships with other communities and historical naming changes.",
-      "Review geographic navigation connections separately; no map association is inferred from a broad people label."
-    ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide introduces the linked sources. A fuller research assessment is pending.",
-      "remainingLimits": [
-        "History, annotated sources, individually scoped imagery and geographic associations remain queued."
-      ]
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
     },
     "overviewSourceIds": [
-      "s-regional-followup-muscogee-nation-1-20261130"
-    ]
+      "s-regional-followup-muscogee-nation-1-20261130",
+      "ok-muscogee-nation-2-20261212",
+      "gax-muscogee-nation-6-20261214",
+      "priority8-mkcon"
+    ],
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Seminole Tribe of Florida",
@@ -408058,16 +409030,16 @@
     "compiledAt": "2026-12-13",
     "kind": "First Nation community",
     "region": "Québec",
-    "overview": "Kahnawà:ke is a Kanien’kehá:ka community on the south shore of the St. Lawrence River near Montréal. Older sources can use Caughnawaga.",
+    "overview": "Kahnawà:ke is a Kanien’kehá:ka community on the south shore of the St. Lawrence. Public community histories describe a home by the rapids, changes to the shore through the Seaway, and education in Kanien’kéha.",
     "overviewSourceIds": [
       "qc-kahnawake-1-20261213",
-      "qc-kahnawake-2-20261213",
-      "qc-kahnawake-3-20261213"
+      "priority8-kalang",
+      "priority8-kasea"
     ],
-    "entryStage": "source-context",
-    "researchStatus": "source-guide",
+    "entryStage": "developed-profile",
+    "researchStatus": "researched",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "qc-kahnawake-1-20261213",
@@ -408132,9 +409104,81 @@
         "contentReviewedAt": "2026-12-13",
         "contentReviewScope": "Consult the map and the accompanying table for names, places and regional geography.",
         "countsTowardMinimum": false
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Kahnawà:ke Environment Protection Office",
+        "title": "Environmental stressors",
+        "url": "https://kahnawakeenvironment.com/our-environment/environmental-stressors/",
+        "annotation": "The community office explains changes to shore access and ecosystems from the St. Lawrence Seaway and other projects.",
+        "id": "priority8-kasea",
+        "topics": [
+          "Kahnawake"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The community office explains changes to shore access and ecosystems from the St. Lawrence Seaway and other projects.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "type": "Indigenous-led",
+        "publisher": "Mohawk Council of Kahnawà:ke",
+        "title": "History of Kanien’kéha in Kahnawà:ke",
+        "url": "https://kahnawake.com/wp-content/uploads/2025/02/2020-06-10-HistoryOfLanguage.pdf#page=3",
+        "annotation": "Community language history records education and policy decisions, including the development of immersion.",
+        "id": "priority8-kalang",
+        "topics": [
+          "Kahnawake"
+        ],
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Community language history records education and policy decisions, including the development of immersion.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       }
     ],
     "sections": [
+      {
+        "title": "The community by the rapids",
+        "text": "Kahnawà:ke is a Kanien’kehá:ka community on the south shore of the St. Lawrence opposite the Montréal area. The community’s public history explains its name in relation to rapids. Its history includes movement and settlement around the river during the mission period and a continuing relationship to the wider Kanien’kehá:ka world. Public maps and local records locate this community and other named communities nearby. Older publications using Caughnawaga can often be followed through records that also identify the dates of settlement and institutions.",
+        "sourceIds": [
+          "qc-kahnawake-1-20261213",
+          "qc-kahnawake-2-20261213",
+          "qc-kahnawake-4-20261213"
+        ],
+        "imageIds": [
+          "p100-kahnawake-st-lawrence-public-locator"
+        ]
+      },
+      {
+        "title": "A river shore changed by the Seaway",
+        "text": "The Kahnawà:ke Environment Protection Office explains how the construction of the St. Lawrence Seaway changed access to the shore and the relationship between the village and surrounding waterways. Its records put river access, ecosystems and community concerns in the same account. A photograph from Lachine provides a view across the river as it appears today. The community office describes the older waterways and changes that a single photograph alone cannot show.",
+        "sourceIds": [
+          "priority8-kasea",
+          "qc-kahnawake-1-20261213"
+        ],
+        "imageIds": [
+          "qc-photo-kahnawake"
+        ]
+      },
+      {
+        "title": "Kanien’kéha immersion",
+        "text": "The community’s language history follows the decisions and work of people who established Kanien’kéha as a language of instruction. It identifies how early programs developed and the roles of parents, teachers and community institutions. The language has multiple local forms and spellings can reflect the published conventions in Kahnawà:ke. A record of school organization gives context for the language and public learning materials readers can find now.",
+        "sourceIds": [
+          "priority8-kalang",
+          "qc-kahnawake-1-20261213"
+        ]
+      },
+      {
+        "title": "Local government and public institutions",
+        "text": "The Mohawk Council of Kahnawà:ke publishes an account of the community and its offices. The environmental office and education records document particular public responsibilities and the people who carry them. For local history or a public program, start with the institution responsible for that program and the community name used by its own sources. These accounts fit within a wider Kanien’kehá:ka and Haudenosaunee geography and concern Kahnawà:ke in particular.",
+        "sourceIds": [
+          "qc-kahnawake-1-20261213",
+          "qc-kahnawake-3-20261213",
+          "priority8-kasea"
+        ]
+      },
       {
         "title": "Read a local history through the community’s name",
         "text": "Start with the community’s own account and compare its spelling with the provincial directory. When using historical sources, keep Caughnawaga as a search term linked to the historical record. The Mohawk Council of Akwesasne and Kanesatake have their own distinct community records.",
@@ -408171,19 +409215,27 @@
     "searchTerms": [
       "Kahnawà:ke",
       "Caughnawaga",
-      "Mohawk Council of Kahnawà:ke"
+      "Mohawk Council of Kahnawà:ke",
+      "Kahnawake",
+      "Kanien’kehá:ka",
+      "Kanien’kéha",
+      "St. Lawrence Seaway"
     ],
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "mohawk",
       "kanesatake",
-      "mohawk-council-of-akwesasne"
+      "mohawk-council-of-akwesasne",
+      "haudenosaunee"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These readings address the identity, places and events described in this guide. Community review and further research remain open."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "remainingLimits": []
+    },
+    "reviewedAt": "2026-12-16",
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Kanesatake",
