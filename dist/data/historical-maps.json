@@ -493,12 +493,12 @@
       "archive": "Library of Congress, Geography and Map Division",
       "recordUrl": "https://www.loc.gov/item/2005630226/",
       "viewerUrl": "https://hdl.loc.gov/loc.gmd/g4050.ct000883",
-      "credit": "Library of Congress, Geography and Map Division",
+      "credit": "Pierre-Jean De Smet · Library of Congress · U.S. public domain",
       "rights": {
-        "statement": "Item-specific reproduction terms have not been verified. Link to original archive only.",
-        "url": "https://www.loc.gov/item/2005630226/"
+        "statement": "Pierre-Jean De Smet · Library of Congress · U.S. public domain",
+        "url": "https://www.loc.gov/item/2005630226/#rights-and-access"
       },
-      "annotation": "Catalogued as an 1851 manuscript showing territories of named Indigenous peoples across the upper Plains and Rockies. De Smet's classifications belong to this historical document. Use for comparison with community accounts, not present boundaries; image labels and detail remain uninspected.",
+      "annotation": "De Smet drew the original while participating in treaty diplomacy. The inscriptions show his representation of named peoples and region in a particular era.",
       "perspective": "Historical map · metadata lead",
       "regions": [
         "Western North America"
@@ -507,12 +507,56 @@
         "Great Plains",
         "Rocky Mountains"
       ],
-      "preview": null,
-      "inspection": {
-        "scope": "Indexed catalogue metadata only; direct record and image inspection remain pending. Catalogue date; not independently verified on the image",
-        "reviewedAt": "2026-10-21"
+      "preview": {
+        "path": "assets/profile-visuals/p100-arikara-de-smet-1851.jpg",
+        "width": 2000,
+        "height": 1338,
+        "alt": "Hand-colored map showing a section of the Great Plains, with Arikara, Mandan and Hidatsa identified near the Missouri River.",
+        "sourceImageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4050:g4050:ct000883/full/2000,/0/default.jpg",
+        "licenseUrl": "https://www.loc.gov/item/2005630226/#rights-and-access",
+        "licenseLabel": "U.S. public domain",
+        "changes": "The full Library of Congress map image was proportionally resized and recompressed for web display.",
+        "visualInspection": {
+          "reviewedAt": "2026-12-16",
+          "scope": "Read the archive description and reuse terms. Viewed the reproduced image and checked the labels discussed in the profile."
+        }
       },
-      "profileLinks": []
+      "inspection": {
+        "reviewedAt": "2026-12-16",
+        "scope": "Read the archive description and reuse terms. Viewed the reproduced image and checked the labels discussed in the profile."
+      },
+      "profileLinks": [
+        {
+          "profileSlug": "arikara",
+          "relationship": "Historical geography in the profile",
+          "period": "1851",
+          "relevance": "De Smet drew the original while participating in treaty diplomacy. The inscriptions show his representation of named peoples and region in a particular era.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2005630226/",
+              "label": "Map of the upper Great Plains and Rocky Mountains region, 1851",
+              "detail": "Original public catalogue entry with date, creator, materials, ongoing archive access and the archive reuse statement."
+            },
+            {
+              "url": "https://www.loc.gov/loc/lcib/0306/conserve.html",
+              "label": "Archival conservation and context for De Smet’s Plains map",
+              "detail": "The Library explains the 1851 map, its maker’s role in diplomacy and its archival condition."
+            },
+            {
+              "url": "https://commons.wikimedia.org/wiki/File:De_Smet_map,_1851._Detail_with_the_Indian_Territories_from_the_Fort_Laramie_Treaty,_1851.png",
+              "label": "De Smet map detail, 1851",
+              "detail": "This detail names Arikara, Mandan and Hidatsa and shows the surrounding Missouri and Plains geography."
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg259.pdf#page=1",
+              "label": "Treaty with the Ricara Tribe, 1825",
+              "detail": "The historical treaty records trade, peace and the claims of the federal commissioners."
+            }
+          ],
+          "profileName": "Arikara"
+        }
+      ]
     },
     {
       "id": "regional-lewis-clark-1814",
@@ -4577,6 +4621,46 @@
             }
           ],
           "profileName": "Muscogee (Creek)"
+        },
+        {
+          "profileSlug": "blackfoot",
+          "relationship": "Historical geography in the profile",
+          "period": "1883",
+          "relevance": "The federal sheet labels a Blackfeet reserve in Montana. Read it alongside the four nations’ accounts for the wider Confederacy.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2009579475/",
+              "label": "Map showing Indian reservations within the limits of the United States, 1883",
+              "detail": "The federal map includes a Montana Blackfeet place label and neighboring lands as described by federal officials."
+            },
+            {
+              "url": "https://siksikanation.com/about/",
+              "label": "About Siksika Nation",
+              "detail": "The Nation explains its political relationship to the Confederacy and recognizes Crowfoot’s treaty diplomacy."
+            }
+          ],
+          "profileName": "Blackfoot"
+        },
+        {
+          "profileSlug": "cheyenne",
+          "relationship": "Historical geography in the profile",
+          "period": "1883",
+          "relevance": "The northern Plains detail gives the administrative setting before the later Tongue River Reservation.",
+          "reviewedAt": "2026-12-16",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2009579475/",
+              "label": "Map showing Indian reservations within the limits of the United States, 1883",
+              "detail": "A dated federal record of the wider area, before the Tongue River Reservation as later constituted."
+            },
+            {
+              "url": "https://www.archives.gov/research/native-americans/treaties/catalog-links",
+              "label": "American Indian Treaties, catalog links",
+              "detail": "Identifies and links the 1867 Medicine Lodge and 1868 Fort Laramie Cheyenne and Arapaho treaty records separately."
+            }
+          ],
+          "profileName": "Cheyenne"
         }
       ],
       "preview": {
