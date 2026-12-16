@@ -85904,12 +85904,17 @@
     "originalId": 444,
     "name": "Yocona",
     "slug": "yocona",
-    "regions": [],
-    "status": "Awaiting regional evidence",
-    "connectionRecords": 0,
+    "regions": [
+      {
+        "id": "US-MS",
+        "name": "Mississippi",
+        "key": "us-ms"
+      }
+    ],
+    "status": "Has sourced regional connection",
+    "connectionRecords": 1,
     "coverageNote": "A regional connection is not a complete homeland or population account. Directory names may overlap.",
-    "reviewedAt": null,
-    "regionalConnectionGap": "The name and community location still need verification."
+    "reviewedAt": "2026-12-15"
   },
   {
     "originalId": null,

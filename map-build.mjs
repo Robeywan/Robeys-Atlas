@@ -48,7 +48,8 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     r.items=[...grouped.values()].sort((a,b)=>a.profile.name.localeCompare(b.profile.name));
   }
   const note='These are starting lists, not a complete census. Modern borders help you navigate; they are not Indigenous homeland boundaries. A connection may be historical or present-day and does not imply presence throughout a region.';
-  const label=type=>({'present-community':'Present community connection','language-community':'Language community connection','historical-origin':'Historical origin','historical-homeland':'Historical homeland connection','historical-presence':'Historical connection','historical-name-use':'Historical name use'}[type]||type.replaceAll('-',' '));
+  const label=type=>({'present-community':'Present community connection','language-community':'Language community connection','historical-origin':'Historical origin','historical-homeland':'Historical homeland connection','historical-presence':'Historical connection','historical-name-use':'Historical name use','documented-place-name':'Documented place name'}[type]||type.replaceAll('-',' '));
+  const nameOnlyTypes=new Set(['historical-name-use','documented-place-name']);
 
   const profileSources=p=>{
     const connections=guideConnections.get(p.slug);
@@ -95,11 +96,12 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
   const height=Math.ceil((maxY-minY)*scale+60);
   const paths=regions.map(r=>{
     const d=rings(r.feature).map(ring=>ring.map((p,i)=>{const [x,y]=xy(p);return (i?'L':'M')+x.toFixed(1)+','+y.toFixed(1);}).join('')+'Z').join('');
-    const names=r.items.map(({profile,connections})=>
-      connections.every(c=>c.associationType==='historical-name-use')
-        ? profile.name+' ('+label('historical-name-use').toLowerCase()+')'
-        : profile.name
-    );
+    const names=r.items.map(({profile,connections})=>{
+      const type=connections[0].associationType;
+      return nameOnlyTypes.has(type)&&connections.every(c=>c.associationType===type)
+        ? profile.name+' ('+label(type).toLowerCase()+')'
+        : profile.name;
+    });
     const title=r.name+': '+(names.length?names.join(', '):'Regional connections awaiting review');
     // The outline is subpixel-sized at the full map scale on phones.
     let marker='';

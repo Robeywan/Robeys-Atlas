@@ -9,7 +9,7 @@ const readJSON = (filename, fallback) => fs.existsSync(filename)
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g,
   c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const isHTTP = value => /^https?:\/\//.test(String(value || ''));
-const imageWord = record => record.images.some(image => image.mediaType && image.mediaType !== 'photograph') ? 'images' : 'photographs';
+const imageWord = images => images.some(image => image.mediaType && image.mediaType !== 'photograph') ? 'images' : 'photographs';
 const inspected = p => (p.sources || []).filter(s => s.contentReviewedAt);
 const researchDigest = p => createHash('sha256').update(JSON.stringify({
   overview:p.overview, sections:p.sections, sources:inspected(p)
@@ -80,12 +80,35 @@ export function buildProfileVisuals(profiles, directoryDesigns, cwd) {
   });
   const imageIds = images.map(image => image.id);
   if (new Set(imageIds).size !== imageIds.length) throw Error('Duplicate profile visual image ids.');
+  const imagesById = new Map(images.map(image => [image.id, image]));
+  const placements = new Map();
+  for (const p of profiles) {
+    const placed = new Set();
+    for (const section of p.sections) {
+      if (section.imageIds === undefined) continue;
+      if (!Array.isArray(section.imageIds) || !section.imageIds.length) {
+        throw Error('Section imageIds must be a nonempty array: ' + p.slug);
+      }
+      for (const id of section.imageIds) {
+        const image = imagesById.get(id);
+        if (!image?.profileSlugs.includes(p.slug) || placed.has(id)) {
+          throw Error('Invalid or repeated section image for ' + p.slug + ': ' + id);
+        }
+        placed.add(id);
+      }
+    }
+    if (placed.size) {
+      if (!selected.has(p.slug)) throw Error('Section images require a profile visual treatment: ' + p.slug);
+      placements.set(p.slug, placed);
+    }
+  }
 
   const treatments = profiles.filter(p => selected.has(p.slug)).map(p => {
     const directory = directoryDesigns.bySlug.get(p.slug);
     if (!directory) throw Error('Missing directory palette for profile: ' + p.slug);
     const available = images.filter(image => image.profileSlugs.includes(p.slug));
-    const selectedImages = available.slice(0, 3);
+    const placed = placements.get(p.slug);
+    const selectedImages = placed ? available.filter((image, i) => i < 3 || placed.has(image.id)) : available.slice(0, 3);
     const apache = p.originalId === 16 || p.slug === 'apache';
     const checks = inspected(p).filter(s => s.countsTowardMinimum !== false).length;
     const adequate = /^Adequate/.test(p.initialAdequacy?.status || '');
@@ -142,22 +165,39 @@ export function buildProfileVisuals(profiles, directoryDesigns, cwd) {
     const record = bySlug.get(p.slug);
     if (!record || record.preserveExistingApache) return '';
     const composition = /^[a-z-]+$/.test(record.composition) ? record.composition : 'arc';
-    const noun = imageWord(record), label = noun === 'images' ? 'Images' : 'Photographs';
+    const placed = placements.get(p.slug);
+    const images = placed ? record.images.filter(image => !placed.has(image.id)) : record.images;
+    const noun = imageWord(images), label = noun === 'images' ? 'Images' : 'Photographs';
     if (record.images.length) {
-      return `<div class="profile-visual-banner has-photographs composition-${composition}" aria-label="${e(p.name)} ${noun}"><div class="profile-visual-photographs photo-count-${record.images.length}">${record.images.map(image => `<figure><img src="${e(assetURL(base, image.asset))}" alt="${e(image.alt)}" loading="lazy" decoding="async"><figcaption>${e(image.title)}<span>${e(image.credit)}</span></figcaption></figure>`).join('')}</div><a class="profile-visual-credit-link" href="#profile-image-credits">${label} &amp; credits ↓</a></div>`;
+      if (!images.length) return '';
+      return `<div class="profile-visual-banner has-photographs composition-${composition}" aria-label="${e(p.name)} ${noun}"><div class="profile-visual-photographs photo-count-${images.length}">${images.map(image => `<figure><img src="${e(assetURL(base, image.asset))}" alt="${e(image.alt)}" loading="lazy" decoding="async"><figcaption>${e(image.title)}<span>${e(image.credit)}</span></figcaption></figure>`).join('')}</div><a class="profile-visual-credit-link" href="#profile-image-credits">${label} &amp; credits ↓</a></div>`;
     }
     const initial = [...p.name][0] || '';
     return `<div class="profile-visual-banner is-decorative composition-${composition}"><div class="profile-visual-intro"><span class="eyebrow">A space for discovery</span><p>${e(p.name)}</p><a class="profile-visual-credit-link" href="#profile-image-credits">About this backdrop ↓</a></div><div class="profile-visual-composition" aria-hidden="true"><span>${e(initial)}</span><i></i><b></b></div></div>`;
   }
 
+  function sectionFigures(section, base='../../', e=escapeHTML) {
+    if (!section.imageIds?.length) return '';
+    const figures = section.imageIds.map(id => {
+      const image = imagesById.get(id);
+      const dimensions = image.derivatives?.asset;
+      const size = dimensions ? ` width="${e(dimensions.width)}" height="${e(dimensions.height)}"` : '';
+      const originalLabel = image.mediaType === 'historical map' ? 'Original map' : 'Original image';
+      const reproduction = image.reproduction ? ' · ' + e(image.reproduction) : '';
+      return `<figure class="profile-reading-image" data-profile-image="${e(image.id)}"><img src="${e(assetURL(base, image.asset))}" alt="${e(image.alt)}"${size} loading="lazy" decoding="async"><figcaption><strong>${e(image.title)}</strong><span>${e(image.scope)}</span><span>${e(image.credit)} · <a href="${e(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">${originalLabel}</a> · <a href="${e(image.rightsUrl)}" target="_blank" rel="noopener noreferrer">${e(image.rightsLabel)}</a>${reproduction}</span></figcaption></figure>`;
+    });
+    return `<div class="profile-reading-images">${figures.join('')}</div>`;
+  }
+
   function credits(p, base='../../', e=escapeHTML) {
     const record = bySlug.get(p.slug);
     if (!record || record.preserveExistingApache) return '';
-    const noun = imageWord(record), singular = noun === 'images' ? 'image' : 'photograph';
+    const noun = imageWord(record.images), singular = noun === 'images' ? 'image' : 'photograph';
     const content = record.images.length
       ? `<p>These ${noun} have individual, documented connections to this entry. Their captions and source records define the people, place, object, and period shown; no one ${singular} represents every community within a broader label.</p>${record.images.map(image => `<div class="profile-visual-credit-record"><p><strong>${e(image.title)}</strong><br>${e(image.credit)}</p><p><a href="${e(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">Source &amp; image record ↗</a> · <a href="${e(image.rightsUrl)}" target="_blank" rel="noopener noreferrer">${e(image.rightsLabel)}</a></p><p>${e(image.scope)}</p>${image.contextSources.length?`<p class="profile-visual-context"><strong>Context and identification sources</strong></p><ul>${image.contextSources.map(source=>`<li><a href="${e(source.url)}" target="_blank" rel="noopener noreferrer">${e(source.title)} ↗</a></li>`).join('')}</ul>`:''}<p class="profile-visual-review">Image, association, and reuse record reviewed ${e(image.reviewedAt)}.</p></div>`).join('')}<p>Full ${noun} are displayed proportionally above. A translucent background copy may be cropped by the viewport; it does not replace the complete image or its record.</p>`
       : '<p>This page uses a neutral abstract backdrop coordinated with its directory card. It is interface decoration, not an attributed traditional design or historical reconstruction. Nation-specific photographs are not yet included; they will be added when their identity, relevance, and reuse terms are verified.</p>';
-    return `<details class="profile-image-credits" id="profile-image-credits"><summary>${record.images.length ? `Backdrop ${noun} &amp; credits` : 'Backdrop design &amp; future photographs'}</summary>${content}<p>The visual treatment does not change the research status, evidence, or remaining gaps recorded in this profile.</p></details>`;
+    return `<details class="profile-image-credits" id="profile-image-credits"><summary>${record.images.length ? `${placements.has(p.slug) ? 'Profile' : 'Backdrop'} ${noun} &amp; credits` : 'Backdrop design &amp; future photographs'}</summary>${content}<p>The visual treatment does not change the research status, evidence, or remaining gaps recorded in this profile.</p></details>`;
   }
-  return {catalogue, bySlug, byName, banner, credits};
+  const hasSectionImages = slug => placements.has(slug);
+  return {catalogue, bySlug, byName, banner, credits, sectionFigures, hasSectionImages};
 }

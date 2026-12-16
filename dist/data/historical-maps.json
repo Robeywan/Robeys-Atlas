@@ -1,6 +1,6 @@
 {
   "title": "Robey’s Atlas — Historical map room",
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-15",
   "scope": "Authentic archival map records. Historical map viewpoints are not current Indigenous boundaries. Link-only records distinguish uninspected images and metadata-only leads.",
   "maps": [
     {
@@ -1181,6 +1181,186 @@
         "scope": "The DLG record, offered manifest and linked rights-statement explanation were read. Three agent reviewers separately viewed both complete archive-delivered JPEG frames at automatically scaled display resolution. Selected Native-related labels were read; fine labels and tables were not exhaustively transcribed. No JP2 master or other physical copies were inspected. External archive access only; no preview is reproduced."
       },
       "profileLinks": []
+    },
+    {
+      "id": "historical-yocona-usgs-1980",
+      "title": "USGS Yocona quadrangle, 1980",
+      "creator": "U.S. Geological Survey · Historical Topographic Map Collection",
+      "year": 1980,
+      "dateLabel": "1980",
+      "archive": "U.S. Geological Survey · Historical Topographic Map Collection",
+      "recordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MS/24000/MS_Yocona_336748_1980_24000_geo.pdf",
+      "viewerUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MS/24000/MS_Yocona_336748_1980_24000_geo.pdf",
+      "credit": "U.S. Geological Survey · Historical Topographic Map Collection · U.S. public domain",
+      "rights": {
+        "statement": "The USGS identifies its historical topographic maps as public domain.",
+        "url": "https://www.usgs.gov/faqs/are-usgs-topographic-maps-copyrighted"
+      },
+      "annotation": "This Lafayette County quadrangle shows the populated place of Yocona and the separately named Yocona River. It gives an exact geographic reference for the Atlas place-name record.",
+      "perspective": "U.S. Geological Survey topographic mapping",
+      "regions": [
+        "Mississippi"
+      ],
+      "subjects": [
+        "Place names",
+        "Topography"
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/dpr-yocona-quad-1980.jpg",
+        "alt": "USGS topographic map labeling Yocona near a road and Yocona River to its south",
+        "width": 1230,
+        "height": 1500,
+        "sourceImageUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MS/24000/MS_Yocona_336748_1980_24000_geo.pdf",
+        "licenseUrl": "https://www.usgs.gov/faqs/are-usgs-topographic-maps-copyrighted",
+        "licenseLabel": "U.S. public domain",
+        "changes": "Full sheet resized and recompressed for the web.",
+        "visualInspection": {
+          "reviewedAt": "2026-12-15",
+          "scope": "Inspected the full 1:24,000 sheet, its margin and the two Yocona labels in the southern part of the map."
+        }
+      },
+      "inspection": {
+        "scope": "Inspected the full 1:24,000 sheet, its margin and the two Yocona labels in the southern part of the map.",
+        "reviewedAt": "2026-12-15"
+      },
+      "profileLinks": [
+        {
+          "profileSlug": "yocona",
+          "relationship": "Documented river and place names",
+          "period": "1980 USGS map edition",
+          "relevance": "The map labels Yocona beside a road and Yocona River separately to the south. The federal names records provide the feature classes used for the directory connection.",
+          "evidence": [
+            {
+              "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MS/24000/MS_Yocona_336748_1980_24000_geo.pdf",
+              "label": "Yocona quadrangle, Mississippi, 1980",
+              "detail": "Read the marginal date and scale and the two labels on the southern part of the 1:24,000 sheet. One label is beside a road settlement, and Yocona River is printed on the stream south of it."
+            },
+            {
+              "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/695229",
+              "label": "Yocona, Mississippi (populated place)",
+              "detail": "The federal place-name record classifies Yocona as an unincorporated place in Lafayette County. The class and locality identify the geographic feature."
+            },
+            {
+              "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/695230",
+              "label": "Yocona River (stream)",
+              "detail": "The federal feature record identifies a stream. This is a distinct record from GNIS 695229, the populated place."
+            }
+          ],
+          "reviewedAt": "2026-12-15",
+          "profileName": "Yocona"
+        }
+      ]
+    },
+    {
+      "id": "historical-chickasaw-nation-allotment-1900",
+      "title": "Chickasaw Nation in Indian Territory, map dated 1900",
+      "creator": "R. L. McAlpine and the U.S. Department of the Interior · Library of Congress",
+      "year": 1900,
+      "dateLabel": "1900 base map · Allotments recorded to June 30, 1903",
+      "archive": "Library of Congress · Geography and Map Division",
+      "recordUrl": "https://www.loc.gov/item/2007627495/",
+      "viewerUrl": "https://hdl.loc.gov/loc.gmd/g4022c.ct002109",
+      "credit": "R. L. McAlpine and the U.S. Department of the Interior · Library of Congress · U.S. public domain",
+      "rights": {
+        "statement": "The Library of Congress Geography and Map Division permits reuse of the digitized collection unless the item carries an advisory. No restriction is attached to the reviewed federal map.",
+        "url": "https://www.loc.gov/item/2007627495/#rights-and-access"
+      },
+      "annotation": "A federal commission map compiled by R. L. McAlpine. The date 1900 appears under the scale, while the red symbols include allotments through June 1903. The map locates Tishomingo and records federal allotment administration within the Chickasaw Nation in Indian Territory.",
+      "perspective": "Federal survey and land administration",
+      "regions": [
+        "Indian Territory",
+        "Oklahoma"
+      ],
+      "subjects": [
+        "Allotment",
+        "Land administration",
+        "Tishomingo"
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/dpr-chickasaw-allotments-1900.jpg",
+        "alt": "Federal map showing the Chickasaw Nation in Indian Territory, with Tishomingo and red parcels marking recorded allotments",
+        "width": 1696,
+        "height": 1900,
+        "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Map_of_Chickasaw_Nation%2C_Indian_territory_LOC_2007627495.jpg/1920px-Map_of_Chickasaw_Nation%2C_Indian_territory_LOC_2007627495.jpg",
+        "licenseUrl": "https://www.loc.gov/item/2007627495/#rights-and-access",
+        "licenseLabel": "U.S. public domain",
+        "changes": "Full sheet resized and recompressed for the web.",
+        "visualInspection": {
+          "reviewedAt": "2026-12-15",
+          "scope": "Inspected the full scan, the 1900 date, the allotment legend dated to June 30, 1903, and the Tishomingo and regional river labels."
+        }
+      },
+      "inspection": {
+        "scope": "Inspected the full scan, the 1900 date, the allotment legend dated to June 30, 1903, and the Tishomingo and regional river labels.",
+        "reviewedAt": "2026-12-15"
+      },
+      "profileLinks": [
+        {
+          "profileSlug": "chickasaw",
+          "relationship": "Historical context for allotment",
+          "period": "1900 base map with allotment overlay through 1903",
+          "relevance": "The map dates a later chapter in Chickasaw history after forced removal and the establishment of a separate government in Indian Territory.",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2007627495/",
+              "label": "Map of Chickasaw Nation, Indian Territory",
+              "detail": "Read the catalog attribution and the sheet itself. The base carries 1900 and its legend dates the red allotment marks through June 30, 1903. Tishomingo, major rivers, and a township grid can be read on the sheet."
+            },
+            {
+              "url": "https://chickasaw.net/Our-Nation/History/Removal",
+              "label": "Removal",
+              "detail": "The Nation puts removal in the context of U.S. policy, land cessions and the forced journey to Indian Territory."
+            },
+            {
+              "url": "https://chickasaw.net/Our-Nation/Government/Chickasaw-Constitution.aspx",
+              "label": "Chickasaw Constitution",
+              "detail": "The Nation’s summary discusses the earlier written constitution and the departments and rights defined in its modern constitution."
+            }
+          ],
+          "reviewedAt": "2026-12-15",
+          "profileName": "Chickasaw"
+        },
+        {
+          "profileSlug": "chickasaw-nation",
+          "relationship": "Named historical subject",
+          "period": "1900 base map with allotment overlay through 1903",
+          "relevance": "The federal map labels Chickasaw Nation and records allotments. The Nation’s account of its government provides a Chickasaw history of the same territory.",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2007627495/",
+              "label": "Map of Chickasaw Nation, Indian Territory",
+              "detail": "Read the catalog attribution and the sheet itself. The base carries 1900 and its legend dates the red allotment marks through June 30, 1903. Tishomingo, major rivers, and a township grid can be read on the sheet."
+            },
+            {
+              "url": "https://chickasaw.net/Our-Nation/Government/Chickasaw-Constitution.aspx",
+              "label": "Chickasaw Constitution",
+              "detail": "The Nation’s summary discusses the earlier written constitution and the departments and rights defined in its modern constitution."
+            }
+          ],
+          "reviewedAt": "2026-12-15",
+          "profileName": "Chickasaw Nation"
+        },
+        {
+          "profileSlug": "chickasaw-national-capitol",
+          "relationship": "Tishomingo in Indian Territory",
+          "period": "Around the period of the 1898 capitol",
+          "relevance": "Tishomingo is labeled on the map. The Nation’s capitol history identifies the building constructed there beginning in 1898.",
+          "evidence": [
+            {
+              "url": "https://www.loc.gov/item/2007627495/",
+              "label": "Map of Chickasaw Nation, Indian Territory",
+              "detail": "Read the catalog attribution and the sheet itself. The base carries 1900 and its legend dates the red allotment marks through June 30, 1903. Tishomingo, major rivers, and a township grid can be read on the sheet."
+            },
+            {
+              "url": "https://www.chickasaw.net/Our-Nation/History/Chickasaw-Nation-Historic-Capitol-Building-%281898-p.aspx",
+              "label": "Chickasaw Nation Historic Capitol Building (1898–present)",
+              "detail": "The Nation tells how the 1898 capitol was built, where its red granite came from and how it served the government."
+            }
+          ],
+          "reviewedAt": "2026-12-15",
+          "profileName": "Chickasaw National Capitol"
+        }
+      ]
     }
   ]
 }

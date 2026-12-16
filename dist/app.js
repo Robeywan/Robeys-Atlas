@@ -3,14 +3,16 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
 const root=new URL('.',document.currentScript.src);
 
 function enableProfilePhotoViewer() {
-  const figures = $$('.profile-visual-photographs figure, .apache-collage-intro figure').filter(figure =>
+  const figures = $$('.profile-visual-photographs figure, .apache-collage-intro figure, .profile-reading-image').filter(figure =>
     figure.querySelector('img') && figure.querySelector('figcaption')
   );
   if (!figures.length || typeof HTMLDialogElement === 'undefined' || !HTMLDialogElement.prototype.showModal) return;
+  const includesReadingImages = figures.some(figure => figure.classList.contains('profile-reading-image'));
+  const noun = includesReadingImages ? 'image' : 'photo';
 
   const dialog = document.createElement('dialog');
   dialog.className = 'profile-photo-viewer';
-  dialog.setAttribute('aria-label', 'Profile photographs');
+  dialog.setAttribute('aria-label', includesReadingImages ? 'Profile images' : 'Profile photographs');
   const close = document.createElement('button');
   close.type = 'button';
   close.textContent = 'Close';
@@ -29,6 +31,11 @@ function enableProfilePhotoViewer() {
     current = (index + figures.length) % figures.length;
     const figure = figures[current];
     const original = figure.querySelector('img');
+    const preview = original.dataset.atlasPreview;
+    image.onerror = preview ? () => {
+      image.onerror = null;
+      image.src = preview;
+    } : null;
     image.src = original.currentSrc || original.src;
     image.alt = original.alt;
     const copy = figure.querySelector('figcaption').cloneNode(true);
@@ -40,9 +47,11 @@ function enableProfilePhotoViewer() {
     open.type = 'button';
     open.className = 'profile-photo-open';
     open.setAttribute('aria-haspopup', 'dialog');
-    open.setAttribute('aria-label', 'Enlarge photo: ' + original.alt);
+    const isReadingImage = figure.classList.contains('profile-reading-image');
+    const action = isReadingImage ? 'Enlarge image' : 'Enlarge photo';
+    open.setAttribute('aria-label', action + ': ' + original.alt);
     const label = document.createElement('span');
-    label.textContent = 'Enlarge photo';
+    label.textContent = action;
     original.replaceWith(open);
     open.append(original, label);
     open.addEventListener('click', () => {
@@ -55,7 +64,7 @@ function enableProfilePhotoViewer() {
   if (figures.length > 1) {
     const controls = document.createElement('div');
     controls.className = 'profile-photo-controls';
-    for (const [label, step] of [['Previous photo', -1], ['Next photo', 1]]) {
+    for (const [label, step] of [[`Previous ${noun}`, -1], [`Next ${noun}`, 1]]) {
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = label;
