@@ -31,4 +31,8 @@
 .treaties-page .treaty-question { margin:1.3rem 0; padding:1rem 1.15rem; background:#edf2e9; border-left:3px solid #426c59 }
 .treaties-page .treaty-question h2 { margin-top:0 }
 .treaties-page .treaty-question p { margin-bottom:0 }
+.treaties-page .treaty-directory h3 { margin:1rem 0 .2rem; font-size:1.02rem; line-height:1.4 }
+.treaties-page .treaty-directory ul { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); column-gap:1.4rem; margin:.3rem 0 1.15rem; padding-inline-start:1.2rem }
+.treaties-page .treaty-directory li { margin:.18rem 0; padding-right:.4rem }
+.treaties-page .treaty-directory-sources { margin:1rem 0; font-size:.9rem; color:#40584d; overflow-wrap:anywhere }
 .treaties-page li { overflow-wrap:anywhere }

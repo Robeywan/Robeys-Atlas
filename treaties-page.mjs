@@ -13,6 +13,12 @@ const about = 'Read the agreements, meet the nations and communities involved, a
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
   ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
 const absolute = route => new URL(route, site).href;
+const directoryGroups = {
+  parties: 'Indigenous Parties',
+  communities: 'Present-Day Treaty Communities and Governments',
+  context: 'Other Peoples and Communities Discussed',
+};
+const collator = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
 const guidePath = slug => root + slug + '/';
 const sourceId = index => 'source-' + index;
 const recordPath = slug => root + 'records/' + slug + '/';
@@ -71,6 +77,47 @@ function hasCitedParagraphs(paragraphs, sourceCount) {
   });
 }
 
+function connectDirectory(cwd, guides, bySlug, records) {
+  const links = read(cwd, 'treaty-profile-links.json');
+  const guideSlugs = new Set(guides.map(guide => guide.slug));
+  for (const slug of Object.keys(links)) {
+    if (!guideSlugs.has(slug)) throw Error('Unknown treaty guide for Directory links ' + slug);
+  }
+  const byProfile = new Map();
+  for (const guide of guides) {
+    const entry = links[guide.slug];
+    if (!entry) throw Error('Missing Directory links for treaty guide ' + guide.slug);
+    const { references = [], note, ...groups } = entry;
+    if (!Array.isArray(references) || !references.every(reference => reference.title && isHttps(reference.url)) ||
+        (note !== undefined && (typeof note !== 'string' || !note.trim()))) {
+      throw Error('Invalid Directory link reference for treaty guide ' + guide.slug);
+    }
+    const used = new Set();
+    const directoryProfiles = {};
+    for (const [group, slugs] of Object.entries(groups)) {
+      if (!Object.hasOwn(directoryGroups, group) || !Array.isArray(slugs) || !slugs.length) {
+        throw Error('Invalid Directory group for treaty guide ' + guide.slug + ' / ' + group);
+      }
+      directoryProfiles[group] = slugs.map(slug => {
+        if (used.has(slug) || !bySlug.has(slug) || records.has(slug)) {
+          throw Error('Invalid or duplicate Directory profile for treaty guide ' + guide.slug + ' / ' + slug);
+        }
+        used.add(slug);
+        if (!byProfile.has(slug)) byProfile.set(slug, []);
+        byProfile.get(slug).push(guide);
+        return { slug, name: bySlug.get(slug).name, url: absolute('nations/' + slug + '/') };
+      }).sort((a,b) => collator.compare(a.name,b.name));
+    }
+    if (!directoryProfiles.parties && !directoryProfiles.communities) {
+      throw Error('No treaty parties or communities in the Directory for ' + guide.slug);
+    }
+    guide.directoryProfiles = directoryProfiles;
+    if (references.length) guide.directoryProfileSources = references;
+    if (note) guide.directoryProfileNote = note;
+  }
+  return byProfile;
+}
+
 export function createTreatyCollection(cwd, profiles) {
   const names = read(cwd, 'treaty-records.json');
   const records = new Set(names);
@@ -92,9 +139,10 @@ export function createTreatyCollection(cwd, profiles) {
     unique.add(guide.slug);
   }
   attachVisuals(cwd, guides);
-  const collator = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
   const overviewOrder = (a,b) => collator.compare(a.name,b.name);
-  return {records, bySlug, guides: guides.sort(overviewOrder), oldGuides:names.map(slug => bySlug.get(slug))};
+  guides.sort(overviewOrder);
+  const byProfile = connectDirectory(cwd, guides, bySlug, records);
+  return {records, bySlug, guides, byProfile, oldGuides:names.map(slug => bySlug.get(slug))};
 }
 
 function htmlPage(document, route, title, description, body, schema, prev, next) {
@@ -102,7 +150,7 @@ function htmlPage(document, route, title, description, body, schema, prev, next)
   const head = '<link rel="canonical" href="' + absolute(route) + '">' +
     '<meta property="og:url" content="' + absolute(route) + '">' +
     '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=1">' +
-    '<link rel="stylesheet" href="' + base + 'assets/treaties.css?v=3">' +
+    '<link rel="stylesheet" href="' + base + 'assets/treaties.css?v=4">' +
     '<link rel="alternate" type="application/json" title="Treaties data" href="' + base + root + 'guides.json">' +
     (prev ? '<link rel="prev" href="' + absolute(prev) + '">' : '') +
     (next ? '<link rel="next" href="' + absolute(next) + '">' : '') +
@@ -168,6 +216,28 @@ function readingSection(id, title, text, figures, base) {
     group.map(image => visualFigure(image, base)).join('') + '</section>';
 }
 
+function directorySection(guide, base) {
+  return '<section class="treaty-directory" id="directory-profiles"><h2>Directory Profiles</h2>' +
+    (guide.directoryProfileNote ? '<p>' + esc(guide.directoryProfileNote) + '</p>' : '') +
+    Object.entries(directoryGroups).map(([group, label]) => {
+      const profiles = guide.directoryProfiles[group];
+      if (!profiles) return '';
+      const items = profiles.map(profile => '<li><a href="' + base + 'nations/' + esc(profile.slug) + '/">' +
+        esc(profile.name) + '</a></li>').join('');
+      return '<h3>' + label + '</h3><ul>' + items + '</ul>';
+    }).join('') +
+    (guide.directoryProfileSources ? '<p class="treaty-directory-sources">Sources for these connections · ' +
+      guide.directoryProfileSources.map(source => '<a href="' + esc(source.url) + '">' + esc(source.title) + '</a>').join(' · ') + '</p>' : '') +
+    '</section>';
+}
+
+export function profileTreatySection(guides, base = '../../') {
+  if (!guides?.length) return '';
+  return '<section class="related" id="treaty-guides"><h2>Treaty Study Guides</h2><div class="related-links">' +
+    guides.map(guide => '<a href="' + base + guidePath(esc(guide.slug)) + '">' + esc(guide.name) +
+      '<span aria-hidden="true">↗</span></a>').join('') + '</div></section>';
+}
+
 function guidePage(document, guide, bySlug) {
   const route = guidePath(guide.slug);
   const base = pathToRoot(route);
@@ -183,11 +253,13 @@ function guidePage(document, guide, bySlug) {
     root + '">Treaties</a><span>/</span><span>' + esc(guide.name) + '</span></div>' +
     '<section class="page-hero"><h1>' + esc(guide.name) + '</h1><p>' + esc(guide.date + ' · ' + guide.region) + '</p></section>' +
     '<article class="prose guide-library"><dl class="treaty-parties"><dt>Parties</dt><dd>' + esc(guide.parties) + '</dd></dl>' +
+    '<p><a href="#directory-profiles">See the Directory profiles</a></p>' +
     readingSection('background', 'What Led to the Treaty', prose(guide.background), [], base) +
     readingSection('terms', 'What the Treaty Said', prose([{ text: guide.summary, citations: [1] }]),
       guide.visuals.filter(image => image.section === 'terms'), base) +
     readingSection('aftermath', 'What Happened Afterward', prose(guide.aftermath),
       guide.visuals.filter(image => image.section === 'context'), base) +
+    directorySection(guide, base) +
     '<section class="treaty-question"><h2>Study Question</h2><p>' + esc(guide.question) + '</p></section>' +
     (records ? '<section><h2>Related Atlas Records</h2><ul>' + records + '</ul></section>' : '') +
     '<section id="sources"><h2>Sources</h2><ol>' + links + '</ol></section></article></main>';
@@ -196,6 +268,7 @@ function guidePage(document, guide, bySlug) {
     isPartOf:{'@type':'CollectionPage',url:absolute(root),name:'Treaties'},
     text:[...guide.background.map(p=>p.text),guide.summary,...guide.aftermath.map(p=>p.text),guide.question].join('\n\n'),
     citation:guide.sources.map(source=>({'@type':'CreativeWork',name:source.title,url:source.url})),
+    mentions:Object.values(guide.directoryProfiles).flat().map(({name,url})=>({'@type':'WebPage',name,url})),
     image:guide.visuals.map(image => ({'@type':'ImageObject',name:image.title,description:image.alt,
       caption:image.caption,contentUrl:image.url,width:image.width,height:image.height,
       creditText:image.credit,acquireLicensePage:image.rightsUrl,citation:image.sourceUrl}))};
