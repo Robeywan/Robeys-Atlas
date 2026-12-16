@@ -47,7 +47,7 @@ function relativePath(url) {
 function researchPage(url) {
   const path = relativePath(url);
   return path !== null && (path === '' || path === 'index.html' ||
-    /^(?:nations|regions|sources|about|historical-maps|language-map|reading-leads|studies|study-guides)\/(?:[\w%.-]+\/)*(?:index\.html)?$/u.test(path));
+    /^(?:nations|regions|sources|about|historical-maps|language-map|reading-leads|studies|study-guides|treaties)\/(?:[\w%.-]+\/)*(?:index\.html)?$/u.test(path));
 }
 
 function localAsset(url) {

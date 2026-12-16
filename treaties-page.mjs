@@ -1,0 +1,154 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { renderNavigation } from './site-navigation.mjs';
+
+const site = 'https://indigenousnorthamerica.org/';
+const root = 'treaties/';
+const pageSize = 10;
+const collections = [
+  { key: '', label: 'Study Guides' },
+  { key: 'records', label: 'Treaty Records' },
+];
+const about = 'Read the agreements, meet the nations and communities involved, and follow how treaty relationships have changed over time.';
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
+  ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
+const absolute = route => new URL(route, site).href;
+const guidePath = slug => root + slug + '/';
+const recordPath = slug => root + 'records/' + slug + '/';
+const pathToRoot = route => '../'.repeat(route.split('/').length - 1);
+const listingPath = (group, n) => root + (group ? group + '/' : '') + (n === 1 ? '' : 'page/' + n + '/');
+
+function read(cwd, name) {
+  return JSON.parse(fs.readFileSync(path.join(cwd, 'data', name), 'utf8'));
+}
+
+export function createTreatyCollection(cwd, profiles) {
+  const names = read(cwd, 'treaty-records.json');
+  const records = new Set(names);
+  const bySlug = new Map(profiles.map(profile => [profile.slug, profile]));
+  if (records.size !== names.length || names.some(slug => !bySlug.has(slug))) {
+    throw Error('Duplicate or missing migrated treaty record');
+  }
+  const guides = read(cwd, 'treaty-guides.json');
+  const unique = new Set();
+  for (const guide of guides) {
+    if (unique.has(guide.slug) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(guide.slug) ||
+        ['page','records','index'].includes(guide.slug) || !guide.name || !guide.date ||
+        !guide.parties || !guide.region || !guide.summary || !guide.context || !guide.question ||
+        guide.sources.length < 2 || new Set(guide.sources.map(source => source.url)).size !== guide.sources.length ||
+        !guide.sources.every(source => source.title && new URL(source.url).protocol === 'https:') ||
+        guide.records.some(slug => !records.has(slug))) throw Error('Invalid treaty guide ' + guide.slug);
+    unique.add(guide.slug);
+  }
+  const collator = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
+  const overviewOrder = (a,b) => collator.compare(a.name,b.name);
+  return {records, bySlug, guides: guides.sort(overviewOrder), oldGuides:names.map(slug => bySlug.get(slug))};
+}
+
+function htmlPage(document, route, title, description, body, schema, prev, next) {
+  const base = pathToRoot(route);
+  const head = '<link rel="canonical" href="' + absolute(route) + '">' +
+    '<meta property="og:url" content="' + absolute(route) + '">' +
+    '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=1">' +
+    '<link rel="stylesheet" href="' + base + 'assets/treaties.css?v=1">' +
+    '<link rel="alternate" type="application/json" title="Treaties data" href="' + base + root + 'guides.json">' +
+    (prev ? '<link rel="prev" href="' + absolute(prev) + '">' : '') +
+    (next ? '<link rel="next" href="' + absolute(next) + '">' : '') +
+    '<script type="application/ld+json">' + JSON.stringify(schema).replaceAll('<','\\u003c') + '</script>';
+  return document(title, description, body, base, 'treaties').replace('</head>', () => head + '</head>');
+}
+
+function indexPage(document, group, page, items, totals) {
+  const route = listingPath(group.key, page);
+  const base = pathToRoot(route);
+  const pages = Math.ceil(items.length / pageSize);
+  const start = (page - 1) * pageSize;
+  const list = items.slice(start, start + pageSize);
+  const prev = page > 1 && listingPath(group.key, page - 1);
+  const next = page < pages && listingPath(group.key, page + 1);
+  const forRecords = group.key === 'records';
+  const itemPath = forRecords ? recordPath : guidePath;
+  const tabs = collections.map(cat => '<a href="' + base + listingPath(cat.key, 1) + '"' +
+    (cat.key === group.key ? ' aria-current="page"' : '') + '>' + cat.label + ' (' + totals[cat.key] + ')</a>').join('');
+  const cards = list.map(item => {
+    const url = base + itemPath(item.slug);
+    return '<article class="treaty-card" data-treaty-card><h2><a href="' + url + '">' + esc(item.name) + '</a></h2>' +
+      '<p class="treaty-meta">' + esc(forRecords ? item.region : item.date + ' · ' + item.region) + '</p>' +
+      '<p>' + esc(forRecords ? item.overview : item.summary) + '</p><div class="guide-links"><a href="' + url + '">' +
+      (forRecords ? 'Read record' : 'Read guide') + ' <span aria-hidden="true">→</span></a>' +
+      '<a href="' + url + '#sources">Sources</a></div></article>';
+  }).join('');
+  const pagesNav = '<nav class="treaty-pagination" aria-label="Treaty pages">' +
+    (prev ? '<a rel="prev" href="' + base + prev + '">Previous</a>' : '') +
+    '<span>Page ' + page + ' of ' + pages + '</span>' +
+    (next ? '<a rel="next" href="' + base + next + '">Next</a>' : '') + '</nav>';
+  const body = '<main id="main" class="wrap study-guides-page treaties-page">' +
+    '<section class="page-hero"><h1>Treaties</h1><p>' + about + '</p></section>' +
+    '<section class="prose guide-library" aria-label="' + group.label + '"><div class="treaty-controls">' +
+    '<nav class="treaty-pagination" aria-label="Treaty collections">' + tabs + '</nav>' +
+    '<p>Showing ' + (start + 1) + '–' + (start + list.length) + ' of ' + items.length + '</p></div>' +
+    cards + pagesNav + '</section></main>';
+  const schema = {'@context':'https://schema.org','@type':'CollectionPage',name:'Treaties',url:absolute(route),
+    mainEntity:{'@type':'ItemList',numberOfItems:list.length,itemListElement:list.map((item,index) =>
+      ({'@type':'ListItem',position:start+index+1,name:item.name,url:absolute(itemPath(item.slug))}))}};
+  const title = 'Treaties' + (forRecords ? ' · Treaty Records' : '') + (page === 1 ? '' : ' · Page ' + page);
+  return htmlPage(document,route,title,about,body,schema,prev,next);
+}
+
+function guidePage(document, guide, bySlug) {
+  const route = guidePath(guide.slug);
+  const base = pathToRoot(route);
+  const links = guide.sources.map((source,index) => '<li id="source-' + (index+1) + '"><a href="' + esc(source.url) + '">' +
+    esc(source.title) + '</a></li>').join('');
+  const records = guide.records.map(slug => '<li><a href="' + base + recordPath(slug) + '">' +
+    esc(bySlug.get(slug).name) + '</a></li>').join('');
+  const footnote = index => '<sup><a href="#source-' + index + '" aria-label="Source ' + index + '">[' + index + ']</a></sup>';
+  const body = '<main id="main" class="wrap study-guides-page treaties-page"><div class="breadcrumb"><a href="' + base +
+    root + '">Treaties</a><span>/</span><span>' + esc(guide.name) + '</span></div>' +
+    '<section class="page-hero"><h1>' + esc(guide.name) + '</h1><p>' + esc(guide.date + ' · ' + guide.region) + '</p></section>' +
+    '<article class="prose guide-library"><dl class="treaty-parties"><dt>Parties</dt><dd>' + esc(guide.parties) + '</dd></dl>' +
+    '<h2>What the Treaty Said</h2><p>' + esc(guide.summary) + ' ' + footnote(1) + '</p>' +
+    '<h2>Historical Context</h2><p>' + esc(guide.context) + ' ' + footnote(2) + '</p>' +
+    '<section class="treaty-question"><h2>Study Question</h2><p>' + esc(guide.question) + '</p></section>' +
+    (records ? '<section><h2>Related Atlas Records</h2><ul>' + records + '</ul></section>' : '') +
+    '<section id="sources"><h2>Sources</h2><ol>' + links + '</ol></section></article></main>';
+  const schema = {'@context':'https://schema.org','@type':'LearningResource',url:absolute(route),name:guide.name,
+    description:guide.summary,inLanguage:'en',learningResourceType:'Study guide',isAccessibleForFree:true,
+    isPartOf:{'@type':'CollectionPage',url:absolute(root),name:'Treaties'},text:[guide.summary,guide.context,guide.question].join('\n\n'),
+    citation:guide.sources.map(source=>({'@type':'CreativeWork',name:source.title,url:source.url}))};
+  return htmlPage(document,route,guide.name,guide.summary,body,schema);
+}
+
+function movedPage(html,slug) {
+  const oldBase = '../../';
+  const base = '../../../';
+  const moved = html.replaceAll(oldBase, base)
+    .replace(/href="\.\.\/([a-z0-9-]+\/(?:#[\w-]+)?)"/g, (_, route) => 'href="' + base + 'nations/' + route + '"');
+  return moved.replace(renderNavigation(base,'directory'), () => renderNavigation(base,'treaties'))
+    .replace('<a href="' + base + 'index.html#directory">The Directory</a>', '<a href="' + base + 'treaties/records/">Treaties</a>')
+    .replace('</head>', '<link rel="canonical" href="' + absolute(recordPath(slug)) + '"></head>');
+}
+
+export function treatyLegacyPage(html, slug) {
+  const launch = '<a href="../../' + recordPath(slug) + '">Find this record in Treaties</a>';
+  return html.replace('</head>', '<link rel="canonical" href="' + absolute(recordPath(slug)) + '"></head>')
+    .replace('<a href="../../index.html#directory">The Directory</a>', launch);
+}
+
+export function buildTreaties({collection,document,write,profilePage}) {
+  const {guides,oldGuides,bySlug} = collection;
+  const lists = {'':guides,records:oldGuides};
+  const totals = {'':guides.length,records:oldGuides.length};
+  for (const group of collections) {
+    const items = lists[group.key];
+    for (let page=1; page<=Math.ceil(items.length/pageSize); page++) {
+      write(listingPath(group.key,page)+'index.html',indexPage(document,group,page,items,totals));
+    }
+  }
+  for (const guide of guides) write(guidePath(guide.slug)+'index.html',guidePage(document,guide,bySlug));
+  for (const profile of oldGuides) write(recordPath(profile.slug)+'index.html',movedPage(profilePage(profile),profile.slug));
+  write(root+'guides.json',JSON.stringify({collection:absolute(root),pageSize,
+    guides:guides.map(guide=>({...guide,url:absolute(guidePath(guide.slug))})),
+    records:oldGuides.map(profile=>({name:profile.name,region:profile.region,url:absolute(recordPath(profile.slug)),
+      formerUrl:absolute('nations/'+profile.slug+'/')}))},null,2)+'\n');
+}

@@ -1,0 +1,18 @@
+.treaties-page .treaty-controls { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1.1rem; justify-content:space-between; margin-bottom:.5rem }
+.treaties-page .treaty-controls p { margin:0; color:#40584d }
+.treaties-page .treaty-pagination { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem }
+.treaties-page .treaty-pagination a { display:inline-flex; align-items:center; min-height:2.75rem; padding:.4rem .85rem; border:1px solid #617c70; border-radius:.32rem; background:#f8f3e7; color:#244e44; font-weight:650; text-decoration:none }
+.treaties-page .treaty-pagination a[aria-current] { background:#244e44; color:white }
+.treaties-page .treaty-pagination a:hover { background:#e3ecdc; color:#173a30 }
+.treaties-page a:focus-visible { outline:3px solid #20736c; outline-offset:3px }
+.treaties-page .treaty-card { border-bottom:1px solid var(--line); padding:1.3rem 0; overflow-wrap:anywhere }
+.treaties-page .treaty-card h2 { margin:0 0 .3rem }
+.treaties-page .treaty-card .treaty-meta { color:#40584d; margin:0 0 .55rem; font-size:.93rem }
+.treaties-page .treaty-card + .treaty-pagination { margin-top:1rem }
+.treaties-page .treaty-parties { margin:0 0 1.25rem }
+.treaties-page .treaty-parties dt { font-weight:700 }
+.treaties-page .treaty-parties dd { margin:0 }
+.treaties-page .treaty-question { margin:1.3rem 0; padding:1rem 1.15rem; background:#edf2e9; border-left:3px solid #426c59 }
+.treaties-page .treaty-question h2 { margin-top:0 }
+.treaties-page .treaty-question p { margin-bottom:0 }
+.treaties-page li { overflow-wrap:anywhere }
