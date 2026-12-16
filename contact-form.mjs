@@ -1,8 +1,8 @@
 const publicSite = 'https://indigenousnorthamerica.org';
 
-export function renderContactForm(formId) {
-  if (typeof formId !== 'string' || !/^[A-Za-z0-9_-]{16,128}$/.test(formId)) {
-    throw new Error('The contact form needs its public FormSubmit ID.');
+export function renderContactForm(recipient) {
+  if (typeof recipient !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9._+-]*@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+$/.test(recipient)) {
+    throw new Error('The contact form needs a valid recipient email address.');
   }
 
   return `
@@ -10,7 +10,7 @@ export function renderContactForm(formId) {
       <article class="contact-panel" aria-labelledby="contact-heading">
         <h1 id="contact-heading">Contact us</h1>
         <p>Have a question, see something we should fix, or know a source we should add? We’d love to hear from you.</p>
-        <form class="contact-form" method="post" action="https://formsubmit.co/${formId}">
+        <form class="contact-form" method="post" action="https://formsubmit.co/${recipient}">
           <input type="hidden" name="_subject" value="Indigenous North America contact">
           <input type="hidden" name="_next" value="${publicSite}/contact/thanks/">
           <input type="hidden" name="_url" value="${publicSite}/contact/">
