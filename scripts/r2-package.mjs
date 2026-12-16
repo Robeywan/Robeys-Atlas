@@ -1,5 +1,6 @@
 // Produce an isolated Pages artifact from the complete, recoverable dist/ tree.
 import assert from 'node:assert/strict';
+import { refreshNavigation } from '../site-navigation.mjs';
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve, sep } from 'node:path';
@@ -92,8 +93,9 @@ function walk(folder = '') {
     before += n;
     if (moved.has(name)) continue;
     mkdirSync(dirname(out), {recursive: true});
-    if (!local && /\.(html|json|js|css|svg|webmanifest)$/.test(name)) {
-      const content = rewrite(name, text(name));
+    if (name.endsWith('.html') || (!local && /\.(json|js|css|svg|webmanifest)$/.test(name))) {
+      const source = text(name);
+      const content = rewrite(name, name.endsWith('.html') ? refreshNavigation(source, name) : source);
       writeFileSync(out, content);
       after += Buffer.byteLength(content);
     } else {

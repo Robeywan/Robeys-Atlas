@@ -1,5 +1,6 @@
 // Validate the actual Pages folder, including embedded data, CSS and offline backups.
 import assert from 'node:assert/strict';
+import { refreshNavigation } from '../site-navigation.mjs';
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -35,7 +36,9 @@ function check(folder = '') {
     files.add(name);
     bytes += statSync(file).size;
     if (info.local) {
-      assert(readFileSync(file).equals(readFileSync(join(original, name))), name);
+      const source = readFileSync(join(original, name));
+      const expected = name.endsWith('.html') ? Buffer.from(refreshNavigation(source.toString('utf8'), name)) : source;
+      assert(readFileSync(file).equals(expected), name);
       continue;
     }
     if (!/\.(?:html|css|js|json|svg|webmanifest)$/.test(name)) continue;
