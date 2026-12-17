@@ -6284,7 +6284,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -6294,8 +6294,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "akateko",
@@ -6442,7 +6442,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 12
+      "substantiveInspectedSources": 16
     },
     {
       "slug": "akax-yaa-andagan-douglas-island",
@@ -6500,7 +6500,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -6510,8 +6510,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "akchin-himdak-eco-museum",
@@ -6523,6 +6523,53 @@
       "angle": 8,
       "composition": "fold",
       "images": [
+        {
+          "id": "az-akchin-2023",
+          "title": "Farming country near Ak-Chin and Maricopa",
+          "alt": "Circular and rectangular fields surround roads and buildings in the Santa Cruz Valley.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2023",
+          "scope": "Farmland in the Ak-Chin area provides context for the Community’s agricultural history. Land ownership is not shown. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_3311264_sw_12_030_20230917).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/az-akchin-2023.jpg",
+          "cardAsset": "assets/profile-visuals/az-akchin-2023-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "akchin-indian-community",
+            "akchin-himdak-eco-museum"
+          ],
+          "contextSources": [
+            {
+              "url": "https://itcaonline.com/member-tribes/ak-chin-indian-community/",
+              "title": "Ak-Chin Indian Community"
+            },
+            {
+              "url": "https://ak-chin.nsn.us/community%20administration/",
+              "title": "Community administration and the Him-Dak celebration"
+            }
+          ],
+          "reviewedAt": "2026-12-12",
+          "credit": "USDA NAIP via USGS · 2023 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2023 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 153474,
+              "sha256": "26fcd36f133eee16ca99d1175e2af5566976bcf8b7486120d2792512281e8b5f",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12482995,3894789.6666666665,-12471495,3902456.3333333335&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 28014,
+              "sha256": "f5e5773935a19cb2fd79780bb159b2009f4f41592f0d7efd966477e160a921ef",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12482995,3894789.6666666665,-12471495,3902456.3333333335&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        },
         {
           "id": "az-santac-2014",
           "title": "Santa Cruz River near Red Rock, Pinal County",
@@ -6570,18 +6617,18 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:309;--profile-angle:8deg;--profile-photo:url(\"../../assets/profile-visuals/az-santac-2014.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:309;--profile-angle:8deg;--profile-photo:url(\"../../assets/profile-visuals/az-akchin-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "akchin-indian-community",
@@ -6607,7 +6654,8 @@
           "cardAsset": "assets/profile-visuals/az-akchin-2023-card.jpg",
           "mediaType": "photograph",
           "profileSlugs": [
-            "akchin-indian-community"
+            "akchin-indian-community",
+            "akchin-himdak-eco-museum"
           ],
           "contextSources": [
             {
@@ -6638,20 +6686,39 @@
               "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-12482995,3894789.6666666665,-12471495,3902456.3333333335&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
             }
           }
+        },
+        {
+          "id": "d500-ak-chin-kitt-peak",
+          "title": "Ak-Chin Indian Community members at Kitt Peak, 2026",
+          "alt": "People seen from behind walk along a curving road toward white telescope buildings on a sunlit ridge.",
+          "creator": "NOIRLab/NSF/AURA",
+          "credit": "NOIRLab/NSF/AURA / Wikimedia Commons",
+          "date": "June 2026",
+          "scope": "Community members on a documented tour of Kitt Peak. The Atlas resized the photograph.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ak-Chin_Indian_Community_Kitt_Peak_Tour_(6V6A7834-CC).jpg",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "reviewedAt": "2026-12-16",
+          "mediaType": "photograph",
+          "asset": "assets/profile-visuals/d500-ak-chin-kitt-peak.jpg",
+          "profileSlugs": [
+            "akchin-indian-community"
+          ],
+          "contextSources": []
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:183;--profile-angle:-58deg;--profile-photo:url(\"../../assets/profile-visuals/az-akchin-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "akhiok-tribal-council",
@@ -6714,7 +6781,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -6724,8 +6791,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "akiachak-native-community",
@@ -6783,7 +6850,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -6793,8 +6860,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "akiak-native-community",
@@ -6852,7 +6919,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -6862,8 +6929,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "aklavik",
@@ -6922,7 +6989,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -6932,8 +6999,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "akokisa",
@@ -6995,7 +7062,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7005,8 +7072,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "akta-lakota-museum-and-cultural-center",
@@ -7061,7 +7128,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7071,8 +7138,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "akua-yala",
@@ -7142,7 +7209,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7152,8 +7219,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "akulivik",
@@ -7207,7 +7274,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7217,8 +7284,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "akunnaaq",
@@ -7272,7 +7339,7 @@
           "date": "2014"
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7282,8 +7349,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "akutan",
@@ -7339,20 +7406,39 @@
               "sha256": "10defdcab96492556c45790f387c9e3946e954d6a7b2227056a5f06766785f22"
             }
           }
+        },
+        {
+          "id": "d500-akutan-chapel-1990",
+          "title": "St. Alexander Nevsky Chapel, Akutan",
+          "alt": "A white clapboard chapel with a green roof and small cupola stands in a field below a green hillside.",
+          "creator": "Jet Lowe, Historic American Buildings Survey, Library of Congress",
+          "credit": "Jet Lowe, Historic American Buildings Survey, Library of Congress / Wikimedia Commons",
+          "date": "1990",
+          "scope": "The historic survey provides exterior views of the chapel built in 1918 as recorded by the regional tribal association.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Alexander_Nevsky_Russian_Orthodox_Church,_Akutan,_Alaska.jpg",
+          "rightsLabel": "U.S. government work, public domain",
+          "rightsUrl": "https://www.loc.gov/rr/print/res/114_habs.html",
+          "reviewedAt": "2026-12-16",
+          "mediaType": "photograph",
+          "asset": "assets/profile-visuals/d500-akutan-chapel-1990.jpg",
+          "profileSlugs": [
+            "akutan"
+          ],
+          "contextSources": []
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:99;--profile-angle:27deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-akutan-credited-place-photo.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "akwe-kon-cornell-university",
@@ -7410,7 +7496,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7420,8 +7506,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "akwesasne-and-the-saint-lawrence",
@@ -7483,20 +7569,40 @@
               "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
             }
           }
+        },
+        {
+          "id": "d500-akwesasne-north-channel-2014",
+          "title": "North Channel Bridge between Cornwall and Akwesasne, 2014",
+          "alt": "Two structures span a wooded river bank and the Saint Lawrence, seen from beside the water during the bridge transition.",
+          "creator": "Wikipatr",
+          "credit": "Wikipatr / Wikimedia Commons",
+          "date": "June 14, 2014",
+          "scope": "A dated photograph showing the new North Channel Bridge below the older structure during the crossing’s transition. The Atlas resized the photograph under the same license.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornwall_Ontario_New_Bridge.JPG",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "reviewedAt": "2026-12-16",
+          "mediaType": "photograph",
+          "asset": "assets/profile-visuals/d500-akwesasne-north-channel-2014.jpg",
+          "profileSlugs": [
+            "akwesasne-and-the-saint-lawrence",
+            "akwesasne-mohawk-land-claim"
+          ],
+          "contextSources": []
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:157;--profile-angle:49deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "akwesasne-boys-girls-club",
@@ -7554,7 +7660,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7564,8 +7670,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "akwesasne-cultural-center",
@@ -7619,7 +7725,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7629,8 +7735,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "akwesasne-freedom-school",
@@ -7689,7 +7795,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7699,8 +7805,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "akwesasne-mohawk-land-claim",
@@ -7762,20 +7868,40 @@
               "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/T/WQ/2025/9/S2B_18TWQ_20250916_0_L2A/TCI.tif"
             }
           }
+        },
+        {
+          "id": "d500-akwesasne-north-channel-2014",
+          "title": "North Channel Bridge between Cornwall and Akwesasne, 2014",
+          "alt": "Two structures span a wooded river bank and the Saint Lawrence, seen from beside the water during the bridge transition.",
+          "creator": "Wikipatr",
+          "credit": "Wikipatr / Wikimedia Commons",
+          "date": "June 14, 2014",
+          "scope": "A dated photograph showing the new North Channel Bridge below the older structure during the crossing’s transition. The Atlas resized the photograph under the same license.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornwall_Ontario_New_Bridge.JPG",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "reviewedAt": "2026-12-16",
+          "mediaType": "photograph",
+          "asset": "assets/profile-visuals/d500-akwesasne-north-channel-2014.jpg",
+          "profileSlugs": [
+            "akwesasne-and-the-saint-lawrence",
+            "akwesasne-mohawk-land-claim"
+          ],
+          "contextSources": []
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:198;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/nyx-akwesasne-and-the-saint-lawrence-sentinel-2025-09-16.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "akwesasne-seed-hub",
@@ -7834,7 +7960,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -7844,8 +7970,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "ala-kahakai-and-hawaiian-trails",
@@ -7906,20 +8032,39 @@
               "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/HH/2025/9/S2C_4QHH_20250901_0_L2A/TCI.tif"
             }
           }
+        },
+        {
+          "id": "d500-ala-kahakai-corridor-nps",
+          "title": "National Park Service map of the Ala Kahakai designated corridor",
+          "alt": "A relief map of Hawaiʻi Island with a red route from ʻUpolu Point along the western and southern coasts into Puna.",
+          "creator": "National Park Service",
+          "credit": "National Park Service / Wikimedia Commons",
+          "date": "2000, as catalogued",
+          "scope": "Shows the designated corridor at island scale. Conditions and access for individual trail segments are published separately.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ala_Kahakai_map.jpg",
+          "rightsLabel": "U.S. government work, public domain",
+          "rightsUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "reviewedAt": "2026-12-16",
+          "mediaType": "map",
+          "asset": "assets/profile-visuals/d500-ala-kahakai-corridor-nps.jpg",
+          "profileSlugs": [
+            "ala-kahakai-and-hawaiian-trails"
+          ],
+          "contextSources": []
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:333;--profile-angle:61deg;--profile-photo:url(\"../../assets/profile-visuals/hix-ala-kahakai-and-hawaiian-trails-sentinel-2025-09-01.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "alabama",
