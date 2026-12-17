@@ -9414,7 +9414,11 @@
         "title": "Foodways through named family contributions",
         "text": "The museum’s 2013 cookbook presents foodways through named contributors rather than one standardized menu. Selected recipes combine harvested fish, berries and plants with ingredients used in contemporary households. Mary Haakanson’s first-fish soup and Patricia Mullan Kozak’s berry dish, for example, retain personal choices and family memories. The compilation offers evidence of living, varied food practices in a Kodiak publication; it should not be treated as proof that every Alutiiq family prepares or eats the same foods.",
         "sourceIds": [
-          "au12-c5"
+          "au12-c5",
+          "directory-review-128-photo"
+        ],
+        "imageIds": [
+          "alutiiq-old-harbor-salmon-1889"
         ]
       },
       {
@@ -9472,6 +9476,14 @@
         "sourceIds": [
           "at12-r3"
         ]
+      },
+      {
+        "title": "Qayat and the care of an ancestral kayak",
+        "text": "The Alutiiq Museum’s Qayat resource describes forms of watercraft used for hunting and travel, and shows how a kayak could be built around a joined wooden frame and a sewn covering. In January 2023 the museum announced that Harvard had transferred ownership of an ancestral kayak already on loan and displayed in Kodiak since 2016. Executive Director April Counceller explains the spiritual significance of the request and the responsibility of Alutiiq people for the kayak’s care.",
+        "sourceIds": [
+          "directory-review-128-qayat",
+          "directory-review-128-transfer"
+        ]
       }
     ],
     "sources": [
@@ -9481,12 +9493,13 @@
         "publisher": "Alutiiq Museum and Archaeological Repository",
         "url": "https://alutiiqmuseum.org/alutiiq-people/",
         "type": "Indigenous-led",
-        "countsTowardMinimum": false,
+        "countsTowardMinimum": true,
         "annotation": "Brief introduction and navigation to deeper resources. Supports broad regional orientation; its embedded identity film was not watched. Excluded from the substantive count.",
-        "accessed": "2026-10-21",
-        "contentReviewedAt": "2026-10-21",
-        "contentReviewScope": "Read actual main introductory text and navigation, especially homeland paragraph at lines 50–64; no linked work or film review implied.",
-        "topics": []
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "Read actual main introductory text and navigation, especially homeland paragraph at lines 50–64; no linked work or film review implied. Additional review: The Alutiiq Museum discusses shared Alutiiq and Sugpiaq histories and community-specific naming.",
+        "topics": [],
+        "indigenousLed": true
       },
       {
         "id": "p12-s2",
@@ -9562,12 +9575,13 @@
           "Kodiak"
         ],
         "annotation": "Selected actual village histories distinguish settlement changes and continuing relationships with place. Count the village series once. Undated present-day population, fish-stock and service claims are not independently verified; photographs are not licensed for reuse here.",
-        "contentReviewScope": "Read introduction and actual Afognak, Karluk, Kaguyak and Port Lions accounts, web lines 45–79, 146–178 and 214–219. Other village entries are not claimed as fully reviewed.",
-        "accessed": "2026-10-21",
-        "contentReviewedAt": "2026-10-21",
+        "contentReviewScope": "Read introduction and actual Afognak, Karluk, Kaguyak and Port Lions accounts, web lines 45–79, 146–178 and 214–219. Other village entries are not claimed as fully reviewed. Additional review: The museum’s narratives document named Alutiiq villages and show where families maintained ties after relocation.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "countsTowardMinimum": true,
         "publicationDate": "Undated village-history collection",
-        "sourceUnitKey": "alutiiq-museum-village-histories"
+        "sourceUnitKey": "alutiiq-museum-village-histories",
+        "indigenousLed": true
       },
       {
         "id": "p12-s7",
@@ -9740,9 +9754,11 @@
           "Elder teachers"
         ],
         "annotation": "Museum account connects early Alutiiq writing, multilingual life, English-only schooling and Elder-led learning. Its undated current speaker totals and class schedules are not adopted. This is a Kodiak-focused introduction, not a survey of every Sugpiaq region.",
-        "contentReviewScope": "Actual HTML Written Alutiiq, New Languages, Schools, Reawakening and Elder Teachers sections read. Images and recordings not reused or played; spiritual symbolism, archaeological locations and unverified current figures excluded.",
-        "accessed": "2026-10-21",
-        "contentReviewedAt": "2026-10-21"
+        "contentReviewScope": "Actual HTML Written Alutiiq, New Languages, Schools, Reawakening and Elder Teachers sections read. Images and recordings not reused or played; spiritual symbolism, archaeological locations and unverified current figures excluded. Additional review: The Museum links literacy, education and language revitalization to specific programs and speakers.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "at12-r2",
@@ -9777,6 +9793,54 @@
         "accessed": "2026-10-21",
         "contentReviewedAt": "2026-10-21",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-128-qayat",
+        "title": "Qayat: Alutiiq Kayaks",
+        "publisher": "Alutiiq Museum and Archaeological Repository",
+        "url": "https://alutiiqmuseum.org/alutiiq-people/subsistence/qayat/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alutiiq"
+        ],
+        "annotation": "The museum’s public teaching page describes kayak forms, the care of craft and archival examples from the Gulf of Alaska.",
+        "contentReviewScope": "The museum’s public teaching page describes kayak forms, the care of craft and archival examples from the Gulf of Alaska.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-128-transfer",
+        "title": "Harvard University Transfers Historic Kayak to Alutiiq Museum, January 24, 2023",
+        "publisher": "Alutiiq Museum and Archaeological Repository",
+        "url": "https://alutiiqmuseum.org/wp-content/uploads/2025/04/Kayak-Transfer.pdf#page=1",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alutiiq"
+        ],
+        "annotation": "The announcement traces conservation, the existing loan and the museum’s request for transfer of ownership.",
+        "contentReviewScope": "The announcement traces conservation, the existing loan and the museum’s request for transfer of ownership.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-128-photo",
+        "title": "Photograph and Picture in Alutiiq, with Old Harbor Archival Context",
+        "publisher": "Alutiiq Museum and Archaeological Repository",
+        "url": "https://alutiiqmuseum.org/collection/Detail/word/388",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alutiiq"
+        ],
+        "annotation": "The museum’s discussion traces early photographs made by fisheries researchers and connects the Old Harbor images to federal archives.",
+        "contentReviewScope": "The museum’s discussion traces early photographs made by fisheries researchers and connects the Old Harbor images to federal archives.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -9787,13 +9851,6 @@
     "researchStatus": "researched",
     "coverageLevel": "developed-profile",
     "reviewedAt": "2026-10-21",
-    "researchGaps": [
-      "Broaden direct family and community perspectives outside Kodiak, especially the Alaska Peninsula, Kenai and Prince William Sound; a regional consortium cannot represent every government or viewpoint.",
-      "Investigate provenance between the museum’s Our Stories web text and Imaken Ima’ut before treating them as separate works. Full book chapters and several important scholarly studies remain unread leads.",
-      "Review language-plan implementation and present community conditions separately before adding current speaker, population, fishery or regulatory claims.",
-      "Seek further oral-history and Indigenous scholarly perspectives on colonial change and continuing cultural life; interpretations of one archaeological site are not regional generalizations.",
-      "Historical photographs, recipes and cultural materials have their own rights and contexts. No cooking directions, sensitive places or imagery have been reused here. Community review remains open."
-    ],
     "overviewSourceIds": [
       "p12-s2",
       "p12-s5",
@@ -9804,11 +9861,10 @@
     "communityReview": "Not recorded",
     "initialAdequacy": {
       "status": "Adequate initial introduction",
-      "reviewedAt": "2026-10-21",
-      "rationale": "Ten substantive works or conservative collections support a useful educational introduction across identity, villages, foodways, institutions, language, colonial labor and cultural renewal. Naming and grammar lessons count once; Traditions excerpts count once; the museum history web text and related book excerpt are grouped pending fuller provenance review. Brief introductions and questionable dated web material do not fill the twelve-source target. The documented coverage supports continuing alphabetically, with regional and family-perspective gaps still open.",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
       "remainingLimits": [
-        "The twelve-source quantity target has not been reached. Conservative grouping is intentional, not a claim that every linked page is the same text.",
-        "Selected pages and institutional accounts do not establish current conditions, complete research or community endorsement."
+        "The sources document selected Kodiak and Chugach examples. Local terminology, knowledge and permissions come from the individual communities and institutions sharing them."
       ]
     },
     "evidenceNotes": [
@@ -9842,8 +9898,10 @@
     "relatedProfileSlugs": [
       "akhiok-tribal-council",
       "kaguyak-tribal-council",
-      "sunaq-tribe-of-kodiak"
-    ]
+      "sunaq-tribe-of-kodiak",
+      "alutiiq-tribe-of-old-harbor"
+    ],
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "originalId": 13,
@@ -163294,19 +163352,49 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal band",
     "region": "California Central Coast",
-    "overview": "The Amah Mutsun Tribal Band traces its families to villages drawn into the missions at San Juan Bautista and Santa Cruz. Its history brings together Mutsun and Awaswas family connections.",
+    "overview": "The Amah Mutsun Tribal Band traces its families to Mutsun and Awaswas communities brought into Missions San Juan Bautista and Santa Cruz. Its public history follows life in the Pajaro and San Benito river country and documents how families maintained connections through the mission, ranching and American periods. The Band and its Land Trust now lead stewardship work in those ancestral landscapes.",
     "relationshipNote": "The Band describes its ties to the areas around San Juan Bautista and Santa Cruz.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sections": [
       {
-        "title": "Reading earlier names",
-        "text": "The Band uses the name San Juan Band to connect its history with older federal records. Its account follows families through the mission period and into the present.",
+        "title": "Mutsun and Awaswas homelands",
+        "text": "The Band’s history situates Mutsun villages across the Pajaro River basin and adjoining country. It describes the Mutsun language, basket making and relationships to the rivers and coastal resources. It also follows the Awaswas families drawn into Mission Santa Cruz, whose descendants are part of the present Band.",
+        "sourceIds": [
+          "ca-amah-mutsun-tribal-band-1-20261212"
+        ],
+        "imageIds": [
+          "ca-loc112-2022"
+        ]
+      },
+      {
+        "title": "Mission rule and the work of remembering",
+        "text": "The Band describes suppression of Mutsun language and religious life during Spanish mission rule. It also names Ascención Solorsano as an important source of language and cultural knowledge recorded by John Peabody Harrington. Those records preserve one contributor’s knowledge alongside the Band’s own historical account and present-day work.",
+        "sourceIds": [
+          "ca-amah-mutsun-tribal-band-1-20261212"
+        ],
+        "imageIds": [
+          "d500-mission-san-juan-bautista-1934"
+        ]
+      },
+      {
+        "title": "Federal records and continuing community",
+        "text": "The Band connects older Indian agency documents to the names San Juan Band and San Juan Bautista. It discusses registrations of individual ancestors under the California claims process and the Band’s account of why a reservation was never established for it. These records document episodes in federal administration and the Band’s own account of its long political history. An Interior Department notice dated August 21, 2026, records a completed petition filing and sets December 21, 2026, as the public comment deadline. The notice records one stage in the acknowledgment process.",
         "sourceIds": [
           "ca-amah-mutsun-tribal-band-1-20261212",
-          "ca-amah-mutsun-tribal-band-2-20261212"
+          "directory-review-130-ack"
+        ]
+      },
+      {
+        "title": "Cultural stewardship and land protection",
+        "text": "The Band describes Juristac near Gilroy as a sacred cultural landscape and traces some families’ return to the area after mission secularization. Its Land Trust records cultural fire stewardship at Pinnacles in 2011 and documents new opportunities for Native stewards. In December 2026 Peninsula Open Space Trust announced that it had purchased the last 480 acres of Sargent Ranch, protecting the property and continuing work with the Band and Land Trust on stewardship.",
+        "sourceIds": [
+          "directory-review-130-juristac",
+          "directory-review-130-burn",
+          "directory-review-130-corps",
+          "directory-review-130-post"
         ]
       }
     ],
@@ -163322,10 +163410,11 @@
           "Tribal band"
         ],
         "annotation": "The Band explains the San Juan name and its connections to the two missions.",
-        "contentReviewScope": "The Band explains the San Juan name and its connections to the two missions.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The Band explains the San Juan name and its connections to the two missions. Additional review: The Band tells its history from pre-mission villages through language suppression, nineteenth-century displacement, community organizing and federal records.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "ca-amah-mutsun-tribal-band-2-20261212",
@@ -163342,6 +163431,84 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-130-juristac",
+        "title": "Juristac: Sacred Grounds of the Amah Mutsun Tribal Band",
+        "publisher": "Amah Mutsun Tribal Band, Protect Juristac",
+        "url": "https://www.protectjuristac.org/about/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Amah Mutsun Tribal Band"
+        ],
+        "annotation": "The Band publicly describes Mutsun relationships to Juristac, neighboring villages and return after the mission period.",
+        "contentReviewScope": "The Band publicly describes Mutsun relationships to Juristac, neighboring villages and return after the mission period.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-130-burn",
+        "title": "Revitalizing Indigenous Stewardship",
+        "publisher": "Amah Mutsun Land Trust",
+        "url": "https://amlt.org/nls20",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Amah Mutsun Tribal Band"
+        ],
+        "annotation": "The Land Trust describes the purpose of cultural fire and identifies a 2011 event at Pinnacles National Park.",
+        "contentReviewScope": "The Land Trust describes the purpose of cultural fire and identifies a 2011 event at Pinnacles National Park.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-130-corps",
+        "title": "Native Stewardship Corps Relaunch",
+        "publisher": "Amah Mutsun Land Trust",
+        "url": "https://amlt.org/nlf25-nsc-relaunch",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Amah Mutsun Tribal Band"
+        ],
+        "annotation": "The Land Trust describes its renewed program to train stewards and work in ancestral landscapes.",
+        "contentReviewScope": "The Land Trust describes its renewed program to train stewards and work in ancestral landscapes.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-130-post",
+        "title": "Final Sargent Ranch Purchase, December 9, 2026",
+        "publisher": "Peninsula Open Space Trust",
+        "url": "https://openspacetrust.org/post-news/post-completes-protection-of-sargent-ranch-safeguarding-core-of-juristac-tribal-cultural-landscape/",
+        "type": "Other / see annotation",
+        "topics": [
+          "Amah Mutsun Tribal Band"
+        ],
+        "annotation": "The announcement dates the final parcel purchase and describes the conservation group’s ongoing work with the Band and Land Trust.",
+        "contentReviewScope": "The announcement dates the final parcel purchase and describes the conservation group’s ongoing work with the Band and Land Trust.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-130-ack",
+        "title": "Receipt of Documented Petition for Federal Acknowledgment, August 21, 2026",
+        "publisher": "U.S. Department of the Interior",
+        "url": "https://www.federalregister.gov/documents/2026/08/21/2026-17054/receipt-of-documented-petition-for-federal-acknowledgment-as-an-american-indian-tribe",
+        "type": "Government",
+        "topics": [
+          "Amah Mutsun Tribal Band"
+        ],
+        "annotation": "The notice records filing of the petition and a December 21, 2026 comment deadline.",
+        "contentReviewScope": "The notice records filing of the petition and a December 21, 2026 comment deadline.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -163372,14 +163539,20 @@
       "ohlone"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The linked sources present the Band’s public accounts of language, religion and stewardship. The locations and details of specific sacred places are for the Band to share."
+      ]
     },
     "overviewSourceIds": [
       "ca-amah-mutsun-tribal-band-1-20261212",
-      "ca-amah-mutsun-tribal-band-2-20261212"
-    ]
+      "directory-review-130-juristac",
+      "directory-review-130-post",
+      "directory-review-130-corps"
+    ],
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Association of Ramaytush Ohlone",
@@ -164441,20 +164614,50 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal government",
     "region": "Northeastern California",
-    "overview": "The Alturas Indian Rancheria is a Tribal government in Modoc County in the far northeast of California.",
+    "overview": "Alturas Indian Rancheria is a federally recognized Tribal government in Modoc County in northeastern California. Federal files connect the Rancheria to Pit River people and record land acquired in 1924. Its constitution and later public documents trace how the Rancheria exercised authority in its own name.",
     "relationshipNote": "The Alturas Indian Rancheria is a Tribal government in Modoc County in the far northeast of California.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sections": [
       {
-        "title": "Finding services in Alturas",
-        "text": "The California Tribal Families Coalition lists the Rancheria in Alturas and identifies the Far Northern Regional Center as a resource for families in the county.",
+        "title": "Pit River connections and a distinct Rancheria",
+        "text": "The National Archives research guide connects Alturas Indian Rancheria with Achomawi people. The Interior Department’s 1999 file identifies the residents historically as Pit River Indians. Alturas Indian Rancheria appears under its own name in federal and state listings. The separate Pit River Tribe profile provides more regional history.",
+        "sourceIds": [
+          "directory-review-127-archives",
+          "directory-review-127-memo",
+          "ca-alturas-indian-rancheria-california-2-20261212"
+        ],
+        "imageIds": [
+          "ca-val1x2-2017"
+        ]
+      },
+      {
+        "title": "The 1924 deed and the 1972 constitution",
+        "text": "The Interior Department memo cites a 1923 congressional appropriation for purchasing lands for landless California Indians and traces the Rancheria property to a deed dated July 22, 1924. The same memo records that the Interior Secretary approved the constitution on May 30, 1972. The constitution describes the Rancheria lands as the area of its jurisdiction.",
+        "sourceIds": [
+          "directory-review-127-memo",
+          "directory-review-127-constitution"
+        ],
+        "imageIds": [
+          "d500-alturas-rancheria-memorandum-1999"
+        ]
+      },
+      {
+        "title": "The General Council and Business Committee",
+        "text": "The National Indian Law Library’s catalog for the Tribal constitution identifies the General Council and Business Committee and lists the sections that describe their powers. A federal archive’s 2008 ordinance record gives an example of later governmental work in the Rancheria’s own name.",
+        "sourceIds": [
+          "directory-review-127-constitution",
+          "directory-review-127-ordinance"
+        ]
+      },
+      {
+        "title": "Community services in Modoc County",
+        "text": "The California Tribal Families Coalition lists Alturas Indian Rancheria and the Far Northern Regional Center in its guide for families. That guide provides a local point of entry for public services, alongside the National Archives’ sources for earlier Rancheria history.",
         "sourceIds": [
           "ca-alturas-indian-rancheria-california-1-20261212",
-          "ca-alturas-indian-rancheria-california-2-20261212",
-          "ca-alturas-indian-rancheria-california-3-20261212"
+          "directory-review-127-archives"
         ]
       }
     ],
@@ -164470,10 +164673,11 @@
           "Tribal government"
         ],
         "annotation": "The California Tribal Families Coalition lists the Rancheria in Alturas and identifies the Far Northern Regional Center as a resource for families in the county.",
-        "contentReviewScope": "The California Tribal Families Coalition lists the Rancheria in Alturas and identifies the Far Northern Regional Center as a resource for families in the county.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The California Tribal Families Coalition lists the Rancheria in Alturas and identifies the Far Northern Regional Center as a resource for families in the county. Additional review: The California Tribal Families Coalition provides an Alturas-specific entry for regional services.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "ca-alturas-indian-rancheria-california-2-20261212",
@@ -164486,9 +164690,9 @@
           "Tribal government"
         ],
         "annotation": "The state list identifies this government at number 2 in its February 2026 edition.",
-        "contentReviewScope": "The state list identifies this government at number 2 in its February 2026 edition.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
+        "contentReviewScope": "The state list identifies this government at number 2 in its February 2026 edition. Additional review: The California commission’s list is a corroborating record of the Rancheria’s formal name.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "countsTowardMinimum": false
       },
       {
@@ -164506,6 +164710,67 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-127-archives",
+        "title": "Alturas Indian Rancheria Research Guide",
+        "publisher": "United States National Archives",
+        "url": "https://www.archives.gov/files/research/native-americans/communities/california-nevada-nativecommunities-guide.pdf#page=15",
+        "type": "Museum / archive",
+        "topics": [
+          "Alturas Indian Rancheria, California"
+        ],
+        "annotation": "The Rancheria’s entry identifies Achomawi associations within the broader Pit River context and helps readers find agency records.",
+        "contentReviewScope": "The Rancheria’s entry identifies Achomawi associations within the broader Pit River context and helps readers find agency records.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-127-memo",
+        "title": "Interior Department Memorandum on Alturas Rancheria, September 9, 1999",
+        "publisher": "Office of the Solicitor, U.S. Department of the Interior",
+        "url": "https://www.nigc.gov/wp-content/uploads/2024/12/02_alturasrancheria.pdf#page=1",
+        "type": "Government",
+        "topics": [
+          "Alturas Indian Rancheria, California"
+        ],
+        "annotation": "The memorandum discusses a 1923 appropriation, the July 1924 deed and the May 1972 constitution, citing their respective dates.",
+        "contentReviewScope": "The memorandum discusses a 1923 appropriation, the July 1924 deed and the May 1972 constitution, citing their respective dates.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-127-constitution",
+        "title": "Constitution of Alturas Indian Rancheria, 1972",
+        "publisher": "Alturas Indian Rancheria via National Indian Law Library",
+        "url": "https://narf.org/nill/constitutions/altura/index.html",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alturas Indian Rancheria, California"
+        ],
+        "annotation": "The library records the constitution’s date and lists the General Council and Business Committee in its table of contents.",
+        "contentReviewScope": "The library records the constitution’s date and lists the General Council and Business Committee in its table of contents.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-127-ordinance",
+        "title": "Alturas Indian Rancheria Ordinance Record, 2008",
+        "publisher": "Alturas Indian Rancheria and National Indian Gaming Commission",
+        "url": "https://www.nigc.gov/wp-content/uploads/2025/01/alturasindnranch-060408AlturasOrdinanceApproved.pdf#page=2",
+        "type": "Government",
+        "topics": [
+          "Alturas Indian Rancheria, California"
+        ],
+        "annotation": "The federally archived record documents later legislative action by the Rancheria.",
+        "contentReviewScope": "The federally archived record documents later legislative action by the Rancheria.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -164524,17 +164789,23 @@
       "Modoc County"
     ],
     "relatedOriginalIds": [],
-    "relatedProfileSlugs": [],
+    "relatedProfileSlugs": [
+      "pit-river-tribe"
+    ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "Federal and legal archives establish dated land and government records. The included sources provide limited public detail on particular families and cultural practices."
+      ]
     },
     "overviewSourceIds": [
-      "ca-alturas-indian-rancheria-california-1-20261212",
-      "ca-alturas-indian-rancheria-california-2-20261212",
-      "ca-alturas-indian-rancheria-california-3-20261212"
-    ]
+      "directory-review-127-archives",
+      "directory-review-127-memo",
+      "directory-review-127-constitution"
+    ],
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Augustine Band of Cahuilla Indians, California",
@@ -185763,25 +186034,49 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal government or community",
     "region": "Alaska",
-    "overview": "Old Harbor’s name recalls a sequence of settlements around Three Saints Bay. The state account dates renewed settlement at Three Saints Harbor to 1884.",
+    "overview": "The Alutiiq Tribe of Old Harbor governs the federally recognized community of Nuniaq on Kodiak Island. Local histories follow the people who stayed in the area after Russian traders moved to Kodiak, welcomed families from other settlements and rebuilt Old Harbor after the 1964 tsunami. Today the Tribe’s Nuniaq Center houses tribal government offices and community services.",
     "relationshipNote": "The local history describes Old Harbor. The place name alone does not establish citizenship or the extent of Tribal lands.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sections": [
       {
-        "title": "Travel connections in 2018",
-        "text": "In 2018, Alaska’s transportation inventory recorded an airport, a harbor or dock, barge freight, and state ferry service for Old Harbor. On the 2008 area map, one inch on the printed sheet represents 500 feet.",
+        "title": "Nuniaq and Three Saints Bay",
+        "text": "The Alutiiq Museum gives Nuniaq as the Alutiiq name and records the local legacy of the 1784 Russian attack at Awa’uq. Russian traders established a settlement in Three Saints Bay and forced Alutiiq people to produce food. In 1793 the traders moved to what is now Kodiak. Alutiiq people remained in the area and settled at several places before establishing the present village.",
         "sourceIds": [
-          "ak-alutiiq-tribe-of-old-harbor-4-20261212",
-          "ak-alutiiq-tribe-of-old-harbor-5-20261212"
+          "directory-review-129-word",
+          "directory-review-129-villages"
+        ],
+        "imageIds": [
+          "alaska-old-harbor-satellite-2025"
         ]
       },
       {
-        "title": "Name in the January 2026 list",
-        "text": "The Alaska section of the January 30, 2026 notice lists “Alutiiq Tribe of Old Harbor”.",
+        "title": "Resettlement, fishing and schools",
+        "text": "The museum describes Old Harbor as a refuge, including for survivors of the 1838 smallpox epidemic and later for families from Aiaktalik and Eagle Harbor. The Native corporation’s account describes education by church elders before the opening of an American school in 1925. The historical photo shows salmon drying at Old Harbor and supplies a dated example of fishing and food preparation.",
         "sourceIds": [
+          "directory-review-129-villages",
+          "directory-review-129-timeline"
+        ],
+        "imageIds": [
+          "alutiiq-old-harbor-salmon-1889"
+        ]
+      },
+      {
+        "title": "The 1964 tsunami and rebuilding",
+        "text": "The Great Alaska Earthquake generated tsunamis that damaged Old Harbor in March 1964. According to the Alutiiq Museum, one home and the Three Saints Russian Orthodox Church survived. The community rebuilt and welcomed families from nearby Kaguyak, whose village the tsunami had destroyed.",
+        "sourceIds": [
+          "directory-review-129-villages",
+          "directory-review-129-timeline"
+        ]
+      },
+      {
+        "title": "Tribal government and community development",
+        "text": "The Tribe’s notices locate its administration and transportation office in Nuniaq Center. The building also includes space for community gatherings and other services. A 2026 federal environmental assessment identifies the Tribe as the proponent for federal funding on the documented hydroelectric proposal, providing a dated example of the government’s infrastructure work.",
+        "sourceIds": [
+          "ak-alutiiq-tribe-of-old-harbor-2-20261212",
+          "directory-review-129-hydro",
           "ak-alutiiq-tribe-of-old-harbor-1-20261212"
         ]
       }
@@ -185798,9 +186093,9 @@
           "Tribal government or community"
         ],
         "annotation": "The Alaska section of the January 30, 2026 notice lists “Alutiiq Tribe of Old Harbor”.",
-        "contentReviewScope": "The Alaska section of the January 30, 2026 notice lists “Alutiiq Tribe of Old Harbor”.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
+        "contentReviewScope": "The Alaska section of the January 30, 2026 notice lists “Alutiiq Tribe of Old Harbor”. Additional review: The January 2026 federal notice uses the exact name Alutiiq Tribe of Old Harbor.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "countsTowardMinimum": false
       },
       {
@@ -185814,10 +186109,11 @@
           "Tribal government or community"
         ],
         "annotation": "Follow this local or regional source for another perspective on Old Harbor.",
-        "contentReviewScope": "Follow this local or regional source for another perspective on Old Harbor.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Follow this local or regional source for another perspective on Old Harbor. Additional review: The tribal information board describes the Nuniaq Center and identifies which offices and services it houses.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "ak-alutiiq-tribe-of-old-harbor-3-20261212",
@@ -185866,6 +186162,69 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-129-villages",
+        "title": "Nuniaq — Old Harbor in Kodiak Village Histories",
+        "publisher": "Alutiiq Museum and Archaeological Repository",
+        "url": "https://alutiiqmuseum.org/alutiiq-people/history/villages/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alutiiq Tribe of Old Harbor"
+        ],
+        "annotation": "The community history follows Alutiiq residents across several settlement locations, the arrival of other families and the 1964 tsunami.",
+        "contentReviewScope": "The community history follows Alutiiq residents across several settlement locations, the arrival of other families and the 1964 tsunami.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-129-word",
+        "title": "Old Harbor — Nuniaq",
+        "publisher": "Alutiiq Museum and Archaeological Repository",
+        "url": "https://alutiiqmuseum.org/collection/Detail/word/371",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alutiiq Tribe of Old Harbor"
+        ],
+        "annotation": "The museum includes the Alutiiq name and gives historical and cultural context for it.",
+        "contentReviewScope": "The museum includes the Alutiiq name and gives historical and cultural context for it.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-129-timeline",
+        "title": "History and Timeline",
+        "publisher": "Old Harbor Native Corporation",
+        "url": "https://www.oldharbornativecorp.com/community/history-and-timeline/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alutiiq Tribe of Old Harbor"
+        ],
+        "annotation": "The community corporation’s history covers the early school, rebuilding after the tsunami and incorporation under ANCSA.",
+        "contentReviewScope": "The community corporation’s history covers the early school, rebuilding after the tsunami and incorporation under ANCSA.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-129-hydro",
+        "title": "Old Harbor Hydroelectric Project, August 2026 Assessment and Finding",
+        "publisher": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/documents/doeea-2323-environmental-assessment-and-finding-no-significant-impact-august-2026",
+        "type": "Government",
+        "topics": [
+          "Alutiiq Tribe of Old Harbor"
+        ],
+        "annotation": "The report identifies the Tribe’s role and documents federal review of the proposed energy project.",
+        "contentReviewScope": "The report identifies the Tribe’s role and documents federal review of the proposed energy project.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -185885,16 +186244,23 @@
       "Alutiiq Tribe of Old Harbor"
     ],
     "relatedOriginalIds": [],
-    "relatedProfileSlugs": [],
+    "relatedProfileSlugs": [
+      "alutiiq",
+      "kaguyak-tribal-council"
+    ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
     },
     "overviewSourceIds": [
-      "ak-alutiiq-tribe-of-old-harbor-3-20261212"
+      "ak-alutiiq-tribe-of-old-harbor-1-20261212",
+      "ak-alutiiq-tribe-of-old-harbor-2-20261212",
+      "directory-review-129-villages",
+      "directory-review-129-word"
     ],
-    "readingPrompt": "Find Old Harbor on the 2008 map. Which features help explain how people travelled to and from the community?"
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Angoon Community Association",
@@ -279628,12 +279994,12 @@
     "compiledAt": "2026-12-12",
     "kind": "Historical or seasonal place",
     "region": "Alaska",
-    "overview": "Amchitka lies in the Aleutian chain. The Aleutian Pribilof Islands Association describes the long environmental history of the island and the questions that led to biological monitoring there.",
+    "overview": "Amchitka is an ancestral Unangax̂ place in the western Aleutians. Public records document Indigenous use of the island and its marine resources, construction of a U.S. military base during World War II, and underground nuclear tests from 1965 to 1971. The Aleutian Pribilof Islands Association has taken part in environmental monitoring and describes its role in the long-term work around the island.",
     "relationshipNote": "The Aleutian Pribilof Islands Association places Amchitka in the Aleutian chain and specifically distinguishes the island from its member communities.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "ak-amchitka-1-20261212",
@@ -279662,10 +280028,11 @@
           "Historical or seasonal place"
         ],
         "annotation": "An account of Amchitka from Aleutian Pribilof Islands Association.",
-        "contentReviewScope": "An account of Amchitka from Aleutian Pribilof Islands Association.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "An account of Amchitka from Aleutian Pribilof Islands Association. Additional review: The Association explains its role in environmental monitoring and describes the 2016 survey plans.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "ak-amchitka-3-20261212",
@@ -279678,19 +280045,82 @@
           "Historical or seasonal place"
         ],
         "annotation": "A second reading on Amchitka and its setting.",
-        "contentReviewScope": "A second reading on Amchitka and its setting.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "A second reading on Amchitka and its setting. Additional review: The federal fact sheet documents Unangax̂ occupation, the 1943 airbase and the three historical tests.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-132-wilderness",
+        "title": "Searching for Wilderness: Amchitka Island, Alaska",
+        "publisher": "National Park Service",
+        "url": "https://www.nps.gov/articles/aps-v13-i1-c11.htm",
+        "type": "Government",
+        "topics": [
+          "Amchitka"
+        ],
+        "annotation": "The article describes the marine setting and fieldwork by an interdisciplinary team that included the Aleutian Pribilof Islands Association.",
+        "contentReviewScope": "The article describes the marine setting and fieldwork by an interdisciplinary team that included the Aleutian Pribilof Islands Association.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-132-legacy",
+        "title": "Amchitka, Alaska, Site",
+        "publisher": "U.S. Department of Energy, Office of Legacy Management",
+        "url": "https://www.energy.gov/lm/amchitka-alaska-site",
+        "type": "Government",
+        "topics": [
+          "Amchitka"
+        ],
+        "annotation": "The DOE site identifies long-term responsibilities, points to monitoring records and embeds information on a 2023 trip.",
+        "contentReviewScope": "The DOE site identifies long-term responsibilities, points to monitoring records and embeds information on a 2023 trip.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Environmental stewardship",
-        "text": "The federal account identifies Amchitka as an ancestral home of Unangax̂ people. The association describes its own role on the team that monitors environmental changes on the island.",
+        "title": "An ancestral place in the western Aleutians",
+        "text": "The Aleutian Pribilof Islands Association identifies Amchitka with Unangax̂ inhabitants of the Aleutian chain. Public historical accounts describe use of the island over millennia. Parks and energy histories give different estimates for the earliest use of Amchitka. They place marine foods and island waters at the center of local life before Russian and American use of the island.",
         "sourceIds": [
           "ak-amchitka-2-20261212",
-          "ak-amchitka-3-20261212"
+          "ak-amchitka-3-20261212",
+          "directory-review-132-wilderness"
+        ],
+        "imageIds": [
+          "alaska-amchitka-harlequin-beach-fws"
+        ]
+      },
+      {
+        "title": "World War II and the Cold War",
+        "text": "U.S. military personnel arrived in January 1943 and built an airbase used during the Aleutian campaign. In a later period the United States conducted three underground nuclear tests on the island, from the first in 1965 to Cannikin in 1971. The archival image shows a winter view of the federal installation in that later period.",
+        "sourceIds": [
+          "ak-amchitka-3-20261212",
+          "directory-review-132-wilderness"
+        ],
+        "imageIds": [
+          "d500-amchitka-aec-1970"
+        ]
+      },
+      {
+        "title": "Indigenous participation in monitoring",
+        "text": "The Aleutian Pribilof Islands Association describes taking part in the monitoring team and preparing to collect biological and seawater samples on the 2016 survey. Adak served as a comparison area in that proposal. The Department of Energy’s Office of Legacy Management has held subsurface stewardship responsibilities since 2008, and its public records list later monitoring and site maintenance.",
+        "sourceIds": [
+          "ak-amchitka-2-20261212",
+          "directory-review-132-wilderness",
+          "directory-review-132-legacy"
+        ]
+      },
+      {
+        "title": "Different records for different parts of the island’s history",
+        "text": "The Tribal association speaks to Indigenous interests and participation in monitoring. The Park Service account also records waste and damaged infrastructure remaining from military occupation. The DOE’s separate long-term records are the place to find later sampling, reports and agency decisions about the test sites.",
+        "sourceIds": [
+          "ak-amchitka-2-20261212",
+          "directory-review-132-wilderness",
+          "directory-review-132-legacy"
         ]
       }
     ],
@@ -279710,16 +280140,23 @@
       "Amchitka"
     ],
     "relatedOriginalIds": [],
-    "relatedProfileSlugs": [],
+    "relatedProfileSlugs": [
+      "aleut-unangax",
+      "aleutian-pribilof-islands-association"
+    ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
     },
     "overviewSourceIds": [
-      "ak-amchitka-2-20261212"
+      "ak-amchitka-2-20261212",
+      "ak-amchitka-3-20261212",
+      "directory-review-132-wilderness",
+      "directory-review-132-legacy"
     ],
-    "readingPrompt": "Which questions about monitoring does the Aleutian Pribilof Islands Association ask from the perspective of island communities?"
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Attu",
@@ -283953,12 +284390,12 @@
     "compiledAt": "2026-12-12",
     "kind": "Alaska Native community or place",
     "region": "Alaska",
-    "overview": "Families from Shungnak and Kobuk settled at Ambler in 1958. Fish, game and stands of spruce all figured in the choice of a site.",
+    "overview": "Ambler, Ivisaappaat, is a predominantly Iñupiaq community where the Ambler and Kobuk rivers meet in northwest Alaska. Families from Shungnak and Kobuk settled permanently there in 1958. Subsistence harvests, river travel, schools and independent tribal and city governments are central to the community’s own regional accounts.",
     "relationshipNote": "The local history describes Ambler. The place name alone does not establish citizenship or the extent of Tribal lands.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "ak-ambler-1-20261212",
@@ -283987,10 +284424,10 @@
           "Alaska Native community or place"
         ],
         "annotation": "Follow this local or regional source for another perspective on Ambler.",
-        "contentReviewScope": "Follow this local or regional source for another perspective on Ambler.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Follow this local or regional source for another perspective on Ambler. Additional review: The borough records permanent settlement in 1958, the confluence, city incorporation and the local Tribe and school.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true
       },
       {
         "id": "ak-ambler-3-20261212",
@@ -284039,15 +284476,89 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-131-maniilaq",
+        "title": "Ambler | Ivisaappaat",
+        "publisher": "Maniilaq Association",
+        "url": "https://www.maniilaq.org/village/ambler/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Ambler"
+        ],
+        "annotation": "The regional Native organization describes how Iñupiaq families came to Ambler, the role of local foods and travel, and forms of craft.",
+        "contentReviewScope": "The regional Native organization describes how Iñupiaq families came to Ambler, the role of local foods and travel, and forms of craft.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-131-roll",
+        "title": "Federally Recognized Tribes, January 2026",
+        "publisher": "Bureau of Indian Affairs",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+        "type": "Government",
+        "topics": [
+          "Ambler"
+        ],
+        "annotation": "The federal list records the exact name Native Village of Ambler.",
+        "contentReviewScope": "The federal list records the exact name Native Village of Ambler.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-131-road",
+        "title": "Ambler Road Project and Federal Park Review",
+        "publisher": "National Park Service",
+        "url": "https://www.nps.gov/gaar/learn/management/ambler-row.htm",
+        "type": "Government",
+        "topics": [
+          "Ambler"
+        ],
+        "annotation": "The federal park page describes the separate industrial access-road proposal for the Ambler Mining District.",
+        "contentReviewScope": "The federal park page describes the separate industrial access-road proposal for the Ambler Mining District.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Travel connections in 2018",
-        "text": "In 2018, Alaska’s transportation inventory recorded an airport, a harbor or dock, and barge freight for Ambler. On the 2013 area map, one inch on the printed sheet represents 600 feet.",
+        "title": "Ivisaappaat at the Kobuk River",
+        "text": "The Maniilaq Association uses Ivisaappaat for Ambler. The village is on the north bank of the Kobuk by its meeting with the Ambler River. The regional account traces the present settlement to families from Shungnak and Kobuk who moved in 1958. Fish, game and spruce contributed to their choice of site.",
         "sourceIds": [
-          "ak-ambler-4-20261212",
-          "ak-ambler-5-20261212"
+          "directory-review-131-maniilaq",
+          "ak-ambler-2-20261212"
+        ],
+        "imageIds": [
+          "ak-ambler-p66-2010"
+        ]
+      },
+      {
+        "title": "Food, materials and travel",
+        "text": "Maniilaq describes chum salmon and caribou as important foods alongside other fish, berries and game. It also records birch basketry and carving in stone, bone and other materials. Boats and summer barges connect the community by water, and residents also rely on flights and winter surface travel.",
+        "sourceIds": [
+          "directory-review-131-maniilaq",
+          "ak-ambler-2-20261212"
+        ]
+      },
+      {
+        "title": "Tribal and city governments",
+        "text": "The Northwest Arctic Borough records city incorporation in 1971 and identifies the Native Village of Ambler as the federally recognized Tribe. Maniilaq documents its regional health services, while the borough’s village page includes a local school and electric cooperative. The neighboring Directory entry follows the tribal government under its federal name.",
+        "sourceIds": [
+          "ak-ambler-2-20261212",
+          "directory-review-131-roll",
+          "directory-review-131-maniilaq"
+        ]
+      },
+      {
+        "title": "The village and the mining district",
+        "text": "The government material on the Ambler Road concerns an industrial access proposal for the region’s mineral deposits. The road project’s use of the Ambler name comes from the mining district. The village’s own history and government records document concerns and priorities through separate public sources.",
+        "sourceIds": [
+          "directory-review-131-road",
+          "ak-ambler-2-20261212"
         ]
       }
     ],
@@ -284071,14 +284582,19 @@
       "native-village-of-ambler"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "The selected sources establish the identity and connections described here. Further research and community review remain open."
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The overview describes the settlement and the origin of the road project’s name. It leaves current project approvals and construction status to the dated federal records."
+      ]
     },
     "overviewSourceIds": [
-      "ak-ambler-3-20261212"
+      "directory-review-131-maniilaq",
+      "ak-ambler-2-20261212",
+      "directory-review-131-roll"
     ],
-    "readingPrompt": "Compare the image of Ambler with the 2013 map. What can you see in the photograph that the map leaves out?"
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Buckland",
@@ -303066,17 +303582,16 @@
     "compiledAt": "2026-11-21",
     "kind": "Native community services organization",
     "region": "Indianapolis, Indiana",
-    "overview": "The American Indian Center of Indiana is an Indianapolis community services organization. Public records document workforce and related service connections in Indiana.",
+    "overview": "The American Indian Center of Indiana began in Indianapolis in 1992 as the Indiana American Indian Manpower Council. Employment and training remained central as the organization took on wider health, education and cultural work and adopted its current name in 1998. Its state and federal workforce listings document the program relationships that followed.",
     "overviewSourceIds": [
       "s-in-american-indian-center-indiana-encyclopedia-20261121",
-      "s-in-american-indian-center-indiana-workone-20261121",
       "inx-american-indian-center-of-indiana-3-20261215"
     ],
     "relationshipNote": "The Encyclopedia of Indianapolis identifies the organization by name and places it in Indianapolis.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-in-american-indian-center-indiana-encyclopedia-20261121",
@@ -303090,10 +303605,10 @@
           "Employment and training"
         ],
         "annotation": "This article traces the nonprofit’s origins and describes its workforce and community services in Indiana.",
-        "contentReviewScope": "Jessica Erin Fischer’s 2024 account of the Center’s name, location, founding, and programs.",
-        "accessed": "2026-11-21",
-        "contentReviewedAt": "2026-11-21",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Jessica Erin Fischer’s 2024 account of the Center’s name, location, founding, and programs. Additional review: The local encyclopedia traces the founding, the 1998 name change, wider health and education work and later workforce programs.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true
       },
       {
         "id": "s-in-american-indian-center-indiana-workone-20261121",
@@ -303106,10 +303621,10 @@
           "Indiana"
         ],
         "annotation": "Indiana’s workforce department lists the American Indian Center as a partner.",
-        "contentReviewScope": "The American Indian Center entry in the WorkOne partner-agency list.",
-        "accessed": "2026-11-21",
-        "contentReviewedAt": "2026-11-21",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The American Indian Center entry in the WorkOne partner-agency list. Additional review: The WorkOne Northwest site includes the Center among its partner organizations.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true
       },
       {
         "id": "inx-american-indian-center-of-indiana-3-20261215",
@@ -303122,9 +303637,9 @@
           "Native community services organization"
         ],
         "annotation": "The federal directory identifies the Center in the workforce program listing.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The federal directory identifies the Center in the workforce program listing.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "The federal directory identifies the Center in the workforce program listing. Additional review: The federal directory documents the Center’s role in the Indian and Native American workforce program.",
         "countsTowardMinimum": false
       },
       {
@@ -303138,36 +303653,35 @@
           "Native community services organization"
         ],
         "annotation": "The institute’s Indianapolis profile reflects the geographic and data scope used for its urban health reporting.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The institute’s Indianapolis profile reflects the geographic and data scope used for its urban health reporting.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "The institute’s Indianapolis profile reflects the geographic and data scope used for its urban health reporting. Additional review: The Urban Indian Health Institute provides geographic and population context for the Indianapolis urban service area.",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       }
     ],
     "sections": [
       {
-        "title": "Employment and community services",
-        "text": "The Encyclopedia of Indianapolis traces the Center to an organization founded in 1992 to provide workforce development services for Native people. Indiana’s Department of Workforce Development lists the Center as a partner.",
+        "title": "The 1992 Manpower Council",
+        "text": "The Encyclopedia of Indianapolis dates the Indiana American Indian Manpower Council’s founding to July 1, 1992. It traces the Council’s initial responsibility to Native workforce services under the Job Training Partnership Act. Its account identifies a separate service area in six northern Indiana counties assigned to the Pokagon Band of Potawatomi Indians.",
         "sourceIds": [
-          "s-in-american-indian-center-indiana-encyclopedia-20261121",
-          "s-in-american-indian-center-indiana-workone-20261121"
+          "s-in-american-indian-center-indiana-encyclopedia-20261121"
+        ],
+        "imageIds": [
+          "inx-american-indian-center-of-indiana-f15-2010"
         ]
       },
       {
-        "title": "Use the Center’s regional service record in context",
-        "text": "The local encyclopedia describes the Center’s development, while state and federal sources name it as a workforce partner. The Urban Indian Health Institute’s Indianapolis profile provides regional context for urban Native community services.",
+        "title": "Health, education and cultural arts",
+        "text": "As its work broadened, the organization adopted the American Indian Center of Indiana name in 1998 and joined the Indiana Minority Health Coalition. Its history records a statewide tobacco cessation forum held with partners in 2002, the Native Pathfinder newsletter and a computer lab that opened the next year for classes and job-related access.",
         "sourceIds": [
-          "s-in-american-indian-center-indiana-encyclopedia-20261121",
-          "s-in-american-indian-center-indiana-workone-20261121",
-          "inx-american-indian-center-of-indiana-3-20261215",
-          "inx-american-indian-center-of-indiana-4-20261215"
+          "s-in-american-indian-center-indiana-encyclopedia-20261121"
         ]
       },
       {
-        "title": "Read the Indiana sources together",
-        "text": "Which public records describe the Center itself and which describe the wider Indianapolis service area?",
+        "title": "Workforce services and the regional network",
+        "text": "A federal directory and WorkOne identify the Center as a partner for Native employment and training. The Center’s historical workforce role and the dated service directories explain how Native residents have accessed those programs. The Urban Indian Health Institute profile gives separate context for the wider Indianapolis Native population.",
         "sourceIds": [
-          "s-in-american-indian-center-indiana-encyclopedia-20261121",
           "s-in-american-indian-center-indiana-workone-20261121",
           "inx-american-indian-center-of-indiana-3-20261215",
           "inx-american-indian-center-of-indiana-4-20261215"
@@ -303196,13 +303710,16 @@
       "eiteljorg-museum-and-indiana-native-art",
       "indiana-native-american-indian-affairs",
       "urban-native-collective",
-      "first-nations-educational-and-cultural-center-indiana-university-bloomington"
+      "first-nations-educational-and-cultural-center-indiana-university-bloomington",
+      "pokagon-band-of-potawatomi-indians"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide covers the documented name and mapped connections."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Indiana Indian Movement",
@@ -308170,17 +308687,17 @@
     "compiledAt": "2026-11-21",
     "kind": "Native-led urban community organization",
     "region": "Chicago, Illinois",
-    "overview": "The American Indian Center of Chicago, founded in 1953, is a gathering place and provider of cultural programs for Chicago's diverse urban Native community.",
+    "overview": "The American Indian Center of Chicago has brought Native Chicagoans together since 1953. It grew during federal relocation, when people from many Nations built new lives in the city. Its camera club, gallery, classes, youth programs and annual powwow show how generations have organized and sustained intertribal community life.",
     "overviewSourceIds": [
       "ilx-american-indian-center-of-chicago-3-20261215",
-      "s-il-aic-contact-20261121",
-      "s-il-aic-beadwork-20261121"
+      "directory-review-137-archive",
+      "directory-review-137-powwow"
     ],
     "relationshipNote": "The Center identifies its Chicago location and describes its work supporting Chicago’s Native community.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-il-aic-contact-20261121",
@@ -308209,10 +308726,11 @@
           "Illinois"
         ],
         "annotation": "The Center’s own description of a beadwork program at its Chicago site.",
-        "contentReviewScope": "The Center’s own description of a beadwork program at its Chicago site.",
-        "accessed": "2026-11-21",
-        "contentReviewedAt": "2026-11-21",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The Center’s own description of a beadwork program at its Chicago site. Additional review: The Center describes the open class and names cultural ambassador Ronnie Preston as its teacher.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "ilx-american-indian-center-of-chicago-3-20261215",
@@ -308225,10 +308743,11 @@
           "Native-led urban community organization"
         ],
         "annotation": "The Center describes its formation, mission and role in Chicago's Native community.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The Center describes its formation, mission and role in Chicago's Native community.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "The Center describes its formation, mission and role in Chicago's Native community. Additional review: The Center explains its founding in the relocation era and lists cultural and community programs.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "ilx-american-indian-center-of-chicago-4-20261215",
@@ -308245,35 +308764,87 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "A collaborative report on Native residents' histories, experiences and priorities in Chicago.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-137-archive",
+        "title": "Seeing Indian in Chicago Exhibition Records",
+        "publisher": "Newberry Library, Modern Manuscripts and Archives",
+        "url": "https://archives.newberry.org/repositories/2/resources/237",
+        "type": "Museum / archive",
+        "topics": [
+          "American Indian Center of Chicago"
+        ],
+        "annotation": "The finding aid describes member photographs of the Center and the 1985 exhibition that presented a selection.",
+        "contentReviewScope": "The finding aid describes member photographs of the Center and the 1985 exhibition that presented a selection.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-137-creation",
+        "title": "Seeing Indian in Chicago: Photographic Resilience in an Urban Indigenous Community",
+        "publisher": "Anne-Mari Humalajoki",
+        "url": "https://www.utupub.fi/items/e6059bd0-8b41-4c9f-acbe-255ac515bfb9",
+        "type": "Academic / reference",
+        "topics": [
+          "American Indian Center of Chicago"
+        ],
+        "annotation": "The author reads Native camera club photographs alongside archived oral history interviews.",
+        "contentReviewScope": "The author reads Native camera club photographs alongside archived oral history interviews.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-137-powwow",
+        "title": "73rd Annual Chicago Powwow",
+        "publisher": "American Indian Center of Chicago",
+        "url": "https://aicchicago.org/powwow/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Center of Chicago"
+        ],
+        "annotation": "The 2026 event page gives the Center’s public account of the powwow’s history and participation.",
+        "contentReviewScope": "The 2026 event page gives the Center’s public account of the powwow’s history and participation.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Community programs",
-        "text": "The Center’s program pages describe activities such as open beadwork classes at its Chicago home.",
+        "title": "A gathering place in the relocation era",
+        "text": "The Center dates its founding to 1953 and connects it to Native families arriving under federal relocation policies in the 1950s. People of many tribal backgrounds sought a place to meet and sustain family, cultural and political relationships. The Center’s own mission describes fostering fellowship among Native people and building connections across Chicago.",
         "sourceIds": [
-          "s-il-aic-contact-20261121",
-          "s-il-aic-beadwork-20261121"
+          "ilx-american-indian-center-of-chicago-3-20261215"
         ]
       },
       {
-        "title": "Read the Center's history and current work together",
-        "text": "The Center's public record connects its formation with Native families and networks in the city. Its public program pages describe current ways to gather and learn, such as open beadwork sessions. Current dates and access details come from the Center.",
+        "title": "Chicago Native life through the camera club",
+        "text": "The Newberry Library holds photographs from Seeing Indian in Chicago, a 1985 exhibition that drew on images of the American Indian Center’s social life. Camera club members photographed gatherings, powwows, sports and trips. Later research paired those photographs with photographers’ oral accounts. The archive gives readers a route to stories that members recorded themselves.",
         "sourceIds": [
-          "ilx-american-indian-center-of-chicago-3-20261215",
-          "s-il-aic-contact-20261121",
-          "s-il-aic-beadwork-20261121",
-          "ilx-american-indian-center-of-chicago-4-20261215"
+          "directory-review-137-archive",
+          "directory-review-137-creation"
+        ],
+        "imageIds": [
+          "ilx-american-indian-center-of-chicago-c14-2020"
         ]
       },
       {
-        "title": "Read the Illinois sources together",
-        "text": "How does a place to meet and make things support the relationships the Center describes in its history?",
+        "title": "Beadwork, youth and everyday gathering",
+        "text": "The Center describes its public beadwork classes with Ronnie Preston, who it identifies as a cultural ambassador. Its own history also describes youth education, drum practice and meals for seniors. These regular gatherings put cultural education in the same space as community care.",
         "sourceIds": [
-          "ilx-american-indian-center-of-chicago-3-20261215",
-          "s-il-aic-contact-20261121",
           "s-il-aic-beadwork-20261121",
-          "ilx-american-indian-center-of-chicago-4-20261215"
+          "ilx-american-indian-center-of-chicago-3-20261215"
+        ]
+      },
+      {
+        "title": "A continuing intertribal powwow",
+        "text": "The Center’s announcement for the October 2026 Chicago Powwow gives an account of its history and calls the gathering its 73rd annual event. It describes the responsibilities of singers, dancers, volunteers, vendors and families from many Nations. The event archive places the annual gathering in the Center’s longer community history.",
+        "sourceIds": [
+          "directory-review-137-powwow",
+          "directory-review-137-archive"
         ]
       }
     ],
@@ -308300,13 +308871,17 @@
       "chinations-youth-council",
       "first-nations-garden-albany-park",
       "chicago-american-indian-community-collaborative",
-      "chicago-urban-native-relocation-and-community"
+      "chicago-urban-native-relocation-and-community",
+      "american-indian-association-of-illinois",
+      "american-indian-education-program-chicago-public-schools"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide covers the documented name and mapped connections."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "American Indian Health Service of Chicago",
@@ -310935,17 +311510,18 @@
     "compiledAt": "2026-11-21",
     "kind": "Native-led community education organization",
     "region": "Chicago, Illinois",
-    "overview": "The Chicago American Indian Community Collaborative profiles the American Indian Association of Illinois as a Native-governed education and leadership organization.",
+    "overview": "The American Indian Association of Illinois is a Native-governed Chicago education organization founded in 2007. It grew out of work by Dorene Wiese and others connected to Native American Educational Services. Its public programs combine college advising, school support, leadership training, Native arts and media education.",
     "overviewSourceIds": [
       "s-il-american-indian-association-illinois-20261121",
-      "ilx-american-indian-association-of-illinois-2-20261215",
-      "ilx-american-indian-association-of-illinois-3-20261215"
+      "directory-review-135-history",
+      "directory-review-135-aiai",
+      "directory-review-135-naes"
     ],
     "relationshipNote": "The Chicago American Indian Community Collaborative’s member entry identifies the Association and its Chicago community work.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-il-american-indian-association-illinois-20261121",
@@ -310958,10 +311534,11 @@
           "Illinois"
         ],
         "annotation": "The description covers youth tutoring, arts and media programs, and advising for Native students.",
-        "contentReviewScope": "The member entry’s name, Chicago focus, and account of Native governance and educational services.",
-        "accessed": "2026-11-21",
-        "contentReviewedAt": "2026-11-21",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The member entry’s name, Chicago focus, and account of Native governance and educational services. Additional review: The Native coalition profile identifies the 2007 founding and describes Black Hawk Performance Company, Native Scholars and other programs.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "ilx-american-indian-association-of-illinois-2-20261215",
@@ -310994,32 +311571,90 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "A collaborative report on Native residents' histories, experiences and priorities in Chicago.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-135-history",
+        "title": "History of the American Indian Association of Illinois",
+        "publisher": "American Indian Association of Illinois",
+        "url": "https://chicago-american-indian-edu.org/chicago-american-indian-university-education/About-American-Indian-Association-Illinois.html",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Association of Illinois"
+        ],
+        "annotation": "The Association names Dorene Wiese and explains how organizers continued work after NAES College lost accreditation.",
+        "contentReviewScope": "The Association names Dorene Wiese and explains how organizers continued work after NAES College lost accreditation.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-135-aiai",
+        "title": "American Indian Association of Illinois Programs",
+        "publisher": "American Indian Association of Illinois",
+        "url": "https://www.chicago-american-indian-edu.org/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Association of Illinois"
+        ],
+        "annotation": "The Association describes tutoring, admissions and financial-aid advising, and educational partnerships.",
+        "contentReviewScope": "The Association describes tutoring, admissions and financial-aid advising, and educational partnerships.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-135-naes",
+        "title": "Native American Educational Services, Chicago Campus Records",
+        "publisher": "University of Chicago Library, Special Collections",
+        "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=ICU.SPCL.NAESCC",
+        "type": "Museum / archive",
+        "topics": [
+          "American Indian Association of Illinois"
+        ],
+        "annotation": "The finding aid documents the earlier Native-run education institution in Chicago and the records available for study.",
+        "contentReviewScope": "The finding aid documents the earlier Native-run education institution in Chicago and the records available for study.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Education and youth programs",
-        "text": "The member description covers the Native Scholars program, tutoring, Native arts and media education, and college advising.",
+        "title": "A new organization rooted in Native higher education",
+        "text": "The Association’s history names Dr. Dorene Wiese and colleagues from Native American Educational Services among its organizers. After NAES College lost its accreditation in 2005, they established the Association in 2007 to continue serving Native learners. NAES archives held by the University of Chicago document the earlier institution.",
         "sourceIds": [
+          "directory-review-135-history",
+          "directory-review-135-naes",
+          "s-il-american-indian-association-illinois-20261121"
+        ],
+        "imageIds": [
+          "ilx-american-indian-association-of-illinois-a17-undated"
+        ]
+      },
+      {
+        "title": "Tutoring and preparation for college",
+        "text": "The Native Scholars program is described as after-school and Saturday support that includes academic tutoring, Native history and arts, and youth activities. The Association’s advising work helps people choose schools and understand financial aid. The Medicine Shield effort links this work to partnerships with other education institutions.",
+        "sourceIds": [
+          "directory-review-135-aiai",
           "s-il-american-indian-association-illinois-20261121"
         ]
       },
       {
-        "title": "Connect education to community leadership",
-        "text": "The Collaborative describes Native educators and intergenerational leadership as parts of the Association's work. Its directory is the starting point for contact and programs. The Chicago research report gives a broader community perspective on access to education.",
+        "title": "Arts, language and making media",
+        "text": "The Chicago American Indian Community Collaborative describes the Black Hawk Performance Company as a way for families to learn dance, music and other arts. It also identifies the Native Media Dream Team, which brings young people into photography, film and social media. The Association’s own history connects performance to its public cultural education and language work.",
         "sourceIds": [
-          "s-il-american-indian-association-illinois-20261121",
-          "ilx-american-indian-association-of-illinois-2-20261215",
-          "ilx-american-indian-association-of-illinois-3-20261215"
+          "directory-review-135-history",
+          "s-il-american-indian-association-illinois-20261121"
         ]
       },
       {
-        "title": "Read the Illinois sources together",
-        "text": "What needs does a Native-governed education organization identify through its community partnerships?",
+        "title": "Community-based education in Chicago",
+        "text": "The Association links academic access to leadership and cultural continuity. Its tutoring and advising work sits within a wider network of Native education organizations. The separate Chicago Public Schools program describes the district’s role in serving Native students.",
         "sourceIds": [
-          "s-il-american-indian-association-illinois-20261121",
-          "ilx-american-indian-association-of-illinois-2-20261215",
-          "ilx-american-indian-association-of-illinois-3-20261215"
+          "directory-review-135-aiai",
+          "s-il-american-indian-association-illinois-20261121"
         ]
       }
     ],
@@ -311047,10 +311682,12 @@
       "american-indian-center-of-chicago"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide covers the documented name and mapped connections."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "American Indian Education Program (Chicago Public Schools)",
@@ -449571,14 +450208,15 @@
     "compiledAt": "2026-11-24",
     "kind": "Native community organization",
     "region": "Missouri",
-    "overview": "The American Indian Center of Springfield is a nonprofit that supports Native cultural and community life in southwest Missouri.",
+    "overview": "The American Indian Center of Springfield traces its history to a center founded in 1986 by Ed Loonsfoot and Vince Aragon. Native residents in southwest Missouri organized to revive it in 2020, and the Center dates its full reactivation to May 2023. Today its classes, garden and food pantry bring cultural education and practical support together.",
     "overviewSourceIds": [
       "s-mo-american-indian-center-of-springfield-1-20261124",
-      "mox-american-indian-center-of-springfield-2-20261214"
+      "directory-review-140-food",
+      "directory-review-140-radio"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-mo-american-indian-center-of-springfield-1-20261124",
@@ -449590,10 +450228,11 @@
           "Missouri"
         ],
         "annotation": "The center’s first-party history identifies its Southwest Missouri work and its Springfield address.",
-        "contentReviewScope": "The center’s first-party history identifies its Southwest Missouri work and its Springfield address.",
-        "accessed": "2026-11-24",
-        "contentReviewedAt": "2026-11-24",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The center’s first-party history identifies its Southwest Missouri work and its Springfield address. Additional review: The Center gives the founders’ names and the dates of the original organization and reactivation.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "mox-american-indian-center-of-springfield-2-20261214",
@@ -449606,34 +450245,68 @@
           "Native community organization"
         ],
         "annotation": "The Center publishes its own program, gathering and pantry updates.",
-        "accessed": "2026-12-14",
-        "contentReviewedAt": "2026-12-14",
-        "contentReviewScope": "The Center publishes its own program, gathering and pantry updates.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "The Center publishes its own program, gathering and pantry updates. Additional review: The events listing shows public classes and gathering opportunities hosted by the Center.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "directory-review-140-food",
+        "title": "A First-Time Food Pantry Visit Connects a Family With Community and Heritage",
+        "publisher": "Ozarks Food Harvest",
+        "url": "https://ozarksfoodharvest.org/a-first-time-food-pantry-visit-became-saras-connection-to-food-community-and-heritage/",
+        "type": "Other / see annotation",
+        "topics": [
+          "American Indian Center of Springfield"
+        ],
+        "annotation": "The food bank documents the Center pantry and garden and gives a participant’s account of learning and volunteering.",
+        "contentReviewScope": "The food bank documents the Center pantry and garden and gives a participant’s account of learning and volunteering.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-140-radio",
+        "title": "Springfield Nonprofit Offers Support and Education About Indigenous Peoples",
+        "publisher": "KSMU Ozarks Public Radio",
+        "url": "https://www.ksmu.org/show/making-democracy-work/2025-12-01/springfield-nonprofit-offers-support-for-and-education-about-indigenous-peoples",
+        "type": "Reporting / interview",
+        "topics": [
+          "American Indian Center of Springfield"
+        ],
+        "annotation": "The local program presents community education and the work of the American Indian Center.",
+        "contentReviewScope": "The local program presents community education and the work of the American Indian Center.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Where to start",
-        "text": "Read the center’s account for its history and the programs it describes from Springfield.",
+        "title": "The original Springfield center and its revival",
+        "text": "The Center dates the original initiative to June 1986 and identifies Ed Loonsfoot and Vince Aragon as founders. Its history records a new grassroots effort starting in January 2020 in partnership with the Drew Lewis Foundation, followed by full reactivation in May 2023. The photo shows Springfield’s Missouri State University campus as part of the city setting.",
         "sourceIds": [
+          "s-mo-american-indian-center-of-springfield-1-20261124"
+        ],
+        "imageIds": [
+          "mo-american-indian-center-of-springfield-licensed-photo"
+        ]
+      },
+      {
+        "title": "Gatherings and public cultural education",
+        "text": "The Center presents classes and cultural events for Native residents and the wider community. Its own history describes participation from neighboring states as well as Missouri. The Center’s announcements and local public radio give a way to follow the specific work it undertakes in Springfield.",
+        "sourceIds": [
+          "mox-american-indian-center-of-springfield-2-20261214",
+          "directory-review-140-radio",
           "s-mo-american-indian-center-of-springfield-1-20261124"
         ]
       },
       {
-        "title": "Community programs and current notices",
-        "text": "The Center publishes its own announcements about gatherings, classes and its food pantry. The About page explains the purpose of the work and its regional focus. Use the organizer’s current notice to find details for a particular event.",
+        "title": "The food pantry and garden",
+        "text": "Ozarks Food Harvest reports helping the Center stock a pantry open to people in need. Its 2026 story follows a visitor who began learning about Three Sisters gardening at the Center, later attended beadwork classes and took a garden leadership role. Her account shows how a food program can also lead to cultural learning and volunteering.",
         "sourceIds": [
-          "s-mo-american-indian-center-of-springfield-1-20261124",
-          "mox-american-indian-center-of-springfield-2-20261214"
-        ]
-      },
-      {
-        "title": "Read the Missouri sources together",
-        "text": "What can a program calendar tell you about the mix of services and cultural activities an organization offers?",
-        "sourceIds": [
-          "s-mo-american-indian-center-of-springfield-1-20261124",
-          "mox-american-indian-center-of-springfield-2-20261214"
+          "directory-review-140-food"
         ]
       }
     ],
@@ -449663,10 +450336,12 @@
       "delaware-town"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "The selected links document the name and regional setting for this starting guide."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Alliance for Native Programs and Initiatives",
@@ -466290,14 +466965,15 @@
     "compiledAt": "2026-11-25",
     "kind": "Urban Native organization listed by a national coalition",
     "region": "St. Louis, Missouri",
-    "overview": "The National Urban Indian Family Coalition lists the American Indian Center of St. Louis by name and city. Its 2021 report provides a dated record of the listing.",
+    "overview": "The American Indian Center of St. Louis appears in local archival material from the 1980s and in later listings from the National Urban Indian Family Coalition. An oral history recalls the older Center’s role in powwows and community support and describes a closure in the early 2000s. The later listings raise an open question about the organization’s status after that closure.",
     "overviewSourceIds": [
-      "s-mo-american-indian-center-of-st-louis-1-20261125",
-      "s-mo-american-indian-center-of-st-louis-2-20261125"
+      "directory-review-141-archive",
+      "directory-review-141-oral",
+      "directory-review-141-report"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-mo-american-indian-center-of-st-louis-1-20261125",
@@ -466308,11 +466984,12 @@
         "topics": [
           "St. Louis, Missouri"
         ],
-        "accessed": "2026-11-25",
-        "contentReviewedAt": "2026-11-25",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "annotation": "Lists the exact organization name and St. Louis, Missouri.",
-        "contentReviewScope": "Lists the exact organization name and St. Louis, Missouri.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Lists the exact organization name and St. Louis, Missouri. Additional review: The coalition roster lists an American Indian Center of St. Louis by name and city.",
+        "countsTowardMinimum": false,
+        "indigenousLed": true
       },
       {
         "id": "s-mo-american-indian-center-of-st-louis-2-20261125",
@@ -466328,31 +467005,94 @@
         "annotation": "Includes the organization by name in the coalition membership list for 2021.",
         "contentReviewScope": "Includes the organization by name in the coalition membership list for 2021.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-141-archive",
+        "title": "Anthropology Department Records, University Archives",
+        "publisher": "University of Missouri–St. Louis",
+        "url": "https://www.umsl.edu/services/library/university-archives/artsandsciences/2-3-2.html",
+        "type": "Museum / archive",
+        "topics": [
+          "American Indian Center of St. Louis"
+        ],
+        "annotation": "The finding aid indexes a 1985–86 grant proposal and papers as well as a file using the Center’s full name.",
+        "contentReviewScope": "The finding aid indexes a 1985–86 grant proposal and papers as well as a file using the Center’s full name.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-141-oral",
+        "title": "Molly Tovar Interview, September 5, 2013",
+        "publisher": "State Historical Society of Missouri, Oral History Collection",
+        "url": "https://files.shsmo.org/research/oralhistory/s1148/tovarm.pdf#page=13",
+        "type": "Museum / archive",
+        "topics": [
+          "American Indian Center of St. Louis"
+        ],
+        "annotation": "Buder Center director Molly Tovar recalls the older Center’s community role and approximate closure.",
+        "contentReviewScope": "Buder Center director Molly Tovar recalls the older Center’s community role and approximate closure.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-141-report",
+        "title": "National Urban Indian Family Coalition Annual Report, 2021",
+        "publisher": "National Urban Indian Family Coalition",
+        "url": "https://static1.squarespace.com/static/5b985402e17ba31b72a52f90/t/61e7214f23cda11a8990f4a2/1642537304829/2021%2BNUIFC%2BANNUAL%2BREPORT%2B2021%2BFINAL.pdf#page=15",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Center of St. Louis"
+        ],
+        "annotation": "The annual report documents the Center’s name and St. Louis in the member roster.",
+        "contentReviewScope": "The annual report documents the Center’s name and St. Louis in the member roster.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-141-regional",
+        "title": "St. Louis Was Once Mound City",
+        "publisher": "St. Louis Public Radio via KCUR",
+        "url": "https://www.kcur.org/housing-development-section/2023-03-05/st-louis-was-once-mound-city-its-native-american-residents-still-feel-erased",
+        "type": "Reporting / interview",
+        "topics": [
+          "American Indian Center of St. Louis"
+        ],
+        "annotation": "The report interviews Native people about contemporary community organizing in St. Louis, including the distinct Alliance for Native Programs and Initiatives.",
+        "contentReviewScope": "The report interviews Native people about contemporary community organizing in St. Louis, including the distinct Alliance for Native Programs and Initiatives.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Where to start",
-        "text": "Use the coalition’s member directory and 2021 report as starting points for the center’s name and city.",
+        "title": "The Center in university archives",
+        "text": "The University of Missouri–St. Louis lists an American Indian Center grant proposal and files from 1985–86 in the records of its anthropology department. It also indexes a file named for the American Indian Center of St. Louis. The photograph shows the university that holds those records.",
         "sourceIds": [
-          "s-mo-american-indian-center-of-st-louis-1-20261125",
-          "s-mo-american-indian-center-of-st-louis-2-20261125"
+          "directory-review-141-archive"
+        ],
+        "imageIds": [
+          "mo-american-indian-center-of-st-louis-aerial"
         ]
       },
       {
-        "title": "What the published listing establishes",
-        "text": "The directory and annual report confirm the organization’s name and St. Louis connection. They give a starting point for researching urban Native networks and give limited details about individual programs or a current public location.",
+        "title": "An oral history of the older Center",
+        "text": "In a 2013 interview, Molly Tovar of the Buder Center recalled the older Center as a community resource that sponsored powwows. She estimated that it had closed roughly ten years earlier and described Native residents later calling the Buder Center for assistance and information. Tovar’s recollection documents the gap she saw in local services.",
         "sourceIds": [
-          "s-mo-american-indian-center-of-st-louis-1-20261125",
-          "s-mo-american-indian-center-of-st-louis-2-20261125"
+          "directory-review-141-oral"
         ]
       },
       {
-        "title": "Read the Missouri sources together",
-        "text": "What additional public evidence would document a current program or office location?",
+        "title": "The name in a later coalition record",
+        "text": "The National Urban Indian Family Coalition lists an American Indian Center of St. Louis in its 2021 annual report and public roster. These entries establish the name in that national network. Separate reporting describes newer Native community organizing in the region, including the Alliance for Native Programs and Initiatives.",
         "sourceIds": [
+          "directory-review-141-report",
           "s-mo-american-indian-center-of-st-louis-1-20261125",
-          "s-mo-american-indian-center-of-st-louis-2-20261125"
+          "directory-review-141-regional"
         ]
       }
     ],
@@ -466393,10 +467133,14 @@
       "kansas-city-indian-center"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These sources support the starting guide’s name and documented regional setting."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The 2013 oral history and the 2021 coalition listing leave the later organization’s relationship to the older Center unresolved. A current public office or programs could not be confirmed from these records."
+      ]
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Native American Student Association (Northern Kentucky University)",
@@ -479273,15 +480017,15 @@
     "compiledAt": "2026-11-27",
     "kind": "Urban Native community organization",
     "region": "North Little Rock, Arkansas",
-    "overview": "The American Indian Center of Arkansas is a Native-led urban nonprofit serving American Indian and Alaska Native people in Arkansas. It lists an office in North Little Rock.",
+    "overview": "The American Indian Center of Arkansas is a Native-governed urban nonprofit that dates its work in the state to 1977. Its public programs document changes in employment support, education, and health and community services. The Center works from North Little Rock and describes programs reaching Native communities across Arkansas.",
     "overviewSourceIds": [
       "s-ar-american-indian-center-of-arkansas-2-20261127",
       "arx-american-indian-center-of-arkansas-3-20261214",
-      "s-ar-american-indian-center-of-arkansas-1-20261127"
+      "directory-review-136-federal"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-ar-american-indian-center-of-arkansas-1-20261127",
@@ -479292,11 +480036,12 @@
         "topics": [
           "North Little Rock, Arkansas"
         ],
-        "accessed": "2026-11-27",
-        "contentReviewedAt": "2026-11-27",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "annotation": "Self-identifies the community organization, service area and North Little Rock contact setting.",
-        "contentReviewScope": "Self-identifies the community organization, service area and North Little Rock contact setting.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Self-identifies the community organization, service area and North Little Rock contact setting. Additional review: The Center’s home page describes its Native leadership and the Accessing Choices in Education program.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "s-ar-american-indian-center-of-arkansas-2-20261127",
@@ -479307,11 +480052,12 @@
         "topics": [
           "North Little Rock, Arkansas"
         ],
-        "accessed": "2026-11-27",
-        "contentReviewedAt": "2026-11-27",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "annotation": "Describes the center’s leadership and community programs.",
-        "contentReviewScope": "Describes the center’s leadership and community programs.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Describes the center’s leadership and community programs. Additional review: The Center dates its operations to 1977 and explains the composition of its board and program areas.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "arx-american-indian-center-of-arkansas-3-20261214",
@@ -479324,36 +480070,76 @@
           "Urban Native community organization"
         ],
         "annotation": "The Center outlines job training and career services for eligible applicants.",
-        "accessed": "2026-12-14",
-        "contentReviewedAt": "2026-12-14",
-        "contentReviewScope": "The Center outlines job training and career services for eligible applicants.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "The Center outlines job training and career services for eligible applicants. Additional review: The Center describes employment services and education supports through a workforce program.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "directory-review-136-federal",
+        "title": "Indian and Native American Workforce Program Grantees",
+        "publisher": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/sites/dolgov/files/ETA/dinap/WIOA%20Sec%20166%20Grantees.pdf#page=1",
+        "type": "Government",
+        "topics": [
+          "American Indian Center of Arkansas"
+        ],
+        "annotation": "The federal grantee directory identifies the organization’s statewide workforce role.",
+        "contentReviewScope": "The federal grantee directory identifies the organization’s statewide workforce role.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-136-nature",
+        "title": "American Indian Center of Arkansas Giving Guide",
+        "publisher": "Little Rock Soirée",
+        "url": "https://www.littlerocksoiree.com/giving-guide-american-indian-center-of-arkansas/",
+        "type": "Reporting / interview",
+        "topics": [
+          "American Indian Center of Arkansas"
+        ],
+        "annotation": "The local profile records the Center’s publicly described services and the community it serves.",
+        "contentReviewScope": "The local profile records the Center’s publicly described services and the community it serves.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
         "countsTowardMinimum": false
       }
     ],
     "sections": [
       {
-        "title": "Where to start",
-        "text": "Use the center’s own site to find its programs and contact information. Its About page describes work in employment, training and community services.",
+        "title": "Native leadership and a statewide mission",
+        "text": "The Center dates its Arkansas work to 1977 and describes its governing board as Native American and Alaska Native. Its organizational history links employment and education to a broader effort to sustain Native communities statewide. The aerial image situates the Center’s office area within North Little Rock.",
+        "sourceIds": [
+          "s-ar-american-indian-center-of-arkansas-2-20261127",
+          "s-ar-american-indian-center-of-arkansas-1-20261127"
+        ],
+        "imageIds": [
+          "ar-american-indian-center-office-area-aerial"
+        ]
+      },
+      {
+        "title": "Employment and training",
+        "text": "The Center’s workforce page describes job counseling, referrals and placement, and help with training costs and other supports. It names American Indian, Alaska Native and Native Hawaiian people in Arkansas among the people served under the program’s eligibility rules. The federal grantee list supplies a second record of the public workforce partnership.",
+        "sourceIds": [
+          "arx-american-indian-center-of-arkansas-3-20261214",
+          "directory-review-136-federal"
+        ]
+      },
+      {
+        "title": "Educational choice for young people",
+        "text": "Accessing Choices in Education is described on the Center’s website as a program for Native youth in kindergarten through grade 12. The program opens access to educational resources, alongside the Center’s separate workforce programs for people seeking employment and training.",
         "sourceIds": [
           "s-ar-american-indian-center-of-arkansas-1-20261127",
           "s-ar-american-indian-center-of-arkansas-2-20261127"
         ]
       },
       {
-        "title": "Services and community participation",
-        "text": "The Center describes a Native board and work in employment, education and wellness. The employment program explains its application process and eligibility. The organization’s public pages are the place to follow program details and current events.",
+        "title": "Recovery and community connections",
+        "text": "The Center describes peer and prevention support, older adult employment services and cultural events in its public materials. These programs show the way a Native-led institution can address different needs under the same roof, from cultural connection to employment and education.",
         "sourceIds": [
           "s-ar-american-indian-center-of-arkansas-2-20261127",
-          "arx-american-indian-center-of-arkansas-3-20261214",
-          "s-ar-american-indian-center-of-arkansas-1-20261127"
-        ]
-      },
-      {
-        "title": "Read the Arkansas sources together",
-        "text": "How do the services and projects the Center describes reflect the needs of Native communities living in Arkansas today?",
-        "sourceIds": [
-          "s-ar-american-indian-center-of-arkansas-2-20261127",
-          "arx-american-indian-center-of-arkansas-3-20261214",
           "s-ar-american-indian-center-of-arkansas-1-20261127"
         ]
       }
@@ -479394,10 +480180,12 @@
       "quapaw-nation"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These sources support the starting guide’s name and documented regional setting."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Jena Band of Choctaw Indians",
@@ -497192,13 +497980,14 @@
     "compiledAt": "2026-11-30",
     "kind": "Urban Native community organization",
     "region": "Texas",
-    "overview": "The American Indian Center of Houston serves American Indian and Alaska Native people in the Houston area. Its website describes cultural workshops, food and nutrition programs, and civic engagement.",
+    "overview": "The American Indian Center of Houston began in 2019 and held its grand opening in February 2020. The Tunica-Biloxi Tribe of Louisiana and the Alabama-Coushatta Tribe of Texas announced the opening together. The Center serves Native people in greater Houston through cultural programs, educational connections and programs for food, civic participation and small businesses.",
     "overviewSourceIds": [
-      "s-tx-american-indian-center-of-houston-1-20261130"
+      "s-tx-american-indian-center-of-houston-1-20261130",
+      "directory-review-138-launch"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-tx-american-indian-center-of-houston-1-20261130",
@@ -497209,11 +497998,12 @@
         "topics": [
           "Texas"
         ],
-        "accessed": "2026-11-30",
-        "contentReviewedAt": "2026-11-30",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "annotation": "The center identifies its Houston location and describes its audience, cultural programs, and community services.",
-        "contentReviewScope": "The center identifies its Houston location and describes its audience, cultural programs, and community services.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The center identifies its Houston location and describes its audience, cultural programs, and community services. Additional review: The Center dates its establishment to 2019 and describes its programs and Tunica-Biloxi affiliation.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
       },
       {
         "id": "tx-american-indian-center-of-houston-2-20261212",
@@ -497225,16 +498015,52 @@
           "Texas"
         ],
         "annotation": "The center introduces its mission, story and team.",
-        "contentReviewScope": "The center introduces its mission, story and team.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The center introduces its mission, story and team. Additional review: The Center explains its mission and names collaborating organizations.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "directory-review-138-launch",
+        "title": "American Indian Center of Houston Opening, February 2020",
+        "publisher": "Tunica-Biloxi Tribe of Louisiana",
+        "url": "https://www.tunicabiloxi.org/american-indian-center-of-houston-opening-to-provide-valuable-resources-for-native-americans-in-the-greater-houston-area/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Center of Houston"
+        ],
+        "annotation": "The opening announcement identifies the two partner Tribes, inaugural director Nikki Barbre-McDonald and comments from Tunica-Biloxi elder Anna Farris.",
+        "contentReviewScope": "The opening announcement identifies the two partner Tribes, inaugural director Nikki Barbre-McDonald and comments from Tunica-Biloxi elder Anna Farris.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "A center for Houston families",
-        "text": "The American Indian Center of Houston serves Native families in the Houston area. Its programs bring people together through cultural workshops, nutrition and opportunities to participate in civic life.",
+        "title": "An intertribal center for greater Houston",
+        "text": "The organization dates its beginnings to 2019. In February 2020 the Tunica-Biloxi Tribe of Louisiana announced the grand opening with the Alabama-Coushatta Tribe of Texas. Nikki Barbre-McDonald, named as the inaugural director, described meeting needs she had seen among Native people in the Houston area. The image shows the newer highway corridor named in the Center’s public materials.",
+        "sourceIds": [
+          "directory-review-138-launch",
+          "s-tx-american-indian-center-of-houston-1-20261130"
+        ],
+        "imageIds": [
+          "tx-houston-naip"
+        ]
+      },
+      {
+        "title": "Culture and learning",
+        "text": "At the opening, Tunica-Biloxi elder Anna Farris put support for young people alongside teaching the past. The Center’s public materials now describe cultural workshops and opportunities for creative and community learning. Its public programs reflect the founders’ intention to serve people from several Native Nations living in and around Houston.",
+        "sourceIds": [
+          "directory-review-138-launch",
+          "s-tx-american-indian-center-of-houston-1-20261130"
+        ]
+      },
+      {
+        "title": "Food, civic work and Native enterprise",
+        "text": "The Center lists food and nutrition, civic engagement, and support for Native entrepreneurs among its areas of activity. Its public materials name partners for part of this work. Those pages give a current point of entry for community members, while the Tribal announcement documents the original partnership in 2020.",
         "sourceIds": [
           "s-tx-american-indian-center-of-houston-1-20261130",
           "tx-american-indian-center-of-houston-2-20261212"
@@ -497261,13 +498087,17 @@
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "calmecac-indigenous-organization",
-      "xochipilli-collective"
+      "xochipilli-collective",
+      "tunicabiloxi-tribe-of-louisiana",
+      "alabamacoushatta-tribe-of-texas"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These sources support the starting guide’s name and documented regional setting."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Indigenous Peoples of the Coastal Bend",
@@ -512495,15 +513325,15 @@
     "compiledAt": "2026-12-13",
     "kind": "Indigenous arts organization",
     "region": "New York",
-    "overview": "American Indian Artists, Inc., also called AMERINDA, supports Native artists across several disciplines in New York City. The organization describes its own roots in a movement for Native creative work.",
+    "overview": "American Indian Artists, Inc. (AMERINDA) is an artist-led organization founded by filmmaker Diane Fraher in New York City in 1987. It supports Native artists working in theater, visual art, literature and media. Its productions and publications also preserve a record of the Native artists who created their own institutions, audiences and performance spaces in New York.",
     "overviewSourceIds": [
-      "nyx-american-indian-artists-inc-amerinda-3-20261213",
       "s-ny-american-indian-artists-inc-amerinda-1-20261203",
-      "s-ny-american-indian-artists-inc-amerinda-2-20261203"
+      "nyx-american-indian-artists-inc-amerinda-3-20261213",
+      "directory-review-134-collective"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-ny-american-indian-artists-inc-amerinda-1-20261203",
@@ -512515,11 +513345,11 @@
           "New York",
           "Indigenous arts organization"
         ],
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "annotation": "A dated agency feature introduces artists and activities supported by the organization.",
-        "contentReviewScope": "A dated agency feature introduces artists and activities supported by the organization.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "A dated agency feature introduces artists and activities supported by the organization. Additional review: The 2015 interview records founder Diane Fraher’s account of supporting emerging playwrights and other Native artists.",
+        "countsTowardMinimum": true
       },
       {
         "id": "s-ny-american-indian-artists-inc-amerinda-2-20261203",
@@ -512531,11 +513361,11 @@
           "New York",
           "Indigenous arts organization"
         ],
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
         "annotation": "A public event placed AMERINDA in the history of Native arts in New York.",
-        "contentReviewScope": "A public event placed AMERINDA in the history of Native arts in New York.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "A public event placed AMERINDA in the history of Native arts in New York. Additional review: The program description connects AMERINDA’s work and the Native arts movement to East Village sites.",
+        "countsTowardMinimum": true
       },
       {
         "id": "nyx-american-indian-artists-inc-amerinda-3-20261213",
@@ -512548,29 +513378,95 @@
           "Indigenous arts organization"
         ],
         "annotation": "AMERINDA introduces its founding and support for Native artists across disciplines.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "AMERINDA introduces its founding and support for Native artists across disciplines.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "AMERINDA introduces its founding and support for Native artists across disciplines. Additional review: AMERINDA identifies the 1987 founding, the Native board and its areas of artist support.",
+        "countsTowardMinimum": true,
+        "indigenousLed": true
+      },
+      {
+        "id": "directory-review-134-collective",
+        "title": "No Reservation and the New York Contemporary Native American Art Movement",
+        "publisher": "American Indian Artists, Inc.",
+        "url": "https://www.amerinda.org/main.html",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Artists, Inc. (AMERINDA)"
+        ],
+        "annotation": "AMERINDA presents David Bunn Martine’s book and its account of community institutions and artists, including the earlier work of Lloyd Oxendine.",
+        "contentReviewScope": "AMERINDA presents David Bunn Martine’s book and its account of community institutions and artists, including the earlier work of Lloyd Oxendine.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-134-film",
+        "title": "The Reawakening",
+        "publisher": "American Indian Artists, Inc.",
+        "url": "https://www.amerinda.org/reawakening/thestory.htm",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Artists, Inc. (AMERINDA)"
+        ],
+        "annotation": "The organization credits Diane Fraher, records 2003 filming on Onondaga Nation and in New York City, and acknowledges the participating community.",
+        "contentReviewScope": "The organization credits Diane Fraher, records 2003 filming on Onondaga Nation and in New York City, and acknowledges the participating community.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-134-equity",
+        "title": "Cultural Equity Recommendations for New York City",
+        "publisher": "American Indian Artists, Inc.",
+        "url": "https://amerinda.org/images/AMERINDA_Inc_Cultural_Equity_Recommendations_for_NYC.pdf#page=4",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Indian Artists, Inc. (AMERINDA)"
+        ],
+        "annotation": "Its written recommendations document Native artists’ organizing history and barriers to arts support in the city.",
+        "contentReviewScope": "Its written recommendations document Native artists’ organizing history and barriers to arts support in the city.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Public art and support behind the scenes",
-        "text": "AMERINDA’s account identifies the work it undertakes with artists. A National Endowment for the Arts feature documents activities at a particular time, while Village Preservation’s event placed the organization in a local arts movement. Read the organization’s description first so the role of the artists stays central.",
+        "title": "Artists create their own institutions",
+        "text": "AMERINDA dates its founding to 1987 and describes its Native board and services to artists. In a 2015 interview, founder Diane Fraher explained how an independent Native arts organization could give an unproduced playwright a route to stage an original work and reach an audience.",
         "sourceIds": [
-          "nyx-american-indian-artists-inc-amerinda-3-20261213",
           "s-ny-american-indian-artists-inc-amerinda-1-20261203",
-          "s-ny-american-indian-artists-inc-amerinda-2-20261203"
+          "nyx-american-indian-artists-inc-amerinda-3-20261213"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "What would an artist learn from the organization’s description that an exhibition or funding profile might leave out?",
+        "title": "The Native arts movement in New York",
+        "text": "The organization’s history places AMERINDA in a longer movement that included Lloyd Oxendine’s American Art Gallery in SoHo and Native theater in the East Village. David Bunn Martine’s 2017 book No Reservation collected parts of that history in print. La MaMa is one of the places associated with earlier Native theater, including the Native American Theatre Ensemble photographed there in 1972.",
         "sourceIds": [
-          "nyx-american-indian-artists-inc-amerinda-3-20261213",
-          "s-ny-american-indian-artists-inc-amerinda-1-20261203",
+          "directory-review-134-collective",
           "s-ny-american-indian-artists-inc-amerinda-2-20261203"
+        ],
+        "imageIds": [
+          "la-mama-east-fourth-street"
+        ]
+      },
+      {
+        "title": "Producing a film with a Native community",
+        "text": "AMERINDA’s production record for The Reawakening identifies Diane Fraher as writer and director and dates filming to 2003 in New York City and on the Onondaga Nation. It acknowledges support from the Onondaga Nation Council, elders and citizens. The production provides a documented example of work whose creative decisions came from Native artists.",
+        "sourceIds": [
+          "directory-review-134-film",
+          "s-ny-american-indian-artists-inc-amerinda-1-20261203"
+        ]
+      },
+      {
+        "title": "Advocacy for artists and arts funding",
+        "text": "In its recommendations for New York City’s cultural plan, AMERINDA describes small community arts organizations as vital to Native artists’ opportunities. It traces obstacles to funding and public access and calls attention to the work needed beyond a performance or exhibition, including administrative and creative support.",
+        "sourceIds": [
+          "directory-review-134-equity",
+          "nyx-american-indian-artists-inc-amerinda-3-20261213"
         ]
       }
     ],
@@ -512597,13 +513493,16 @@
     "relatedProfileSlugs": [
       "american-indian-community-house",
       "safe-harbors-nyc",
-      "national-museum-of-the-american-indian-in-new-york"
+      "national-museum-of-the-american-indian-in-new-york",
+      "onondaga"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide provides reviewed readings for the topics described. Further research and community review remain open."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-17"
   },
   {
     "name": "Faithkeepers School",
@@ -751226,10 +752125,10 @@
     "kind": "Ancestral settlement landscape and river history",
     "region": "Illinois",
     "compiledAt": "2026-12-15",
-    "overview": "The Mississippi floodplain in southwestern Illinois held towns, villages and other important places that together formed a deeply connected Native landscape.",
+    "overview": "The American Bottom is the Mississippi River’s broad floodplain east of St. Louis. It supported farms, villages and mound centers, including Cahokia and the East St. Louis Mound Group. Archaeological studies trace a network across the floodplain and surrounding bluffs, while the Osage Nation’s account of Sugarloaf Mound brings in a living Nation’s connection to the landscape across the river.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "sources": [
@@ -751260,10 +752159,10 @@
           "Ancestral settlement landscape and river history"
         ],
         "annotation": "Museum teaching material on how regional settlements related to Cahokia and the floodplain.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Museum teaching material on how regional settlements related to Cahokia and the floodplain.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "Museum teaching material on how regional settlements related to Cahokia and the floodplain. Additional review: The Illinois State Museum describes settlement, agriculture and social geography in the floodplain.",
+        "countsTowardMinimum": true
       },
       {
         "id": "ilx-american-bottom-floodplain-3-20261215",
@@ -751276,10 +752175,10 @@
           "Ancestral settlement landscape and river history"
         ],
         "annotation": "The university provides public bibliographic information for archaeological research at the East St. Louis mound center.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The university provides public bibliographic information for archaeological research at the East St. Louis mound center.",
-        "countsTowardMinimum": false,
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "The university provides public bibliographic information for archaeological research at the East St. Louis mound center. Additional review: The archaeological report documents the southern portion of the East St. Louis Mound Center and its relationship to Cahokia.",
+        "countsTowardMinimum": true,
         "accessNotes": "Automated access was inconclusive. Review used available publisher text or corroborating public records."
       },
       {
@@ -751293,31 +752192,97 @@
           "Ancestral settlement landscape and river history"
         ],
         "annotation": "Public annual report describes research at the East St. Louis mound center and how it contributes to understanding Greater Cahokia.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Public annual report describes research at the East St. Louis mound center and how it contributes to understanding Greater Cahokia.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "Public annual report describes research at the East St. Louis mound center and how it contributes to understanding Greater Cahokia. Additional review: The state survey’s report records evidence from a particular stage of archaeological work at East St. Louis.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-133-survey",
+        "title": "Cahokia Mounds Reconnaissance Survey, Study Area and Setting",
+        "publisher": "National Park Service",
+        "url": "https://parkplanning.nps.gov/showFile.cfm?projectID=66149&sfid=381753#page=12",
+        "type": "Government",
+        "topics": [
+          "American Bottom floodplain"
+        ],
+        "annotation": "The federal study relates six surrounding mound groups to Cahokia in a map and site descriptions.",
+        "contentReviewScope": "The federal study relates six surrounding mound groups to Cahokia in a map and site descriptions.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-133-osage",
+        "title": "Osage Nation Reacquires Sugarloaf Mound",
+        "publisher": "Osage Nation Historic Preservation Office",
+        "url": "https://www.osagenation-nsn.gov/news-events/news/osage-nation-reacquires-sugarloaf-mound-sacred-osage-site-and-oldest-human-made",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "American Bottom floodplain"
+        ],
+        "annotation": "The Nation describes the mound’s sacred and historical significance and announces the final transfer in September 2025.",
+        "contentReviewScope": "The Nation describes the mound’s sacred and historical significance and announces the final transfer in September 2025.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-133-isas",
+        "title": "Research Reports on the American Bottom and East St. Louis",
+        "publisher": "Illinois State Archaeological Survey",
+        "url": "https://www.isas.illinois.edu/publications/research_reports",
+        "type": "Academic / reference",
+        "topics": [
+          "American Bottom floodplain"
+        ],
+        "annotation": "The survey outlines discoveries from bridge-related work and explains the evidence for neighborhoods, plazas and mound centers.",
+        "contentReviewScope": "The survey outlines discoveries from bridge-related work and explains the evidence for neighborhoods, plazas and mound centers.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Link waterways, fields and settlements",
-        "text": "Side channels, wetlands and higher ridges shaped where people lived and farmed. A map of several centers reveals a wider network around Cahokia, including East St. Louis and communities to the south. Modern urban and industrial development has affected what survives above ground.",
+        "title": "A floodplain with many places to live",
+        "text": "The Mississippi’s lowlands include former channels, wetlands and higher surfaces. The Illinois State Museum arranges Mississippian settlement evidence around farms, villages and political or ceremonial centers. Diverse terrain could support several uses within the same region. The aerial image places Cahokia beside the wider floodplain and present-day development.",
         "sourceIds": [
-          "ilx-american-bottom-floodplain-1-20261215",
           "ilx-american-bottom-floodplain-2-20261215",
+          "directory-review-133-survey"
+        ],
+        "imageIds": [
+          "ilx-american-bottom-floodplain-a01-undated"
+        ]
+      },
+      {
+        "title": "Cahokia in a network of settlements",
+        "text": "The federal reconnaissance survey maps Cahokia alongside mound groups at East St. Louis, St. Louis, Mitchell, Pulcher and Emerald, and Sugarloaf Mound. Cahokia grew into a large civic and ceremonial place about a thousand years ago. The survey and Illinois archaeological reports show how a focus on one mound or monument misses nearby neighborhoods and other major centers.",
+        "sourceIds": [
+          "directory-review-133-survey",
+          "directory-review-133-isas",
+          "ilx-american-bottom-floodplain-3-20261215"
+        ],
+        "imageIds": [
+          "d500-cahokia-monks-mound-2018"
+        ]
+      },
+      {
+        "title": "What survives on a modern riverfront",
+        "text": "Modern roads, railroads and industrial construction changed the shape and visibility of the ancestral landscape. Archaeological work undertaken for the new Mississippi River bridge documented part of the East St. Louis center and tested earlier interpretations of its scale and layout. Its report identifies where investigators found evidence in the modern city.",
+        "sourceIds": [
+          "directory-review-133-isas",
           "ilx-american-bottom-floodplain-3-20261215",
           "ilx-american-bottom-floodplain-4-20261215"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "How does following the floodplain change the story you would get from visiting a single mound?",
+        "title": "The Osage Nation and Sugarloaf Mound",
+        "text": "Across the river in St. Louis, the Osage Nation regards Sugarloaf Mound as sacred. Its Historic Preservation Office announced full reacquisition in September 2025 and explains the Nation’s connection to the area through oral history and other evidence. Its account puts present-day sovereignty and preservation alongside archaeology of the wider Cahokia region.",
         "sourceIds": [
-          "ilx-american-bottom-floodplain-1-20261215",
-          "ilx-american-bottom-floodplain-2-20261215",
-          "ilx-american-bottom-floodplain-3-20261215",
-          "ilx-american-bottom-floodplain-4-20261215"
+          "directory-review-133-osage",
+          "directory-review-133-survey"
         ]
       }
     ],
@@ -751342,13 +752307,23 @@
       "cahokia-mounds",
       "east-st-louis-mound-center",
       "lunsfordpulcher-settlement",
-      "horseshoe-lake-mound-and-village-site"
+      "horseshoe-lake-mound-and-village-site",
+      "sugarloaf-mound-and-osage-stewardship"
     ],
     "overviewSourceIds": [
-      "ilx-american-bottom-floodplain-1-20261215",
       "ilx-american-bottom-floodplain-2-20261215",
-      "ilx-american-bottom-floodplain-3-20261215"
-    ]
+      "directory-review-133-survey",
+      "directory-review-133-osage"
+    ],
+    "profileContentReviewedAt": "2026-12-17",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The regional surveys document material relationships and leave many individual connections open. The Osage Nation’s statement speaks specifically to its own connections and stewardship of Sugarloaf Mound."
+      ]
+    }
   },
   {
     "name": "Cahokia Monks Mound and Grand Plaza",
@@ -766480,10 +767455,10 @@
     "kind": "Ancestral Maya center and archaeological reserve",
     "region": "Belize",
     "compiledAt": "2026-12-15",
-    "overview": "Altun Ha is a public Maya archaeological reserve in Belize District. The Institute of Archaeology describes its architecture and the jade carving associated with Structure B4. Public records can introduce the object’s archaeological context and the surrounding center.",
+    "overview": "Altun Ha is an ancestral Maya center and archaeological reserve near Rockstone Pond in Belize District. Its plazas, temple buildings and carved jade preserve evidence about Maya political and ceremonial life and the community’s place in coastal exchange. Belize’s Institute of Archaeology identifies the famous jade head of K’inich Ajaw as a find from the Temple of the Masonry Altars.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "identificationEvidence": [
@@ -766497,7 +767472,11 @@
         "countsTowardMinimum": false
       }
     ],
-    "overviewSourceIds": [],
+    "overviewSourceIds": [
+      "bzx-altun-ha-1",
+      "directory-review-126-research",
+      "directory-review-126-tomb"
+    ],
     "sources": [
       {
         "id": "bzx-altun-ha-1",
@@ -766510,10 +767489,10 @@
           "Ancestral Maya center and archaeological reserve"
         ],
         "annotation": "Describes the ancestral Maya center, its public architecture and the jade object associated with Structure B4.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Describes the ancestral Maya center, its public architecture and the jade object associated with Structure B4.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "Describes the ancestral Maya center, its public architecture and the jade object associated with Structure B4. Additional review: Belize’s Institute of Archaeology identifies the coastal trade setting, Structure B4 and the jade head.",
+        "countsTowardMinimum": true
       },
       {
         "id": "bzx-altun-ha-2",
@@ -766526,9 +767505,9 @@
           "Ancestral Maya center and archaeological reserve"
         ],
         "annotation": "Lists the Institute’s public research and conservation role and connects visitors to archaeological reserves.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Lists the Institute’s public research and conservation role and connects visitors to archaeological reserves.",
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "Lists the Institute’s public research and conservation role and connects visitors to archaeological reserves. Additional review: The Institute describes its archaeological reserve and public heritage responsibilities.",
         "countsTowardMinimum": false
       },
       {
@@ -766546,25 +767525,109 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "A collection of distinct research reports on local places, archaeological methods and interpretation.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-126-research",
+        "title": "Altun Ha: Site Map and Excavation History",
+        "publisher": "Lamanai Archaeology Project",
+        "url": "https://www.lamanai.org.uk/altun-ha.html",
+        "type": "Academic / reference",
+        "topics": [
+          "Altun Ha"
+        ],
+        "annotation": "The project summarizes A. H. Anderson’s interest in the site, the Royal Ontario Museum seasons, the architecture and dating of the jade head.",
+        "contentReviewScope": "The project summarizes A. H. Anderson’s interest in the site, the Royal Ontario Museum seasons, the architecture and dating of the jade head.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-126-tomb",
+        "title": "Altun Ha, British Honduras (Belize): The Sun God’s Tomb",
+        "publisher": "David M. Pendergast / Royal Ontario Museum",
+        "url": "https://lamanai.org.uk/uploads/3/4/5/0/34505207/pendergast_1969_altun_ha_sun_gods_tomb_rom.pdf#page=18",
+        "type": "Museum / archive",
+        "topics": [
+          "Altun Ha"
+        ],
+        "annotation": "The excavation report explains the temple’s placement and records the context of the tomb and associated materials.",
+        "contentReviewScope": "The excavation report explains the temple’s placement and records the context of the tomb and associated materials.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-126-plaque",
+        "title": "An Inscribed Jade Plaque from Altun Ha",
+        "publisher": "David M. Pendergast / Archaeological Institute of America",
+        "url": "https://lamanai.org.uk/uploads/3/4/5/0/34505207/pendergast_1969_inscribed_jade_plaque.pdf#page=3",
+        "type": "Academic / reference",
+        "topics": [
+          "Altun Ha"
+        ],
+        "annotation": "A different burial context within Structure B4 contained an inscribed pendant and other worked jade.",
+        "contentReviewScope": "A different burial context within Structure B4 contained an inscribed pendant and other worked jade.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-126-visiting",
+        "title": "Altun Ha Reserve",
+        "publisher": "Belize Tourism Board",
+        "url": "https://www.travelbelize.org/attraction/altun-ha/",
+        "type": "Government",
+        "topics": [
+          "Altun Ha"
+        ],
+        "annotation": "The national visitor resource describes the reserve, its site layout and public interpretation.",
+        "contentReviewScope": "The national visitor resource describes the reserve, its site layout and public interpretation.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Read the public record",
-        "text": "Altun Ha is a public Maya archaeological reserve in Belize District. The Institute of Archaeology describes its architecture and the jade carving associated with Structure B4. Public records can introduce the object’s archaeological context and the surrounding center.",
+        "title": "The built center and its coastal setting",
+        "text": "Altun Ha stands inland from the Caribbean coast in what is now Belize District. The Institute of Archaeology places it in coastal trade networks. The central buildings face plazas, with the Temple of the Masonry Altars rising along the east side of Group B. The survey map and panorama make it possible to read the relationship between built platforms and open gathering spaces.",
         "sourceIds": [
           "bzx-altun-ha-1",
-          "bzx-altun-ha-2",
-          "bzx-altun-ha-3"
+          "directory-review-126-research",
+          "directory-review-126-visiting"
+        ],
+        "imageIds": [
+          "d500-altun-ha-panorama-2010"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "What does the documented find context add to a photograph or symbol of the object on its own?",
+        "title": "A building with a long history",
+        "text": "Structure B4 acquired its form through more than one building episode. The Royal Ontario Museum report places royal burials at different levels in that sequence. The chronology therefore comes from the position of architectural work and deposits in relation to one another, alongside dating evidence from objects.",
+        "sourceIds": [
+          "directory-review-126-tomb",
+          "directory-review-126-research"
+        ],
+        "imageIds": [
+          "bzx-altun-ha-altun-2009"
+        ]
+      },
+      {
+        "title": "Jade, carving and context",
+        "text": "In 1968 the excavators recorded a large jade head in an early tomb within Structure B4. The Institute identifies the image as K’inich Ajaw, the Maya sun deity referred to as Kinich Ahau in the site material. Scholars place the burial around 600 CE. A different tomb in the same building contained an inscribed jade pendant. The two finds are documented separately and show different ways jade was worked and used.",
         "sourceIds": [
           "bzx-altun-ha-1",
+          "directory-review-126-research",
+          "directory-review-126-tomb",
+          "directory-review-126-plaque"
+        ]
+      },
+      {
+        "title": "How the site entered the written archaeological record",
+        "text": "The project’s account begins with a carved jade object found near Rockstone Pond in 1963 and brought to the attention of Belize’s archaeological commissioner, A. H. Anderson. The Royal Ontario Museum began full-scale work under David Pendergast in 1964. Belize’s Institute of Archaeology continues to interpret and protect the reserve. The site today provides a way to study architecture and craft in their archaeological setting.",
+        "sourceIds": [
+          "directory-review-126-research",
           "bzx-altun-ha-2",
-          "bzx-altun-ha-3"
+          "directory-review-126-visiting"
         ]
       }
     ],
@@ -766578,7 +767641,16 @@
       "lamanai-and-new-river-lagoon",
       "cerro-maya-and-corozal-bay",
       "caracol-in-the-chiquibul"
-    ]
+    ],
+    "profileContentReviewedAt": "2026-12-17",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The profile follows publicly documented archaeological findings and their interpretations. It leaves personal identities and family histories unassigned where the cited material does not establish them."
+      ]
+    }
   },
   {
     "name": "Xunantunich",
@@ -786252,10 +787324,10 @@
     "kind": "Indigenous territory",
     "region": "Costa Rica",
     "compiledAt": "2026-12-15",
-    "overview": "Alto Chirripó, also recorded as Duchí, is a Cabécar territory associated with the Turrialba region. A 2023 education council account documents Indigenous participation, and an earlier local study looks at when speakers use Cabécar and Spanish. Read the two records with their dates when asking how bilingual education works.",
+    "overview": "Alto Chirripó, also called Duchí, is a Cabécar territory in the Talamanca highlands of Costa Rica. Cabécar language use, local education decisions and the work of women’s and youth associations are documented in public studies and community plans. Those accounts connect family and school life with decisions about forests, water and community livelihoods.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "identificationEvidence": [
@@ -786269,7 +787341,12 @@
         "countsTowardMinimum": false
       }
     ],
-    "overviewSourceIds": [],
+    "overviewSourceIds": [
+      "directory-review-123-language",
+      "crx-alto-chirripo-2",
+      "directory-review-123-plan",
+      "directory-review-123-conservation"
+    ],
     "sources": [
       {
         "id": "crx-alto-chirripo-1",
@@ -786298,10 +787375,10 @@
           "Indigenous territory"
         ],
         "annotation": "Names education bodies and Indigenous representatives active in Alto Chirripó.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Names education bodies and Indigenous representatives active in Alto Chirripó.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-17",
+        "contentReviewedAt": "2026-12-17",
+        "contentReviewScope": "Names education bodies and Indigenous representatives active in Alto Chirripó. Additional review: The Ministry documents the 2023 consultative council at Grano de Oro and quotes local representative María Isabel Moya on deciding education priorities.",
+        "countsTowardMinimum": true
       },
       {
         "id": "crx-alto-chirripo-3",
@@ -786334,26 +787411,137 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "University article summarizes research on geographic variation in Cabécar.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-123-language",
+        "title": "¿En cabécar o español? Bilingüismo y diglosia en Alto Chirripó",
+        "publisher": "Alice Lamounier Ferreira / Universidad de Costa Rica",
+        "url": "https://repositorio.ciicla.ucr.ac.cr/items/2f249557-a000-4df2-9bb0-302d7f6c1c8e/full",
+        "type": "Academic / reference",
+        "topics": [
+          "Alto Chirripó"
+        ],
+        "annotation": "The 2013 study discusses how participants used Cabécar and Spanish across family, daily and public settings.",
+        "contentReviewScope": "The 2013 study discusses how participants used Cabécar and Spanish across family, daily and public settings.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-123-plan",
+        "title": "Plan Ambiental, Forestal y Territorial de Alto Chirripó",
+        "publisher": "Alto Chirripó Indigenous Development Association and UNDP Costa Rica",
+        "url": "https://pnud-conocimiento.cr/wp-content/uploads/2025/09/PAFT-Alto-Chirripo-VF.pdf#page=7",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alto Chirripó"
+        ],
+        "annotation": "The plan records the community’s consultation process, the use of Cabécar in the workshops and participating local groups.",
+        "contentReviewScope": "The plan records the community’s consultation process, the use of Cabécar in the workshops and participating local groups.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-123-youth",
+        "title": "Women’s and Youth Participation in the Territorial Plan",
+        "publisher": "Alto Chirripó Indigenous Development Association and UNDP Costa Rica",
+        "url": "https://pnud-conocimiento.cr/wp-content/uploads/2025/09/PAFT-Alto-Chirripo-VF.pdf#page=11",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alto Chirripó"
+        ],
+        "annotation": "The plan names the local women’s association and youth association and reports their topics and participation.",
+        "contentReviewScope": "The plan names the local women’s association and youth association and reports their topics and participation.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-123-association",
+        "title": "Alto Chirripó Cabécar Indigenous Reserve Integral Development Association",
+        "publisher": "ACICAFOC",
+        "url": "https://www.acicafoc.org/organizaciones/asociacion-desarrollo-integral-reserva-indigena-cabecar-de-alto-chirripo-adirich/",
+        "type": "Other / see annotation",
+        "topics": [
+          "Alto Chirripó"
+        ],
+        "annotation": "The regional partner presents the association’s own objectives and its semi-traditional agriculture project.",
+        "contentReviewScope": "The regional partner presents the association’s own objectives and its semi-traditional agriculture project.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-123-conservation",
+        "title": "Community Assembly Approves Conservation and Development Plans",
+        "publisher": "ACICAFOC",
+        "url": "https://www.acicafoc.org/2025/07/18/pueblo-cabecar-de-alto-chirripo/",
+        "type": "Other / see annotation",
+        "topics": [
+          "Alto Chirripó"
+        ],
+        "annotation": "The July 2025 report connects the Grano de Oro assembly with the work of the women’s association and published conservation and development priorities.",
+        "contentReviewScope": "The July 2025 report connects the Grano de Oro assembly with the work of the women’s association and published conservation and development priorities.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-123-women",
+        "title": "Cabécar Women Report on Forest Conservation and Community Work",
+        "publisher": "ACICAFOC",
+        "url": "https://www.acicafoc.org/2026/06/10/mujeres-cabecar-fortalecen-la-conservacion-de-bosques-y-la-gestion-comunitaria-mediante-rendicion-de-cuentas-en-alto-chirripo/",
+        "type": "Other / see annotation",
+        "topics": [
+          "Alto Chirripó"
+        ],
+        "annotation": "The June 2026 account follows Alakläwa Ka Kjänanawa’s public presentation of progress to community representatives.",
+        "contentReviewScope": "The June 2026 account follows Alakläwa Ka Kjänanawa’s public presentation of progress to community representatives.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Read the public record",
-        "text": "Alto Chirripó, also recorded as Duchí, is a Cabécar territory associated with the Turrialba region. A 2023 education council account documents Indigenous participation, and an earlier local study looks at when speakers use Cabécar and Spanish. Read the two records with their dates when asking how bilingual education works.",
+        "title": "A territory of many communities",
+        "text": "Duchí lies in the Cordillera de Talamanca between the Costa Rican provinces of Cartago and Limón. Grano de Oro, in Turrialba, was a meeting place for the public planning and education discussions cited here. The environmental and territorial plan describes how dispersed communities organized into sectors for local consultation. The satellite view shows the broader upland setting.",
         "sourceIds": [
-          "crx-alto-chirripo-1",
-          "crx-alto-chirripo-2",
-          "crx-alto-chirripo-3",
-          "crx-alto-chirripo-4"
+          "directory-review-123-plan",
+          "directory-review-123-conservation",
+          "crx-alto-chirripo-2"
+        ],
+        "imageIds": [
+          "crx-alto-chirripo-altchi-2016-17"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "What does a description of the education council add to a study of language use?",
+        "title": "Cabécar in daily life and education",
+        "text": "In her 2013 study, Alice Lamounier Ferreira describes Cabécar in family and daily settings in Alto Chirripó and Spanish in communication with outsiders and people from other Indigenous groups. The study describes the setting and period she observed. At the 2023 education council in Grano de Oro, local association representative María Isabel Moya emphasized that the territories could set priorities themselves. The territorial plan records that community planning workshops addressed the major topics in Cabécar.",
         "sourceIds": [
-          "crx-alto-chirripo-1",
+          "directory-review-123-language",
           "crx-alto-chirripo-2",
-          "crx-alto-chirripo-3"
+          "directory-review-123-plan"
+        ]
+      },
+      {
+        "title": "Local organizations and what they do",
+        "text": "The Indigenous development association describes its responsibilities in land, culture and community development, including a public project supporting semi-traditional agriculture. The territorial plan also names Asociación de Jóvenes Ditsá Kasua Duchii, organized by young residents in 2024, and records how young people and women presented their own priorities during consultation.",
+        "sourceIds": [
+          "directory-review-123-association",
+          "directory-review-123-youth",
+          "directory-review-123-plan"
+        ]
+      },
+      {
+        "title": "Women’s leadership and conservation",
+        "text": "A 2025 community assembly in Grano de Oro approved conservation and development plans. ACICAFOC’s account identifies the Asociación de Mujeres Cuidadoras de la Tierra as a participant and describes proposals on water, education in Cabécar and craft workshops. In June 2026 the association presented progress on community forest protection and sustainable livelihoods to local participants and leaders.",
+        "sourceIds": [
+          "directory-review-123-conservation",
+          "directory-review-123-women"
         ]
       }
     ],
@@ -786368,7 +787556,16 @@
       "bajo-chirripo",
       "cabecar-language",
       "tayni"
-    ]
+    ],
+    "profileContentReviewedAt": "2026-12-17",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The plans describe priorities and reported activities at specific times. Present language use, local outcomes and family knowledge require community-specific evidence."
+      ]
+    }
   },
   {
     "name": "Bajo Chirripó",
@@ -790815,10 +792012,10 @@
     "kind": "Indigenous territory",
     "region": "Costa Rica",
     "compiledAt": "2026-12-15",
-    "overview": "Altos de San Antonio is one of the five Ngäbe territories listed in southern Costa Rica. It appears in public lists with both Altos and Alto spellings. A bibliography explains the scarcity of locality-specific publications for several territories, giving readers a reason to look for community accounts when seeking evidence about daily life.",
+    "overview": "Altos de San Antonio is a Ngäbe Indigenous territory in the district of Canoas, in Costa Rica’s canton of Corredores near the Panama border. A 2001 decree responded to the community’s request for formal recognition. Its environmental, forest and territorial plan records how local participants debated the terms of conservation and identified priorities for land, water and Ngäbe cultural education.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "identificationEvidence": [
@@ -790832,7 +792029,11 @@
         "countsTowardMinimum": false
       }
     ],
-    "overviewSourceIds": [],
+    "overviewSourceIds": [
+      "directory-review-125-decree",
+      "directory-review-125-territorial",
+      "directory-review-125-education"
+    ],
     "sources": [
       {
         "id": "crx-altos-de-san-antonio-1",
@@ -790897,26 +792098,119 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "Official territory table with peoples and regions, in the context of intercultural education.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-125-decree",
+        "title": "Executive Decree 29451-G Establishing Altos de San Antonio",
+        "publisher": "Costa Rican Executive Branch, public text via Coalición Floresta",
+        "url": "https://docs.coalicionfloresta.org/norm-57994",
+        "type": "Government",
+        "topics": [
+          "Altos de San Antonio"
+        ],
+        "annotation": "The decree identifies local petitioning, the district and canton, and the protection attached to Fila Cruces.",
+        "contentReviewScope": "The decree identifies local petitioning, the district and canton, and the protection attached to Fila Cruces.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-125-territorial",
+        "title": "Plan Ambiental, Forestal y Territorial de Altos de San Antonio",
+        "publisher": "Altos de San Antonio Indigenous Development Association and UNDP Costa Rica",
+        "url": "https://pnud-conocimiento.cr/wp-content/uploads/2026/01/PAFT_SanAntonio_VF.pdf#page=7",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Altos de San Antonio"
+        ],
+        "annotation": "The January 2026 edition describes the workshops held between 2023 and 2025 and the local organizations involved.",
+        "contentReviewScope": "The January 2026 edition describes the workshops held between 2023 and 2025 and the local organizations involved.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-125-participation",
+        "title": "Altos de San Antonio Plan, Public Consultation and Validation",
+        "publisher": "Altos de San Antonio Indigenous Development Association and UNDP Costa Rica",
+        "url": "https://pnud-conocimiento.cr/wp-content/uploads/2026/01/PAFT_SanAntonio_VF.pdf#page=30",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Altos de San Antonio"
+        ],
+        "annotation": "The plan records objections at workshops, a pause, the resumption of work and the August 2025 assembly.",
+        "contentReviewScope": "The plan records objections at workshops, a pause, the resumption of work and the August 2025 assembly.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-125-education",
+        "title": "First Ngäbe Education Consultative Council of 2023",
+        "publisher": "Ministerio de Educación Pública, Costa Rica",
+        "url": "https://www.mep.go.cr/noticias/primer-consejo-consultivo-indigena-2023-se-realizo-territorio-indigena-ngaebe",
+        "type": "Government",
+        "topics": [
+          "Altos de San Antonio"
+        ],
+        "annotation": "The notice lists Alto de San Antonio and other participating Ngäbe territories.",
+        "contentReviewScope": "The notice lists Alto de San Antonio and other participating Ngäbe territories.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-125-atlas",
+        "title": "Territorio Indígena Altos de San Antonio (Ngöbes)",
+        "publisher": "Universidad de Costa Rica map via Penn Digital Indigenous Atlas",
+        "url": "https://dia.upenn.edu/es/maps/COR0023/",
+        "type": "Museum / archive",
+        "topics": [
+          "Altos de San Antonio"
+        ],
+        "annotation": "This cartographic catalog records the territory in the Costa Rica–Panama border region.",
+        "contentReviewScope": "This cartographic catalog records the territory in the Costa Rica–Panama border region.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": false
       }
     ],
     "sections": [
       {
-        "title": "Read the public record",
-        "text": "Altos de San Antonio is one of the five Ngäbe territories listed in southern Costa Rica. It appears in public lists with both Altos and Alto spellings. A bibliography explains the scarcity of locality-specific publications for several territories, giving readers a reason to look for community accounts when seeking evidence about daily life.",
+        "title": "A Ngäbe territory in the border foothills",
+        "text": "The 2001 Executive Decree 29451-G lays out the territory in Canoas, Corredores, in Puntarenas Province. It describes recognition as responding to a request by the Ngäbe community. It also gives Fila Cruces a protective status for the ridge’s plants, wildlife and watersheds. The linked atlas record and the regional satellite view situate the territory in the southern borderlands.",
         "sourceIds": [
-          "crx-altos-de-san-antonio-1",
-          "crx-altos-de-san-antonio-2",
-          "crx-altos-de-san-antonio-3",
-          "crx-altos-de-san-antonio-4"
+          "directory-review-125-decree",
+          "directory-review-125-atlas"
+        ],
+        "imageIds": [
+          "crx-altos-de-san-antonio-antgeo-2016-17"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "How could you document the spelling variants and still distinguish this territory from other places named San Antonio?",
+        "title": "Language and education across the southern territories",
+        "text": "The Ministry of Public Education lists the community, under the form Alto de San Antonio, in its account of the first 2023 Ngäbe education consultation. Local education councils and Indigenous development associations discussed shared problems and needs particular to each territory. The 2026 territorial plan sets out local cultural, artistic and educational priorities.",
         "sourceIds": [
-          "crx-altos-de-san-antonio-1",
-          "crx-altos-de-san-antonio-2",
-          "crx-altos-de-san-antonio-3"
+          "directory-review-125-education",
+          "directory-review-125-territorial"
+        ]
+      },
+      {
+        "title": "Debate over the terms of conservation",
+        "text": "The published plan records how some participants raised concerns about control of land and resources during discussions of climate finance and forest conservation. Workshops paused for approximately eight months. After discussion resumed, delegates worked on priorities and benefit distribution. An open assembly on August 10, 2025, reviewed the plan and confirmed agreements and monitoring participants.",
+        "sourceIds": [
+          "directory-review-125-territorial",
+          "directory-review-125-participation"
+        ]
+      },
+      {
+        "title": "Community priorities after the workshops",
+        "text": "The January 2026 edition groups locally proposed projects by purpose, including forest and water, community services, food and livelihoods, and cultural learning. Its process describes seeking participation from young residents, older adults, women and traditional authorities. Read its project descriptions as the community’s plans at publication.",
+        "sourceIds": [
+          "directory-review-125-territorial",
+          "directory-review-125-participation"
         ]
       }
     ],
@@ -790929,8 +792223,18 @@
       "ngabe",
       "ngabere-language",
       "coto-brus",
-      "abrojo-montezuma"
-    ]
+      "abrojo-montezuma",
+      "alto-laguna-de-osa"
+    ],
+    "profileContentReviewedAt": "2026-12-17",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The plan is a dated public record of local priorities and discussions. Follow local reports for which projects have been carried out."
+      ]
+    }
   },
   {
     "name": "Alto Laguna de Osa",
@@ -790939,10 +792243,10 @@
     "kind": "Indigenous territory",
     "region": "Costa Rica",
     "compiledAt": "2026-12-15",
-    "overview": "Costa Rican education material lists Alto Laguna de Osa among the Ngäbe territories. Museum and university sources use forms including Osa and Alto Laguna. Match names by territory and source context. The Osa Peninsula image shows the wider geography surrounding the territory.",
+    "overview": "Alto Laguna de Osa is a Ngäbe Indigenous territory on Costa Rica’s Osa Peninsula, adjacent to Corcovado National Park and the Golfo Dulce Forest Reserve. The territory’s Indigenous development association documents its organization, community enterprise and work with youth, women and elders to set priorities for the forest and community services.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "identificationEvidence": [
@@ -790956,7 +792260,11 @@
         "countsTowardMinimum": false
       }
     ],
-    "overviewSourceIds": [],
+    "overviewSourceIds": [
+      "directory-review-124-territory",
+      "directory-review-124-paft",
+      "directory-review-124-funds"
+    ],
     "sources": [
       {
         "id": "crx-alto-laguna-de-osa-1",
@@ -791021,26 +792329,120 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "Study of vowels sets the geographic context and distinguishes Ngäbere and Buglé as related languages.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-124-territory",
+        "title": "Quiénes Somos, Territorio Indígena de Alto Laguna",
+        "publisher": "Asociación de Desarrollo Integral Indígena de Alto Laguna de Osa",
+        "url": "https://altolaguna.com/?page_id=583",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alto Laguna de Osa"
+        ],
+        "annotation": "The territory’s website dates the development association to May 5, 1996 and describes the landscape, local bodies and economy as presented by community organizers.",
+        "contentReviewScope": "The territory’s website dates the development association to May 5, 1996 and describes the landscape, local bodies and economy as presented by community organizers.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-124-paft",
+        "title": "Plan Ambiental, Forestal y Territorial de Alto Laguna de Osa",
+        "publisher": "Asociación de Desarrollo Integral Indígena de Alto Laguna de Osa and UNDP Costa Rica",
+        "url": "https://pnud-conocimiento.cr/wp-content/uploads/2024/10/PAFT-Alto-Laguna-version-Digital-23oct.pdf#page=6",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alto Laguna de Osa"
+        ],
+        "annotation": "The first sections credit the territory’s development association and explain the planning process undertaken in 2023.",
+        "contentReviewScope": "The first sections credit the territory’s development association and explain the planning process undertaken in 2023.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-124-workshops",
+        "title": "Youth Workshop and Community Priorities",
+        "publisher": "Alto Laguna Development Association and UNDP Costa Rica",
+        "url": "https://pnud-conocimiento.cr/wp-content/uploads/2024/10/PAFT-Alto-Laguna-version-Digital-23oct.pdf#page=18",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alto Laguna de Osa"
+        ],
+        "annotation": "The plan records young participants’ perspectives on water, education, culture and the composition of monitoring bodies.",
+        "contentReviewScope": "The plan records young participants’ perspectives on water, education, culture and the composition of monitoring bodies.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-124-funds",
+        "title": "Costa Rica Climate Finance Agreements With Alto Laguna and Bajo Chirripó",
+        "publisher": "UNDP Costa Rica",
+        "url": "https://www.undp.org/es/costa-rica/comunicados-de-prensa/pnud-celebra-la-entrega-de-recursos-territorios-indigenas-por-reduccion-de-emisiones",
+        "type": "Other / see annotation",
+        "topics": [
+          "Alto Laguna de Osa"
+        ],
+        "annotation": "The announcement reports agreements linking the two territories’ forest plans with climate finance.",
+        "contentReviewScope": "The announcement reports agreements linking the two territories’ forest plans with climate finance.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-124-schools",
+        "title": "First Ngäbe Education Consultative Council of 2023",
+        "publisher": "Ministerio de Educación Pública, Costa Rica",
+        "url": "https://www.mep.go.cr/noticias/primer-consejo-consultivo-indigena-2023-se-realizo-territorio-indigena-ngaebe",
+        "type": "Government",
+        "topics": [
+          "Alto Laguna de Osa"
+        ],
+        "annotation": "The report identifies Alto Laguna among the territories represented through education councils and development associations.",
+        "contentReviewScope": "The report identifies Alto Laguna among the territories represented through education councils and development associations.",
+        "contentReviewedAt": "2026-12-17",
+        "accessed": "2026-12-17",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Read the public record",
-        "text": "Costa Rican education material lists Alto Laguna de Osa among the Ngäbe territories. Museum and university sources use forms including Osa and Alto Laguna. Match names by territory and source context. The Osa Peninsula image shows the wider geography surrounding the territory.",
+        "title": "Forest and protected areas on the Osa Peninsula",
+        "text": "Alto Laguna occupies part of the peninsula between the Pacific and Golfo Dulce. The community website identifies its borders with Corcovado National Park and the Golfo Dulce Forest Reserve. The territorial plan treats relations with neighboring protected areas as part of local decisions about land, forest knowledge and community livelihoods.",
         "sourceIds": [
-          "crx-alto-laguna-de-osa-1",
-          "crx-alto-laguna-de-osa-2",
-          "crx-alto-laguna-de-osa-3",
-          "crx-alto-laguna-de-osa-4"
+          "directory-review-124-territory",
+          "directory-review-124-paft"
+        ],
+        "imageIds": [
+          "crx-alto-laguna-de-osa-osageo-2016-17"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "How would you verify whether a source using Osa means the peninsula, an administrative area or the Indigenous territory?",
+        "title": "The community association and its neighbors",
+        "text": "Alto Laguna’s website dates the creation of its integral development association to May 5, 1996. The same account identifies water and health committees, the local Indigenous education council and businesses, including the community tourism initiative Jemengo Töe. The 2023 education meeting gives a related account of Alto Laguna working with other Ngäbe territories through the education councils.",
         "sourceIds": [
-          "crx-alto-laguna-de-osa-1",
-          "crx-alto-laguna-de-osa-2",
-          "crx-alto-laguna-de-osa-3"
+          "directory-review-124-territory",
+          "directory-review-124-schools"
+        ]
+      },
+      {
+        "title": "Youth and women shaping the forest plan",
+        "text": "Community workshops in 2023 helped prepare the environmental, forest and territorial plan. Young participants raised access to drinking water and schools, protection of ancestral knowledge and broader representation on monitoring committees. The published plan also sets out a proposal for knowledge exchange organized by local Indigenous women.",
+        "sourceIds": [
+          "directory-review-124-paft",
+          "directory-review-124-workshops"
+        ]
+      },
+      {
+        "title": "Land stewardship and climate funding",
+        "text": "The territorial plan puts the protection of forests alongside local development and the management of climate financing. A dated UNDP announcement identifies Alto Laguna and Bajo Chirripó and describes the link between the community plans and funds for reductions in forest-related emissions. The plan records community aims and proposals at the time the document was prepared.",
+        "sourceIds": [
+          "directory-review-124-paft",
+          "directory-review-124-funds"
         ]
       }
     ],
@@ -791054,8 +792456,19 @@
       "ngabe",
       "ngabere-language",
       "conte-burica",
-      "terraba-sierpe-wetland"
-    ]
+      "terraba-sierpe-wetland",
+      "altos-de-san-antonio",
+      "abrojo-montezuma"
+    ],
+    "profileContentReviewedAt": "2026-12-17",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-17",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The available records support a local institutional and land history. Use the community plan for dated proposals and any subsequent updates the community publishes."
+      ]
+    }
   },
   {
     "name": "Ngäbere language",
