@@ -38,6 +38,8 @@ function connectDirectory(people, dist, profiles) {
         (p.directorySources && (!Array.isArray(p.directorySources) || !p.directorySources.every(source => source?.title && https(source.url))))) {
       throw Error('Invalid Directory links for Famous People guide ' + p.slug);
     }
+    if (p.portraitSource && (!p.portraitSource.publisher || !https(p.portraitSource.url)))
+      throw Error('Invalid portrait source for Famous People guide ' + p.slug);
     validatePortrait(p, dist);
     slugs.add(p.slug);
     p.directoryProfiles = p.directory.map(slug => {
@@ -141,6 +143,11 @@ function guide(document, person) {
   const read = person.reading;
   const paragraphs = read.map((item,i) => '<p>' + esc(item.text) + ' <sup><a href="#source-' + (i+1) + '" aria-label="Source ' + (i+1) + '">[' + (i+1) + ']</a></sup></p>').join('');
   const references = read.map((item,i) => '<li id="source-' + (i+1) + '"><a href="' + esc(item.url) + '">' + esc(item.title) + '</a></li>').join('');
+  const portraitSource = person.portraitSource;
+  const portraitLink = !photo && portraitSource
+    ? '<p class="person-portrait-source"><a href="' + esc(portraitSource.url) +
+      '">View a portrait at ' + esc(portraitSource.publisher) + '</a></p>'
+    : '';
   const image = photo ? '<figure id="picture" class="person-picture"><a href="' + base + photo.full.path + '" aria-label="Open the image of ' + esc(person.name) + '"><img src="' +
     base + photo.full.path + '" width="' + photo.full.width + '" height="' + photo.full.height + '" alt="' + esc(photo.alt) + '" decoding="async"></a>' +
     '<figcaption><strong>' + esc(photo.caption) + '</strong>' + esc(photo.credit) + ' · <a href="' + esc(photo.source) + '">Image record</a> · <a href="' +
@@ -150,7 +157,7 @@ function guide(document, person) {
     '<section class="page-hero"><h1>' + esc(person.name) + '</h1><p class="person-facts">' + esc([person.community,person.field,person.dates].filter(Boolean).join(' · ')) +
     '</p><p><a href="#directory-profiles">See the Directory profiles</a></p></section>' +
     '<article class="prose guide-library"><div class="people-guide-body' + (photo ? '' : ' person-without-picture') + '">' +
-    '<div><h2>Life and Work</h2>' + paragraphs + '</div>' + image + '</div>' +
+    '<div><h2>Life and Work</h2>' + paragraphs + portraitLink + '</div>' + image + '</div>' +
     directorySection(person, base) +
     (person.question ? '<section class="people-study-question"><h2>Study Question</h2><p>' + esc(person.question) + '</p></section>' : '') +
     '<section id="sources" class="people-references"><h2>Sources</h2><ol>' + references + '</ol></section></article></main>';
