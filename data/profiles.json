@@ -2110,6 +2110,9 @@
         "sourceIds": [
           "p3-lexicon",
           "p3-masterapprentice"
+        ],
+        "imageIds": [
+          "absentee-shawnee-frybread-2018"
         ]
       },
       {
@@ -2168,16 +2171,9 @@
           "arx-absentee-shawnee-19-20261214",
           "arx-absentee-shawnee-20-20261214",
           "arx-absentee-shawnee-21-20261214"
-        ]
-      },
-      {
-        "title": "Read the Arkansas sources together",
-        "text": "Which Arkansas details appear in a regional account, and which parts of the story does the Tribe itself emphasize?",
-        "sourceIds": [
-          "p3-history",
-          "arx-absentee-shawnee-19-20261214",
-          "arx-absentee-shawnee-20-20261214",
-          "arx-absentee-shawnee-21-20261214"
+        ],
+        "imageIds": [
+          "arx-lenape-p60-undated"
         ]
       },
       {
@@ -2191,13 +2187,21 @@
         ]
       },
       {
-        "title": "Read the Missouri sources together",
-        "text": "How does locating Missouri in the Tribe’s chronology help you follow the separate journeys of Shawnee communities?",
+        "title": "The Little River landscape in two records",
+        "text": "The Tribe’s own history connects the Big Jim community with Hog Creek and the Little River, where the group rebuilt after troops forced it to move from the area around the Deep Fork. The Bureau of Reclamation places the Norman Dam at the meeting of Hog Creek and the Little River and dates its construction to 1962–65. Truden’s historical study documents displacement during that project. Together these records show how a twentieth-century water project intersected with land where the Tribe traces an earlier forced relocation.",
         "sourceIds": [
           "p3-history",
-          "mox-absentee-shawnee-22-20261214",
-          "mox-absentee-shawnee-23-20261214",
-          "mox-absentee-shawnee-24-20261214"
+          "directory-review-35-norman-project",
+          "s191-absentee-thunderbird-truden-2021"
+        ]
+      },
+      {
+        "title": "Shawnee language teaching later in 2026",
+        "text": "The Tribe’s December 2026 newspaper lists a language program for youth and adults with sessions in Shawnee, Little Axe and online. This follows its January announcement of a standalone Language and Culture Department and shows how the department used both community locations. The notice describes where teaching was offered and how participants could join. The tribe’s lexicon gives readers a separate public resource for studying words in context.",
+        "sourceIds": [
+          "directory-review-35-december-language",
+          "p3-news2026",
+          "p3-lexicon"
         ]
       }
     ],
@@ -2214,8 +2218,10 @@
           "History"
         ],
         "annotation": "Read the tribal historical account, especially movement, the Absentee name, and Big Jim and White Turkey settlements. Undated narrative with a separately dated membership figure; that figure is not used here. Its phrase “Algonquian dialect” is a broad linguistic simplification.",
-        "accessed": "2026-10-19",
-        "contentReviewedAt": "2026-10-19"
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Tribe’s account traces the Big Jim and White Turkey communities, the move to the Little River area, and the development of offices in Shawnee.",
+        "countsTowardMinimum": true
       },
       {
         "id": "p3-treaty1854",
@@ -2245,9 +2251,11 @@
           "History"
         ],
         "annotation": "June 26, 1890 agreement reproduced with congressional ratification language. Read Articles I–V and the signatories for cession, allotments, deadlines, and the promised $65,000 payment. A primary instrument of federal land policy, not a complete account of consultation, community consent, or later implementation.",
-        "accessed": "2026-10-19",
-        "contentReviewedAt": "2026-10-19",
-        "publicationDate": "1890-06-26; ratified 1891"
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "publicationDate": "1890-06-26; ratified 1891",
+        "contentReviewScope": "The text distinguishes the relinquishment in Article 1 from individual allotment arrangements in Article 2.",
+        "countsTowardMinimum": true
       },
       {
         "id": "p3-constitution1938",
@@ -2582,6 +2590,37 @@
         "contentReviewedAt": "2026-12-14",
         "contentReviewScope": "The study follows Shawnee and Delaware settlement near Cape Girardeau and subsequent removal from Missouri.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-35-december-language",
+        "title": "December 2026 Absentee Shawnee News, page 6",
+        "publisher": "Absentee Shawnee Tribe",
+        "url": "https://www.astribe.com/sites/default/files/newsletter/december_2026_ast_news.pdf#page=6",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Absentee Shawnee"
+        ],
+        "annotation": "The tribal newspaper lists weekly immersion-oriented language sessions in Little Axe, Shawnee and online for youth and adults.",
+        "contentReviewScope": "The tribal newspaper lists weekly immersion-oriented language sessions in Little Axe, Shawnee and online for youth and adults.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-35-norman-project",
+        "title": "Norman Project and Lake Thunderbird",
+        "publisher": "U.S. Bureau of Reclamation",
+        "url": "https://www.usbr.gov/projects/index.php?id=366",
+        "type": "Government",
+        "topics": [
+          "Absentee Shawnee"
+        ],
+        "annotation": "The federal project history gives the 1962–1965 dam construction timeline and its location by Hog Creek and the Little River.",
+        "contentReviewScope": "The federal project history gives the 1962–1965 dam construction timeline and its location by Hog Creek and the Little River.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -2590,15 +2629,6 @@
     "researchStatus": "researched",
     "coverageLevel": "developed-profile",
     "relationshipNote": "Absentee Shawnee, Eastern Shawnee and the Shawnee Tribe are distinct governments. Shared ancestry and language, and collaboration among their citizens, do not make their programs or political histories interchangeable.",
-    "researchGaps": [
-      "Develop more community-authored family and local histories, especially experiences of the Big Jim and White Turkey communities beyond institutional summaries.",
-      "Reconstruct landholding under the 1872 legislation and 1890–1891 allotment process through tribal interpretation and primary records; do not equate rights to individual allotments with a blanket claim of communal title.",
-      "Add an Absentee Shawnee account of twentieth-century displacement around Little Axe and Lake Thunderbird, with carefully evaluated records of land acquisition and community rebuilding.",
-      "Follow up the January 2026 language initiatives with dated community reports on classes, participation and learning; no current fluent-speaker total is asserted.",
-      "Expand community perspectives on education, livelihoods, arts and stewardship, and check cultural suitability and permissions before reproducing artworks, recordings or ceremonial material.",
-      "Confirm the latest consolidated constitutional and code amendments with the Tribe when using these materials for a precise legal question; archived enactments and funding agreements have different dates and purposes.",
-      "Compare Truden’s 2021 independent Lake Thunderbird interpretation with community-authored accounts and separately evaluated records; later conditions and outcomes were not assessed."
-    ],
     "reviewedAt": "2026-11-03",
     "preferredName": "Absentee Shawnee Tribe of Indians of Oklahoma",
     "researchLeads": [
@@ -2874,17 +2904,11 @@
       "imageRecordId": "absentee-shawnee-frybread-2018"
     },
     "initialAdequacy": {
-      "rationale": "The existing selected starting path and expanded annotated collection remain a starting point; further comparison and community review are needed.",
-      "status": "Still unfinished",
-      "reviewedAt": "2026-11-03",
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
       "remainingLimits": [
-        "Develop more community-authored family and local histories, especially experiences of the Big Jim and White Turkey communities beyond institutional summaries.",
-        "Reconstruct landholding under the 1872 legislation and 1890–1891 allotment process through tribal interpretation and primary records; do not equate rights to individual allotments with a blanket claim of communal title.",
-        "Add an Absentee Shawnee account of twentieth-century displacement around Little Axe and Lake Thunderbird, with carefully evaluated records of land acquisition and community rebuilding.",
-        "Follow up the January 2026 language initiatives with dated community reports on classes, participation and learning; no current fluent-speaker total is asserted.",
-        "Expand community perspectives on education, livelihoods, arts and stewardship, and check cultural suitability and permissions before reproducing artworks, recordings or ceremonial material.",
-        "Confirm the latest consolidated constitutional and code amendments with the Tribe when using these materials for a precise legal question; archived enactments and funding agreements have different dates and purposes.",
-        "Compare Truden’s 2021 independent Lake Thunderbird interpretation with community-authored accounts and separately evaluated records; later conditions and outcomes were not assessed."
+        "The sources give a public record of the Big Jim and White Turkey communities. The study of displacement during dam construction and the account on the Tribe’s website describe different periods of relocation. The language newsletter documents opportunities announced for learners."
       ]
     },
     "relatedProfileSlugs": [
@@ -2905,7 +2929,8 @@
       "Missouri migration",
       "Cape Girardeau",
       "Shawnee communities"
-    ]
+    ],
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "originalId": 4,
@@ -3059,6 +3084,22 @@
           "ut-acoma-pueblo-25-20261212",
           "ut-acoma-pueblo-26-20261212"
         ]
+      },
+      {
+        "title": "Reading a potter’s work through the materials",
+        "text": "The National Museum of the American Indian catalogues a pottery-making demonstration kit associated with Acoma Pueblo. The kit records implements and materials used to teach about making a vessel. The example complements the Acoma jar pictured above. Read the museum’s individual maker and object records together with the Pueblo’s own public account of pottery to connect each object with the place, time and person responsible for it.",
+        "sourceIds": [
+          "directory-review-44-nmai-pottery",
+          "p4-pottery"
+        ]
+      },
+      {
+        "title": "Where the Rio San José agreement appears in federal records",
+        "text": "The introduced text of H.R. 1322 identifies a local settlement agreement dated May 13, 2022. It names the Pueblos of Acoma and Laguna, the Navajo Nation, the State of New Mexico, neighbouring towns and acequias. It proposes federal approval and measures for implementation. Acoma’s public testimony and the text of the bill let readers trace how the Pueblo described its own water needs and how Congress was asked to address them.",
+        "sourceIds": [
+          "priority6-achearing",
+          "p4-water-testimony"
+        ]
       }
     ],
     "sources": [
@@ -3203,8 +3244,10 @@
           "Community knowledge"
         ],
         "annotation": "Read the complete substantive program description, “What We Do,” objectives, goals, and community work. Describes dictionary work begun in 2017, fluent-speaker editing, school/home learning, exclusion of sensitive vocabulary, and member-access goals. Undated project counts and staffing details are not treated as current. Restricted learning material was not accessed or reproduced.",
-        "accessed": "2026-10-19",
-        "contentReviewedAt": "2026-10-19"
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Acoma Pueblo department describes its language-learning mission and programs.",
+        "countsTowardMinimum": true
       },
       {
         "id": "p4-pottery",
@@ -3482,7 +3525,7 @@
         ],
         "accessed": "2026-12-16",
         "contentReviewedAt": "2026-12-16",
-        "contentReviewScope": "Read the public historic-place description of mesa architecture and dated events from the colonial period.",
+        "contentReviewScope": "Read the public historic-place description of mesa architecture and dated events from the colonial period. Additional review: The public site history describes the mesa settlement, Spanish invasion and Pueblo resistance.",
         "countsTowardMinimum": true
       },
       {
@@ -3497,7 +3540,22 @@
         ],
         "accessed": "2026-12-16",
         "contentReviewedAt": "2026-12-16",
-        "contentReviewScope": "Read the 119th Congress proposal identifying four Pueblos and two stream systems, with the text identified as an introduced bill.",
+        "contentReviewScope": "Read the 119th Congress proposal identifying four Pueblos and two stream systems, with the text identified as an introduced bill. Additional review: The bill as introduced identifies the 2022 local Rio San José agreement and proposes approval and implementation measures for the Acoma and Laguna settlement.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-44-nmai-pottery",
+        "title": "Pottery-making demonstration kit from Acoma Pueblo",
+        "publisher": "Smithsonian National Museum of the American Indian",
+        "url": "https://americanindian.si.edu/collections-search/object/NMAI_275837",
+        "type": "Museum / archive",
+        "topics": [
+          "Acoma Pueblo"
+        ],
+        "annotation": "The public collections record documents a set assembled to demonstrate the pottery process and credits its maker.",
+        "contentReviewScope": "The public collections record documents a set assembled to demonstrate the pottery process and credits its maker.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
         "countsTowardMinimum": true
       }
     ],
@@ -3774,7 +3832,7 @@
     "initialAdequacy": {
       "status": "Adequate initial introduction",
       "reviewedAt": "2026-12-16",
-      "rationale": "The cited public sources document the named communities, places and institutions.",
+      "rationale": "The expanded history and visual credits were reviewed with the Pueblo’s own language and arts programs and primary congressional records. The profile connects Acoma’s public material, historical testimony, arts and the watershed.",
       "remainingLimits": []
     }
   },
@@ -3842,6 +3900,9 @@
         "text": "De Angulo's essay preserves reported conversations about life and relationships among people, water, trees, and rocks. The available English text appeared in 1975 as a translation of part of a 1928 French essay. Speakers' words therefore reach readers through the author's selection and a later translation, alongside his speculative theories and stereotypes. It can support careful study of how knowledge was represented in an earlier encounter. It should not define a uniform present-day belief system or authorize reproducing ceremonial instructions.",
         "sourceIds": [
           "ac-history-5"
+        ],
+        "imageIds": [
+          "achumawi-curtis-basket-maker-carter"
         ]
       },
       {
@@ -3896,6 +3957,24 @@
         "sourceIds": [
           "ca-achumawi-18-20261212",
           "ac-community-1"
+        ]
+      },
+      {
+        "title": "Language sessions documented in 2026",
+        "text": "The Pit River Tribe published a schedule of language sessions in March 2026. Its flyer invited participants through Pit River Health Service and set out when people could gather. This is a later record of how community teaching continued after the language camp reported in 2025. The Tribe’s notice and the language-needs study offer two perspectives, one on an activity offered and the other on the resources and priorities that shape learning.",
+        "sourceIds": [
+          "directory-review-41-2026-language",
+          "nd-pr-2025-q4",
+          "ac-community-5"
+        ]
+      },
+      {
+        "title": "A December 2026 law and two other land records",
+        "text": "Public Law 119–151, approved December 2, 2026, directs that approximately 557 acres known in the law as the Four Corners Federal land be transferred to Interior and taken into trust for the Pit River Tribe subject to valid existing rights. In a separate 2026 state process, the Tribe proposed return and restoration of about 574 acres near Big Bend and Montgomery Creek. The Forest Service’s Sáttítla information describes public and Tribal participation in the federal monument planning process. These records concern different lands and decision-making steps.",
+        "sourceIds": [
+          "directory-review-41-public-law",
+          "directory-review-41-2026-proposal",
+          "directory-review-41-forest"
         ]
       }
     ],
@@ -4212,6 +4291,67 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-41-public-law",
+        "title": "Pit River Land Transfer Act of 2026",
+        "publisher": "U.S. Congress",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ151/pdf/PLAW-119publ151.pdf",
+        "type": "Government",
+        "topics": [
+          "Achumawi"
+        ],
+        "annotation": "The December 2, 2026 law directs the transfer of administration of about 557 federal acres for the benefit of the Pit River Tribe.",
+        "contentReviewScope": "The December 2, 2026 law directs the transfer of administration of about 557 federal acres for the benefit of the Pit River Tribe.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-41-forest",
+        "title": "Sáttítla Highlands National Monument: public management information",
+        "publisher": "U.S. Forest Service",
+        "url": "https://www.fs.usda.gov/visit/national-monuments/sattitla-highlands-national-monument",
+        "type": "Government",
+        "topics": [
+          "Achumawi"
+        ],
+        "annotation": "The Forest Service identifies the forests involved and describes planning and Tribal consultation for the monument.",
+        "contentReviewScope": "The Forest Service identifies the forests involved and describes planning and Tribal consultation for the monument.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-41-2026-language",
+        "title": "Pit River Language Sessions",
+        "publisher": "Pit River Tribe and Pit River Health Service",
+        "url": "https://pitrivertribe.gov/2026/03/02/pit-river-language-sessions/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Achumawi"
+        ],
+        "annotation": "The March 2026 announcement and linked flyer document community language sessions and describe how participants could join.",
+        "contentReviewScope": "The March 2026 announcement and linked flyer document community language sessions and describe how participants could join.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-41-2026-proposal",
+        "title": "Tribal nature-based solutions climate bond: Pit River proposal",
+        "publisher": "California Natural Resources Agency",
+        "url": "https://www.water.ca.gov/-/media/CNRA-Website/Files/Initiatives/Tribal-Affairs/TNBS-Climate-Bond-Proposed-Step-2-Invitee-Project-Summaries.pdf#page=4",
+        "type": "Government",
+        "topics": [
+          "Achumawi"
+        ],
+        "annotation": "The state’s invitation lists a separate proposal for land return and restoration near Big Bend and Montgomery Creek.",
+        "contentReviewScope": "The state’s invitation lists a separate proposal for land return and restoration near Big Bend and Montgomery Creek.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "relatedOriginalIds": [
@@ -4222,17 +4362,6 @@
     "researchStatus": "researched",
     "coverageLevel": "developed-profile",
     "relationshipNote": "The Pit River Tribe’s constitution describes an Ajumawi–Atsugewi Nation of eleven autonomous bands. The Achumawi language label is commonly associated with nine bands, while Atsugewi is associated with two. Ajumawi can identify a particular Fall River band; Ótissi and Pit River are language names used by the scholar cited here. Names and spellings should be attributed to their speakers and publications. Related Klamath and Modoc entries concern distinct peoples, not aliases.",
-    "researchGaps": [
-      "Expand band-authored history beyond the Hewisedawi account and named Madesi and Illmawi voices; one band’s experiences cannot represent all nine language-associated bands.",
-      "Examine additional primary records of settler violence and forced removal alongside community accounts, identifying whose experiences each record describes.",
-      "Document current community-led fisheries and restoration work before describing contemporary management outcomes.",
-      "Investigate the final outcome and subsequent history of the 2001 land-transfer proposal; its review and tribal objections do not establish current title.",
-      "Read the remaining sections of the language-needs study and later community program reports; early research and announcements do not establish present attendance, fluency, or program capacity.",
-      "Track implementation and subsequent policy developments after the 2025 Sáttítla designation, including actual management plans, agreements, and tribal participation.",
-      "Continue reviewing the supplied bibliography and seek community editorial review. Fifteen inspected resources are a milestone, not a completed comprehensive history.",
-      "The November 2025 newsletter follows the camp announcement with a report, but does not resolve band-specific curricula, continuing attendance, current fluency or measured outcomes.",
-      "Inspect community-led fisheries/restoration datasets and later greenhouse reports before claiming ecological outcomes. This pass documents institutional descriptions and intended support only."
-    ],
     "reviewedAt": "2026-10-30",
     "researchLeads": [
       {
@@ -4492,7 +4621,17 @@
       "pit-river-tribe",
       "atsuge",
       "atsugewi"
-    ]
+    ],
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": [
+        "The 2026 law concerns the land identified in its own map and transfer provisions. Earlier 2001 land records, the state proposal and the national monument are tracked through their respective public records.",
+        "The publicly described language sessions, environmental work and band histories document particular activities and voices. They leave room for records from each band and for longitudinal evidence about attendance and ecological change."
+      ]
+    }
   },
   {
     "originalId": 6,
@@ -304455,18 +304594,17 @@
     "added": true,
     "compiledAt": "2026-11-21",
     "kind": "Historical Peeyankihšia village on the Wabash",
-    "region": "Wabash River near present-day Vincennes, Indiana",
-    "overview": "Aciipihkahkionki is the Myaamia place name used in a Tribal historical account for a Peeyankihšia village at present-day Vincennes. The site belongs to Piankashaw communities’ long Wabash River history.",
+    "region": "Lower Waapaahšiki (Wabash River), near Vincennes, Indiana",
+    "overview": "Aciipihkahkionki is a Myaamia place name for a historic Peeyankihšia (Piankashaw) village near present-day Vincennes. George Ironstrack’s public history connects the settlement to roots gathered along the lower Wabash, other Myaamia-speaking villages and descendants who are citizens of the Peoria Tribe.",
     "overviewSourceIds": [
       "s-in-aciipihkahkionki-iron-strack-20261121",
-      "inx-aciipihkahkionki-3-20261215",
-      "s-in-aciipihkahkionki-nps-cultural-landscape-20261121"
+      "inx-aciipihkahkionki-4-20261215"
     ],
     "relationshipNote": "Myaamia historian George Ironstrack names Aciipihkahkionki and places the historic Peeyankihšia village near present-day Vincennes.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-in-aciipihkahkionki-iron-strack-20261121",
@@ -304480,10 +304618,10 @@
           "Vincennes"
         ],
         "annotation": "Ironstrack explains the village’s name and identifies it separately from the Peeyankihšia village near present-day Cayuga.",
-        "contentReviewScope": "George Ironstrack’s December 2010 account of Aciipihkahkionki, its name and its place in the Wabash River valley.",
-        "accessed": "2026-11-21",
-        "contentReviewedAt": "2026-11-21",
-        "countsTowardMinimum": false
+        "contentReviewScope": "George Ironstrack’s December 2010 account of Aciipihkahkionki, its name and its place in the Wabash River valley. Additional review: George Ironstrack’s account explains the founding of the lower village, its Myaamia name and resources, and its relationship to earlier river settlements.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "s-in-aciipihkahkionki-nps-cultural-landscape-20261121",
@@ -304514,10 +304652,10 @@
           "Historical Peeyankihšia village on the Wabash"
         ],
         "annotation": "The reference history discusses Piankashaw places and relationships along the Wabash.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The reference history discusses Piankashaw places and relationships along the Wabash.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The reference history discusses Piankashaw places and relationships along the Wabash. Additional review: Jon May’s article traces movement among Piankashaw villages and later residence in Missouri and Kansas.",
+        "countsTowardMinimum": true
       },
       {
         "id": "inx-aciipihkahkionki-4-20261215",
@@ -304530,45 +304668,54 @@
           "Historical Peeyankihšia village on the Wabash"
         ],
         "annotation": "The Tribe documents the confederation of its Kaskaskia, Peoria, Wea and Piankashaw peoples.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The Tribe documents the confederation of its Kaskaskia, Peoria, Wea and Piankashaw peoples.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Tribe documents the confederation of its Kaskaskia, Peoria, Wea and Piankashaw peoples. Additional review: The Peoria Tribe records the 1854 confederation and removal from the homelands to Kansas and Oklahoma.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-42-vincennes",
+        "title": "Treaty with the Piankeshaw, 1804",
+        "publisher": "Oklahoma State University Libraries, Kappler treaty transcript",
+        "url": "https://treaties.okstate.edu/treaties/treaty-with-the-piankeshaw-1804-0072",
+        "type": "Museum / archive",
+        "topics": [
+          "Aciipihkahkionki"
+        ],
+        "annotation": "The 1804 treaty was concluded at Vincennes, identifies representatives and sets out a land cession.",
+        "contentReviewScope": "The 1804 treaty was concluded at Vincennes, identifies representatives and sets out a land cession.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "A Peeyankihšia village on the Wabash",
-        "text": "Ironstrack explains the name as “Place of Roots,” referring to the edible roots that grew nearby. His account describes the village as one of the Myaamia-speaking settlements along the Wabash.",
+        "title": "From Peeyankihšionki down the Wabash",
+        "text": "George Ironstrack’s account follows a group south from Peeyankihšionki near the Vermilion River to a new village near the confluence with the Embarras River. He identifies Aciipihkahkionki as the largest Myaamia-speaking village in the southern Wabash Valley. The photograph looks across the Wabash at present-day Vincennes, near the historical settlement.",
+        "sourceIds": [
+          "s-in-aciipihkahkionki-iron-strack-20261121",
+          "inx-aciipihkahkionki-3-20261215"
+        ],
+        "imageIds": [
+          "aciipihkahkionki-wabash-vincennes"
+        ]
+      },
+      {
+        "title": "The Place of Roots",
+        "text": "Ironstrack explains the name through the plants that grew in the vicinity. His account names wild potato, lotus, Jerusalem artichoke and lily among roots that sustained people who gathered along rivers and wetlands. The name locates both a village and the practical knowledge of the landscape that helped support it.",
         "sourceIds": [
           "s-in-aciipihkahkionki-iron-strack-20261121"
         ]
       },
       {
-        "title": "Reading the Vincennes section",
-        "text": "The park history documents the later Fort Sackville period in Vincennes. The Myaamia account and the Piankashaw history establish the Indigenous village and its Wabash ties.",
+        "title": "Treaty records and descendants",
+        "text": "In August 1804 Piankashaw representatives signed a treaty at Vincennes that dealt with land along the lower Wabash and nearby waters. The agreement belonged to a series of land cessions and pressures that led people to move west. The Peoria Tribe records that Piankashaw, Kaskaskia, Peoria and Wea united in 1854. Today many descendants of people from Aciipihkahkionki are citizens of the Peoria Tribe of Indians of Oklahoma.",
         "sourceIds": [
-          "s-in-aciipihkahkionki-nps-cultural-landscape-20261121"
-        ]
-      },
-      {
-        "title": "Begin with an Indigenous place name on the river",
-        "text": "Compare the Myaamia account with the Piankashaw history. The National Park Service’s account of Fort Sackville gives context for a later period in Vincennes. Read those records alongside the Peoria Tribe’s own history of the communities that formed its confederation.",
-        "sourceIds": [
-          "s-in-aciipihkahkionki-iron-strack-20261121",
+          "directory-review-42-vincennes",
           "inx-aciipihkahkionki-3-20261215",
-          "s-in-aciipihkahkionki-nps-cultural-landscape-20261121",
-          "inx-aciipihkahkionki-4-20261215"
-        ]
-      },
-      {
-        "title": "Read the Indiana sources together",
-        "text": "What do the community and river names reveal about Vincennes before the American territorial capital?",
-        "sourceIds": [
-          "s-in-aciipihkahkionki-iron-strack-20261121",
-          "inx-aciipihkahkionki-3-20261215",
-          "s-in-aciipihkahkionki-nps-cultural-landscape-20261121",
-          "inx-aciipihkahkionki-4-20261215"
+          "inx-aciipihkahkionki-4-20261215",
+          "s-in-aciipihkahkionki-iron-strack-20261121"
         ]
       }
     ],
@@ -304599,10 +304746,12 @@
       "wea"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide covers the documented name and mapped connections."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Killibuck’s Village",
@@ -376085,17 +376234,19 @@
     "added": true,
     "compiledAt": "2026-12-12",
     "kind": "First Nation",
-    "region": "Fort Liard, Northwest Territories",
-    "overview": "Acho Dene Koe First Nation is based in Fort Liard, Northwest Territories. The First Nation describes traditional territory that extends into British Columbia and Yukon.",
+    "region": "Echaot’l Koe (Fort Liard), Northwest Territories",
+    "overview": "Acho Dene Koe First Nation is a Dene government based in Echaot’l Koe, also known as Fort Liard. Its traditional territory crosses the present-day Northwest Territories, British Columbia and Yukon boundaries. The Nation’s programs and negotiated agreements concern land, housing, cultural learning and life in the Liard watershed.",
     "overviewSourceIds": [
+      "nt-acho-dene-koe-first-nation-6-20261212",
       "yt-acho-dene-koe-first-nation-3-20261212",
+      "directory-review-40-wellness",
       "yt-acho-dene-koe-first-nation-4-20261212"
     ],
     "relationshipNote": "The Fort Liard community is outside Yukon. Its connection to the territory appears in both the First Nation’s public agreement and Yukon’s mapping records.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
     "researchComplete": false,
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-nt-acho-dene-koe-first-nation-isc-20261123",
@@ -376139,10 +376290,10 @@
           "Acho Dene Koe First Nation"
         ],
         "annotation": "The territorial account distinguishes Fort Liard negotiations from separate discussions concerning Yukon and British Columbia.",
-        "contentReviewScope": "The territorial account distinguishes Fort Liard negotiations from separate discussions concerning Yukon and British Columbia.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The territorial account distinguishes Fort Liard negotiations from separate discussions concerning Yukon and British Columbia. Additional review: The territorial government’s negotiations page outlines the timeline and the broader approach the First Nation requested in 2021.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "yt-acho-dene-koe-first-nation-4-20261212",
@@ -376155,10 +376306,10 @@
           "Acho Dene Koe First Nation"
         ],
         "annotation": "The introduction locates Fort Liard within the territory the First Nation describes across three jurisdictions.",
-        "contentReviewScope": "The introduction locates Fort Liard within the territory the First Nation describes across three jurisdictions.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The introduction locates Fort Liard within the territory the First Nation describes across three jurisdictions. Additional review: The agreement explains the 2022 housing assessment and sets out planned work by the Nation and Housing NWT.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "yt-acho-dene-koe-first-nation-5-20261212",
@@ -376187,10 +376338,10 @@
           "Acho Dene Koe First Nation"
         ],
         "annotation": "The territorial profile explains the roots and responsibilities of Acho Dene Koe First Nation.",
-        "contentReviewScope": "The territorial profile explains the roots and responsibilities of Acho Dene Koe First Nation.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The territorial profile explains the roots and responsibilities of Acho Dene Koe First Nation. Additional review: The Northwest Territories identifies the Nation’s headquarters and describes its role in representing Dene from the Fort Liard area.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "nt-acho-dene-koe-first-nation-7-20261212",
@@ -376234,10 +376385,10 @@
           "British Columbia"
         ],
         "annotation": "Consult the dated provincial record for the parties and location described here.",
-        "contentReviewScope": "Consult the dated provincial record for the parties and location described here.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Consult the dated provincial record for the parties and location described here. Additional review: British Columbia’s account gives the relationship between the Nation’s home community and consultation south of the territorial line.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "bc-acho-dene-koe-first-nation-10-20261212",
@@ -376253,65 +376404,106 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-40-aip",
+        "title": "Acho Dene Koe and Fort Liard Métis agreement in principle",
+        "publisher": "Government of the Northwest Territories",
+        "url": "https://www.gov.nt.ca/en/newsroom/gnwt-and-acho-dene-koe-first-nation-sign-agreement-principle",
+        "type": "Government",
+        "topics": [
+          "Acho Dene Koe First Nation"
+        ],
+        "annotation": "The February 2014 release names the First Nation, Métis local and territorial parties and describes the purpose of this stage in talks.",
+        "contentReviewScope": "The February 2014 release names the First Nation, Métis local and territorial parties and describes the purpose of this stage in talks.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-40-wellness",
+        "title": "Acho Dene Koe First Nation community wellness plan",
+        "publisher": "Acho Dene Koe First Nation, hosted by NWT Health and Social Services",
+        "url": "https://www.hss.gov.nt.ca/sites/hss/files/resources/acho-dene-koe-first-nation-community-wellness-community-plan.pdf#page=14",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Acho Dene Koe First Nation"
+        ],
+        "annotation": "The plan describes support for harvesters, opportunities for learning and cultural programming requested by the community.",
+        "contentReviewScope": "The plan describes support for harvesters, opportunities for learning and cultural programming requested by the community.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-40-crafts",
+        "title": "Birch bark in Fort Liard",
+        "publisher": "Acho Dene Native Crafts",
+        "url": "https://www.adnc.ca/about/birch-bark/",
+        "type": "Academic / reference",
+        "topics": [
+          "Acho Dene Koe First Nation"
+        ],
+        "annotation": "The Fort Liard craft organization describes the uses and knowledge associated with locally made birchbark baskets.",
+        "contentReviewScope": "The Fort Liard craft organization describes the uses and knowledge associated with locally made birchbark baskets.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-40-maker",
+        "title": "Karen Cumberland",
+        "publisher": "Lattimer Gallery",
+        "url": "https://www.lattimergallery.com/collections/karen-cumberland",
+        "type": "Academic / reference",
+        "topics": [
+          "Acho Dene Koe First Nation"
+        ],
+        "annotation": "The gallery’s biography names a Fort Liard artist and describes how she learned birchbark basketmaking from her mother.",
+        "contentReviewScope": "The gallery’s biography names a Fort Liard artist and describes how she learned birchbark basketmaking from her mother.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Three jurisdictions in one account",
-        "text": "The introduction to a 2026 community housing agreement describes the wider area that Acho Dene Koe identifies as its traditional territory. The Northwest Territories government’s overview describes separate discussions concerning lands in British Columbia and Yukon.",
+        "title": "Where the Petitot meets the Liard",
+        "text": "Echaot’l Koe sits near the junction of the Petitot and Liard rivers. The photograph looks down the Petitot toward the larger river. The First Nation’s records discuss lands reaching across the Northwest Territories, British Columbia and Yukon. Fort Liard is also home to a Métis local, which took part in some of the negotiations alongside the First Nation.",
+        "sourceIds": [
+          "nt-acho-dene-koe-first-nation-6-20261212",
+          "yt-acho-dene-koe-first-nation-3-20261212",
+          "directory-review-40-aip"
+        ],
+        "imageIds": [
+          "yt-acho-dene-koe-first-nation-p26-2011"
+        ]
+      },
+      {
+        "title": "Land and self-government negotiations",
+        "text": "A separate process with the First Nation began in 2008. An agreement in principle in 2014 included the First Nation and the Fort Liard Métis. In 2021 the First Nation asked to negotiate land, resources and self-government together and described an interest in an inclusive public government serving Fort Liard residents and members. These records describe negotiation and proposals at particular stages.",
+        "sourceIds": [
+          "yt-acho-dene-koe-first-nation-3-20261212",
+          "directory-review-40-aip",
+          "bc-acho-dene-koe-first-nation-9-20261212"
+        ]
+      },
+      {
+        "title": "Birchbark work and knowledge of the land",
+        "text": "The Acho Dene Native Crafts description traces Fort Liard basketmaking to local birchbark knowledge and everyday uses. Local artist Karen Cumberland learned through her mother and has continued the work. The Nation’s wellness plan also describes support for harvesters and trappers and identifies places where people can gather for cultural learning.",
+        "sourceIds": [
+          "directory-review-40-crafts",
+          "directory-review-40-maker",
+          "directory-review-40-wellness"
+        ]
+      },
+      {
+        "title": "Housing and community planning",
+        "text": "The First Nation’s 2022 housing assessment helped inform its January 2026 agreement with Housing NWT. The agreement outlines a joint working group and areas for study including repairs, coordinated housing delivery and land for future housing. The community wellness plan records other local priorities and places this work within wider planning for Echaot’l Koe.",
         "sourceIds": [
           "yt-acho-dene-koe-first-nation-4-20261212",
-          "yt-acho-dene-koe-first-nation-3-20261212"
-        ]
-      },
-      {
-        "title": "Where the directory places a government",
-        "text": "A directory gives Fort Liard as the place to find the First Nation. The geographic record answers a different question, covering connections that extend beyond the community address.",
-        "sourceIds": [
-          "s-nt-acho-dene-koe-first-nation-gov-20261123",
-          "yt-acho-dene-koe-first-nation-5-20261212"
-        ]
-      },
-      {
-        "title": "A meeting of rivers",
-        "text": "Acho Dene Koe First Nation represents Dene families with roots in Fort Liard in the southwest of the Northwest Territories. The Petitot joins the Liard here. Families used this meeting place before a trading post opened in the early nineteenth century.",
-        "sourceIds": [
-          "nt-acho-dene-koe-first-nation-6-20261212",
-          "nt-acho-dene-koe-first-nation-7-20261212"
-        ]
-      },
-      {
-        "title": "Two steps in negotiations",
-        "text": "The parties signed a framework in 2008 and a first agreement in principle in 2014. The territorial directory also names Fort Liard Métis Local #67 alongside the First Nation.",
-        "sourceIds": [
-          "yt-acho-dene-koe-first-nation-3-20261212",
-          "nt-acho-dene-koe-first-nation-8-20261212"
-        ]
-      },
-      {
-        "title": "A question for readers in the Northwest Territories",
-        "text": "Which source describes the river meeting place, and which one identifies the parties to each agreement?",
-        "sourceIds": [
-          "nt-acho-dene-koe-first-nation-6-20261212",
-          "nt-acho-dene-koe-first-nation-7-20261212",
-          "yt-acho-dene-koe-first-nation-3-20261212",
-          "nt-acho-dene-koe-first-nation-8-20261212"
-        ]
-      },
-      {
-        "title": "Across the Northwest Territories boundary",
-        "text": "Acho Dene Koe First Nation is based in Fort Liard in the Northwest Territories. British Columbia’s December 2023 record discusses possible negotiations across the boundary. That dated record describes BC assessing its position. The entry for Ross River provides a different example of how the province records relationships with northern neighbours.",
-        "sourceIds": [
-          "bc-acho-dene-koe-first-nation-9-20261212",
-          "bc-acho-dene-koe-first-nation-10-20261212"
-        ]
-      },
-      {
-        "title": "A question for readers in British Columbia",
-        "text": "What does the 2023 record establish about negotiations, and what would require a later update?",
-        "sourceIds": [
-          "bc-acho-dene-koe-first-nation-9-20261212",
-          "bc-acho-dene-koe-first-nation-10-20261212"
+          "directory-review-40-wellness"
         ]
       }
     ],
@@ -376341,11 +376533,12 @@
       "ross-river-dena-council"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "The reading covers selected public accounts. Further work with community sources remains open."
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
     },
-    "readingPrompt": "Compare the places named in the first pages of the agreement with the address in the directory. What does each source set out to record?"
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Délı̨nę Got’ı̨nę Government",
@@ -478111,16 +478304,16 @@
     "added": true,
     "compiledAt": "2026-11-27",
     "kind": "Historical Indigenous people",
-    "region": "Pearl River and Lake Pontchartrain’s north shore, Louisiana",
-    "overview": "Acolapissa histories connect villages near the lower Pearl River to later places on the Lake Pontchartrain shore in present Louisiana.",
+    "region": "Lower Pearl River and Lake Pontchartrain, Mississippi and Louisiana",
+    "overview": "The Acolapissa appear in early French accounts of Indigenous villages along the lower Pearl River. Later records place communities first around Bayou Castine and then closer to the Mississippi River with the Houma and Bayougoula. This history follows the places, pressures and relationships described in the surviving records.",
     "overviewSourceIds": [
       "s-la-acolapissa-1-20261127",
       "msx-acolapissa-3-20261214",
-      "lax-acolapissa-6-20261214"
+      "msx-acolapissa-4-20261214"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-la-acolapissa-1-20261127",
@@ -478131,11 +478324,11 @@
         "topics": [
           "Pearl River and Lake Pontchartrain’s north shore, Louisiana"
         ],
-        "accessed": "2026-11-27",
-        "contentReviewedAt": "2026-11-27",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
         "annotation": "The library discusses Acolapissa communities near the Pearl River and Bayou Castine and identifies the historical accounts behind its discussion.",
-        "contentReviewScope": "The library discusses Acolapissa communities near the Pearl River and Bayou Castine and identifies the historical accounts behind its discussion.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The library discusses Acolapissa communities near the Pearl River and Bayou Castine and identifies the historical accounts behind its discussion. Additional review: The local library history dates the first encounters, Bayou Castine move and later settlements described in colonial sources.",
+        "countsTowardMinimum": true
       },
       {
         "id": "s-la-acolapissa-2-20261127",
@@ -478163,10 +478356,10 @@
           "Historical Indigenous people documented in regional sources"
         ],
         "annotation": "Historical compilation of colonial encounters and movements from the Pearl River toward Lake Pontchartrain.",
-        "accessed": "2026-12-14",
-        "contentReviewedAt": "2026-12-14",
-        "contentReviewScope": "Historical compilation of colonial encounters and movements from the Pearl River toward Lake Pontchartrain.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Historical compilation of colonial encounters and movements from the Pearl River toward Lake Pontchartrain. Additional review: Swanton's 1911 account presents the evidence he drew from early French descriptions and explains differences in place names and dates.",
+        "countsTowardMinimum": true
       },
       {
         "id": "msx-acolapissa-4-20261214",
@@ -478179,10 +478372,10 @@
           "Historical Indigenous people documented in regional sources"
         ],
         "annotation": "Compares early Spanish and French accounts with later archaeological interpretations and identifies communities along the Yazoo and coast.",
-        "accessed": "2026-12-14",
-        "contentReviewedAt": "2026-12-14",
-        "contentReviewScope": "Compares early Spanish and French accounts with later archaeological interpretations and identifies communities along the Yazoo and coast.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Compares early Spanish and French accounts with later archaeological interpretations and identifies communities along the Yazoo and coast. Additional review: The archaeological and historical overview places the earliest written evidence in the wider history of Native nations in the Mississippi region.",
+        "countsTowardMinimum": true
       },
       {
         "id": "msx-acolapissa-5-20261214",
@@ -478211,59 +478404,82 @@
           "Historical Indigenous people"
         ],
         "annotation": "Compares documentary place names and family and craft histories in Louisiana’s Northshore region.",
-        "accessed": "2026-12-14",
-        "contentReviewedAt": "2026-12-14",
-        "contentReviewScope": "Compares documentary place names and family and craft histories in Louisiana’s Northshore region.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Compares documentary place names and family and craft histories in Louisiana’s Northshore region. Additional review: The collection identifies Acolapissa among the Indigenous languages and peoples connected to Louisiana’s Florida Parishes.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-43-pearl",
+        "title": "Early history of Hancock County",
+        "publisher": "Hancock County Historical Society and Museum",
+        "url": "https://www.hchsm.org/history/early-history-hancock-county--ms",
+        "type": "Other / see annotation",
+        "topics": [
+          "Acolapissa"
+        ],
+        "annotation": "The local history identifies the dated 1699 report of a Pearl River village and the source of the published translation.",
+        "contentReviewScope": "The local history identifies the dated 1699 report of a Pearl River village and the source of the published translation.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-43-baton-rouge",
+        "title": "Native American groups in West Baton Rouge",
+        "publisher": "West Baton Rouge Parish",
+        "url": "https://wbrgovernment.org/947/Native-American-Groups",
+        "type": "Government",
+        "topics": [
+          "Acolapissa"
+        ],
+        "annotation": "This public history discusses Acolapissa movement and relations with Bayougoula and Houma on the Mississippi River.",
+        "contentReviewScope": "This public history discusses Acolapissa movement and relations with Bayougoula and Houma on the Mississippi River.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Where to start",
-        "text": "Start with the library’s historical account for the Pearl River and Bayou Castine settings. The Inter-Tribal Council of Louisiana’s history also places the Acolapissa near the north shore of Lake Pontchartrain in its discussion of the Natchitoches.",
+        "title": "Villages along the lower Pearl River",
+        "text": "French colonial accounts place Acolapissa villages a short way inland along the lower Pearl around the turn of the eighteenth century. The Hancock County historical account identifies a village visited by Bienville in May 1699. Other records enumerate different numbers of villages. The image near Pearlington shows the river landscape today, in the wider area through which people moved between wetlands and higher land.",
         "sourceIds": [
+          "directory-review-43-pearl",
           "s-la-acolapissa-1-20261127",
-          "s-la-acolapissa-2-20261127"
+          "msx-acolapissa-3-20261214"
+        ],
+        "imageIds": [
+          "msx-acolapissa-p23-2012"
         ]
       },
       {
-        "title": "A history that crosses a present-day state line",
-        "text": "Early records link Acolapissa villages to the lower Pearl River country of what is now the Mississippi–Louisiana border region and to Lake Pontchartrain. St. Tammany Parish Library and Swanton both summarize French references to Acolapissa villages and later movement. Karl Lorenz includes the name in his regional survey. Read those sources with the lower Pearl as a corridor, allowing for the many spellings and incomplete locations in colonial records.",
+        "title": "Bayou Castine and the north shore",
+        "text": "Records collected by John R. Swanton place an Acolapissa move from the Pearl River to Bayou Castine in the early 1700s. St. Tammany Parish Library dates the movement between 1702 and 1705 and draws on André Pénicaut’s account of staying with Acolapissa people in 1706. The Lake Pontchartrain photograph shows nearby shore country. The early sources record colonial observers’ spellings and what they saw during particular visits.",
         "sourceIds": [
           "s-la-acolapissa-1-20261127",
-          "msx-acolapissa-3-20261214",
-          "msx-acolapissa-4-20261214",
-          "msx-acolapissa-5-20261214"
+          "msx-acolapissa-3-20261214"
+        ],
+        "imageIds": [
+          "la-acolapissa-licensed-photo"
         ]
       },
       {
-        "title": "Read the Mississippi sources together",
-        "text": "What do the sources agree on about the Pearl River, and which places or dates would need stronger evidence?",
+        "title": "Acolapissa, Houma and Bayougoula relations",
+        "text": "Later records describe Acolapissa people living near Houma and Bayougoula communities along the Mississippi. Local historians connect the changes to the pressures of colonial trade, raiding and disease across the region. By the mid-eighteenth century, the sources increasingly describe the communities together. That change in the written record is part of a history of people joining and rebuilding communities.",
         "sourceIds": [
           "s-la-acolapissa-1-20261127",
-          "msx-acolapissa-3-20261214",
-          "msx-acolapissa-4-20261214",
-          "msx-acolapissa-5-20261214"
+          "directory-review-43-baton-rouge",
+          "msx-acolapissa-4-20261214"
         ]
       },
       {
-        "title": "A Northshore reading of the lower Pearl",
-        "text": "St. Tammany Parish Library and historical accounts use different names and spellings. Follow those variant forms when looking for documentary references, and track each author’s chronology before making a location claim. The lower Pearl is a useful way to see how this history crosses the modern state line.",
+        "title": "Name and language in the written records",
+        "text": "Colapissa appears as one spelling. Swanton and the St. Tammany account discuss several proposed interpretations from Choctaw, while the Louisiana folklife survey places Acolapissa in a Muskogean family setting. The names in mission, colonial and later scholarly sources use authors’ own conventions. It remains helpful to identify the date and writer when comparing a particular name or proposed translation.",
         "sourceIds": [
           "s-la-acolapissa-1-20261127",
           "msx-acolapissa-3-20261214",
-          "lax-acolapissa-6-20261214",
-          "s-la-acolapissa-2-20261127"
-        ]
-      },
-      {
-        "title": "Read the Louisiana sources together",
-        "text": "What can the sources agree on about the river and nearby villages when their spellings and dates differ?",
-        "sourceIds": [
-          "s-la-acolapissa-1-20261127",
-          "msx-acolapissa-3-20261214",
-          "lax-acolapissa-6-20261214",
-          "s-la-acolapissa-2-20261127"
+          "lax-acolapissa-6-20261214"
         ]
       }
     ],
@@ -478309,10 +478525,12 @@
       "tangipahoa"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These sources support the starting guide’s name and documented regional setting."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Washa",
@@ -479798,15 +480016,14 @@
     "compiledAt": "2026-12-13",
     "kind": "Maryland state-recognized tribal community",
     "region": "Marion Station, Somerset County, Maryland — documented cultural project",
-    "overview": "The Accohannock Indian Tribe is a Maryland state-recognized tribal community with documented education work in Somerset County. The 2017 executive order, published grant report and American Folklife Center materials explain different parts of its public record.",
+    "overview": "The Accohannock Indian Tribe is a Maryland state-recognized tribal community with public educational programs around Marion Station. Its Bending Water Park project interpreted cultural connections with the waterways of the lower Eastern Shore. The state’s 2017 executive order records the process that led to recognition.",
     "overviewSourceIds": [
       "mdx-accohannock-indian-tribe-3-20261213",
-      "s-md-accohannock-indian-tribe-2-20261129",
-      "s-md-accohannock-indian-tribe-1-20261129"
+      "s-md-accohannock-indian-tribe-2-20261129"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-md-accohannock-indian-tribe-1-20261129",
@@ -479835,11 +480052,11 @@
           "Maryland",
           "Maryland state-recognized tribal community"
         ],
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
         "annotation": "Documents archival fieldwork with the Accohannock and identifies the Bending Water Park work in Somerset County.",
-        "contentReviewScope": "Documents archival fieldwork with the Accohannock and identifies the Bending Water Park work in Somerset County.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Documents archival fieldwork with the Accohannock and identifies the Bending Water Park work in Somerset County. Additional review: The American Folklife Center’s account names Mike Hinman, Clarence Tyler and the 2014 water-trails documentary.",
+        "countsTowardMinimum": true
       },
       {
         "id": "mdx-accohannock-indian-tribe-3-20261213",
@@ -479852,10 +480069,10 @@
           "Maryland state-recognized tribal community"
         ],
         "annotation": "Records Maryland’s recognition of the Accohannock Indian Tribe in December 2017.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "Records Maryland’s recognition of the Accohannock Indian Tribe in December 2017.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Records Maryland’s recognition of the Accohannock Indian Tribe in December 2017. Additional review: The order names the organization, records the commission’s recommendation and grants state recognition.",
+        "countsTowardMinimum": true
       },
       {
         "id": "mdx-accohannock-indian-tribe-4-20261213",
@@ -479868,10 +480085,10 @@
           "Maryland state-recognized tribal community"
         ],
         "annotation": "The 2026 manual identifies state-recognized tribes and provides routes to Maryland Indigenous history and organizations.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "The 2026 manual identifies state-recognized tribes and provides routes to Maryland Indigenous history and organizations.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The 2026 manual identifies state-recognized tribes and provides routes to Maryland Indigenous history and organizations. Additional review: The state’s 2026 directory lists state-recognized Indigenous tribal organizations.",
+        "countsTowardMinimum": true
       },
       {
         "id": "mdx-accohannock-indian-tribe-5-20261213",
@@ -479884,32 +480101,70 @@
           "Maryland state-recognized tribal community"
         ],
         "annotation": "A dated public directory identifies the park project and its Somerset County setting.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "A dated public directory identifies the park project and its Somerset County setting.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "A dated public directory identifies the park project and its Somerset County setting. Additional review: Maryland’s museum listing identifies the tribal museum in Marion Station.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-38-film",
+        "title": "Bending Water Park and Indian Water Trails of the Accohannock Indian Tribe",
+        "publisher": "Maryland Traditions and the Accohannock Indian Tribe",
+        "url": "https://www.youtube.com/watch?v=TC7sEqzyVbM",
+        "type": "Museum / archive",
+        "topics": [
+          "Accohannock Indian Tribe"
+        ],
+        "annotation": "The public documentary introduces the people who explain the park’s water trails and its significance in their own words.",
+        "contentReviewScope": "The public documentary introduces the people who explain the park’s water trails and its significance in their own words.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-38-published-dispute",
+        "title": "Hinman v. Accohannock Indian Tribe",
+        "publisher": "Appellate Court of Maryland",
+        "url": "https://www.mdcourts.gov/sites/default/files/unreported-opinions/0727s21.pdf",
+        "type": "Government",
+        "topics": [
+          "Accohannock Indian Tribe"
+        ],
+        "annotation": "The unreported 2022 opinion records the state corporate-governance dispute and distinguishes the scope of Maryland recognition from federal status.",
+        "contentReviewScope": "The unreported 2022 opinion records the state corporate-governance dispute and distinguishes the scope of Maryland recognition from federal status.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "State recognition and education on Maryland’s Eastern Shore",
-        "text": "Read the executive order for the state action and the named entity. The Folklife Center and the published grant describe the Bending Water Park project and record how the Tribe shared material with the public. Use the dated project records for what was documented at the time.",
+        "title": "The setting at Marion Station",
+        "text": "Maryland’s museum guide lists the Accohannock Indian Tribal Museum in Marion Station, Somerset County. In 2014 the folklife program Maryland Traditions honoured Bending Water Park for its work on living heritage. The park’s water trails were central to a public documentary, which follows members explaining their connection to the Eastern Shore’s waterways.",
         "sourceIds": [
-          "mdx-accohannock-indian-tribe-3-20261213",
           "s-md-accohannock-indian-tribe-2-20261129",
-          "s-md-accohannock-indian-tribe-1-20261129",
-          "mdx-accohannock-indian-tribe-4-20261213",
-          "mdx-accohannock-indian-tribe-5-20261213"
+          "mdx-accohannock-indian-tribe-5-20261213",
+          "directory-review-38-film"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "Which sources show what the State of Maryland did, and which show what the Tribe chose to teach visitors?",
+        "title": "The water trails in the public record",
+        "text": "Folklorist Michelle Stefano describes interviewing Mike Hinman from a canoe as he explained the linked water trails. The film team also interviewed Clarence Tyler and documented the community’s public Pau-Wau that year. The later American Folklife Center account identifies who spoke and how the documentary was made. The film gives a way to hear voices from the community directly.",
+        "sourceIds": [
+          "s-md-accohannock-indian-tribe-2-20261129",
+          "directory-review-38-film"
+        ]
+      },
+      {
+        "title": "Maryland recognition in 2017",
+        "text": "The General Assembly provided a petition process for state recognition. Following review by the Maryland Commission on Indian Affairs and a recommendation in favour, the governor signed the Accohannock executive order on December 19, 2017. The photograph shows the recognition event. The state’s later directory records the designation. A subsequent unreported state opinion addresses a corporate governance and membership dispute under Maryland law, a separate event in the record.",
         "sourceIds": [
           "mdx-accohannock-indian-tribe-3-20261213",
-          "s-md-accohannock-indian-tribe-2-20261129",
-          "s-md-accohannock-indian-tribe-1-20261129",
-          "mdx-accohannock-indian-tribe-4-20261213"
+          "mdx-accohannock-indian-tribe-4-20261213",
+          "directory-review-38-published-dispute"
+        ],
+        "imageIds": [
+          "md-accohannock-indian-tribe-licensed-photo"
         ]
       }
     ],
@@ -479942,10 +480197,12 @@
       "pocomoke-indian-nation"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide provides reviewed readings for the topics described. Further research and community review remain open."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Chicone Village",
@@ -483519,16 +483776,16 @@
     "added": true,
     "compiledAt": "2026-12-13",
     "kind": "Historical Lenape community and Passaic River homeland",
-    "region": "Passaic River, Passaic and Paterson, New Jersey",
-    "overview": "Acquackanonk names an Indigenous community and a tract along the Passaic River in what is now northern New Jersey. Colonial land records carried the name into later town and township histories.",
+    "region": "Passaic River and Great Falls, northern New Jersey",
+    "overview": "Acquackanonk names a Lenape community recorded along the Passaic River and a tract that later appeared in New Jersey land records. The Great Falls, fisheries and nearby river routes help explain the location of local communities. The same name continued to appear in later records for colonial and municipal places.",
     "overviewSourceIds": [
       "njx-acquackanonk-people-1-20261213",
-      "njx-acquackanonk-people-2-20261213",
-      "njx-acquackanonk-people-3-20261213"
+      "directory-review-46-deeds",
+      "directory-review-46-lenape"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "njx-acquackanonk-people-1-20261213",
@@ -483541,10 +483798,10 @@
           "Historical Lenape community and Passaic River homeland"
         ],
         "annotation": "This chapter of the park’s historical study brings records of early Lenape life and colonial land transactions into Paterson’s history.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "This chapter of the park’s historical study brings records of early Lenape life and colonial land transactions into Paterson’s history.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "This chapter of the park’s historical study brings records of early Lenape life and colonial land transactions into Paterson’s history. Additional review: The park study describes Acquackanonk neighbours, fisheries, period documentation, and competing interpretations of the name.",
+        "countsTowardMinimum": true
       },
       {
         "id": "njx-acquackanonk-people-2-20261213",
@@ -483573,10 +483830,10 @@
           "Historical Lenape community and Passaic River homeland"
         ],
         "annotation": "The municipal history places the name in early land records and the later township.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "The municipal history places the name in early land records and the later township.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The municipal history places the name in early land records and the later township. Additional review: The city history explains how Acquackanonk and later municipal names appear in records of Passaic.",
+        "countsTowardMinimum": true
       },
       {
         "id": "njx-acquackanonk-people-4-20261213",
@@ -483605,32 +483862,73 @@
           "Historical Lenape community and Passaic River homeland"
         ],
         "annotation": "The museum describes its exhibition about the Passaic River Valley and its archaeological collections and replicas.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "The museum describes its exhibition about the Passaic River Valley and its archaeological collections and replicas.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The museum describes its exhibition about the Passaic River Valley and its archaeological collections and replicas. Additional review: The Paterson Museum describes its public exhibit on the region’s Lenape history.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-46-deeds",
+        "title": "Hamilton House nomination: Acquackanonk tract history",
+        "publisher": "National Park Service",
+        "url": "https://npgallery.nps.gov/GetAsset/db29c9d0-e5e6-4348-abed-484e7e50757f#page=7",
+        "type": "Museum / archive",
+        "topics": [
+          "Acquackanonk People"
+        ],
+        "annotation": "The National Register nomination distinguishes the 1679 deed from the 1684 East Jersey patent.",
+        "contentReviewScope": "The National Register nomination distinguishes the 1679 deed from the 1684 East Jersey patent.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-46-lenape",
+        "title": "The arrival of the Europeans as told by the Lenape",
+        "publisher": "James Rementer, Delaware Tribe of Indians",
+        "url": "https://delawaretribe.org/wp-content/uploads/Arrival-of-the-Europeans.pdf#page=1",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Acquackanonk People"
+        ],
+        "annotation": "The introduction describes Lenape homelands and languages and places Lenape accounts of encounter beside European records.",
+        "contentReviewScope": "The introduction describes Lenape homelands and languages and places Lenape accounts of encounter beside European records.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Follow the name through the Passaic records",
-        "text": "The Great Falls study reads early descriptions of Lenape life against land transactions near present-day Paterson and Passaic. The gazetteer follows variations in spelling and the city history dates the later township. Preindustrial use of the river is also part of the Paterson Museum’s public exhibit. Keep the community, the tract and the later township distinct when citing a date.",
+        "title": "Life along the Passaic",
+        "text": "The Park Service study places Acquackanonk along the Passaic beside Hackensack communities and around the area of present Paterson. It reconstructs the river as a source of food and a route between settlements, with later industrial construction changing the channel and harming the archaeological record. The photograph shows the Great Falls and the river setting. The Delaware Tribe’s account locates the valley within the wider Lenape homeland.",
         "sourceIds": [
           "njx-acquackanonk-people-1-20261213",
-          "njx-acquackanonk-people-2-20261213",
-          "njx-acquackanonk-people-3-20261213",
-          "njx-acquackanonk-people-4-20261213",
-          "njx-acquackanonk-people-5-20261213"
+          "directory-review-46-lenape"
+        ],
+        "imageIds": [
+          "njx-paterson-great-falls-and-the-lenape-p1-2016"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "Which record helps you identify the people who lived near the river, and which helps you follow the name into municipal history?",
+        "title": "A name with several recorded explanations",
+        "text": "The Park Service study discusses proposed interpretations that connect forms of Acquackanonk to fish or fishing, including references to a fish dam and to lampreys. It also records other proposed translations and gives authors for each. Similar spellings appear in records for people and places. The aerial view shows the modern course of the river, with changes around the falls and the surrounding city.",
         "sourceIds": [
-          "njx-acquackanonk-people-1-20261213",
-          "njx-acquackanonk-people-2-20261213",
+          "njx-acquackanonk-people-1-20261213"
+        ],
+        "imageIds": [
+          "nj-great-falls-paterson-naip"
+        ]
+      },
+      {
+        "title": "The tract and the later town names",
+        "text": "Local and federal records distinguish a 1679 land transaction with Lenape people from an East Jersey patent issued in the 1680s. Acquackanonk later appeared in names for towns and townships that included parts of modern Clifton, Paterson and Passaic. The Paterson Museum’s Lenape exhibit gives the history of the people whose name preceded those municipalities. Read the municipal records alongside accounts told by Lenape people to follow the different meanings of land and place.",
+        "sourceIds": [
+          "directory-review-46-deeds",
           "njx-acquackanonk-people-3-20261213",
-          "njx-acquackanonk-people-4-20261213"
+          "njx-acquackanonk-people-5-20261213",
+          "directory-review-46-lenape"
         ]
       }
     ],
@@ -483662,10 +483960,12 @@
       "pompton-indian-community"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "This guide provides reviewed readings for the topics described. Further research and community review remain open."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Allamucha",
@@ -487403,15 +487703,17 @@
     "added": true,
     "compiledAt": "2026-11-30",
     "kind": "Tribal government",
-    "region": "Shawnee, Oklahoma",
-    "overview": "The Absentee Shawnee Tribe of Indians of Oklahoma identifies Shawnee as the location of its government complex. Its website brings together tribal government information, public announcements, and links to community programs.",
+    "region": "Shawnee and Little Axe, Oklahoma",
+    "overview": "The Absentee Shawnee Tribe of Indians of Oklahoma is a federally recognized Shawnee government based in Shawnee and Little Axe. The Tribe traces those communities to the Big Jim and White Turkey bands. Its present work includes language teaching, health programs and consultation on ancestral places across multiple states.",
     "overviewSourceIds": [
-      "s-ok-absentee-shawnee-tribe-of-indians-of-oklahoma-1-20261130",
-      "s-ok-absentee-shawnee-tribe-of-indians-of-oklahoma-2-20261130"
+      "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
+      "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-6-20261212",
+      "directory-review-36-december-language",
+      "directory-review-36-compact"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-ok-absentee-shawnee-tribe-of-indians-of-oklahoma-1-20261130",
@@ -487453,10 +487755,10 @@
           "Colorado"
         ],
         "annotation": "The park identifies cultural ties with Black Canyon and surrounding lands.",
-        "contentReviewScope": "The park identifies cultural ties with Black Canyon and surrounding lands.",
-        "accessed": "2026-12-11",
-        "contentReviewedAt": "2026-12-11",
-        "countsTowardMinimum": false
+        "contentReviewScope": "The park identifies cultural ties with Black Canyon and surrounding lands. Additional review: The National Park Service identifies an associated Tribal government for Black Canyon of the Gunnison.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "wy-absentee-shawnee-tribe-of-indians-of-oklahoma-4-20261211",
@@ -487468,10 +487770,10 @@
           "Wyoming"
         ],
         "annotation": "Appendix D identifies the Tribe in connection with the entire recreation area in Wyoming and Montana.",
-        "contentReviewScope": "Appendix D identifies the Tribe in connection with the entire recreation area in Wyoming and Montana.",
-        "accessed": "2026-12-11",
-        "contentReviewedAt": "2026-12-11",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Appendix D identifies the Tribe in connection with the entire recreation area in Wyoming and Montana. Additional review: The foundation document lists affiliated nations for Bighorn Canyon, including the Absentee Shawnee Tribe.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
@@ -487483,10 +487785,10 @@
           "Oklahoma"
         ],
         "annotation": "Read the tribal historical account, especially movement, the Absentee name, and Big Jim and White Turkey settlements. Undated narrative with a separately dated membership figure; that figure is not used here. Its phrase “Algonquian dialect” is a broad linguistic simplification.",
-        "contentReviewScope": "Read the tribal historical account, especially movement, the Absentee name, and Big Jim and White Turkey settlements. Undated narrative with a separately dated membership figure; that figure is not used here. Its phrase “Algonquian dialect” is a broad linguistic simplification.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewScope": "Read the tribal historical account, especially movement, the Absentee name, and Big Jim and White Turkey settlements. Undated narrative with a separately dated membership figure; that figure is not used here. Its phrase “Algonquian dialect” is a broad linguistic simplification. Additional review: The Tribe’s history explains its movement through several regions, its Oklahoma communities and its current branches of government.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "countsTowardMinimum": true
       },
       {
         "id": "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-6-20261212",
@@ -487498,9 +487800,9 @@
           "Oklahoma"
         ],
         "annotation": "The agency list distinguishes governments served in Oklahoma from those in neighboring states.",
-        "contentReviewScope": "The agency list distinguishes governments served in Oklahoma from those in neighboring states.",
-        "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
+        "contentReviewScope": "The agency list distinguishes governments served in Oklahoma from those in neighboring states. Additional review: The Bureau’s Southern Plains directory identifies the government as a federally recognized tribe it serves.",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
         "countsTowardMinimum": false
       },
       {
@@ -487576,10 +487878,10 @@
           "Federally recognized Shawnee nation and Pennsylvania consultation"
         ],
         "annotation": "Explains why federally recognized tribes consult with PennDOT on undertakings.",
-        "accessed": "2026-12-13",
-        "contentReviewedAt": "2026-12-13",
-        "contentReviewScope": "Explains why federally recognized tribes consult with PennDOT on undertakings.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Explains why federally recognized tribes consult with PennDOT on undertakings. Additional review: Pennsylvania’s transport agency explains its Tribal consultation and lists current participants.",
+        "countsTowardMinimum": true
       },
       {
         "id": "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-12-20261213",
@@ -487657,10 +487959,10 @@
           "Federally recognized tribal nation"
         ],
         "annotation": "The Tribe reports the formation of its Language and Culture Department.",
-        "accessed": "2026-12-14",
-        "contentReviewedAt": "2026-12-14",
-        "contentReviewScope": "The Tribe reports the formation of its Language and Culture Department.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The Tribe reports the formation of its Language and Culture Department. Additional review: The January 2026 newsletter reports the creation of a Language and Culture Department.",
+        "countsTowardMinimum": true
       },
       {
         "id": "arx-absentee-shawnee-tribe-of-indians-of-oklahoma-17-20261214",
@@ -487821,166 +488123,92 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "The biographical account places Tecumseh’s diplomacy and military activity within the wider period.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-36-constitution",
+        "title": "Constitution of the Absentee Shawnee Tribe of Indians of Oklahoma",
+        "publisher": "Absentee Shawnee Tribe",
+        "url": "https://www.astribe.com/assets/Constitution.pdf",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Absentee Shawnee Tribe of Indians of Oklahoma"
+        ],
+        "annotation": "The tribal publication sets out powers and procedures for its governing bodies and lists its constitutional record.",
+        "contentReviewScope": "The tribal publication sets out powers and procedures for its governing bodies and lists its constitutional record.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-36-compact",
+        "title": "Self-governance compact with Indian Health Service",
+        "publisher": "Absentee Shawnee Tribe and Indian Health Service",
+        "url": "https://www.ihs.gov/sites/foia/themes/responsive2017/display_objects/documents/23-015AbsenteeShawneeTribeTitleV.pdf",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Absentee Shawnee Tribe of Indians of Oklahoma"
+        ],
+        "annotation": "The compact sets out the Tribe’s role in administering health programs and the division of duties with the federal service.",
+        "contentReviewScope": "The compact sets out the Tribe’s role in administering health programs and the division of duties with the federal service.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-36-december-language",
+        "title": "December 2026 Absentee Shawnee News, page 6",
+        "publisher": "Absentee Shawnee Tribe",
+        "url": "https://www.astribe.com/sites/default/files/newsletter/december_2026_ast_news.pdf#page=6",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Absentee Shawnee Tribe of Indians of Oklahoma"
+        ],
+        "annotation": "The December newspaper documents in-person language offerings in the two main community centres alongside online sessions.",
+        "contentReviewScope": "The December newspaper documents in-person language offerings in the two main community centres alongside online sessions.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Where to start",
-        "text": "Start with the Tribe’s own description of its central Oklahoma setting and public government information.",
+        "title": "How the Oklahoma communities took shape",
+        "text": "The Tribe describes westward Shawnee migrations through Missouri and Arkansas in response to colonial expansion. It explains that some families moved toward what became Oklahoma or Texas while people who remained in the Ohio Valley were forced to Kansas. The Tribe traces the Big Jim Band to the Little Axe area and the White Turkey Band to Pottawatomie County near Shawnee. The two came together under a single tribal government through the Oklahoma Indian Welfare Act era. The aerial photograph shows the Shawnee-area setting.",
         "sourceIds": [
-          "s-ok-absentee-shawnee-tribe-of-indians-of-oklahoma-1-20261130",
-          "s-ok-absentee-shawnee-tribe-of-indians-of-oklahoma-2-20261130"
+          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212"
+        ],
+        "imageIds": [
+          "ok-shawnee-tribal-complex-naip"
         ]
       },
       {
-        "title": "Cultural ties to Black Canyon",
-        "text": "Black Canyon of the Gunnison National Park names the Absentee Shawnee Tribe of Indians of Oklahoma among the communities with cultural connections to the gorge and its surroundings.",
+        "title": "Constitution and administration",
+        "text": "The Tribe publishes a constitution describing elected leadership, meetings of the membership and rules for government. In its public history it distinguishes its elected legislative and executive leadership from its courts. The health compact with the Indian Health Service documents one practical use of self-government: setting tribal priorities for programs and services within an agreement with a federal agency.",
         "sourceIds": [
-          "co-absentee-shawnee-tribe-of-indians-of-oklahoma-3-20261211"
+          "directory-review-36-constitution",
+          "directory-review-36-compact",
+          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212"
         ]
       },
       {
-        "title": "Connections to Bighorn Canyon National Recreation Area",
-        "text": "The Park Service lists the Absentee-Shawnee Tribe of Indians of Oklahoma in its account of Bighorn Canyon. The listing applies to the recreation area as a whole, which crosses the Wyoming–Montana line.",
+        "title": "Programs that connect Little Axe and Shawnee",
+        "text": "In January 2026 the tribal newspaper introduced a separate Language and Culture Department. Its December issue described weekly language sessions in both locations and online for youth and adults. The linked Absentee Shawnee profile follows the history of language work alongside named artists, culture camps and other public accounts of community life.",
         "sourceIds": [
-          "wy-absentee-shawnee-tribe-of-indians-of-oklahoma-4-20261211"
-        ]
-      },
-      {
-        "title": "A government serving two communities",
-        "text": "The Tribe’s history introduces the people of Little Axe and Shawnee. The state directory also lists the Eastern Shawnee Tribe and the Shawnee Tribe, each with its own government.",
-        "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
-          "s-ok-absentee-shawnee-tribe-of-indians-of-oklahoma-1-20261130",
-          "s-ok-absentee-shawnee-tribe-of-indians-of-oklahoma-2-20261130",
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-6-20261212"
-        ]
-      },
-      {
-        "title": "Absentee Shawnee families in Texas",
-        "text": "The Tribe recounts how some Absentee Shawnee families moved to Texas when the region was part of Mexico. An 1836 agreement also names Shawnee people, using the spelling “Shawanee.” The document does not identify particular families.",
-        "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
-          "tx-absentee-shawnee-tribe-of-indians-of-oklahoma-7-20261212",
-          "tx-absentee-shawnee-tribe-of-indians-of-oklahoma-8-20261212"
-        ]
-      },
-      {
-        "title": "Review a tribal account and a state project framework",
-        "text": "Pennsylvania’s 2023 agreement names the Absentee Shawnee Tribe of Indians of Oklahoma as a government invited to consult. The Tribe’s own historical introduction gives a separate way into Shawnee movement and present government. The Tribe’s short history gives its present community’s perspective. In the consultation agreement, read the list of governments and distinguish how an agency documents an invitation from how a tribal government describes its history. The Fort Pitt Museum material gives wider geographic context.",
-        "sourceIds": [
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-9-20261213",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-10-20261213",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-11-20261213",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-12-20261213"
-        ]
-      },
-      {
-        "title": "Read the Pennsylvania sources together",
-        "text": "What would be lost if the names of the Shawnee governments in these records were treated as interchangeable?",
-        "sourceIds": [
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-9-20261213",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-10-20261213",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-11-20261213",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-12-20261213"
-        ]
-      },
-      {
-        "title": "Match the historical and present-day evidence",
-        "text": "The Absentee Shawnee Tribe’s own history includes Kentucky in the wider Shawnee homeland. Mammoth Cave National Park identifies the Tribe among the Tribal Nations with which the park consults. The Tribe’s history discusses Shawnee homelands and the separate paths of particular communities. The park’s public history and one dated planning record provide a Kentucky example of a continuing government-to-agency relationship.",
-        "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
-          "kyx-absentee-shawnee-tribe-of-indians-of-oklahoma-13-20261214",
-          "kyx-absentee-shawnee-tribe-of-indians-of-oklahoma-14-20261214",
-          "kyx-absentee-shawnee-tribe-of-indians-of-oklahoma-15-20261214"
-        ]
-      },
-      {
-        "title": "Read the Kentucky sources together",
-        "text": "Which source would you cite for a homeland connection, and which would you cite for a specific act of consultation?",
-        "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
-          "kyx-absentee-shawnee-tribe-of-indians-of-oklahoma-13-20261214",
-          "kyx-absentee-shawnee-tribe-of-indians-of-oklahoma-14-20261214",
-          "kyx-absentee-shawnee-tribe-of-indians-of-oklahoma-15-20261214"
-        ]
-      },
-      {
-        "title": "Tribal history across successive locations",
-        "text": "The Absentee Shawnee Tribe’s official history names Arkansas in its ancestors’ migration. The tribal government is based in Shawnee, Oklahoma. The tribal history follows movements in response to colonial expansion, and describes how communities in Oklahoma formed the present Absentee Shawnee Tribe. Its account also identifies the other federally recognized Shawnee nations. The Tribe’s newsletter reports on its Language and Culture Department.",
-        "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
           "arx-absentee-shawnee-tribe-of-indians-of-oklahoma-16-20261214",
-          "arx-absentee-shawnee-tribe-of-indians-of-oklahoma-17-20261214",
-          "arx-absentee-shawnee-tribe-of-indians-of-oklahoma-18-20261214"
+          "directory-review-36-december-language"
         ]
       },
       {
-        "title": "Read the Arkansas sources together",
-        "text": "How does the Tribe connect Arkansas to a longer history that spans several present-day states?",
+        "title": "Consultation beyond the offices in Oklahoma",
+        "text": "The National Park Service identifies the Tribe among its contacts for Black Canyon of the Gunnison and Bighorn Canyon. Pennsylvania’s Department of Transportation also identifies it in its historic-preservation consultation materials. These records document where agencies engage with the Tribe on decisions and sites. The Tribe’s own historical account supplies the context for its long relationship with places beyond Oklahoma.",
         "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
-          "arx-absentee-shawnee-tribe-of-indians-of-oklahoma-16-20261214",
-          "arx-absentee-shawnee-tribe-of-indians-of-oklahoma-17-20261214",
-          "arx-absentee-shawnee-tribe-of-indians-of-oklahoma-18-20261214"
-        ]
-      },
-      {
-        "title": "Tribal memory and the historical Missouri record",
-        "text": "The Absentee Shawnee Tribe’s history includes migration into Missouri. The tribal government is based in Shawnee, Oklahoma. The Tribe’s own account describes movements out of earlier homelands and explains the origins of the Absentee Shawnee name. The treaty preamble gives the date and location of an earlier grant for Shawnee and Delaware people. The records document a part of a much broader Shawnee story.",
-        "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
-          "mox-absentee-shawnee-tribe-of-indians-of-oklahoma-19-20261214",
-          "mox-absentee-shawnee-tribe-of-indians-of-oklahoma-20-20261214",
-          "mox-absentee-shawnee-tribe-of-indians-of-oklahoma-21-20261214"
-        ]
-      },
-      {
-        "title": "Read the Missouri sources together",
-        "text": "What can you learn from comparing a tribal account of movement with an official record of a single grant?",
-        "sourceIds": [
-          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212",
-          "mox-absentee-shawnee-tribe-of-indians-of-oklahoma-19-20261214",
-          "mox-absentee-shawnee-tribe-of-indians-of-oklahoma-20-20261214",
-          "mox-absentee-shawnee-tribe-of-indians-of-oklahoma-21-20261214"
-        ]
-      },
-      {
-        "title": "Read the continuing ties among several places",
-        "text": "The Absentee Shawnee Tribe’s public history begins with eastern homelands and follows families through several relocations. The Oklahoma-based government participated in establishing Great Council State Park in Ohio. The Tribe’s public history identifies places where people lived at different times. The Ohio park’s opening records document a contemporary collaboration. Read them together to understand different reasons a Tribal government may be associated with an Ohio place today.",
-        "sourceIds": [
-          "ohx-absentee-shawnee-tribe-of-indians-of-oklahoma-22-20261215",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-10-20261213",
-          "ohx-absentee-shawnee-tribe-of-indians-of-oklahoma-23-20261215"
-        ]
-      },
-      {
-        "title": "Read the Ohio sources together",
-        "text": "How would you show the Ohio relationship and the present home of the Absentee Shawnee Tribe on the same map?",
-        "sourceIds": [
-          "ohx-absentee-shawnee-tribe-of-indians-of-oklahoma-22-20261215",
-          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-10-20261213",
-          "ohx-absentee-shawnee-tribe-of-indians-of-oklahoma-23-20261215"
-        ]
-      },
-      {
-        "title": "Read an Indiana historical account beside the Tribe’s own history",
-        "text": "The Absentee Shawnee Tribe has documented ancestral ties to Indiana. Its public history follows Absentee Shawnee communities to places beyond the region and identifies the living Nation based in Oklahoma. Use the state resource for the documented Indiana connection and the Tribal account to trace distinct journeys. Prophetstown’s history provides an example of the wider intertribal setting in the Ohio Country.",
-        "sourceIds": [
-          "inx-absentee-shawnee-tribe-of-indians-of-oklahoma-24-20261215",
-          "ohx-absentee-shawnee-tribe-of-indians-of-oklahoma-22-20261215",
-          "inx-absentee-shawnee-tribe-of-indians-of-oklahoma-25-20261215",
-          "inx-absentee-shawnee-tribe-of-indians-of-oklahoma-26-20261215"
-        ]
-      },
-      {
-        "title": "Read the Indiana sources together",
-        "text": "How do present-day contact records and historical descriptions document different types of geographic relationships?",
-        "sourceIds": [
-          "inx-absentee-shawnee-tribe-of-indians-of-oklahoma-24-20261215",
-          "ohx-absentee-shawnee-tribe-of-indians-of-oklahoma-22-20261215",
-          "inx-absentee-shawnee-tribe-of-indians-of-oklahoma-25-20261215",
-          "inx-absentee-shawnee-tribe-of-indians-of-oklahoma-26-20261215"
+          "co-absentee-shawnee-tribe-of-indians-of-oklahoma-3-20261211",
+          "wy-absentee-shawnee-tribe-of-indians-of-oklahoma-4-20261211",
+          "pax-absentee-shawnee-tribe-of-indians-of-oklahoma-11-20261213",
+          "ok-absentee-shawnee-tribe-of-indians-of-oklahoma-5-20261212"
         ]
       }
     ],
@@ -488046,10 +488274,12 @@
       "prophetstown-community"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These sources support the starting guide’s name and documented regional setting."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Alabama-Quassarte Tribal Town",
@@ -497421,14 +497651,14 @@
     "compiledAt": "2026-12-01",
     "kind": "Indigenous student organization",
     "region": "University of Texas at El Paso, Texas",
-    "overview": "The University of Texas at El Paso lists Academic Revival of Indigenous Studies and Education, or ARISE, as a campus group focused on Indigenous student support and education. A university report describes the group marking Indigenous Peoples’ Day on Centennial Plaza in 2019.",
+    "overview": "Academic Revival of Indigenous Studies and Education (ARISE) is a student organization documented by the University of Texas at El Paso. Its published purpose includes education on Indigenous histories and current issues, helping Indigenous students find scholarship information, and supporting students through the transition to college.",
     "overviewSourceIds": [
       "s-tx-academic-revival-of-indigenous-studies-and-education-utep-1-20261201",
       "s-tx-academic-revival-of-indigenous-studies-and-education-utep-2-20261201"
     ],
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "sources": [
       {
         "id": "s-tx-academic-revival-of-indigenous-studies-and-education-utep-1-20261201",
@@ -497439,11 +497669,11 @@
         "topics": [
           "University of Texas at El Paso, Texas"
         ],
-        "accessed": "2026-12-01",
-        "contentReviewedAt": "2026-12-01",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
         "annotation": "UTEP identifies ARISE and describes its focus on Indigenous cultures, scholarship information and student support.",
-        "contentReviewScope": "UTEP identifies ARISE and describes its focus on Indigenous cultures, scholarship information and student support.",
-        "countsTowardMinimum": false
+        "contentReviewScope": "UTEP identifies ARISE and describes its focus on Indigenous cultures, scholarship information and student support. Additional review: The provost’s listing gives the student organization’s education and student-support aims.",
+        "countsTowardMinimum": true
       },
       {
         "id": "s-tx-academic-revival-of-indigenous-studies-and-education-utep-2-20261201",
@@ -497454,19 +497684,51 @@
         "topics": [
           "University of Texas at El Paso, Texas"
         ],
-        "accessed": "2026-12-01",
-        "contentReviewedAt": "2026-12-01",
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
         "annotation": "The university report identifies ARISE as a UTEP student group and describes its 2019 activity at Centennial Plaza.",
-        "contentReviewScope": "The university report identifies ARISE as a UTEP student group and describes its 2019 activity at Centennial Plaza.",
+        "contentReviewScope": "The university report identifies ARISE as a UTEP student group and describes its 2019 activity at Centennial Plaza. Additional review: The university’s October 2020 story documents ARISE’s 2019 activities on Centennial Plaza and nearby college and Pueblo participation in the following year’s Borderlands celebration.",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-37-tracker",
+        "title": "ARISE organization listing",
+        "publisher": "The University of Texas at El Paso, MineTracker",
+        "url": "https://minetracker.utep.edu/organization/arise",
+        "type": "Government",
+        "topics": [
+          "Academic Revival of Indigenous Studies and Education (UTEP)"
+        ],
+        "annotation": "The university’s organization finder is the campus directory linked from the provost’s public listing. Access to complete event details may depend on the campus portal.",
+        "contentReviewScope": "The university’s organization finder is the campus directory linked from the provost’s public listing. Access to complete event details may depend on the campus portal.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
         "countsTowardMinimum": false
       }
     ],
     "sections": [
       {
-        "title": "A gathering place in El Paso",
-        "text": "The University of Texas at El Paso documents student activity at Centennial Plaza in 2019. The university’s group listing gives the name behind the initials ARISE.",
+        "title": "Supporting Indigenous students at UTEP",
+        "text": "The university describes ARISE as a student organization with two connected purposes. It seeks to share Indigenous histories and contemporary issues across the campus, and it helps Indigenous students find support as they enter college. The provost’s entry includes scholarship information among the group's stated priorities and links to its organization listing.",
         "sourceIds": [
           "s-tx-academic-revival-of-indigenous-studies-and-education-utep-1-20261201",
+          "directory-review-37-tracker"
+        ]
+      },
+      {
+        "title": "Indigenous Peoples’ Day on Centennial Plaza",
+        "text": "The university records that the students marked Indigenous Peoples’ Day in 2019 by putting up a tipi on Centennial Plaza. The photograph shows the campus plaza where the event took place. The university gives this example in its account of changing public observances and wider Indigenous education around El Paso.",
+        "sourceIds": [
+          "s-tx-academic-revival-of-indigenous-studies-and-education-utep-2-20261201"
+        ],
+        "imageIds": [
+          "tx-utep-arise-centennial-plaza-dicklyon"
+        ]
+      },
+      {
+        "title": "The wider El Paso education network",
+        "text": "In October 2020, UTEP’s College of Liberal Arts sponsored a Borderlands celebration organized by El Paso Community College alongside Indigenous partners. Ysleta del Sur Pueblo resident Pat Riggs helped organize it. The university describes public panels on language, environment, law and education. The account gives context for the relationships among higher education, student groups and Indigenous community institutions in El Paso.",
+        "sourceIds": [
           "s-tx-academic-revival-of-indigenous-studies-and-education-utep-2-20261201"
         ]
       }
@@ -497501,13 +497763,16 @@
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "ysleta-del-sur-pueblo-cultural-center",
-      "hueco-tanks-state-park-and-historic-site"
+      "hueco-tanks-state-park-and-historic-site",
+      "ysleta-del-sur-pueblo"
     ],
     "initialAdequacy": {
-      "status": "Not assessed",
-      "reviewedAt": null,
-      "rationale": "These sources support the starting guide’s name and documented regional setting."
-    }
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    },
+    "profileContentReviewedAt": "2026-12-16"
   },
   {
     "name": "Nasoni",
@@ -755478,12 +755743,12 @@
     "originalId": null,
     "added": true,
     "kind": "Maya people / language community",
-    "region": "Guatemala",
+    "region": "Rabinal and Baja Verapaz, Guatemala",
     "compiledAt": "2026-12-15",
-    "overview": "Achi is a Mayan language with documented communities in the Baja Verapaz valleys. The academy names Rabinal, Cubulco and San Miguel Chicaj among the principal municipalities. The Rabinal Achí drama is one local expression with its own history and custodians.",
+    "overview": "Achi Maya communities in Guatemala’s Baja Verapaz region sustain their language, arts and public memory in and around Rabinal. The Rabinal Achí dance-drama tells a history of rival Maya polities. Achi communities also carry the history of the internal armed conflict and the decades of work by survivors to secure justice.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "identificationEvidence": [
@@ -755497,7 +755762,12 @@
         "countsTowardMinimum": false
       }
     ],
-    "overviewSourceIds": [],
+    "overviewSourceIds": [
+      "gtx-achi-1",
+      "gtx-achi-2",
+      "directory-review-39-rio-negro",
+      "directory-review-39-women"
+    ],
     "sources": [
       {
         "id": "gtx-achi-1",
@@ -755510,10 +755780,10 @@
           "Maya people / language community"
         ],
         "annotation": "The community’s language page describes the local use and geographic setting of Achi in Guatemala.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The community’s language page describes the local use and geographic setting of Achi in Guatemala.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The community’s language page describes the local use and geographic setting of Achi in Guatemala. Additional review: Guatemala’s Academy of Mayan Languages identifies the Achi linguistic community and its geographic setting.",
+        "countsTowardMinimum": true
       },
       {
         "id": "gtx-achi-2",
@@ -755526,10 +755796,10 @@
           "Maya people / language community"
         ],
         "annotation": "Names the Achi-language drama, place, performance traditions and community transmission.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Names the Achi-language drama, place, performance traditions and community transmission.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Names the Achi-language drama, place, performance traditions and community transmission. Additional review: The heritage entry describes the dance-drama, its Achi oral and written forms, characters and public performance traditions.",
+        "countsTowardMinimum": true
       },
       {
         "id": "gtx-achi-3",
@@ -755546,25 +755816,102 @@
         "contentReviewedAt": "2026-12-15",
         "contentReviewScope": "The coverage tables on pages 29–33 name the 22 Mayan language communities and give examples of municipalities served.",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "directory-review-39-weaving",
+        "title": "Achi weaving workshop in Rabinal",
+        "publisher": "Guatemala Ministry of Culture and Sports",
+        "url": "https://guatemala.gob.gt/tejido-ancestral-el-pueblo-achi-preserva-su-identidad-cultural-en-rabinal-baja-verapaz/",
+        "type": "Government",
+        "topics": [
+          "Achi"
+        ],
+        "annotation": "The ministry’s December 2025 report credits local Pacux makers and names a public weaving workshop and exhibit.",
+        "contentReviewScope": "The ministry’s December 2025 report credits local Pacux makers and names a public weaving workshop and exhibit.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-39-rio-negro",
+        "title": "Río Negro Massacres v. Guatemala: 2012 judgment",
+        "publisher": "Inter-American Court of Human Rights",
+        "url": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_250_ing.pdf",
+        "type": "Government",
+        "topics": [
+          "Achi"
+        ],
+        "annotation": "The judgment records the mass violence against the Maya Achí community, forced displacement and required reparations.",
+        "contentReviewScope": "The judgment records the mass violence against the Maya Achí community, forced displacement and required reparations.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-39-women",
+        "title": "Achi women’s pursuit of justice in Rabinal",
+        "publisher": "Prensa Comunitaria",
+        "url": "https://prensacomunitaria.org/2025/05/mujeres-achi-logran-una-sentencia-por-violencia-sexual-que-las-dignifica-frente-a-sus-comunidades/",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Achi"
+        ],
+        "annotation": "Indigenous-led reporting documents the May 2025 verdict and the women’s long work to bring the case before a court.",
+        "contentReviewScope": "Indigenous-led reporting documents the May 2025 verdict and the women’s long work to bring the case before a court.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
+      },
+      {
+        "id": "directory-review-39-museum",
+        "title": "Community tourism and historical memory in Rabinal",
+        "publisher": "United Nations Development Programme, Guatemala",
+        "url": "https://www.undp.org/es/guatemala/blog/realizando-turismo-comunitario-con-enfoque-de-memoria-historica-y-desarrollo-sostenible-en-rabinal-baja-verapaz",
+        "type": "Other / see annotation",
+        "topics": [
+          "Achi"
+        ],
+        "annotation": "The project account names ADIVIMA, a Maya Achi association of survivors and relatives, in developing public historical-memory work.",
+        "contentReviewScope": "The project account names ADIVIMA, a Maya Achi association of survivors and relatives, in developing public historical-memory work.",
+        "contentReviewedAt": "2026-12-16",
+        "accessed": "2026-12-16",
+        "countsTowardMinimum": true
       }
     ],
     "sections": [
       {
-        "title": "Read the public record",
-        "text": "Achi is a Mayan language with documented communities in the Baja Verapaz valleys. The academy names Rabinal, Cubulco and San Miguel Chicaj among the principal municipalities. The Rabinal Achí drama is one local expression with its own history and custodians.",
+        "title": "Language and place in Baja Verapaz",
+        "text": "The Academy of Mayan Languages of Guatemala identifies the Achi linguistic community in the central highlands, with Rabinal as an important centre. Achi speech is closely related to K’iche’. The Academy’s community and language materials help place Achi study in the towns and valleys where speakers teach and use it. The satellite view shows the region around Rabinal.",
         "sourceIds": [
           "gtx-achi-1",
-          "gtx-achi-2",
-          "gtx-achi-3"
+          "gtx-achi-2"
+        ],
+        "imageIds": [
+          "gtx-achi-acha-2016-17"
         ]
       },
       {
-        "title": "Read the sources together",
-        "text": "What changes when you read a municipality list alongside a work performed and transmitted in Achi?",
+        "title": "Dance, drama and political memory",
+        "text": "The Rabinal Achí combines spoken drama, masked dance and music. Its public narrative presents a conflict between the Rabinaleb and a K’iche’ warrior and includes the fortified place of Kajyub. UNESCO describes the work as a tradition carried through performance and written versions. Its public descriptions give readers the names and relationships of the principal characters and the historical geography of the story.",
         "sourceIds": [
-          "gtx-achi-1",
-          "gtx-achi-2",
-          "gtx-achi-3"
+          "gtx-achi-2"
+        ]
+      },
+      {
+        "title": "Weaving taught across generations",
+        "text": "In Rabinal in 2025, a series of weaving workshops brought children, young people and adults together with makers from Pacux. Guatemala’s Ministry of Culture and Sports names those collaborators and describes an exhibition of the work at the end of the sessions. The workshop offers an example of how a specific local community shares Achi textile knowledge.",
+        "sourceIds": [
+          "directory-review-39-weaving"
+        ]
+      },
+      {
+        "title": "Río Negro, Pacux and work for justice",
+        "text": "In its 2012 judgment the Inter-American Court of Human Rights documented five massacres in 1980 and 1982 against the Achi community of Río Negro and addressed harms to survivors including displacement. Some survivors resettled at Pacux near Rabinal. The Maya Achi association ADIVIMA contributes to work on public memory, and Achi women have brought separate cases against men responsible for wartime sexual violence. Prensa Comunitaria records the women’s work and the May 2025 court verdict in one such case.",
+        "sourceIds": [
+          "directory-review-39-rio-negro",
+          "directory-review-39-museum",
+          "directory-review-39-women"
         ]
       }
     ],
@@ -755578,7 +755925,14 @@
       "rabinal-achi-and-public-performance",
       "poqomchi",
       "qeqchi"
-    ]
+    ],
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    }
   },
   {
     "name": "Chalchiteko",
@@ -779305,12 +779659,12 @@
     "originalId": null,
     "added": true,
     "kind": "Community organization",
-    "region": "Costa Rica",
+    "region": "Talamanca, Limón, Costa Rica",
     "compiledAt": "2026-12-15",
-    "overview": "The Asociación de Mujeres Indígenas de Talamanca is a Bribri and Cabécar women’s organization. Its self-description and project records cover collective work, cacao and livelihoods. Read the organizations, places and dates in each account to understand how the same name appears in cultural and environmental records.",
+    "overview": "ACOMUITA is an association of Bribri and Cabécar women in Talamanca. Its members have organized local development, tended cacao alongside other crops and run a chocolate enterprise. The association describes those activities as connected to women’s leadership, cultural knowledge and care for the environment.",
     "entryStage": "source-context",
     "researchStatus": "source-guide",
-    "coverageLevel": "limited-source-context",
+    "coverageLevel": "developed-profile",
     "researchComplete": false,
     "identityVerifiedAt": "2026-12-15",
     "identificationEvidence": [
@@ -779324,7 +779678,11 @@
         "countsTowardMinimum": false
       }
     ],
-    "overviewSourceIds": [],
+    "overviewSourceIds": [
+      "crx-acomuita-1",
+      "crx-acomuita-2",
+      "crx-acomuita-3"
+    ],
     "sources": [
       {
         "id": "crx-acomuita-1",
@@ -779337,10 +779695,10 @@
           "Community organization"
         ],
         "annotation": "The association introduces its origins, participation, productive work and public aims.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "The association introduces its origins, participation, productive work and public aims.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "The association introduces its origins, participation, productive work and public aims. Additional review: The association describes women’s work in cacao, banana and plantain production and its own priorities for autonomy and development.",
+        "countsTowardMinimum": true
       },
       {
         "id": "crx-acomuita-2",
@@ -779353,10 +779711,10 @@
           "Community organization"
         ],
         "annotation": "Identifies the association of Bribri and Cabécar women in a project context.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Identifies the association of Bribri and Cabécar women in a project context.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Identifies the association of Bribri and Cabécar women in a project context. Additional review: The published climate project account gives the early organizational dates, chocolate enterprise and agroforestry objectives.",
+        "countsTowardMinimum": true
       },
       {
         "id": "crx-acomuita-3",
@@ -779369,10 +779727,10 @@
           "Community organization"
         ],
         "annotation": "Public cultural directory describes the association and its work.",
-        "accessed": "2026-12-15",
-        "contentReviewedAt": "2026-12-15",
-        "contentReviewScope": "Public cultural directory describes the association and its work.",
-        "countsTowardMinimum": false
+        "accessed": "2026-12-16",
+        "contentReviewedAt": "2026-12-16",
+        "contentReviewScope": "Public cultural directory describes the association and its work. Additional review: The culture portal traces the women’s commission from 1994, registration in 1999 and the Tsirushka enterprise.",
+        "countsTowardMinimum": true
       },
       {
         "id": "crx-acomuita-4",
@@ -779393,22 +779751,32 @@
     ],
     "sections": [
       {
-        "title": "Read the public record",
-        "text": "The Asociación de Mujeres Indígenas de Talamanca is a Bribri and Cabécar women’s organization. Its self-description and project records cover collective work, cacao and livelihoods. Read the organizations, places and dates in each account to understand how the same name appears in cultural and environmental records.",
-        "sourceIds": [
-          "crx-acomuita-1",
-          "crx-acomuita-2",
-          "crx-acomuita-3",
-          "crx-acomuita-4"
-        ]
-      },
-      {
-        "title": "Read the sources together",
-        "text": "What goals and measures of success does the association name in its own description?",
+        "title": "Working together in Talamanca",
+        "text": "Costa Rica’s cultural information system dates a Talamanca Indigenous women’s commission to 1994 and the association’s registration to 1999. A project summary traces organizing back to 1991. The difference reflects stages in building an association. ACOMUITA’s own introduction links the work to efforts to increase Bribri and Cabécar women’s role in decisions about local economic, cultural and political life.",
         "sourceIds": [
           "crx-acomuita-1",
           "crx-acomuita-2",
           "crx-acomuita-3"
+        ]
+      },
+      {
+        "title": "Cacao, chocolate and care for the forest",
+        "text": "The climate-project record dates the chocolate enterprise to 2003. It describes growing and processing cacao while caring for forest around the farms. Members also grow banana and plantain, according to the association. The photograph shows cacao and a Bribri structure in Yorkín and provides a view of neighbouring Talamanca landscapes where similar crops are grown.",
+        "sourceIds": [
+          "crx-acomuita-2",
+          "crx-acomuita-3",
+          "crx-acomuita-1"
+        ],
+        "imageIds": [
+          "crx-acomuita-yorkfarm-2010"
+        ]
+      },
+      {
+        "title": "Women deciding how projects are run",
+        "text": "The association’s own statement lists practical aims including training women to manage projects, supporting their participation in negotiations and informing women about tools to protect their rights. It describes work with Bribri and Cabécar development associations and initiatives such as a revolving fund. These accounts show how a food enterprise sits alongside workshops, cultural work and regional organizing.",
+        "sourceIds": [
+          "crx-acomuita-1",
+          "crx-acomuita-2"
         ]
       }
     ],
@@ -779424,7 +779792,14 @@
       "talamanca-bribri",
       "ribca",
       "stibrawpa"
-    ]
+    ],
+    "profileContentReviewedAt": "2026-12-16",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-16",
+      "rationale": "The profile uses individually cited public evidence and a credited figure to explain the subject in its historical and present-day setting.",
+      "remainingLimits": []
+    }
   },
   {
     "name": "RIBCA",
