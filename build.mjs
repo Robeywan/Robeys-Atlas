@@ -225,9 +225,12 @@ function identificationReferences(p){
   try{return ['http:','https:'].includes(new URL(ref.url).protocol);}catch{return false;}
  });
  if(!refs.length)return '';
- return `<section class="identification-references" id="identification-references"><h2>Identification references</h2><p>These references support the name and the limited relationships or locations described above. They do not count as substantive history reviews. Detailed reading sources remain queued.</p><ol>${refs.map((ref,i)=>{
+ const description=p.profileContentReviewedAt
+  ? 'These references document the name, related communities or locations. See Sources &amp; further reading for the history cited in this profile.'
+  : 'These references support the name and the limited relationships or locations described above. They do not count as substantive history reviews. Detailed reading sources remain queued.';
+ return `<section class="identification-references" id="identification-references"><h2>Identification references</h2><p>${description}</p><ol>${refs.map((ref,i)=>{
   const title=ref.title||ref.sourceTitle||ref.publisher||new URL(ref.url).hostname.replace(/^www\./,'');
-  const scope=ref.scope||ref.inspectionScope||ref.reviewedScope||'Name and relationship check only; detailed history remains queued.';
+  const scope=ref.scope||ref.inspectionScope||ref.reviewedScope||'Name and relationship check.';
   const checked=ref.inspectedAt||ref.reviewedAt||ref.reviewDate||p.identityVerifiedAt;
   return `<li id="identity-reference-${i+1}"><p><a href="${e(ref.url)}" target="_blank" rel="noopener noreferrer">${e(title)} ↗</a></p><p>${e(scope)}</p><p class="muted">${ref.publisher?e(ref.publisher)+' · ':''}${checked?'Check recorded '+e(dateLabel(checked))+' · ':''}Identification only</p></li>`;
  }).join('')}</ol></section>`;
