@@ -343,11 +343,25 @@ async function journey(browser, width, javaScriptEnabled) {
     await page.waitForURL(u => u.searchParams.get('mode') === mode ||
       (mode === 'history' && !u.searchParams.has('mode')))
   }
+  // Measure both panels in one frame. Keyboard scrolling or a loading image
+  // can change the viewport offset between two Playwright protocol calls.
+  async function panelGeometry() {
+    const boxes = await page.evaluate(async () => {
+      await document.fonts.ready
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+      return ['.tc-root', '#tl-reader'].map(selector => {
+        const { x, y, width, height } = document.querySelector(selector).getBoundingClientRect()
+        return { x, y, width, height }
+      })
+    })
+    assert(boxes.every(b => b.width > 0 && b.height > 0), JSON.stringify(boxes))
+    return boxes
+  }
   async function screenshot(name) {
     await audit()
     if (mobile) {
-      const [map, panel] = await Promise.all([loc('.tc-root').boundingBox(), reader.boundingBox()])
-      assert(panel.y >= map.y + map.height - 2, 'Reading panel follows map on mobile')
+      const [map, panel] = await panelGeometry()
+      assert(panel.y >= map.y + map.height - 2, 'Reading panel follows map on mobile ' + JSON.stringify({name,map,panel}))
       return
     }
     await page.evaluate(async () => {
@@ -361,7 +375,7 @@ async function journey(browser, width, javaScriptEnabled) {
       const box = document.querySelector('#tl-app').getBoundingClientRect()
       window.scrollTo({ top: Math.max(0, box.top + scrollY - 80), behavior: 'instant' })
     })
-    const [map, panel] = await Promise.all([loc('.tc-root').boundingBox(), reader.boundingBox()])
+    const [map, panel] = await panelGeometry()
     assert(panel.x >= map.x + map.width - 2, 'Reading panel to the right of desktop map')
     assert(!/Unavailable/i.test(await loc('.tc-status').innerText()))
     const file = String(modes.indexOf(name) + 1).padStart(2, '0') + '-' + name + '.png'

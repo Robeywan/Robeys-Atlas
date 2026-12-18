@@ -102,7 +102,12 @@ const references = [
   ['Fort Confederation on the Tombigbee in Choctaw Country', 'US-AL', 'https://encyclopediaofalabama.org/article/fort-tombecbe/'],
   ['Fort George, New York', 'US-NY'],
   ['Fort Gibson, West of Arkansas', 'US-OK', fortGibson],
-  ['Fort Gibson, West of Arkansas; includes Supplemental Article of June 13, 1854', 'US-OK', fortGibson],
+  ['Fort Gibson, west of Arkansas (1838)', 'US-OK', fortGibson,
+    'The 1854 supplement was signed separately in Washington, D.C.'],
+  ['Saint Peters, near Fort Snelling', 'US-MN', 'https://libguides.mnhs.org/dakotafh/manuscripts',
+    'The historical agency area identifies the council region. The land described in the convention lay along the Missouri River.'],
+  ['Rock Island area, Mississippi River', 'US-IL US-IA', 'https://upload.wikimedia.org/wikipedia/commons/7/78/The_life_of_James_W._Grimes%2C_governor_of_Iowa%2C_1854-1858%3B_a_senator_of_the_United_States%2C_1859-1869_%28IA_lifejamesgrimes00saltrich%29.pdf#page=27',
+    'Salter places the council in this area. The text does not identify a bank of the river or an exact signing site.'],
   ['Fort Harmar', 'US-OH', 'https://www.nps.gov/articles/000/lewis-in-marietta-ohio.htm'],
   ['Fort Harrison, Indiana Territory', 'US-IN'],
   ['Fort Industry on the Miami of the Lake', 'US-OH', 'https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/geology/OTS3_Sherman_2014.pdf#page=145'],
@@ -321,8 +326,7 @@ const references = [
 const byId = new Map();
 const evidence = {}, notes = {};
 for (const [name, ids, source, note] of references) {
-  const id = 'region-' + name.toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '')
-    .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  const id = regionalId(name);
   if (byId.has(id)) throw Error('Duplicate Timeline region ' + id);
   byId.set(id, {name, codes: ids.split(' ')});
   if (source) evidence[id] = source;
@@ -330,6 +334,13 @@ for (const [name, ids, source, note] of references) {
 }
 export const regionEvidence = Object.freeze(evidence);
 export const regionNotes = Object.freeze(notes);
+
+// Keep the original public URL when separating the two records in NARA file 235.
+export function regionalId(name) {
+  if (name === 'Fort Gibson, west of Arkansas (1838)') return 'region-fort-gibson-west-of-arkansas-includes-supplemental-article-of-june-13-1854';
+  return 'region-' + name.toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+}
 
 // Use only the supplied Atlas polygons. Never silently substitute a similar name,
 // a point feature, or a partial set of the requested areas.

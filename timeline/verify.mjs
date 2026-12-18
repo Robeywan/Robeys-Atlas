@@ -86,6 +86,24 @@ export function verifyTimeline({files,db,guideLinks},pages){
     if(pages)assert(existsSync(join(pages,i.asset)),i.asset);
   }
   const outlines=JSON.parse(files.get('timeline/geo/reservations.geojson')).features;
+  // A shared archive file or neighboring council date does not imply a shared location.
+  for(const [id,venue,source] of [
+    ['us-treaty-with-the-creeks-1838-0524','region-fort-gibson-west-of-arkansas-includes-supplemental-article-of-june-13-1854','187789325'],
+    ['us-treaty-with-the-creeks-1854-0647','washington-dc','187789328'],
+    ['us-treaty-with-the-sioux-1836-0481','region-saint-peters-near-fort-snelling','170281436'],
+    ['us-treaty-with-the-sauk-and-fox-tribe-1836-0473','region-rock-island-area-mississippi-river','lifejamesgrimes']
+  ]){
+    const action=events.find(e=>e.id===id);
+    assert.deepEqual(action.places,[venue],id);
+    assert(action.sources.some(k=>sources[k].url.includes(source)),id);
+    const later=events.find(e=>e.id.startsWith(id+'-'));
+    assert.deepEqual(later.places,[],later.id);
+    assert.deepEqual(later.contextPlaces,[venue],later.id);
+    if(pages){
+      const guide=readFileSync(join(pages,'treaties',id,'index.html'),'utf8');
+      assert(guide.includes(source)&&guide.includes(action.region),id);
+    }
+  }
   const directory=files.get('timeline/reservations/index.html');
   assert.equal(outlines.length,322);
   assert.deepEqual(JSON.parse(files.get('timeline/geo/nez-perce-2024.geojson')).features,[outlines.find(f=>f.id==='2445R')]);

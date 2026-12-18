@@ -2,7 +2,7 @@ import {extraCouncils} from './extra-councils.mjs';
 import {adhesionPlaces} from './adhesion-places.mjs';
 import {councilPlaces,councilRegions} from './council-places.mjs';
 import {contextPicture,scenes,illustrations} from './visuals.mjs';
-import {resolveRegions,regionEvidence,regionNotes} from './regions.mjs';
+import {regionalId,resolveRegions,regionEvidence,regionNotes} from './regions.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import * as history from './history.mjs';
@@ -51,7 +51,7 @@ function placeReference(region,places){
   if(!region||region==='United States and Indigenous homelands')return [];
   const existing=history.regionalNames[region];
   if(existing)return [existing];
-  const id='region-'+key(region);
+  const id=regionalId(region);
   places[id]??={name:region,region,accuracy:'Regional context from the cited guide. No point or boundary has been inferred.'};
   return [id];
 }
@@ -114,6 +114,12 @@ export function compile(overrides={}) {
     const type=!dates.date?'Undated record':g.date.startsWith('Effective')?'Effective date':g.date.startsWith('Signed')?'Signing':g.documentType||'Agreement';
     const action={id,title:t.name,type,...dates,description:g.summary,places:where,actors:[g.parties],sources:ids.slice(0,Math.min(2,ids.length)),nations:Object.keys(links),treaties:{[id]:dates.date?'Treaty action — '+type+' as dated in the linked record.':t.note||'Tradition — The Onondaga Nation recounts this relationship. Its traditional dating is kept outside the dated sequence.'}};
     if(!dates.date)reviews.push([id,dates.dateNote]);
+    if(id==='us-treaty-with-the-creeks-1854-0647'){
+      action.treaties['us-treaty-with-the-creeks-1838-0524']='Amendment — The Washington supplement replaced Articles III and IV of the Fort Gibson treaty.';
+    }
+    if(id==='us-treaty-with-the-creeks-1838-0524'){
+      action.treaties['us-treaty-with-the-creeks-1854-0647']='Background — The original Fort Gibson treaty established the fund addressed by the supplement.';
+    }
     if(g.date.includes('adhesion'))action.dateNote=g.date;
     if(adhesions.mainDates?.[id])Object.assign(action,adhesions.mainDates[id]);
     if(id===history.mining){
