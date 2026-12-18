@@ -1,5 +1,5 @@
 import {drawMap} from './cartography.js';
-import {esc,link,read,stamp,scan,articles,evidence,sortNames,path,comparison,connections,relations,label} from './render.js';
+import {locations,areaNote,mapNote,picture,pageSize,pageLabel,esc,link,read,stamp,scan,articles,evidence,sortNames,path,comparison,connections,relations,label} from './render.js';
 
 const root=document.querySelector('#tl-app');
 const $=id=>document.getElementById('tl-'+id);
@@ -31,8 +31,8 @@ function start(db){
   const scope=({treaties:'treaty',places:'place',nations:'nation',events:'event'})[current[0]];
   const options=d=>sortNames(d).map(k=>option(k,d[k].name)).join('');
   const choices=f=>[...new Set(events.flatMap(f))].filter(Boolean).sort().map(s=>option(s,s)).join('');
-  const regions=e=>[e.region,...e.places.map(k=>places[k].region)];
-  const index=events.map(e=>fold([e.title,e.description,e.date,e.type,...e.actors,...regions(e),...e.nations.map(k=>nations[k].name),...e.places.map(k=>places[k].name),...Object.keys(e.treaties).map(k=>treaties[k].name)].join(' ')));
+  const regions=e=>[e.region,...locations(e).flatMap(k=>[places[k].region,...(places[k].regionNames||[])])];
+  const index=events.map(e=>fold([e.title,e.description,e.date,e.type,...e.actors,...regions(e),...e.nations.map(k=>nations[k].name),...locations(e).map(k=>places[k].name),...Object.keys(e.treaties).map(k=>treaties[k].name)].join(' ')));
   const filters=['q','treaty','nation','place','region','type','from','to'];
   const select=k=>$(k==='q'?'search':k);
   const suggest=(k,t)=>menu(k,t,options(entries[k]));
@@ -48,9 +48,10 @@ function start(db){
     '<label>Speed <select id="tl-speed">'+option('1','1×')+option('0.5','½×')+option('2','2×')+option('4','4×')+'</select></label>'+
     '<label>Year <select id="tl-year"></select></label><span id="tl-count"></span></div>'+
     '<input type="range" min="0" max="0" id="tl-slider" aria-label="Dated event step"><div id="tl-steps"></div></section>'+
-    '<section id="tl-results" aria-labelledby="tl-result-title"><h2 id="tl-result-title">Dated events</h2><div id="tl-items"></div><button id="tl-more">More events</button></section>';
+    '<section id="tl-results" aria-labelledby="tl-result-title"><h2 id="tl-result-title" tabindex="-1">Dated events</h2><div id="tl-items"></div>'+
+    '<nav class="tl-pages" id="tl-pages" aria-label="Event results pages"><button id="tl-prev-page" type="button">Previous page</button><span id="tl-page-label"></span><button id="tl-next-page" type="button">Next page</button></nav></section>';
   const map=root.querySelector('.tl-map');
-  let state={},rows=[],dated=[],selected,step=-1,timer,shown=12;
+  let state={},rows=[],dated=[],selected,step=-1,timer;
   const urlState=()=>{
     const params=new URLSearchParams(location.search);
     const s={};
@@ -60,13 +61,15 @@ function start(db){
     }
     s.mode=Object.hasOwn(names,params.get('mode'))?params.get('mode'):'history';
     s.event=params.get('event')||(!params.has('all')&&scope==='event'?current[1]:'');
+    s.page=Number(params.get('page'));
     return s;
   };
   const remember=replace=>{
     const q=new URLSearchParams();
     if(scope&&state[scope]!==current[1])q.set('all','1');
-    for(const [k,v] of Object.entries(state))if(v&&!(k==='mode'&&v==='history')&&!(scope===k&&v===current[1]))q.set(k,v);
+    for(const [k,v] of Object.entries(state))if(v&&!(k==='page'&&v===1)&&!(k==='mode'&&v==='history')&&!(scope===k&&v===current[1]))q.set(k,v);
     history[replace?'replaceState':'pushState'](null,'',location.pathname+(q.size?'?'+q:''));
+    view();
   };
   function pause(){
     clearInterval(timer);timer=null;
@@ -87,12 +90,18 @@ function start(db){
     if(!dated[n])return;
     state.event=dated[n].id;
     selected=dated[n];
+    const number=pageFor(selected);
+    if(state.page!==number){
+      state.page=number;
+      showList();
+    }
     remember(auto||replace);
     paint();
   }
+  const pageFor=e=>e?1+Math.floor(rows.indexOf(e)/pageSize):1;
   function transition(change,replace=false){
     pause();
-    state={...state,...change};
+    state={...state,page:0,...change};
     for(const k of filters)select(k).value=state[k];
     refresh();
     remember(replace);
@@ -101,13 +110,18 @@ function start(db){
     const terms=fold(state.q).split(' ').filter(Boolean);
     rows=events.filter((e,i)=>
       (!state.treaty||Object.hasOwn(e.treaties,state.treaty))&&(!state.nation||e.nations.includes(state.nation))&&
-      (!state.place||e.places.includes(state.place))&&(!state.region||regions(e).includes(state.region))&&
+      (!state.place||locations(e).includes(state.place))&&(!state.region||regions(e).includes(state.region))&&
       (!state.from||e.date&&Number((e.end||e.date).slice(0,4))>=+state.from)&&(!state.to||e.date&&Number(e.date.slice(0,4))<=+state.to)&&
       (!state.type||e.type===state.type)&&terms.every(w=>index[i].includes(w)));
     dated=rows.filter(e=>e.date);
     selected=rows.find(e=>e.id===state.event)||rows.find(e=>e.id===state.treaty)||rows[0];
+    // Deep links and playback follow the selected event, including undated records.
+    if(Number.isSafeInteger(state.page)&&state.page>0&&rows.length){
+      const number=Math.min(state.page,Math.ceil(rows.length/pageSize));
+      if(pageFor(selected)!==number)selected=rows[(number-1)*pageSize];
+    }
+    state.page=pageFor(selected);
     state.event=selected?.id||'';
-    shown=12;
     $('year').innerHTML=[...new Set(dated.map(e=>e.date.slice(0,4)))].map(y=>option(y,y)).join('');
     $('status').textContent=rows.length+' records · '+dated.length+' dated';
     for(const b of root.querySelectorAll('.tl-modes [data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===state.mode));
@@ -115,10 +129,28 @@ function start(db){
     paint();
   }
   function showList(){
-    const visible=rows.slice(0,shown);
-    $('result-title').textContent=(filters.some(k=>state[k])?'Matching':'All')+' events · '+rows.length;
-    $('items').innerHTML=visible.length?'<ol>'+visible.map(e=>'<li><button data-event="'+e.id+'">'+stamp(e)+'</button><div>'+link(e.url,e.title)+(treaties[e.id]&&e.title!==treaties[e.id].name?' · '+esc(treaties[e.id].name):'')+'<p>'+esc(e.description)+'</p></div></li>').join('')+'</ol>':'<p>No matching records. Broaden the dates or clear a filter.</p>';
-    $('more').hidden=shown>=rows.length;
+    const start=(state.page-1)*pageSize;
+    const visible=rows.slice(start,start+pageSize);
+    const range=rows.length? (start+1)+'–'+(start+visible.length)+' of '+rows.length : '0';
+    $('result-title').textContent=(filters.some(k=>state[k])?'Matching':'All')+' events · '+range;
+    $('items').innerHTML=visible.length?'<ol start="'+(start+1)+'">'+visible.map(e=>'<li><button data-event="'+e.id+'" aria-label="'+esc(label(e)+' · '+e.title)+'">'+stamp(e)+'</button><div>'+link(e.url,e.title)+(treaties[e.id]&&e.title!==treaties[e.id].name?' · '+esc(treaties[e.id].name):'')+'<p>'+esc(e.description)+'</p></div></li>').join('')+'</ol>':'<p>No matching records. Broaden the dates or clear a filter.</p>';
+    $('pages').hidden=rows.length<=pageSize;
+    $('page-label').textContent=rows.length?pageLabel(state.page,rows.length):'';
+    $('prev-page').disabled=start===0;
+    $('next-page').disabled=start+visible.length>=rows.length;
+  }
+  function turnPage(direction){
+    const first=rows[(state.page-1+direction)*pageSize];
+    if(!first)return;
+    pause();
+    selected=first;
+    state.event=first.id;
+    state.page+=direction;
+    remember(false);
+    showList();
+    paint();
+    $('result-title').focus({preventScroll:true});
+    $('result-title').scrollIntoView({block:'start'});
   }
   function paint(){
     const e=selected,m=state.mode;
@@ -132,27 +164,38 @@ function start(db){
     const regional=compare&&m!=='routes'&&(m==='compare'||e.places.some(k=>{const p=places[k];return p.lon>=-119&&p.lon<=-114.4&&p.lat>=44.4&&p.lat<=47.2}));
     const view=regional?'regional':routeSet.length?'routes':'continent';
     const outlines=!regional?'none':m==='compare'?'compare':e.id===early?'1855':e.id===later?'both':'none';
-    const keys=new Set([...rows.flatMap(x=>x.places),...routeSet.flatMap(r=>r.places)]);
+    const locs=e?locations(e):[];
+    const areas=[...new Set(locs.flatMap(id=>places[id].regionIds||[]))].map(id=>{
+      const p=places[locs.find(k=>places[k].regionIds?.includes(id))];
+      return {id,name:p.regionNames[p.regionIds.indexOf(id)]};
+    });
+    const keys=new Set([...(areas.length?[]:rows.flatMap(x=>x.places)),...routeSet.flatMap(r=>r.places)]);
     if(regional&&outlines!=='none')for(const id of ['lapwai','wallowa-valley','walla-walla'])keys.add(id);
+    if(!e?.places.length&&e?.contextPlaces&&!routeSet.length)keys.clear();
     const marked=Object.fromEntries([...keys].filter(k=>Number.isFinite(places[k].lon)).map(k=>[k,places[k]]));
-    drawMap(map,{places:marked,selected:state.place?[state.place]:e?.places||[],view,outlines,routes:routeSet,onPlace:(id,readPlace)=>{
-      transition({mode:'place',place:id,event:e?.places.includes(id)?e.id:'',q:'',...(rows.some(r=>r.places.includes(id))?{}:{treaty:'',nation:'',region:'',type:'',from:'',to:''})});
+    drawMap(map,{areas,places:marked,selected:state.place?[state.place]:e?.places||[],view,outlines,routes:routeSet,onPlace:(id,readPlace)=>{
+      transition({mode:'place',place:id,event:e?.places.includes(id)?e.id:'',q:'',...(rows.some(r=>locations(r).includes(id))?{}:{treaty:'',nation:'',region:'',type:'',from:'',to:''})});
       if(readPlace)$('reader').focus();
     }});
+    const scene=nimScope?({history:'clearwater',compare:'comparison',place:'clearwater',nation:'lapwai'}[m]||m):m;
+    const h=document.querySelector('.tl-heading');
+    h.dataset.scene=scene;
+    h.querySelector('.tl-credit').href='/timeline/data/#scene-'+scene;
+    root.dataset.mode=m;
     const panel=$('reader');
     if(!e)panel.innerHTML='<h2>No events found</h2>'+notice;
     else {
-      const summary='<div class="tl-date">'+stamp(e)+' · '+esc(e.type)+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.description)+'</p>';
+      const summary='<div class="tl-date">'+stamp(e)+' · '+esc(e.type)+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.description)+'</p>'+(e.placeNote?'<p>'+esc(e.placeNote)+'</p>':'');
       const where=e.places.map(id=>link(path('places',id),places[id].name)+' · '+esc(places[id].accuracy)).join('<br>');
       const open='<p class="tl-open">'+link(e.url,'Open record')+(t?' · '+read(t):'')+' · '+link(e.url+'#tl-notes','Sources')+'</p>';
-      const noPoint=e.places.some(k=>marked[k])?'':'<p>No verified point for this event. Other markers show the wider selection.</p>';
+      const noPoint=areas.length?areaNote(db,e):e.places.some(k=>marked[k])?'':e.contextPlaces?.length?'<p>The agreement’s geographic context is linked below. The location of this later action is unconfirmed.</p>':'<p>No verified point for this event. Other markers show the wider selection.</p>';
       const related=t&&e.treaties[tId]?'<p class="tl-context">'+esc(e.treaties[tId])+'</p>':'';
-      const place='<p>'+where+'</p>';
+      const place=where?'<p>'+where+'</p>':'';
       let extra='';
       if(m==='history')extra=(t&&e.id===tId?scan(t):'')+related+open+noPoint;
-      if(m==='compare')extra=compare?heading('Two treaty descriptions','<p>'+comparison+'</p><p>'+connections(db,'treaties',[early,later])+'</p>'+place+evidence(db,['np-text-1855','np-text-1863','np-history'])):heading('No paired outlines',notice);
+      if(m==='compare')extra=compare?heading('Two treaty descriptions','<p>'+comparison+'</p><p>'+connections(db,'treaties',[early,later])+'</p>'+place+evidence(db,['np-text-1855','np-text-1863','np-history'])):heading('No paired outlines',notice+'<p>'+link('/timeline/treaties/nez-perce-1863/?mode=compare','Open a documented comparison from 1855 and 1863')+'</p>');
       if(m==='routes')extra=routeSet.length?heading('Flight, exile and return','<p>Lines connect known stops schematically. Some families stayed on the reservation. Other groups traveled separately. Select a stop to read its account.</p>'+link(path('routes'),'All journeys and separate outcomes'))+
-        [...routeSet].sort((a,b)=>Number(b.events.includes(e.id))-Number(a.events.includes(e.id))).map(r=>heading(r.name,'<p>'+esc(r.description)+'</p>'+r.events.map(k=>rows.includes(byId.get(k))?'<button data-event="'+k+'">'+esc(label(byId.get(k))+' · '+byId.get(k).title)+'</button>':link(byId.get(k).url,byId.get(k).title)).join(' '))).join(''):heading('No documented route',notice);
+        [...routeSet].sort((a,b)=>Number(b.events.includes(e.id))-Number(a.events.includes(e.id))).map(r=>heading(r.name,'<p>'+esc(r.description)+'</p>'+r.events.map(k=>rows.includes(byId.get(k))?'<button data-event="'+k+'">'+esc(label(byId.get(k))+' · '+byId.get(k).title)+'</button>':link(byId.get(k).url,byId.get(k).title)).join(' '))).join(''):heading('No documented route',notice+'<p>'+link('/timeline/treaties/nez-perce-1863/?mode=routes&event=dug-bar','Follow a documented journey from 1877')+'</p>');
       if(m==='treaty')extra=t?heading(t.name,open+'<p>'+esc(t.parties)+'</p>'+related+(t.note?'<p>'+esc(t.note)+'</p>':'')+scan(t)+articles(db,t)+evidence(db,t.sources)):heading('No associated treaty',notice);
       if(m==='nation'){
         const ids=state.nation?[state.nation]:e.nations;
@@ -160,7 +203,9 @@ function start(db){
         extra=ids.length?(story?heading(story.title,'<p>'+esc(story.text)+'</p>'+evidence(db,story.sources)):'')+heading('Related histories',ids.map(id=>'<p>'+connections(db,'nations',[id])+' · '+link('/nations/'+id+'/','Directory profile')+'<br>'+esc(t?.links[id]||'Connected to this account')+'</p>').join('')):heading('No verified profile link',notice);
       }
       if(m==='place')extra=heading('Explore by place','<p>Use a marker or search by place name. Follow the place link for every connected record.</p>'+place+noPoint+(state.place?'<p>'+connections(db,'places',[state.place])+' · '+rows.length+' matching records</p>':''));
-      panel.innerHTML=summary+extra+(m!=='history'&&m!=='treaty'?open:'')+relations(db,e,tId)+heading('Sources for this event',evidence(db,e.sources));
+      const art=e.id==='nez-wallowa-order'||e.id==='nez-wallowa-revocation'?{image:'historical-nez-perce-wallowa-1873'}:m==='routes'&&routeSet.length?{image:db.scenes.flight}:m==='nation'&&nimScope?{image:db.scenes.lapwai}:m==='place'&&locs.includes('lapwai')?{image:db.scenes.clearwater}:t?.visual;
+      panel.innerHTML=summary+(outlines!=='none'?mapNote:'')+(m!=='history'&&m!=='place'?noPoint:'')+
+        picture(db,art)+extra+(m!=='history'&&m!=='treaty'?open:'')+relations(db,e,tId)+heading('Sources for this event',evidence(db,e.sources));
     }
     panel.scrollTop=0;
     $('count').textContent=step>=0?'Step '+(step+1)+' of '+dated.length+' · evenly spaced events':'Outside the dated sequence';
@@ -208,10 +253,8 @@ function start(db){
   $('back').onclick=()=>move(step-1);
   $('next').onclick=()=>move(step+1);
   $('restart').onclick=()=>move(0);
-  $('more').onclick=()=>{
-    const old=shown;shown+=12;showList();
-    $('items').querySelectorAll('button')[old]?.focus();
-  };
+  $('prev-page').onclick=()=>turnPage(-1);
+  $('next-page').onclick=()=>turnPage(1);
   root.addEventListener('click',event=>{
     const b=event.target.closest('button');
     if(!b)return;
@@ -224,13 +267,26 @@ function start(db){
   });
   root.addEventListener('pointerdown',ev=>{if(ev.target.closest('.tl-map,#tl-reader'))pause()});
   root.addEventListener('focusin',ev=>{
-    if(ev.target.closest('.tl-map,#tl-reader,#tl-form'))pause();
+    if(ev.target.closest('.tl-map,#tl-reader,#tl-form,#tl-results'))pause();
   });
   document.addEventListener('keydown',ev=>{if(ev.key==='Escape')pause()});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
-  function restore(){pause();state=urlState();refresh()}
+  function restore(){pause();state=urlState();refresh();view()}
+  // Only hide the duplicate text list once the interactive list is usable.
+  // The initial HTML remains fully navigable if scripts or data are unavailable.
+  function view(){
+    const target=document.getElementById(location.hash.slice(1));
+    if(target?.matches('a.tl-forward')){
+      location.replace(target.href);
+      return;
+    }
+    const text=target&&$('text').contains(target);
+    root.classList.toggle('tl-show-text',Boolean(text));
+  }
+  window.addEventListener('hashchange',view);
   window.addEventListener('popstate',restore);
   restore();
+  root.classList.add('tl-ready');
   window.dispatchEvent(new Event('atlas:timeline-ready'));
 }
 Promise.all(['events','catalog','treaties','sources'].map(get))

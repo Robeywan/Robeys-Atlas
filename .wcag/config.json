@@ -9,16 +9,43 @@
       "key": "Enter",
       "expect": ".tc-range",
       "name": "Compare outlines"
+    },
+    {
+      "file": "timeline/index.html",
+      "selector": "#tl-next-page",
+      "key": "Enter",
+      "expect": "#tl-items ol[start=\"16\"]",
+      "name": "Next event page"
+    },
+    {
+      "file": "timeline/index.html",
+      "selector": "#tl-prev-page",
+      "key": "Enter",
+      "expect": "#tl-items ol[start=\"1\"]",
+      "name": "Previous event page"
     }
   ],
   "paths": [
     "timeline/index.html",
+    "timeline/page/2/index.html",
+    "timeline/page/108/index.html",
+    "timeline/events/index.html",
+    "timeline/events/page/2/index.html",
+    "timeline/treaties/nez-perce-1863/page/2/index.html",
+    "timeline/nations/nez-perce-nimiipuu/page/5/index.html",
+    "timeline/places/region-california/page/2/index.html",
     "timeline/treaties/nez-perce-1863/index.html",
     "timeline/nations/nez-perce-nimiipuu/index.html",
     "timeline/places/wallowa-valley/index.html",
     "timeline/events/nez-amsaaxpa-purchase/index.html",
     "timeline/treaties/index.html",
     "timeline/routes/index.html",
+    "timeline/reservations/index.html",
+    "timeline/reservations/2445r/index.html",
+    "timeline/reservations/2430r/index.html",
+    "timeline/places/region-california/index.html",
+    "timeline/treaties/adh-3-shebandowan/index.html",
+    "timeline/places/meeting-shawnee-town-oklahoma/index.html",
     "timeline/data/index.html",
     "nations/nez-perce-nimiipuu/index.html",
     "treaties/nez-perce-1863/index.html",

@@ -45,8 +45,18 @@ const tests = [
   ['nez-amsaaxpa-purchase', '2020-12-09']
 ]
 
+const pageSize = 15
+const data = await fetch(new URL('/timeline/events.json', base), { redirect: 'error' })
+assert(data.ok, 'Could not load the packaged Timeline index')
+const events = await data.json()
+assert(events.filter(e => e.date).length > 100, 'Expected the complete public chronology')
+const treatyEvents = events.filter(e => Object.hasOwn(e.treaties, 'nez-perce-1863'))
+const nationEvents = events.filter(e => e.nations.includes('nez-perce-nimiipuu'))
+const eventSlice = (rows, number) => rows.slice((number - 1) * pageSize, number * pageSize)
+const textPath = (path, number) => number === 1 ? path : path + 'page/' + number + '/'
+
 async function journey(browser, width, javaScriptEnabled) {
-  const mobile = width === 390
+  const mobile = width <= 390
   const context = await browser.newContext({ viewport: { width, height: mobile ? 844 : 1050 },
     isMobile: mobile, hasTouch: mobile, javaScriptEnabled, serviceWorkers: 'block' })
   const page = await context.newPage()
@@ -120,20 +130,84 @@ async function journey(browser, width, javaScriptEnabled) {
       assert(schemas.length && schemas.every(json => JSON.parse(json)), 'JSON-LD on ' + here)
     }
   }
+  async function textView() {
+    if (javaScriptEnabled && !/^#(?:tl-text|event-.*)$/.test(new URL(page.url()).hash)) {
+      await key(loc('.tl-tools a[href="#tl-text"]'))
+      await page.waitForURL(u => u.hash === '#tl-text')
+    }
+    await loc('#tl-text .tl-seq').waitFor()
+    assert(!await loc('#tl-results').isVisible(), 'Only the text list should be visible')
+  }
+  async function textPage(path, rows, number) {
+    assert.equal(new URL(page.url()).pathname, textPath(path, number))
+    await textView()
+    const expected = eventSlice(rows, number)
+    assert.equal(await loc('#tl-text .tl-seq').getAttribute('start'), String(1 + (number - 1) * pageSize))
+    const actual = await loc('#tl-text .tl-seq > li').evaluateAll(items => items.map(n => ({
+      id: n.id.slice(6), date: n.querySelector('.tl-date time')?.dateTime ?? null,
+      text: n.innerText, link: n.querySelector('h3 a')?.getAttribute('href')
+    })))
+    assert.deepEqual(actual.map(e => e.id), expected.map(e => e.id), 'Text page ' + number + ' of ' + path)
+    for (const [i, row] of actual.entries()) {
+      assert.equal(row.date, expected[i].date ?? null, row.id)
+      if (expected[i].url !== path) assert.equal(row.link, expected[i].url, 'Permanent link for ' + row.id)
+    }
+    for (const [rel, target] of [['prev', number - 1], ['next', number + 1]]) {
+      const links = loc('#tl-text nav.tl-pages a[rel="' + rel + '"]')
+      if (target < 1 || target > Math.ceil(rows.length / pageSize)) assert.equal(await links.count(), 0)
+      else {
+        assert(await links.first().isVisible(), 'Missing ' + rel + ' link on ' + page.url())
+        assert.equal(await links.first().getAttribute('href'), textPath(path, target) + '#tl-text')
+      }
+    }
+    await audit()
+    return actual
+  }
+  async function turnTextPage(path, rows, number, rel = 'next') {
+    const link = loc('#tl-text nav.tl-pages a[rel="' + rel + '"]').first()
+    assert.equal(await link.getAttribute('target'), null)
+    await key(link)
+    await page.waitForURL(u => u.pathname === textPath(path, number) && u.hash === '#tl-text')
+    await page.waitForLoadState('load')
+    return textPage(path, rows, number)
+  }
+  async function legacyLink() {
+    const number = Math.floor(treatyEvents.findIndex(e => e.id === 'dug-bar') / pageSize) + 1
+    assert(number > 1, 'Legacy fragment should target a later page')
+    const hash = '#event-dug-bar'
+    await page.goto(new URL(urls.treaty + hash, base).href, { waitUntil: 'domcontentloaded' })
+    if (!javaScriptEnabled) {
+      const link = loc('a.tl-forward:target')
+      assert.equal(await link.getAttribute('href'), textPath(urls.treaty, number) + hash)
+      await key(link)
+    }
+    await page.waitForURL(u => u.pathname === textPath(urls.treaty, number) && u.hash === hash)
+    await textPage(urls.treaty, treatyEvents, number)
+    assert(await loc('#tl-text .tl-seq > #event-dug-bar:target').isVisible())
+  }
+  async function locateTextEvent(path, rows, id) {
+    const target = Math.floor(rows.findIndex(e => e.id === id) / pageSize) + 1
+    assert(target > 0, 'Event missing from public data ' + id)
+    await textPage(path, rows, 1)
+    for (let n = 2; n <= target; ++n) await turnTextPage(path, rows, n)
+    assert(await loc('#tl-text .tl-seq > #event-' + id).isVisible(), 'Could not reach ' + id + ' by keyboard')
+  }
   async function verifyChronology() {
-    const rows = await loc('#tl-text [id^="event-"]').evaluateAll(items => items.map(n =>
-      [n.id.slice(6), n.querySelector('time')?.dateTime]))
+    const rows = await textPage(urls.treaty, treatyEvents, 1)
+    const last = Math.ceil(treatyEvents.length / pageSize)
+    for (let n = 2; n <= last; ++n) rows.push(...await turnTextPage(urls.treaty, treatyEvents, n))
     let position = -1
     for (const [id, date] of tests) {
-      const found = rows.findIndex(([key]) => key === id)
+      const found = rows.findIndex(row => row.id === id)
       assert(found > position, 'Missing or misplaced ' + id)
-      assert.equal(rows[found][1], date, 'Incorrect date for ' + id)
+      assert.equal(rows[found].date, date, 'Incorrect date for ' + id)
       position = found
     }
-    await loc('#event-dug-bar').waitFor()
-    assert.match(await loc('#event-dug-bar').innerText(), /Snake River/)
-    assert.match(await loc('#event-bear-paw').innerText(), /Miles/)
-    assert.match(await loc('#event-nez-amsaaxpa-purchase').innerText(), /ownership|purchase/i)
+    const text = id => rows.find(row => row.id === id).text
+    assert.match(text('dug-bar'), /Snake River/)
+    assert.match(text('bear-paw'), /Miles/)
+    assert.match(text('nez-amsaaxpa-purchase'), /ownership|purchase/i)
+    for (let n = last - 1; n > 0; --n) await turnTextPage(urls.treaty, treatyEvents, n, 'prev')
   }
   async function source() {
     const anchor = loc('main ' + href(tribalSource)).first()
@@ -150,22 +224,33 @@ async function journey(browser, width, javaScriptEnabled) {
     await follow(urls.treaty)
     await audit()
     await verifyChronology()
+    await locateTextEvent(urls.treaty, treatyEvents, 'dug-bar')
     await follow(urls.dug, '#tl-text')
     await audit()
     assert.match(await loc('main').innerText(), /May 31, 1877/i)
     assert(await loc('.tl-notes a[href^="https://nezperce.org/"]').count() > 0)
+    const part = Math.floor(events.findIndex(e => e.id === 'dug-bar') / pageSize) + 1
+    const jump = textPath(urls.home, part) + '#event-dug-bar'
+    await key(loc('#tl-text ' + href(jump)))
+    await page.waitForURL(u => u.pathname + u.hash === jump)
+    await textPage(urls.home, events, part)
+    assert(await loc('#event-dug-bar:target').isVisible(), 'The continental chronology targets Dug Bar')
+    await page.goBack()
+    assert.equal(new URL(page.url()).pathname, urls.dug)
     await follow(urls.treaty)
+    await locateTextEvent(urls.treaty, treatyEvents, 'bear-paw')
     await follow(urls.bear, '#tl-text')
     await audit()
-    assert.match(await loc('#event-bear-paw').innerText(), /September 30, 1877.*October 5, 1877/is)
+    assert.match(await loc('#tl-text .tl-seq > #event-bear-paw').innerText(), /September 30, 1877.*October 5, 1877/is)
     await follow(urls.nation)
     await audit()
+    await locateTextEvent(urls.nation, nationEvents, 'nez-amsaaxpa-purchase')
     await follow(urls.purchase, '#tl-text')
     await audit()
     await source()
     await follow(urls.valley)
     await audit()
-    assert(await loc('#event-nez-amsaaxpa-purchase').isVisible())
+    assert(await loc('#tl-text .tl-seq > #event-nez-amsaaxpa-purchase').isVisible())
     await follow(urls.treaty, '#tl-text')
     await follow(urls.guide, '#tl-text')
     await audit(false)
@@ -176,6 +261,43 @@ async function journey(browser, width, javaScriptEnabled) {
     assert.match(await loc('main').innerText(), /schematic/i)
     assert.match(await loc('main').innerText(), /Colville/)
     assert.match(await loc('main').innerText(), /Canada/)
+  }
+  async function modernReference() {
+    const outline = '/timeline/reservations/2445r/'
+    const place = '/timeline/places/nez-perce-reservation/'
+    await open('/timeline/reservations/')
+    await audit()
+    const link = loc('main ' + href(outline))
+    assert.equal(await link.count(), 1)
+    assert.match(await link.innerText(), /Nez Perce Reservation/i)
+    const entries = loc('#tl-reserves li:visible a')
+    assert(await entries.count() > 1, 'Browsable reservation directory')
+    if (javaScriptEnabled) {
+      const search = loc('#tl-reserve-filter')
+      await search.fill('Nez Perce')
+      await page.waitForFunction(() => document.querySelectorAll('#tl-reserves li:not([hidden])').length === 1)
+      assert.equal(await entries.count(), 1)
+      assert(await link.isVisible(), 'Filter retains the expected reservation')
+    }
+    await follow(outline)
+    await audit()
+    const graphic = loc('.tl-outline svg')
+    await graphic.waitFor()
+    const geometry = graphic.locator('path[fill-rule="evenodd"]')
+    assert(await geometry.evaluate(p => p.getAttribute('d').trim() &&
+      !/NaN|Infinity|undefined/.test(p.getAttribute('d')) && p.getBoundingClientRect().width > 0 &&
+      p.getBoundingClientRect().height > 0), 'Reservation outline has visible geometry')
+    assert(await loc('main ' + href(place)).first().isVisible(), 'Current reservation reference')
+    const compareURL = urls.treaty + '?mode=compare'
+    const compareLink = loc('main ' + href(compareURL)).first()
+    assert.equal(await compareLink.getAttribute('target'), null)
+    await key(compareLink)
+    await page.waitForURL(u => u.pathname + u.search === compareURL)
+    await page.waitForLoadState('load')
+    if (javaScriptEnabled) {
+      await ready()
+      assert.equal(await modeButton('compare').getAttribute('aria-pressed'), 'true')
+    } else await textPage(urls.treaty, treatyEvents, 1)
   }
   async function homeMap() {
     const nav = loc('header a.nav-timeline')
@@ -205,7 +327,6 @@ async function journey(browser, width, javaScriptEnabled) {
     await page.waitForLoadState('load')
     await audit()
     assert.match(await loc('h1').innerText(), /All North America/i)
-    assert(await loc('#tl-text li[id^="event-"] time').count() > 100)
   }
   async function ready() {
     await loc('.tc-stage').waitFor()
@@ -273,6 +394,15 @@ async function journey(browser, width, javaScriptEnabled) {
     await key(map, '0')
     await page.waitForFunction(w => document.querySelector('.tc-graphic image').getAttribute('width') === w, initial)
     await key(loc('.tc-layers summary'))
+    const recent = page.getByRole('checkbox', {name:'2024 Census reservation outline'})
+    assert(!await recent.isChecked())
+    await key(recent,'Space')
+    const reference = loc('.tc-census-boundary[data-geoid="2445R"]')
+    await reference.waitFor()
+    assert.equal(await reference.getAttribute('clip-path'), null)
+    assert(await loc('.tc-legend').getByText('2024 Census reference').isVisible())
+    await key(recent,'Space')
+    await reference.waitFor({state:'detached'})
     const modern = page.getByRole('checkbox', { name: 'Present-day borders' })
     const initialState = await modern.isChecked()
     for (const enabled of [!initialState, initialState]) {
@@ -290,6 +420,8 @@ async function journey(browser, width, javaScriptEnabled) {
   async function noInheritedMap(path) {
     await open(path)
     await audit()
+    if (javaScriptEnabled) await ready()
+    await textView()
     const text = await loc('#tl-text').innerText()
     if (path === urls.many) {
       for (const nation of ['Cayuse', 'Umatilla', 'Walla Walla']) assert(text.includes(nation))
@@ -299,7 +431,6 @@ async function journey(browser, width, javaScriptEnabled) {
     }
     assert.equal(await loc('#event-dug-bar,#event-bear-paw,#event-nez-amsaaxpa-purchase').count(), 0)
     if (!javaScriptEnabled) return
-    await ready()
     for (const name of ['compare','routes']) {
       const button = modeButton(name)
       if (await button.isEnabled() && await button.getAttribute('aria-disabled') !== 'true') await mode(name)
@@ -317,7 +448,8 @@ async function journey(browser, width, javaScriptEnabled) {
     await key(loc('#tl-search'))
     await page.waitForURL(u => u.searchParams.get('q') === term ||
       (term === 'Wallowa Valley' && u.searchParams.get('place') === 'wallowa-valley'))
-    assert((await loc('#tl-items li').count()) > 0, 'Search ' + term)
+    const count = await loc('#tl-items ol > li').count()
+    assert(count > 0 && count <= pageSize, 'Search ' + term)
   }
   async function filter(values) {
     const details = loc('#tl-filters')
@@ -331,6 +463,81 @@ async function journey(browser, width, javaScriptEnabled) {
     await page.waitForURL(u => Object.entries(values).every(([k, v]) => u.searchParams.get(k) === v ||
       (u.pathname === '/timeline/' + (k === 'treaty' ? 'treaties' : k + 's') + '/' + v + '/')))
     if (await details.getAttribute('open') !== null) await key(details.locator('summary'))
+  }
+  async function results(rows, number, turned = false) {
+    const params = new URL(page.url()).searchParams
+    assert.equal(params.get('page'), number === 1 ? null : String(number), 'Page in ' + page.url())
+    await loc('#tl-results').waitFor()
+    assert(!await loc('#tl-text .tl-seq').isVisible(), 'Avoid duplicate lists in the interactive view')
+    const cards = loc('#tl-items ol > li')
+    const expected = eventSlice(rows, number)
+    assert.equal(await loc('#tl-items ol').getAttribute('start'), String(1 + (number - 1) * pageSize))
+    assert.equal(await loc('#tl-page-label').innerText(), 'Page ' + number + ' of ' + Math.ceil(rows.length / pageSize))
+    assert.deepEqual(await cards.evaluateAll(items => items.map(item => [
+      item.querySelector('button[data-event]')?.dataset.event, item.querySelector('a')?.getAttribute('href')
+    ])), expected.map(e => [e.id, e.url]), 'Loaded only the expected records on ' + page.url())
+    if (turned) {
+      assert(await loc('#tl-result-title').evaluate(el => el === document.activeElement),
+        'Page changes put focus on the results heading')
+      assert.equal(await cards.first().locator('button').getAttribute('aria-current'), 'true')
+    }
+    for (const [id, available] of [['prev', number > 1], ['next', number * pageSize < rows.length]]) {
+      const control = loc('#tl-' + id + '-page')
+      assert.equal(await control.isVisible() && await control.isEnabled(), available, id + ' on ' + page.url())
+      if (available) {
+        // Compare both edges in one layout snapshot, even during smooth scrolling.
+        const gap = await control.evaluate(button => button.getBoundingClientRect().top -
+          document.querySelector('#tl-items ol > li:last-child').getBoundingClientRect().bottom)
+        assert(gap >= -1, 'Pagination controls follow the last record')
+      }
+    }
+    await audit()
+  }
+  async function turnPage(direction, rows, number) {
+    await key(loc('#tl-' + direction + '-page'))
+    await page.waitForURL(u => u.searchParams.get('page') === (number === 1 ? null : String(number)))
+    await results(rows, number, true)
+  }
+  async function checkPagination() {
+    if (!javaScriptEnabled) {
+      await textPage(urls.home, events, 1)
+      await turnTextPage(urls.home, events, 2)
+      await turnTextPage(urls.home, events, 1, 'prev')
+      return
+    }
+    await ready()
+    await results(events, 1)
+    await turnPage('next', events, 2)
+    await page.goBack()
+    await results(events, 1)
+    await page.goForward()
+    await results(events, 2)
+    await page.reload()
+    await ready()
+    await results(events, 2)
+    // Playback moves one event at a time even at a page boundary.
+    await key(loc('#tl-back'))
+    await event(events[pageSize - 1].id)
+    await results(events, 1)
+    await key(loc('#tl-next'))
+    await event(events[pageSize].id)
+    await results(events, 2)
+    await turnPage('prev', events, 1)
+    await turnPage('next', events, 2)
+    // Apply a bounded range from the second page. This must start a fresh
+    // list and include events that overlap the chosen year.
+    const year = '1877'
+    const matches = events.filter(e => e.date && e.date.slice(0, 4) <= year &&
+      (e.end || e.date).slice(0, 4) >= year)
+    assert(matches.length > pageSize, 'Need at least two filtered pages')
+    await filter({ from: year, to: year })
+    await results(matches, 1)
+    for (let n = 2; n <= Math.ceil(matches.length / pageSize); ++n) {
+      await turnPage('next', matches, n)
+      for (const name of ['from', 'to']) assert.equal(new URL(page.url()).searchParams.get(name), year)
+    }
+    await key(loc('#tl-reset'))
+    await results(events, 1)
   }
   const current = () => new URL(page.url()).searchParams.get('event')
   const selectEvent = async (id, scope = '#tl-reader') => {
@@ -375,7 +582,7 @@ async function journey(browser, width, javaScriptEnabled) {
     await filter({ treaty: 'nez-perce-1863' })
     await follow(urls.treaty, '#tl-items')
     await ready()
-    await verifyChronology()
+    await results(treatyEvents, 1)
     assert.equal(await loc('#tl-treaty').inputValue(), 'nez-perce-1863')
     assert.equal(await reader.locator('time').first().getAttribute('datetime'), '1863-06-09')
     assert.match(await reader.locator('.tl-date').first().innerText(), /signing/i)
@@ -432,13 +639,12 @@ async function journey(browser, width, javaScriptEnabled) {
     await source()
     await follow(urls.valley, '#tl-text')
     await ready()
+    await textView()
     await audit()
-    assert(await loc('#event-nez-amsaaxpa-purchase').isVisible())
+    assert(await loc('#tl-text .tl-seq > #event-nez-amsaaxpa-purchase').isVisible())
     await follow(urls.treaty, '#tl-text')
     await ready()
     await playback()
-    await key(loc('.tl-tools a[href="#tl-text"]'))
-    await page.waitForURL(u => u.hash === '#tl-text')
     await verifyChronology()
     await follow(urls.guide, '#tl-text')
     await audit(false)
@@ -447,14 +653,17 @@ async function journey(browser, width, javaScriptEnabled) {
     await follow(urls.nation, '#tl-text')
     await ready()
     assert.equal(await loc('#tl-nation').inputValue(), 'nez-perce-nimiipuu')
-    assert(await loc('#event-nez-amsaaxpa-purchase').isVisible())
+    await locateTextEvent(urls.nation, nationEvents, 'nez-amsaaxpa-purchase')
   }
 
   try {
     await open('/')
     await homeMap()
+    await checkPagination()
     if (javaScriptEnabled) await interactive()
     else await staticReading()
+    await legacyLink()
+    await modernReference()
     for (const route of [urls.many, urls.peace]) await noInheritedMap(route)
     assert.deepEqual([...new Set(errors)], [])
     console.log({ width, javaScriptEnabled, result: 'pass' })
@@ -469,7 +678,7 @@ async function journey(browser, width, javaScriptEnabled) {
 
 const browser = await chromium.launch({ headless: true, executablePath: process.env.ATLAS_BROWSER })
 try {
-  for (const width of [1440, 390]) {
+  for (const width of [1440, 390, 320]) {
     for (const enabled of [true, false]) await journey(browser, width, enabled)
   }
   assert.equal(captured.size, 6)

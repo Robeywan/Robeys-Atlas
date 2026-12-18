@@ -103,3 +103,103 @@
 .tl :is(.tl-seq,#tl-items,.tl-list,.tl-notes) a{display:inline-block;min-height:28px;max-width:100%;vertical-align:top}
 
 .tl-sr{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap}
+
+/* Keep one list in view. The text version is the fallback before enhancement. */
+.tl-forward{display:none}
+.tl-forward:target{display:inline-block;padding:12px;border:2px solid var(--pine)}
+@media screen{
+  #tl-app.tl-ready:not(.tl-show-text) + #tl-text .tl-chronology,
+  #tl-app.tl-show-text #tl-results{display:none}
+}
+.tl .tl-pages{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 18px;border-block-start:1px solid var(--rim);border-block-end:0;padding:20px 0 0}
+.tl .tl-pages[hidden]{display:none}
+.tl .tl-pages a,.tl .tl-pages button{display:inline-flex;align-items:center;justify-content:center;font-weight:650;border-radius:5px;padding:10px 16px;min-height:44px}
+.tl .tl-pages a,.tl .tl-pages button:enabled{background:var(--pine);color:white;border:1px solid var(--pine)}
+.tl .tl-pages :is(a,button:enabled):hover{background:#125f57;text-decoration:underline}
+.tl .tl-pages span,.tl-range{font-weight:650;font-variant-numeric:tabular-nums}
+#tl-result-title,.tl-seq li:target,#tl-text{scroll-margin-block-start:20px}
+.tl-seq li:target{outline:2px solid var(--clay);outline-offset:3px}
+@media(max-width:540px){
+  .tl .tl-pages span{order:-1;flex:1 0 100%;text-align:center}
+  .tl .tl-pages{gap:10px}
+  .tl .tl-pages a,.tl .tl-pages button{flex:1 1 116px;min-width:0;padding-inline:8px}
+}
+@media print{.tl .tl-pages{display:none}}
+
+/* Documentary headings. Image sources and reuse terms are listed in Sources and data. */
+.tl-page{background-color:#e7ddc6;background-image:linear-gradient(#e9e0cdc9,#e9deceeb),url('/assets/profile-visuals/p100-arikara-de-smet-1851-card.jpg');background-size:cover;background-position:center top}
+.tl{box-shadow:0 8px 45px #47321829}
+.tl-heading{
+ --scene:url('/assets/profile-visuals/idx-snake-and-clearwater-river-fisheries-p12-1917-card.jpg');
+ --tone:#153e39; background-color:var(--tone);
+ background-image:linear-gradient(90deg,var(--tone) 0%,color-mix(in srgb,var(--tone) 81%,transparent) 29%,transparent 64%,#0828235c),var(--scene);
+ background-position:center,center 48%;background-size:cover;
+ min-height:122px;position:relative;border-bottom:4px solid #cc9a58;padding-block:20px;
+}
+.tl-heading[data-scene="clearwater"]{--scene:url('/assets/profile-visuals/idaho-lapwai-area-clearwater-valley-card.jpg')}
+.tl-heading[data-scene="lapwai"]{--scene:url('/assets/profile-visuals/idx-lapwai-and-nez-perce-tribal-government-p03-1899-card.jpg');--tone:#394635}
+.tl-heading[data-scene="compare"]{--scene:url('/assets/profile-visuals/p100-arikara-de-smet-1851-card.jpg');--tone:#634021}
+.tl-heading[data-scene="routes"]{--scene:url('/assets/profile-visuals/d500-big-hole-1877-flight-usfs.jpg');--tone:#6e3522}
+.tl-heading[data-scene="treaty"]{--scene:url('/assets/treaty-visuals/scan-nez-perce-1863.webp');--tone:#51382a}
+.tl-heading[data-scene="nation"]{--scene:url('/assets/profile-visuals/c11-yakama-pahto.jpg');--tone:#263e52}
+.tl-heading[data-scene="place"]{--scene:url('/assets/profile-visuals/d500-arches-neal-herbert.jpg');--tone:#613623}
+.tl-heading>div:first-child{max-width:100%;padding:9px 14px;border-left:3px solid #edc37a;background:#0d2928dc}
+.tl-heading .tl-tools a{background:#122f2efa;border-color:#e0ce9f}
+.tl-heading .tl-tools a:hover{background:#285452}
+.tl-heading .tl-tools a:focus-visible{outline-color:#ffdd85;box-shadow:0 0 0 3px #173d37}
+.tl-heading .tl-credit{position:absolute;bottom:0;right:0;background:#112d2c;color:#fff4cf;font:500 .8rem/1.45 var(--sans);padding:4px 10px;min-height:27px}
+.tl-heading{padding-bottom:32px}
+.tl-modes button{--accent:#15554c;--wash:#d5ebe3;color:var(--accent);border-top:3px solid var(--accent);font-weight:700}
+.tl-modes [data-mode=compare]{--accent:#73410c;--wash:#f9e6ba}
+.tl-modes [data-mode=routes]{--accent:#89361d;--wash:#fbe1d2}
+.tl-modes [data-mode=treaty]{--accent:#623758;--wash:#f7e5ed}
+.tl-modes [data-mode=nation]{--accent:#274966;--wash:#d7e9fa}
+.tl-modes [data-mode=place]{--accent:#41551a;--wash:#e7edce}
+.tl .tl-modes button[aria-pressed=true]{background:var(--accent);color:#fff;border-bottom-color:#eece88;text-decoration:underline;text-underline-offset:.25em}
+.tl .tl-modes button[aria-pressed=false]{background:var(--wash)}
+.tl .tl-modes button[aria-pressed=false]:hover{background:white;text-decoration:underline}
+.tl .tl-modes button:focus-visible{outline:3px solid currentColor}
+.tl .tl-controls,#tl-form{background:linear-gradient(110deg,#e7eddf,#faf3df 56%,#f5e6d5)}
+#tl-reader{border-top:4px solid var(--teal);background:linear-gradient(170deg,#fbf3e3,#fffdf7 45%)}
+#tl-reader figure{padding:6px;background:white;border:1px solid #c7b697}
+#tl-reader .tl-evidence img{display:block;object-fit:contain;object-position:center;height:auto;max-height:215px}
+#tl-reader figcaption{padding:7px 5px 0}
+.tl .tl-paper,#tl-results{background:#fffdf7}
+#tl-items li,.tl-seq>li{border-inline-start:3px solid #b3693b;padding-inline:1rem}
+#tl-items li:nth-child(even),.tl-seq>li:nth-child(even){background:#eff3ea;border-inline-start-color:#267366}
+#tl-items li:has([aria-current=true]){background:#f9eed7;border-inline-start-color:#88421d}
+#tl-items button:hover{color:#813a17;text-decoration:underline}
+.tl-return{display:none}
+#tl-app.tl-show-text + #tl-text .tl-return{display:inline-block;margin-top:12px}
+.tl #tl-reserve-tools{padding:16px 20px;margin-bottom:18px;background:#e8eee4;border-left:4px solid var(--teal)}
+#tl-reserve-tools label{display:block;font-weight:bold}
+#tl-reserve-filter{width:min(100%,30rem);margin:6px 0;cursor:text}
+#tl-reserve-count{margin:0}
+#tl-reserves span{font-size:.92rem;color:#65503a}
+.tl .tl-outline{margin:0 auto 1rem;max-width:50rem}
+.tl-outline svg{display:block;width:100%;height:auto;background:#f8f2df;border:1px solid #95794a}
+.tl-outline figcaption{margin:10px 0}
+.tl-position{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;background:#e5efe9;padding:12px 16px}
+.tl-position p{flex:1 1 250px;margin:0}
+.tl-locator{position:relative;width:min(100%,17rem)}
+.tl-locator img{display:block;width:100%}
+.tl-locator span{position:absolute;transform:translate(-50%,-50%);border:3px solid #862610;background:#fff8;width:16px;height:16px;border-radius:50%;box-shadow:0 0 0 2px white}
+@media(max-width:900px){
+ .tl-heading{gap:12px;padding:28px 4% 33px;background-position:center;background-image:linear-gradient(90deg,#05191472,transparent),var(--scene)}
+ .tl-tools{gap:6px}
+ .tl-tools a{font-size:.86rem;min-height:40px}
+ .tl-heading>div:first-child{padding:6px 10px}
+}
+@media(max-width:480px){
+ #tl-items li,.tl-seq>li{padding:12px}
+ .tl-heading{padding-top:43px}
+}
+@media(forced-colors:active),print{
+ .tl-page,.tl-heading,.tl-controls,#tl-form,#tl-reader{background-image:none}
+ .tl-outline svg path{stroke:CanvasText;fill:Canvas}
+ .tl-outline svg text{fill:CanvasText}
+ .tl-locator span{border-color:CanvasText}
+}
+@media print{.tl-credit,#tl-reserve-tools,.tl .tl-return{display:none!important}.tl-outline svg path{fill:#d4e0db;stroke:black}}
+
+.tl-heading[data-scene="comparison"]{--scene:url("/assets/historical-maps/nez-perce-wallowa-1873.jpg");--tone:#593c22}

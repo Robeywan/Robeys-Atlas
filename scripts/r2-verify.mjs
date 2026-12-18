@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { treatyCatalog, checkTreatyListing } from './treaty-search.mjs';
 import { generateTimeline } from '../timeline/build.mjs';
+import { checkAlignment } from '../timeline/check-alignment.mjs';
 import { verifyTimeline } from '../timeline/verify.mjs';
 import { refreshNavigation } from '../site-navigation.mjs';
 import { enhance } from './public-access.mjs';
@@ -97,6 +98,7 @@ check();
 assert.equal(readFileSync(join(pages,'treaties/search.json'),'utf8'),treatyCatalog(readFileSync(join(pages,'treaties/guides.json'),'utf8')));
 access.finish();
 verifyTimeline(timeline,pages);
+await checkAlignment(pages);
 const cards = JSON.parse(readFileSync(join(pages, 'data/directory-card-designs.json'))).designs;
 for (const {image} of cards) if (image?.startsWith('assets/')) assert(files.has(image), image);
 assert.equal(files.size, info.files);

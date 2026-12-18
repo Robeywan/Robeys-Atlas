@@ -1,0 +1,39 @@
+import fs from 'node:fs';
+import {esc,link} from './render.mjs';
+const load=file=>JSON.parse(fs.readFileSync(new URL('../data/'+file+'.json',import.meta.url)));
+const catalogue=load('treaty-visuals');
+const photos=load('profile-visual-assets').images;
+const art=new Map(catalogue.images.map(i=>[i.id,i]));
+const previews=new Map(photos.filter(i=>i.cardAsset).map(i=>[i.asset,i.cardAsset]));
+// Only reuse images with complete public attribution and curated placements.
+// Keep preview images local for offline use. The credited source links to the original.
+export const illustrations={};
+function include(i){
+ if(illustrations[i.id])return i.id;
+ const {id,alt,title,credit,sourceUrl,rightsUrl,rightsLabel,caption}=i;
+ const asset=previews.get(i.asset)||i.asset;
+ if(![alt,title,credit,sourceUrl,rightsUrl,rightsLabel,asset].every(Boolean)||!fs.existsSync(new URL('../dist/'+asset,import.meta.url)))throw Error('Check visual '+id);
+ illustrations[id]={asset,alt,title,credit,sourceUrl,rightsUrl,rightsLabel,caption:caption||title+(i.date&&i.date!=='Date unspecified'?' · '+i.date:'')};
+ return id;
+}
+export function contextPicture(id){
+ const p=catalogue.placements[id]?.find(v=>{
+  const i=art.get(v.id);
+  return i?.asset&&!['Treaty scan','Locator map'].includes(i.kind);
+ });
+ if(p)return {image:include(art.get(p.id)),...(p.caption?{caption:p.caption}:{})};
+}
+export const scenes={
+ history:'idx-snake-and-clearwater-river-fisheries-p12-1917',
+ comparison:'historical-nez-perce-wallowa-1873',compare:'regional-desmet-1851',routes:'d500-big-hole-1877-flight-usfs',
+ treaty:'scan-nez-perce-1863',nation:'c11-yakama-pahto',place:'d500-arches-neal-herbert',
+ clearwater:'idaho-lapwai-area-clearwater-valley',lapwai:'idx-lapwai-and-nez-perce-tribal-government-p03-1899',
+ flight:'d500-nez-perce-flight-nps-2021'
+};
+for(const id of Object.values(scenes))include(art.get(id)||photos.find(i=>i.id===id));
+export function credits(){
+ return '<h2 id="scenes">Pictures in the Timeline headings</h2><p>The headings show details of photographs, documents and maps from the Atlas collection. They illustrate the viewing modes. Each event identifies its own places and evidence.</p><ul class="tl-list">'+Object.entries(scenes).map(([mode,id])=>{
+   const i=illustrations[id];
+   return '<li id="scene-'+mode+'">'+link('/'+i.asset,i.title)+' · '+link(i.sourceUrl,i.credit)+' · '+link(i.rightsUrl,i.rightsLabel)+'</li>';
+ }).join('')+'</ul>';
+}

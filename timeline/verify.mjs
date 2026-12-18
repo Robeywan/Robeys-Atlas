@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 import {join} from 'node:path';
+import {locations,pageSize,pagePath,path} from './render.mjs';
 import {generateTimeline} from './build.mjs';
 
 function geometry({type,coordinates:c}){
@@ -35,7 +36,7 @@ export function verifyTimeline({files,db,guideLinks},pages){
       prev=e.date;
       if(e.end){date(e.end);assert(e.end>=e.date,e.id)}
     }else{undated=true;assert(e.dateNote,e.id)}
-    known(nations,e.nations);known(places,e.places);known(treaties,Object.keys(e.treaties));cites(e.sources);
+    known(nations,e.nations);known(places,locations(e));known(treaties,Object.keys(e.treaties));cites(e.sources);
   }
   for(const [id,t] of Object.entries(treaties)){
     assert(t.series||seen.has(id),id);
@@ -75,11 +76,80 @@ export function verifyTimeline({files,db,guideLinks},pages){
       }else if(pages)assert(existsSync(join(pages,target)),file+' → '+target);
     }
   }
+  const modern=new Set(JSON.parse(files.get('timeline/geo/modern.geojson')).features.map(f=>f.id));
+  for(const p of Object.values(places)){
+    for(const id of p.regionIds||[])assert(modern.has(id),id);
+    if(p.evidenceUrl)assert.equal(new URL(p.evidenceUrl).protocol,'https:');
+  }
+  for(const i of Object.values(db.illustrations)){
+    assert(i.credit&&i.rightsLabel&&i.alt&&i.sourceUrl&&i.rightsUrl,i.asset);
+    if(pages)assert(existsSync(join(pages,i.asset)),i.asset);
+  }
+  const outlines=JSON.parse(files.get('timeline/geo/reservations.geojson')).features;
+  const directory=files.get('timeline/reservations/index.html');
+  assert.equal(outlines.length,322);
+  assert.deepEqual(JSON.parse(files.get('timeline/geo/nez-perce-2024.geojson')).features,[outlines.find(f=>f.id==='2445R')]);
+  for(const id of ['us-treaty-with-the-cherokee-1798-0051','us-agreement-with-the-absentee-shawnee-1890-22342','adh-3-shebandowan']){
+    assert(events.find(e=>e.id===id).places.length,id);
+  }
+  for(const e of events.filter(e=>e.contextPlaces))assert(!e.places.length,e.id);
+  assert(!events.find(e=>e.id==='adh-6-michel').places.length);
+  assert.equal(new Set(outlines.map(f=>f.id)).size,outlines.length);
+  for(const {id,properties:p,geometry:g} of outlines){
+    const url=path('reservations',id.toLowerCase());
+    const doc=files.get(url.slice(1)+'index.html');
+    assert(/^\d{4}R$/.test(id)&&directory.includes('href="'+url+'"')&&p.states.length,id);
+    assert(doc.includes('GEOID '+id)&&doc.includes('aria-labelledby="outline-title outline-description"'),id);
+    const rings=g.type==='Polygon'?g.coordinates:g.coordinates.flat();
+    const outline=doc.match(/<path d="(M[^"]+)" fill="#267266"/)?.[1];
+    assert(outline&&outline.split('Z').length-1===rings.length,id);
+    const coords=rings.flat(),xs=coords.map(p=>p[0]),ys=coords.map(p=>p[1]);
+    const w=Math.min(...xs),e=Math.max(...xs),s=Math.min(...ys),n=Math.max(...ys);
+    const cos=Math.cos((s+n)*Math.PI/360),k=Math.min(732/((e-w)*cos),412/(n-s));
+    const positions=outline.match(/[\d.]+,[\d.]+/g);
+    const vertices=rings.flatMap(r=>r.slice(0,-1));
+    assert.equal(positions.length,vertices.length);
+    vertices.forEach(([lon,lat],i)=>{
+      const [x,y]=positions[i].split(',').map(Number);
+      assert(Math.abs(x-(400+(lon-(w+e)/2)*cos*k))<.0051&&Math.abs(y-(230-(lat-(s+n)/2)*k))<.0051,id);
+    });
+  }
+  // Verify every page boundary against the ordered public database, not just samples.
+  assert.equal(pageSize,15);
+  function sequence(base,rows,index=false){
+    const count=Math.max(1,Math.ceil(rows.length/pageSize));
+    const original=files.get(base.slice(1)+'index.html');
+    for(let n=1;n<=count;n++){
+      const key=pagePath(base,n).slice(1)+'index.html',doc=files.get(key);
+      assert(doc,key);
+      const expected=rows.slice((n-1)*pageSize,n*pageSize);
+      const actual=index?[...doc.matchAll(/<li><a href="([^"]+)"/g)].map(m=>m[1]):
+        [...doc.matchAll(/<li id="event-([^"]+)"/g)].map(m=>m[1]);
+      assert.deepEqual(actual,expected.map(e=>index?e.url:e.id),key);
+      for(const [step,rel] of [[-1,'prev'],[1,'next']]){
+        const to=n+step,link=doc.match(new RegExp('<a href="([^"]+)" rel="'+rel+'"'));
+        assert.equal(link?.[1],to>=1&&to<=count?pagePath(base,to)+'#tl-text':undefined,key);
+      }
+      if(n>1&&!index)for(const e of expected)assert(original.includes('href="'+pagePath(base,n)+'#event-'+e.id+'" id="event-'+e.id+'"'),e.id);
+    }
+  }
+  sequence('/timeline/',events);
+  sequence('/timeline/events/',events,true);
+  for(const [kind,items] of Object.entries({nations,places,treaties})){
+    for(const id of Object.keys(items))sequence(path(kind,id),events.filter(e=>
+      kind==='treaties'?Object.hasOwn(e.treaties,id):kind==='places'?locations(e).includes(id):e[kind].includes(id)));
+  }
   const marker='Test revision '+summary.events;
   const after=generateTimeline({'nez-amsaaxpa-purchase':{description:marker}}).files;
   for(const url of ['','treaties/nez-perce-1855/','treaties/nez-perce-1863/','places/wallowa-valley/','places/amsaaxpa/','nations/nez-perce-nimiipuu/','events/nez-amsaaxpa-purchase/']){
-    const k='timeline/'+url+'index.html';
-    assert(!files.get(k).includes(marker));assert.equal(after.get(k).split(marker).length,2,k);
+    const base='/timeline/'+url;
+    let total=0;
+    for(let n=1;files.has(pagePath(base,n).slice(1)+'index.html');n++){
+      const k=pagePath(base,n).slice(1)+'index.html';
+      assert(!files.get(k).includes(marker));
+      total+=after.get(k).split(marker).length-1;
+    }
+    assert.equal(total,1,base);
   }
   const peace='timeline/treaties/peace-and-friendship-1752/index.html';
   assert.equal(after.get(peace),files.get(peace));

@@ -97,6 +97,8 @@ function compass(parent) {
 }
 function makeFrame(container, options, state) {
   const { places = {}, selected = [], routes = [], view = 'continent', outlines = 'none' } = options;
+  const areas=view==='continent'?options.areas||[]:[];
+  const areaIds=new Set(areas.map(a=>a.id));
   const regional = view === 'regional';
   const compare = regional && outlines === 'compare';
   const boundaries = regional && ['1855','1863','both','compare'].includes(outlines);
@@ -142,8 +144,9 @@ function makeFrame(container, options, state) {
   }
   background.addEventListener('error',()=>failure('shaded relief'));
   const datasets = {};
-  const defaults = { terrain:true, rivers:true, outlines:true, modern:regional, markers:true, routes:true, labels:true };
+  const defaults = { terrain:true, rivers:true, outlines:true, modern:false, context:true, census:false, markers:true, routes:true, labels:true };
   let width = 0, height = 0, cx, cy, sx, sy, mapX, mapY;
+  let baseZoom=1, actualZoom=1;
   let paintRequest = 0, divider, range, choices;
   const renderSoon = () => {
     if (!paintRequest) paintRequest = requestAnimationFrame(redraw);
@@ -160,12 +163,12 @@ function makeFrame(container, options, state) {
   // finish. A new service worker can take control midway through a draw.
   const resources=[background.getAttribute('href')];
   if(regional)resources.push(base+'rivers.geojson');
-  if(boundaries)resources.push(base+'nez-perce.geojson');
-  if(show('modern'))resources.push(base+'modern.geojson');
+  if(boundaries)resources.push(base+'nez-perce.geojson',base+'nez-perce-2024.geojson');
+  if(show('modern')||areas.length)resources.push(base+'modern.geojson');
   root.dataset.mapResources=resources.join(' ');
   if (regional) get('rivers');
-  if (boundaries) get('nez-perce');
-  if (show('modern')) get('modern');
+  if (boundaries) {get('nez-perce');get('nez-perce-2024');}
+  if (show('modern')||areas.length) get('modern');
   function show(name) { return state.layers[name] ?? defaults[name]; }
   function toggle(name,label) {
     const row = node(layers,'label','check');
@@ -183,6 +186,8 @@ function makeFrame(container, options, state) {
   if (regional) toggle('rivers','Modern rivers');
   if (boundaries && !compare) toggle('outlines','Treaty outlines');
   if (drawnRoutes.length) toggle('routes','Journey connections');
+  if(areas.length)toggle('context','Highlight modern reference areas');
+  if(boundaries)toggle('census','2024 Census reservation outline');
   toggle('modern','Present-day borders');
   toggle('markers','Place markers');
   toggle('labels','Labels');
@@ -205,8 +210,11 @@ function makeFrame(container, options, state) {
   node(note,'strong','','Map sources');
   if (boundaries) {
     node(note,'p','','Approximate treaty reservations by year of signing. Proclamations followed in 1859 and 1867. Some bands rejected the 1863 treaty. These outlines cannot determine title, jurisdiction or the full extent of Nimiipuu lands and rights.');
-    node(note,'p','','USDA Forest Service, Office of Tribal Relations, from Charles C. Royce’s 1899 atlas. Law Library of Congress.');
+    node(note,'p','','The Forest Service digitized Charles Royce’s 1899 federal atlas. The northwestern edge in 1855 and the Clearwater bend in 1863 differ from the Tribe’s map. Local discrepancies can exceed several kilometres.');
+    link(note,'Compare the Nez Perce Tribe’s map (PDF, p. 7)','https://www.epa.gov/system/files/documents/2024-04/nez-perce-tribe-pcap.pdf#page=7');
     link(note,'Reservation outlines and sources',base+'nez-perce.geojson');
+    node(note,'p','','The optional dashed line follows the U.S. Census Bureau’s 2024 reservation component. It stays fixed across the divider and is independent of the treaty maps.');
+    link(note,'2024 Census reference, methods and data','/timeline/reservations/2445r/');
   }
   if (regional) {
     node(note,'p','','Modern relief and selected rivers. Historical channels may differ. Map services and data available from U.S. Geological Survey, National Geospatial Program.');
@@ -216,6 +224,7 @@ function makeFrame(container, options, state) {
     node(note,'p','','Generalized physical geography, cropped near the Arctic and the Aleutians. Made with Natural Earth.');
     link(note,'Relief and coastlines',base+'continent.json');
   }
+  if(areas.length)node(note,'p','','Modern orientation only · '+areas.map(a=>a.name).join(', ')+'. Highlighting is approximate and can extend well beyond the place named in the record.');
   node(note,'p','','Optional borders show present-day references from Natural Earth. Distances are approximate near the center of the map.');
   link(note,'Present-day borders',base+'modern.geojson');
   if (drawnRoutes.length) {
@@ -266,6 +275,9 @@ function makeFrame(container, options, state) {
   // Only the stops belonging to displayed journeys determine the routes frame.
   const stops = drawnRoutes.flatMap(r=>r.places.map(id=>indexed.get(id)?.xy).filter(Boolean));
   const fit = view==='routes' && stops.length ? bboxOf(stops) : extent;
+  if(state.areas!==areas.map(a=>a.id).join(',')){
+    Object.assign(state,{areas:areas.map(a=>a.id).join(','),zoom:1,cx:null,cy:null});
+  }
   const routesKey = drawnRoutes.map(r=>r.id).join(',');
   if (view==='routes' && state.routesKey!==routesKey) {
     Object.assign(state,{zoom:1,cx:null,cy:null,routesKey});
@@ -369,7 +381,7 @@ function makeFrame(container, options, state) {
     if (boundaries && (compare || show('outlines'))) {
       if (mode!=='1863') entry('old',mode==='both'?'1855 land excluded in 1863':'1855 reservation');
       if (mode!=='1855') entry('new','1863 reservation');
-      if (!drawnRoutes.length) node(legend,'small','','Approximate outlines');
+      if (!drawnRoutes.length) node(legend,'small','','Royce, 1899 · Approximate');
     }
     if (drawnRoutes.length && show('routes')) {
       const kinds = new Set();
@@ -380,6 +392,11 @@ function makeFrame(container, options, state) {
         entry(kind,{flight:'Flight',pursuit:'Pursuit',return:'Return',refuge:'Refuge',removal:'Removal',exile:'Captivity / exile'}[kind],r.description);
       }
       node(legend,'small','','Schematic connections');
+    }
+    if(boundaries&&show('census'))entry('census','2024 Census reference');
+    if(areas.length&&show('context')) {
+      entry('context',areas.length===1?areas[0].name:'Modern reference areas');
+      node(legend,'small','','Modern geography only');
     }
     if (show('markers') && points.length && !legend.childNodes.length) {
       entry('point',points.length===1?'1 mapped place':points.length+' mapped places');
@@ -395,21 +412,29 @@ function makeFrame(container, options, state) {
     height=root.clientHeight;
     if (!width || !height) return;
     const compact=width<520;
-    const x0 = width/(east-west);
-    const y0 = height/(north-south);
-    const fitZoom=view==='routes'?
-      Math.min(9,(compact ? .66 : .79)*(east-west)/Math.max(fit[2]-fit[0],1),
-        .64*(north-south)/Math.max(fit[3]-fit[1],1)):1;
-    const zoom=Math.max(1,fitZoom*state.zoom);
+    // One fixed equirectangular grid per basemap. Fit the complete image on
+    // any screen without stretching it, including after device rotation.
+    const ratio=Math.cos((south+north)*Math.PI/360);
+    const y0=Math.min(width/((east-west)*ratio),height/(north-south));
+    const x0=y0*ratio;
+    const coverage=(datasets.modern||[]).filter(f=>areaIds.has(f.id));
+    const positions=coverage.flatMap(f=>outlinePaths(f.geometry).flat().filter(p=>inside(p,extent)));
+    const focus=positions.length?bboxOf(positions):fit;
+    const autoFit=(view==='routes'&&stops.length)||positions.length;
+    baseZoom=autoFit?Math.max(1,Math.min(9,(compact ? .66 : .79)*width/(x0*Math.max(focus[2]-focus[0],1)),
+      .64*height/(y0*Math.max(focus[3]-focus[1],1)))):1;
+    const zoom=actualZoom=clamp(baseZoom*state.zoom,1,12);
     sx=x0*zoom;
     sy=y0*zoom;
-    cx=clamp(state.cx??(fit[0]+fit[2])/2,west+width/(2*sx),east-width/(2*sx));
-    cy=clamp(state.cy??(fit[1]+fit[3])/2,south+height/(2*sy),north-height/(2*sy));
+    const xPad=Math.min((east-west)/2,width/(2*sx));
+    const yPad=Math.min((north-south)/2,height/(2*sy));
+    cx=clamp(state.cx??(focus[0]+focus[2])/2,west+xPad,east-xPad);
+    cy=clamp(state.cy??(focus[1]+focus[3])/2,south+yPad,north-yPad);
     if (reveal && points[0]?.active) {
       const [lon,lat]=points[0].xy;
       if (Math.abs(lon-cx)*sx>width*.45 || Math.abs(lat-cy)*sy>height*.45) {
-        cx=state.cx=clamp(lon,west+width/(2*sx),east-width/(2*sx));
-        cy=state.cy=clamp(lat,south+height/(2*sy),north-height/(2*sy));
+        cx=state.cx=clamp(lon,west+xPad,east-xPad);
+        cy=state.cy=clamp(lat,south+yPad,north-yPad);
       }
     }
     reveal=false;
@@ -417,8 +442,10 @@ function makeFrame(container, options, state) {
     mapY=height/2-(north-cy)*sy;
     for (const [k,v] of Object.entries({x:mapX,y:mapY,width:sx*(east-west),height:sy*(north-south),
       visibility:show('terrain')?'visible':'hidden'})) background.setAttribute(k,v);
-    zoomIn.disabled=state.zoom>=12;
+    zoomIn.disabled=zoom>=12;
     zoomOut.disabled=zoom<=1.0001;
+    // With letterboxing, clip all overlays to the raster's extent.
+    drawing.setAttribute('clip-path','inset('+Math.max(0,mapY)+'px '+Math.max(0,width-mapX-sx*(east-west))+'px '+Math.max(0,height-mapY-sy*(north-south))+'px '+Math.max(0,mapX)+'px) view-box');
     drawing.replaceChildren();
     const mode=compare?state.side:outlines;
     const split=state.split*width/100;
@@ -449,6 +476,9 @@ function makeFrame(container, options, state) {
       blocked.push([r.left-rootRect.left-5,r.top-rootRect.top-5,r.right-rootRect.left+5,r.bottom-rootRect.top+5]);
     }
     if (dual) blocked.push([split-21,height*.62-20,split+21,height*.62+20]);
+    if(show('context'))for(const f of coverage){
+      svg(drawing,'path',{d:geoPath(f.geometry),class:'tc-area-context','data-region':f.id,'fill-rule':'evenodd'});
+    }
     if (show('modern')) {
       for (const f of datasets.modern||[]) {
         if (regional && !['Oregon','Washington','Idaho','Montana'].includes(f.properties.name)) continue;
@@ -465,6 +495,13 @@ function makeFrame(container, options, state) {
     if (boundaries && (show('outlines') || compare)) {
       if (mode!=='1863') drawBounds(1855,dual);
       if (mode!=='1855') drawBounds(1863,dual);
+    }
+    if(boundaries&&show('census')){
+      for(const f of datasets['nez-perce-2024']||[]){
+        const d=geoPath(f.geometry);
+        svg(drawing,'path',{d,class:'tc-census-halo'});
+        svg(drawing,'path',{d,class:'tc-census-boundary','data-geoid':f.id});
+      }
     }
     if (show('routes')) {
       for (const route of drawnRoutes) {
@@ -507,7 +544,7 @@ function makeFrame(container, options, state) {
         [x+9,y-18],[x-w-9,y-18],[x+9,y+18],[x-w-9,y+18]
       ]:[[x-w/2,y]];
       for (const [a,b] of choices) {
-        if (a<2||b-h/2<2||a+w>width-2||b+h/2>height-2) continue;
+        if (a<Math.max(2,mapX)||b-h/2<Math.max(2,mapY)||a+w>Math.min(width-2,mapX+sx*(east-west))||b+h/2>Math.min(height-2,mapY+sy*(north-south))) continue;
         const box=[a,b-h/2,a+w,b+h/2];
         if (dual && a<split+3 && a+w>split-3) continue;
         if (overlap(box,blocked)) continue;
@@ -546,9 +583,13 @@ function makeFrame(container, options, state) {
       if (show('rivers')) {
         for (const [name,lon,lat] of [['Snake River',-117.94,46.54],['Salmon River',-115.19,45.56],
           ['Clearwater River',-116.5,46.61],['Grande Ronde River',-117.85,45.84],['Wallowa River',-117.68,45.54]]) {
-          const [x,y]=project([lon,lat]);
-          if (zoom>2.2) continue;
-          textLabel(name,x,y,'water');
+          if(zoom>2.2)continue;
+          // A label is always anchored to a displayed vertex of its own river.
+          const vertices=(datasets.rivers||[]).filter(f=>f.properties.name===name)
+            .flatMap(f=>outlinePaths(f.geometry).flat());
+          const distance=([x,y])=>((x-lon)*ratio)**2+(y-lat)**2;
+          const anchor=vertices.reduce((a,b)=>!a||distance(b)<distance(a)?b:a,null);
+          if(anchor)textLabel(name,...project(anchor),'water');
         }
       }
       if (show('modern')) {
@@ -565,9 +606,8 @@ function makeFrame(container, options, state) {
     renderSoon();
   }
   function magnify(factor, x=width/2, y=height/2, lastX=x, lastY=y) {
-    const current=sx*(east-west)/width;
-    const baseZoom=current/state.zoom;
-    const next=clamp(current*factor,1,baseZoom*12);
+    const current=actualZoom;
+    const next=clamp(current*factor,1,12);
     const change=next/current;
     state.zoom=next/baseZoom;
     state.cx=cx+((lastX-width/2)-(x-width/2)/change)/sx;

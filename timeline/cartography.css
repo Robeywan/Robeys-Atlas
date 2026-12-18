@@ -347,3 +347,13 @@
   .tc-root .tc-legend,.tc-root .tc-legend.tc-journeys { left:8px; bottom:72px; max-width:calc(100% - 16px); }
   .tc-root .tc-scale { left:1.6em; right:auto; bottom:24px; }
 }
+
+.tl-map .tc-root{background-color:#e8e0cb;background-image:repeating-linear-gradient(135deg,#7355260a 0 1px,transparent 1px 7px)}
+.tc-root .tc-area-context,.tc-root .tc-swatch.tc-context{fill:#c96e13;fill-opacity:.24;stroke:#673812;stroke-width:2.3;stroke-dasharray:7 3;stroke-linejoin:round;background:#f2c889;border:2px dashed #673812}
+.tc-root .tc-key{overflow-wrap:anywhere}
+@media(forced-colors:active){.tc-root .tc-area-context{stroke:CanvasText;fill:Highlight}}
+
+.tc-root .tc-census-halo,.tc-root .tc-census-boundary{fill:none;stroke:#fffef7;stroke-width:4.5;stroke-linejoin:round}
+.tc-root .tc-census-boundary{stroke:#4a184b;stroke-width:2.6;stroke-dasharray:7 4}
+.tc-root .tc-swatch.tc-census{height:0;border:0;border-top:3px dashed #4a184b;background:none}
+@media(forced-colors:active){.tc-root .tc-census-boundary{stroke:CanvasText}.tc-root .tc-census-halo{stroke:Canvas}}

@@ -22,3 +22,17 @@ The six views share one set of events. The Nez Perce example opens at [/timeline
 ## Regression checks
 
 The package verifier checks dates, relationships, references, local targets and geometry. Its in-memory correction test changes a single shared event and verifies one change in each affected chronology while a separate agreement stays identical. Browser tests exercise all six modes, compare outlines by keyboard, follow multiple journeys, open primary sources and repeat the text route without scripts. Keep screenshots, reports, private notes and unpublished drafts outside the site.
+
+## Reading and maintaining map layers
+
+Both the interactive results and the linked HTML chronologies use 15 records per page. Keep the first canonical URL and the legacy event fragments. A static page has a /page/N/ path, while the matching enhanced view has a page query parameter. Preserve the filters and event when returning to results. Test the first, middle and last pages and undated events.
+
+Use the place-reference tables in regions.mjs, council-places.mjs, extra-councils.mjs and adhesion-places.mjs only with an explicit record or source match. The identifier regionIds joins the modern layer on feature.id. A highlight deliberately gives modern regional context. Never use that region’s label coordinate as a site. The separate contextPlaces relationship links later actions to the underlying agreement without supplying a venue for that action. Read each later instrument separately before assigning its own location.
+
+The reservation index uses the U.S. Census Bureau's 2024 TIGER/Line AIANNH reservation components. The source archive SHA-256, code filters, state matching, precision limits and attribution are in geo/reservations.geojson. Verify component identifier, name, ANSI code, multipart geometry, holes and original land and water values against that edition. Check state membership by interior intersection with the matching TIGER/Line states. BAS state associations can include separate trust lands. Use federal and state BAS tables for comparison and retain TIGER/Line values when area figures differ. Transform from NAD83 for WGS 84 display, keep parts and holes and measure simplification against each original shape before accepting it. Keep earlier editions separately accessible when adding a new one.
+
+The optional 2024 layer for the Nez Perce comparison is extracted from that single dataset by GEOID. Its dashed line spans both sides of the divider. Never fit a historical outline to modern land data. Always read the Tribe's published account and Article II alongside the later federal reconstruction. Maintain scope notes, links to the Tribe’s maps, the year of the source and the underlying evidence in the accessible text.
+
+Run node timeline/check-alignment.mjs for projection checks without a browser. The package verifier repeats these checks on the generated files, including the relief frames, selected regional outlines, routes, river labels, divider positions and every reservation page. Compare with physical sources independently. Cartographic alignment tests cannot establish legal or historical accuracy.
+
+The decorative headings use documented images from the Atlas visual catalogues. Keep their credit anchors and rights links in sync with every new scene. Separate the decorative crops from event images. Use existing guide placements, credited captions and contextual alternatives for the latter.

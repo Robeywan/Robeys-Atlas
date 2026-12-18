@@ -1,3 +1,8 @@
+import {extraCouncils} from './extra-councils.mjs';
+import {adhesionPlaces} from './adhesion-places.mjs';
+import {councilPlaces,councilRegions} from './council-places.mjs';
+import {contextPicture,scenes,illustrations} from './visuals.mjs';
+import {resolveRegions,regionEvidence,regionNotes} from './regions.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import * as history from './history.mjs';
@@ -65,7 +70,8 @@ export function compile(overrides={}) {
   for(const p of Object.values(places))if(Number.isFinite(p.lon)&&!p.date)Object.assign(p,{
     date:p.source==='census'?'2024':review,method:p.source==='census'?'Rounded Gazetteer reference point':'Atlas archipelago label point',
     attribution:sources[p.source].publisher,reuse:'Public domain'});
-  const markers=new Map(load('data/map-regions.geojson').features.map(f=>[f.id,f.properties]));
+  const modern=load('data/map-regions.geojson');
+  const markers=new Map(modern.features.map(f=>[f.id,f.properties]));
   const special=structuredClone([...nez.events,...flight.events,...history.extra]);
   const main=new Map(special.map(e=>[e.id,e]));
   const addGuide=(slug,id)=>{(guideLinks[slug]??=[]).push(id)};
@@ -89,7 +95,7 @@ export function compile(overrides={}) {
     const t=treaties[id]={name:g.name,guides:[id],parties:g.parties,region:g.region,links,note:refs.note,
       jurisdiction:jurisdiction(g),sources:ids,summary:g.summary,documentType:g.documentType||'Treaty guide',
       articles:nez.articles[id]||(g.terms||[]).map((term,j)=>({label:term.text.match(/^Article [\dIVXLCDM]+/i)?.[0]||'Term '+(j+1),text:term.text,sources:term.citations.map(x=>ids[x-1])})),
-      scan, ...(id===series?{series:true}:{})};
+      scan,visual:contextPicture(id), ...(id===series?{series:true}:{})};
     if(id===series)continue;
     if(id.endsWith('-22904')) {
       t.note='This record prints an amended version of the February 7 agreement. The date identifies the underlying agreement. The timing of this amendment and the result of the required vote remain unverified here.';
@@ -122,7 +128,7 @@ export function compile(overrides={}) {
     if(id===rideau)action.description='The 1822 Rideau instrument followed a provisional agreement in 1819. Ontario identifies the later tract as 27¼.';
     if(id.endsWith('-22904'))action.description=t.note;
     events.push(action);
-    const later=(date,type,description,relation)=>events.push({id:id+'-'+key(type),title:type+' · '+t.name,date,type,description,actors:[],places:[],sources:action.sources,nations:action.nations,treaties:{[id]:relation}});
+    const later=(date,type,description,relation)=>events.push({id:id+'-'+key(type),title:type+' · '+t.name,date,type,description,actors:[],places:[],...(where.length?{contextPlaces:[...where]}:{}),sources:action.sources,nations:action.nations,treaties:{[id]:relation}});
     if(g.date.includes('effective ')||g.date.includes('took effect')){
       const date=parseDate(g.date.split(/effective |took effect /)[1]).date;
       later(date,'Effective date',g.summary,'Implementation — The guide distinguishes the start of the agreement’s operation from its signing.');
@@ -194,15 +200,56 @@ export function compile(overrides={}) {
     sources:['np-history','np-government']
   };
   events.sort(dateOrder);
-  for(const [id,p] of Object.entries(places))if(!events.some(e=>e.places.includes(id)))delete places[id];
-  for(const [id,code] of Object.entries(history.regionalMarkers)){
-    const p=places[id];
-    if(!p)continue;
-    const {label:[lon,lat],name}=markers.get(code);
-    Object.assign(p,{lon,lat,region:name,code,source:'natural',date:review,method:'Modern Atlas regional label for '+name,
-      accuracy:'Regional reference only. The marker shows the label position for '+name+', not a historical site.',
-      attribution:'Made with Natural Earth.',reuse:'Public domain.'});
+  for(const [id,k] of Object.entries({...councilPlaces,...councilRegions})){
+    const mainEvent=events.find(e=>e.id===id);
+    assert(places[k]&&mainEvent&&!mainEvent.places.length,id);
+    mainEvent.places=[k];
   }
+  // These cases concern a jurisdiction or fishery, not a claimed meeting venue.
+  const contexts={
+    'nez-state-v-arthur':{name:'Idaho',region:'Idaho',regionIds:['US-ID'],source:'np-arthur',accuracy:'State v. Arthur concerned a treaty hunting right in Idaho. No hunting site is marked.'},
+    'nez-critfc-founding':{name:'Columbia River fisheries',region:'Columbia River basin',source:'np-fish',accuracy:'The river identifies the fishery discussed by the commission. Its founding meeting is not located here.'}
+  };
+  events.find(e=>e.id==='simon-1985').places=['region-nova-scotia'];
+  // A shared place can have several independent instruments and citations.
+  for(const [id,reference] of Object.entries({...adhesionPlaces,...extraCouncils,...contexts})){
+    const e=events.find(event=>event.id===id);
+    assert(e&&!e.places.length&&e.sources.includes(reference.source),id);
+    const k=(contexts[id]?'context-':'meeting-')+key(reference.name+' '+reference.region);
+    const {name,region,regionIds,source,accuracy}=reference;
+    if(name==='Fort Leavenworth'&&region==='Kansas'){
+      e.places=['fort-leavenworth'];
+      e.placeNote=accuracy;
+      continue;
+    }
+    const place=places[k]??={name,region,regionIds,source,additionalSources:[],
+      accuracy:regionIds?'':contexts[id]?accuracy:'Historical place name only. The evidence does not establish a modern boundary.'};
+    assert(place.name===name&&place.region===region,k);
+    assert.deepEqual(place.regionIds,regionIds,k);
+    if(place.source!==source&&!place.additionalSources.includes(source))place.additionalSources.push(source);
+    e.places=[k];
+    e.placeNote=accuracy;
+  }
+  const areas=resolveRegions(places,modern);
+  for(const [id,p] of Object.entries(places))if(!events.some(e=>e.places.includes(id)))delete places[id];
+  for(const [id,p] of Object.entries(places)){
+    const codes=areas[id]||p.regionIds;
+    if(!codes)continue;
+    const names=codes.map(code=>markers.get(code).name);
+    const note=regionNotes[id]||'';
+    const detail=p.regionIds?p.accuracy:'';
+    Object.assign(p,{regionIds:codes,regionNames:names,source:p.source||'natural',date:review,
+      method:'Modern regional reference using Atlas administrative outlines',
+      accuracy:detail+'Present-day reference only · '+names.join(', ')+'. Shading can cover a wider or smaller area than the historical account. '+note,
+      attribution:'Made with Natural Earth.',reuse:'Public domain.'});
+    if(regionEvidence[id])p.evidenceUrl=regionEvidence[id];
+    if(history.regionalMarkers[id])p.code=history.regionalMarkers[id];
+  }
+  // Distinguish same-name index entries without breaking either permanent URL.
+  places['region-vincennes'].name='Vincennes area, Indiana';
+  for(const p of Object.values(places))if(p.name==='Sac and Fox Agency')p.name+=', '+p.region;
+  places['region-creek-agency'].accuracy='The editions use the same agency name for two different periods. This shared heading does not establish a single site.';
+  places.kooskia.accuracy+=' The town marker falls close to the generalized edge of the 1863 outline. Looking Glass’s village was on the reservation. The marker does not locate it.';
   const summary={guides:guides.length,records:load('data/treaty-records.json').length,agreements:Object.values(treaties).filter(t=>!t.series).length,aliases:history.aliases,events:events.length,dated:events.filter(e=>e.date).length,nations:Object.keys(nations).length,places:Object.keys(places).length,reviews};
-  return {db:{events,treaties,nations,places,sources,routes:flight.routes,summary},guideLinks};
+  return {db:{events,treaties,nations,places,sources,scenes,illustrations,routes:flight.routes,summary},guideLinks};
 }

@@ -1,17 +1,21 @@
+import {reservations,reservationPages,reserveLinks,note} from './reservations.mjs';
+import {credits} from './visuals.mjs';
+import {locations,picture} from './render.mjs';
 import {readFileSync} from 'node:fs';
 import {renderNavigation} from '../site-navigation.mjs';
 import {atlasAppHead,atlasAppLink} from '../pwa-shell.mjs';
 import {compile} from './records.mjs';
-import {esc,link,read,scan,articles,evidence,entry,sortNames,path,example,comparison,connections} from './render.mjs';
+import {pageSize,pagePath,pageLabel,esc,link,read,scan,articles,evidence,entry,sortNames,path,example,comparison,connections} from './render.mjs';
 const get=f=>readFileSync(new URL(f,import.meta.url));
 const home='/timeline/',site='https://indigenousnorthamerica.org';
-const groups={treaties:'Treaties and agreements',nations:'Nations and communities',places:'Places and regions',events:'Events',routes:'Journeys and outcomes'};
+const groups={treaties:'Treaties and agreements',nations:'Nations and communities',places:'Places and regions',reservations:'Reservation maps',events:'Events',routes:'Journeys and outcomes'};
 const profiles=new Map(JSON.parse(get('../dist/data/profiles.json')).map(p=>[p.slug,p.name]));
 const placeProfiles={'nez-perce-wallowa-homeland':'wallowa-valley','lapwai-and-nez-perce-tribal-government':'lapwai','bear-paw-battlefield':'bear-paw','nez-perce-national-historic-trail-in-yellowstone':'yellowstone-park','nez-perce-treaty-councils-in-idaho':'lapwai'};
 const style=f=>'<link rel="stylesheet" href="/'+f+'">';
 const menu='<nav aria-label="Timeline indexes">'+Object.entries(groups).map(([g,name])=>link(path(g),name)).join('')+link(home+'data/','Sources and data')+'</nav>';
 function page(url,title,body,interactive=true,event){
   const group=url.split('/')[2],parent=groups[group]&&url!==path(group)?' / '+link(path(group),groups[group]):'';
+  const scene=({treaties:'treaty',nations:'nation',routes:'routes',places:'place',reservations:'place'})[group]||'history';
   const crumbs='<nav aria-label="Breadcrumb">'+link('/','Atlas')+' / '+link(home,'Timeline')+parent+'</nav>';
   const data={'@context':'https://schema.org','@type':event?'WebPage':'CollectionPage',name:title,url:site+url,inLanguage:'en'};
   if(event)data.mainEntity={'@type':'Event',name:event.title,...(event.date?{startDate:event.date}:{}),...(event.end?{endDate:event.end}:{})};
@@ -20,9 +24,9 @@ function page(url,title,body,interactive=true,event){
     (interactive?style('timeline/cartography.css')+'<script type="module" src="/timeline/client.js"></script>':'')+
     '<script type="application/ld+json">'+JSON.stringify(data).replaceAll('<','\\u003c')+'</script></head><body class="tl-page"><a class="skip" href="#main">Skip to content</a>'+
     atlasAppLink('/')+'<div class="wrap masthead-wrap"><header class="site-header"><a class="brand" href="/" aria-label="Robey’s Atlas of Indigenous North America home"><img class="brand-photo-mark" src="/assets/robeys-atlas-header-emblem.jpg" width="1280" height="1280" alt=""><span class="brand-name">Robey’s Atlas<span class="brand-small">of Indigenous North America</span></span></a>'+
-    renderNavigation('/','timeline')+'</header></div><main id="main" class="tl"><div class="tl-heading"><div>'+crumbs+'<h1>'+esc(title)+'</h1></div>'+
-    (interactive?'<div class="tl-tools">'+(url===home?link(example,'Explore the Nez Perce example'):link(home,'All North America'))+link('#tl-text','Text view')+link('#tl-notes','Sources & notes')+'</div>':'')+'</div>'+
-    (interactive?'<div id="tl-app"></div>':'')+'<div class="tl-paper" id="tl-text" tabindex="-1">'+menu+body+'</div></main><footer class="site-footer wrap"><div class="footer-links">'+link('/about/','Our approach')+link('/treaties/','Treaties')+'</div></footer></body></html>';
+    renderNavigation('/','timeline')+'</header></div><main id="main" class="tl"><div class="tl-heading" data-scene="'+scene+'"><div>'+crumbs+'<h1>'+esc(title)+'</h1></div>'+
+    (interactive?'<div class="tl-tools">'+(url===home?link(example,'Explore the Nez Perce example'):link(home,'All North America'))+link(home+'reservations/','Reservation maps')+link('#tl-text','Text view')+link('#tl-notes','Sources & notes')+'</div>':'')+'<a class="tl-credit" href="/timeline/data/#scene-'+scene+'">Backdrop credit</a></div>'+
+    (interactive?'<div id="tl-app" tabindex="-1"></div>':'')+'<div class="tl-paper" id="tl-text" tabindex="-1">'+menu+(interactive?'<a class="tl-return" href="#tl-app">Return to interactive Timeline</a>':'')+body+'</div></main><footer class="site-footer wrap"><div class="footer-links">'+link('/about/','Our approach')+link('/treaties/','Treaties')+'</div></footer></body></html>';
 }
 function exportData(files,db){
   const {events,treaties,sources,...catalog}=db;
@@ -34,28 +38,60 @@ function exportData(files,db){
   const feature=(id,properties,type,coordinates)=>({type:'Feature',id,properties,geometry:{type,coordinates}});
   put('geo/places.geojson',geo('General references only',points.map(([id,p])=>feature(id,{...p,sourceUrl:p.url||sources[p.source].url},'Point',point(p)))));
   put('geo/routes.geojson',geo('Schematic connections only',db.routes.map(r=>feature(r.id,r,'LineString',r.places.map(p=>point(db.places[p]))))));
+  const current=reservations.find(f=>f.id==='2445R');
+  const recent=JSON.parse(get('geo/reservations.geojson'));
+  put('geo/nez-perce-2024.geojson',{...recent,title:'Nez Perce Reservation · 2024 Census reference only',features:[current]});
   const modern=JSON.parse(get('../data/map-regions.geojson'));
-  put('geo/modern.geojson',{...geo('Present-day reference only',modern.features.map(({geometry,properties:{name}})=>({type:'Feature',properties:{name},geometry}))),
+  put('geo/modern.geojson',{...geo('Present-day reference only',modern.features.map(({id,geometry,properties:{name}})=>({type:'Feature',id,properties:{name},geometry}))),
     source:'Atlas regional map, data/map-regions.geojson',date:'2026-12-18',method:'Generalized Atlas administrative units for orientation.',accuracy:'Small-scale reference. No historical extent or legal jurisdiction implied.',attribution:'Made with Natural Earth.',reuse:'Natural Earth public domain.'});
-  for(const file of ['continent.json','continent.webp','terrain.json','terrain.webp','rivers.geojson','nez-perce.geojson'])files.set('timeline/geo/'+file,get('geo/'+file));
-  for(const file of ['cartography.js','cartography.css','timeline.css','client.js','render.mjs'])files.set('timeline/'+file.replace('.mjs','.js'),get(file));
+  for(const file of ['continent.json','continent.webp','terrain.json','terrain.webp','rivers.geojson','nez-perce.geojson','reservations.geojson'])files.set('timeline/geo/'+file,get('geo/'+file));
+  for(const file of ['cartography.js','cartography.css','timeline.css','reservations.js','client.js','render.mjs'])files.set('timeline/'+file.replace('.mjs','.js'),get(file));
 }
 export function generateTimeline(overrides){
   const {db,guideLinks}=compile(overrides);
   const {events,treaties,nations,places,summary,routes}=db, files=new Map();
   const add=(url,...args)=>files.set(url.slice(1)+'index.html',page(url,...args));
   const byId=Object.fromEntries(events.map(e=>[e.id,e]));
-  const seq=(rows,scope={})=>'<ol class="tl-seq">'+rows.map(e=>entry(db,e,scope,scope.primary===e.id)).join('')+'</ol>';
+  const seq=(rows,scope={},offset=0)=>'<ol class="tl-seq" start="'+(offset+1)+'">'+rows.map(e=>entry(db,e,scope,scope.primary===e.id)).join('')+'</ol>';
+  const pageFor=i=>Math.floor(i/pageSize)+1;
+  const eventPosition=new Map(events.map((e,i)=>[e.id,i]));
+  function paged(url,title,rows,before,after='',context={},index=false){
+    const count=Math.max(1,Math.ceil(rows.length/pageSize));
+    // Hash fragments never reach the server. Retain old deep links on the original
+    // URL, with a normal, visible onward link when a reader has disabled scripts.
+    const forward=index?'':rows.slice(pageSize).map((e,i)=>{
+      const number=pageFor(i+pageSize),key='event-'+e.id;
+      return '<a href="'+pagePath(url,number)+'#'+key+'" id="'+key+'" class="tl-forward">Continue to this event on page '+number+'</a>';
+    }).join('');
+    for(let number=1;number<=count;number++){
+      const offset=(number-1)*pageSize, slice=rows.slice(offset,offset+pageSize);
+      const pagerLink=(n,rel,label)=>'<a href="'+pagePath(url,n)+'#tl-text" rel="'+rel+'">'+label+'</a>';
+      const label=pageLabel(number,rows.length);
+      const pager=count===1?'':'<nav class="tl-pages" aria-label="Text chronology pages">'+
+        (number>1?pagerLink(number-1,'prev','Previous page'):'')+
+        '<span>'+label+'</span>'+(number<count?pagerLink(number+1,'next','Next page'):'')+'</nav>';
+      const content=index?list(slice.map(e=>link(e.url,(e.date||'Undated')+' · '+e.title))):seq(slice,context,offset);
+      const range=count===1?'':'<p class="tl-range">Events '+(offset+1)+'–'+(offset+slice.length)+' of '+rows.length+'</p>';
+      const body='<div class="tl-chronology">'+(context.treaty&&number===1?'<h2>Chronology</h2>':'')+range+content+pager+'</div>';
+      if(number===1){
+        add(url,title,before+body+forward+after,!index,byId[context.primary]);
+      }else{
+        const back=index?link(url,'First page of events'):link(url+'?page='+number,'Open this page in the interactive timeline')+' · '+link(url+'#tl-notes','Sources and notes');
+        add(pagePath(url,number),title+' · '+label,'<p>'+back+'</p><h2>'+(index?'Events':'Chronology')+'</h2>'+body,false);
+      }
+    }
+  }
   const notes='<h2 id="tl-notes">Sources and notes</h2>';
   const notice=notes+'<p>Open each dated record for its evidence and related histories. A year or month without a day reflects the precision of the source. Records with overlapping dates may be simultaneous. Unresolved dates appear last and stay off the time axis.</p>';
   const scope='<p>'+summary.dated+' dated events from 1492 onward. These selections reflect the Atlas’s treaty holdings, especially the United States and Canada. They cover only part of the histories of Mexico, Central America and the Caribbean. Indigenous histories extend far beyond these records. A gap in the dates or map is a gap in coverage.</p>';
-  add(home,'All North America','<h2>Historical Timeline</h2>'+scope+notice+seq(events));
+  paged(home,'All North America',events,'<h2>Historical Timeline</h2>'+scope+notice);
   const list=rows=>'<ul class="tl-list">'+rows.map(v=>'<li>'+v+'</li>').join('')+'</ul>';
   for(const [group,labels] of Object.entries({treaties,nations,places})){
     const url=path(group);
     add(url,groups[group],list(sortNames(labels).map(id=>link(url+id+'/',labels[id].name))),false);
   }
-  add(path('events'),'Events',scope+list(events.map(e=>link(e.url,(e.date||'Undated')+' · '+e.title))),false);
+  reservationPages(add,db);
+  paged(path('events'),'Events',events,scope,'',{},true);
   for(const [id,t] of Object.entries(treaties)){
     const rows=events.filter(e=>Object.hasOwn(e.treaties,id));
     const main=byId[id];
@@ -63,38 +99,41 @@ export function generateTimeline(overrides){
       (t.parent?'<p>Part of '+connections(db,'treaties',[t.parent])+'</p>':'')+
       (t.series?'<p>'+esc(t.summary)+'</p>':'')+
       Object.entries(t.links).map(([n,reason])=>'<p>'+(nations[n]?connections(db,'nations',[n]):link('/nations/'+n+'/',profiles.get(n)))+' · '+esc(reason)+'</p>').join('');
-    const compare=['nez-perce-1855','nez-perce-1863'].includes(id)?'<h2>Reading the two outlines</h2><p>'+comparison+'</p><p>'+link(path('routes'),'Follow the journeys and separate outcomes')+'</p>':'';
+    const compare=['nez-perce-1855','nez-perce-1863'].includes(id)?'<h2>Reading the two outlines</h2><p>'+comparison+'</p>'+note+'<p>'+link(path('routes'),'Follow the journeys and separate outcomes')+'</p>':'';
     const single=rows.length===1?'<p>One documented action in this chronology. The guide gives additional context.</p>':'';
-    add(path('treaties',id),t.name,context+compare+'<h2>Chronology</h2>'+single+seq(rows,{treaty:id,primary:id})+notes+
-      evidence(db,[...(main?.sources||[]),...t.sources])+scan(t)+articles(db,t),true,main);
+    paged(path('treaties',id),t.name,rows,context+compare+single,notes+
+      evidence(db,[...(main?.sources||[]),...t.sources])+scan(t)+picture(db,t.visual)+articles(db,t),{treaty:id,primary:id});
   }
   for(const e of events)if(!treaties[e.id]){
     const related=routes.filter(r=>r.events.includes(e.id));
     add(e.url,e.title,seq([e],{primary:e.id})+
+      (['nez-wallowa-order','nez-wallowa-revocation'].includes(e.id)?picture(db,{image:'historical-nez-perce-wallowa-1873'}):'')+
       related.map(r=>'<p>'+link(path('routes')+'#'+r.id,r.name)+'</p>').join('')+
-      '<p>'+link(home+'#event-'+e.id,'See in continental chronology')+'</p>'+notes+evidence(db,e.sources),true,e);
+      '<p>'+link(pagePath(home,pageFor(eventPosition.get(e.id)))+'#event-'+e.id,'See in continental chronology')+'</p>'+notes+evidence(db,e.sources),true,e);
   }
   for(const [id,p] of Object.entries(nations)){
     const rows=events.filter(e=>e.nations.includes(id));
-    add(path('nations',id),p.name,'<h2>Nation and community history</h2><p>'+link('/nations/'+id+'/','Read the Directory profile')+
-      ' · Links include related communities and historical context. A connection does not establish that a modern government signed an agreement.</p>'+(p.overview?'<h2>'+esc(p.overview.title)+'</h2><p>'+esc(p.overview.text)+'</p>'+evidence(db,p.overview.sources):'')+seq(rows,{nation:id})+notice);
+    paged(path('nations',id),p.name,rows,'<h2>Nation and community history</h2><p>'+link('/nations/'+id+'/','Read the Directory profile')+
+      ' · Links include related communities and historical context. A connection does not establish that a modern government signed an agreement.</p>'+reserveLinks(id)+(p.overview?'<h2>'+esc(p.overview.title)+'</h2><p>'+esc(p.overview.text)+'</p>'+evidence(db,p.overview.sources):''),notice,{nation:id});
   }
   for(const [id,p] of Object.entries(places)){
-    const rows=events.filter(e=>e.places.includes(id));
+    const rows=events.filter(e=>locations(e).includes(id));
     const profiles=Object.keys(placeProfiles).filter(k=>placeProfiles[k]===id);
-    add(path('places',id),p.name,'<h2>What happened here?</h2><p>'+esc(p.region)+' · '+esc(p.accuracy)+' Events mention this place or concern the wider area. A marker alone does not identify a signing site.</p>'+
+    paged(path('places',id),p.name,rows,'<h2>What happened here?</h2><p>'+esc(p.region)+' · '+esc(p.accuracy)+' Events mention this place or concern the wider area. A marker alone does not identify a signing site.</p>'+
+      (id==='nez-perce-reservation'?reserveLinks('nez-perce-nimiipuu')+note:'')+
+      (p.evidenceUrl?'<p>'+link(p.evidenceUrl,'Source for the modern geographic reference')+'</p>':'')+
       (p.code?'<p>'+link('/regions/'+p.code.toLowerCase()+'/','Regional directory')+'</p>':'')+
-      profiles.map(k=>'<p>'+link('/nations/'+k+'/','Related Directory profile')+'</p>').join('')+seq(rows)+notice+(p.source?evidence(db,[p.source]):''));
+      profiles.map(k=>'<p>'+link('/nations/'+k+'/','Related Directory profile')+'</p>').join(''),notice+(p.source?evidence(db,[p.source,...(p.additionalSources||[])]):''),{place:id});
   }
   add(path('routes'),'Nimiipuu journeys and outcomes','<p>Each line joins selected public landmarks. These schematic connections cannot be used to follow an exact path. Communities on the reservation and families in flight faced different choices.</p>'+
     routes.map(r=>'<h2 id="'+r.id+'">'+esc(r.name)+'</h2><p>'+esc(r.description)+'</p><p>'+connections(db,'places',r.places)+'</p><ol>'+
       r.events.map(id=>'<li>'+link(byId[id].url+'?mode=routes&event='+id,(byId[id].date||'')+' · '+byId[id].title)+'</li>').join('')+'</ol>'+evidence(db,r.sources)).join(''),false);
   add(home+'data/','Sources and public data',scope+'<h2>Reading the collection</h2><p>'+summary.guides+' guides and '+summary.records+' associated records lead to '+summary.agreements+' distinct agreements and instruments. A series can cover several agreements. Duplicate transcriptions point to one chronology. A printed date may document a proposal without establishing consent or implementation.</p>'+
-    '<p>Each chronology links to its sources. Follow each event’s stable ID to its URL. Join treaty, nation, place and source IDs to the corresponding dictionaries. Treaty links describe the relationship. Dates use year, month or day precision. Null means unresolved. Review dates describe Atlas processing, not endorsement by a nation.</p>'+
+    '<p>Each chronology links to its sources. In events.json, places identify the geography in the account. contextPlaces links later actions to an agreement without assigning those actions to its signing site. A place’s regionIds match the feature IDs in modern.geojson. They provide partial geographic orientation, never a historical boundary. Follow each event’s stable ID to its URL. Join treaty, nation, place and source IDs to the corresponding dictionaries. Treaty links describe the relationship. Dates use year, month or day precision. Null means unresolved. Review dates describe Atlas processing, not endorsement by a nation.</p>'+
     '<h2>Open questions</h2>'+list(summary.reviews.map(([id,s])=>link(path('treaties',id),treaties[id].name)+' · '+esc(s)))+
     '<h2>Download records</h2>'+list(['events','treaties','sources','catalog'].map((k,i)=>link(home+k+'.json',['Events','Agreements and article notes','Source references','Nations, places, routes and coverage'][i]+' (JSON)')))+
-    '<h2>Geography and credits</h2><p>Map services and data available from U.S. Geological Survey, National Geospatial Program. Made with Natural Earth. See the following files for accuracy, methods and reuse conditions. Treaty polygons show separate reconstructions. A line between stops is schematic. No change is interpolated between documented dates.</p>'+
-    list(['places.geojson','routes.geojson','nez-perce.geojson','rivers.geojson','modern.geojson','terrain.json','continent.json'].map(k=>link(home+'geo/'+k,k))),false);
+    credits()+'<h2>Geography and credits</h2><p>Map services and data available from U.S. Geological Survey, National Geospatial Program. Made with Natural Earth. See the following files for accuracy, methods and reuse conditions. Treaty polygons show separate reconstructions. A line between stops is schematic. No change is interpolated between documented dates.</p>'+
+    list(['reservations.geojson','nez-perce-2024.geojson','places.geojson','routes.geojson','nez-perce.geojson','rivers.geojson','modern.geojson','terrain.json','continent.json'].map(k=>link(home+'geo/'+k,k))),false);
   exportData(files,db);
   function connect(html,name){
     if(html.includes('data-tl-link'))return html;

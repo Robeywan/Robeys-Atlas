@@ -26,10 +26,11 @@ const sample = paths.length ? paths : [
   '/famous-people/', '/famous-people/aaja-chemnitz/', '/study-guides/', '/studies/abenaki-complete-study/',
   '/historical-maps/', '/language-map/', '/sources/', '/reading-leads/', '/install/',
   '/atlas-index/', '/atlas-index/regions/', '/atlas-index/sources/940/',
-  '/offline.html', '/timeline/', '/timeline/treaties/nez-perce-1863/', '/timeline/events/dug-bar/',
+  '/offline.html', '/timeline/', '/timeline/?page=2', '/timeline/?from=1877&to=1877&page=2',
+    '/timeline/page/2/', '/timeline/events/page/2/', '/timeline/treaties/nez-perce-1863/page/2/', '/timeline/treaties/nez-perce-1863/', '/timeline/events/dug-bar/',
     '/timeline/places/wallowa-valley/', '/timeline/nations/nez-perce-nimiipuu/?mode=nation', '/timeline/treaties/nez-perce-1863/?mode=compare',
     '/timeline/treaties/nez-perce-1863/?mode=routes&event=dug-bar','/timeline/treaties/nez-perce-1863/?mode=treaty',
-    '/timeline/places/wallowa-valley/?mode=place','/timeline/data/','/timeline/routes/','/timeline/treaties/peace-and-friendship-1752/'
+    '/timeline/places/wallowa-valley/?mode=place','/timeline/reservations/','/timeline/reservations/2445r/','/timeline/reservations/2430r/','/timeline/treaties/adh-3-shebandowan/','/timeline/places/region-california/','/timeline/data/','/timeline/routes/','/timeline/treaties/peace-and-friendship-1752/'
 ]
 const results = []
 const report = { origin: base.origin, started: new Date().toISOString(), axe: '4.14.1', tags, results }
