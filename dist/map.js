@@ -36,6 +36,15 @@ function mountMapPagination({container,list,items,label,inPanel,announce,focusTa
   previous.addEventListener('click',()=>render(state.page-1,{focus:true}));
   next.addEventListener('click',()=>render(state.page+1,{focus:true}));
  }
+ const filter=container.querySelector('[data-idaho-filter]');
+ if(filter){
+  const all=items;
+  filter.closest('label').hidden=false;
+  filter.addEventListener('change',()=>{
+   items=filter.value?all.filter(item=>(item.dataset.collection||item.querySelector('.map-association strong').textContent)===filter.value):all;
+   render(1);
+  });
+ }
  render(1);return {render};
 }
 // The home map can be clicked while the browser is still parsing the directory.

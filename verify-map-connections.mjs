@@ -56,9 +56,10 @@ if (process.argv.includes('--fixtures-only')) {
   }
   const escRE = value => value.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   const decode = value => value.replace(/&(?:amp|lt|gt|quot|#39);/g, entity => ({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[entity]));
+  const records = new Set(read('data/treaty-records.json'));
   const listSlugs = (html, base) => {
     const list = html.match(/<ul class="map-nations">([\s\S]*?)<\/ul>/)?.[1] || '';
-    return [...list.matchAll(new RegExp('<li><a href="'+escRE(base)+'nations/([^/]+)/"','g'))].map(match => match[1]).sort();
+    return [...list.matchAll(new RegExp('<li><a href="'+escRE(base)+'(?:nations|treaties/records)/([^/]+)/"','g'))].map(match => match[1]).sort();
   };
   for (const region of regions) {
     const rows = [...expected.get(region.id).values()].sort((a,b) => a.name.localeCompare(b.name));
@@ -68,6 +69,19 @@ if (process.argv.includes('--fixtures-only')) {
     assert.notEqual(template, undefined, 'Template exists for '+region.id);
     assert.deepEqual(listSlugs(template,''),slugs,'Selection-template destinations match canonical connections for '+region.id);
     assert.deepEqual(listSlugs(page,'../../'),slugs,'Static-region destinations match canonical connections for '+region.id);
+    for (const [html,base] of [[template,''],[page,'../../']]) {
+      assert.equal(html.includes('data-idaho-filter'),region.id==='US-ID','Only Idaho combines collections');
+      if (region.id!=='US-ID') continue;
+      const list = html.match(/<ul class="map-nations">([\s\S]*?)<\/ul>/)[1];
+      const destinations = [...list.matchAll(/<li[^>]*><a href="([^"]+)"/g)].map(m=>m[1]);
+      assert.equal(new Set(destinations).size,destinations.length,'Unique Idaho destinations');
+      assert(html.includes('All collections ('+destinations.length+')'),'Idaho total matches links');
+      for (const [name,path] of Object.entries({'Directory':'nations/','Famous People':'famous-people/','Treaties':'treaties/','Historical Maps':'historical-maps/','Study Guides':'studies/'})) {
+        const links = list.split('</li>').filter(li=>li.includes('<strong>'+name+'</strong>'));
+        assert(links.length && html.includes('>'+name+' ('+links.length+')</option>'),'Idaho collection count for '+name);
+        for(const link of links) assert(link.includes('href="'+base+path) || (name==='Historical Maps' && /treaties\/records\/fort-hall-[^"]+\/#section-\d+/.test(link)), 'Idaho link for '+name);
+      }
+    }
     if (index.directoryRegionIds?.includes(region.id)) {
       const filtered=profiles.filter(p=>p.regionGroups.includes(region.name)).map(p=>p.slug).sort();
       assert.deepEqual(filtered,slugs,'Directory filter includes exactly the map entries for '+region.id);
@@ -77,7 +91,8 @@ if (process.argv.includes('--fixtures-only')) {
         const card=cards.find(c=>c.slug===profile.slug);
         assert(profile.sources.length && card?.image && card.credit && card.source && card.rightsUrl,'Sources and credited card for '+profile.slug);
         for (const [html,base] of [[template,''],[page,'../../']]) {
-          const link='<a href="'+base+'nations/'+profile.slug+'/" class="map-card-link">';
+          const route=region.id==='US-ID' && records.has(profile.slug)?'treaties/records/':'nations/';
+          const link='<a href="'+base+route+profile.slug+'/" class="map-card-link">';
           const start=html.indexOf(link);
           const item=html.slice(start,html.indexOf('</li>',start));
           assert(start>=0 && item.includes('src="'+base+encode(card.image)+'"'),'Matching map image for '+profile.slug);

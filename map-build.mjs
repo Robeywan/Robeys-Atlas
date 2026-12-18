@@ -1,8 +1,9 @@
+import {idahoCollection} from './idaho-collection.mjs';
 import fs from 'node:fs';
 import {resolveMapConnections,latestConnectionReviewAt} from './map-connections.mjs';
 
 // Region outlines are modern navigation aids, never Indigenous territory shapes.
-export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGuides=[]}) {
+export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGuides=[],famousPeople,treatyCollection}) {
   const boundaries=JSON.parse(fs.readFileSync(cwd+'/data/map-regions.geojson','utf8'));
   const index=JSON.parse(fs.readFileSync(cwd+'/data/region-associations.json','utf8'));
   const gaps=JSON.parse(fs.readFileSync(cwd+'/data/map-connection-gaps.json','utf8'));
@@ -68,8 +69,8 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     return `<section id="regional-sources"><h2>Sources for map connections</h2><ul>${items.join('')}</ul></section>`;
   };
   const evidence=a=>`<div class="map-evidence-item"><strong>${e(label(a.associationType))}</strong><p>${e(a.evidenceNote)}</p><p>${e(a.period||'Period described in the linked source')}. Reviewed ${e(a.reviewDate||index.reviewedAt)}.</p><a href="${e(a.sourceUrl)}" target="_blank" rel="noopener noreferrer">Read the supporting source ↗</a>${(a.supportingSourceUrls||[]).map((url,i)=>` · <a href="${e(url)}" target="_blank" rel="noopener noreferrer">Supporting source ${i+1} ↗</a>`).join('')}</div>`;
-  function resultLink(region, profile, base) {
-    const href = base + 'nations/' + profile.slug + '/';
+  function resultLink(region, profile, base, record=false) {
+    const href = base + (record ? 'treaties/records/' : 'nations/') + profile.slug + '/';
     const name = e(profile.name);
     const arrow = '<span aria-hidden="true">↗</span>';
     if (!region.showCards) return `<a href="${href}"><span>${name}</span>${arrow}</a>`;
@@ -84,7 +85,12 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
   function directoryLink(region,base) {
     return `<a class="map-directory-link" href="${base}index.html?region=${encodeURIComponent(region.name)}#directory">View ${e(region.name)} directory cards →</a>`;
   }
-  const results=(r,base='')=>`<div class="map-result-heading"><span class="eyebrow">Explore a place</span><h3>${e(r.name)}</h3><p>${r.items.length?`${r.items.length} directory ${r.items.length===1?'entry':'entries'} · Research in progress`:'Regional research is still being assembled.'}</p>${r.showCards?directoryLink(r,base):''}${!base&&studyGuidesByRegion.has(r.id)?`<a class="map-directory-link" href="regions/${r.key}/#regional-study-guides">Regional study guides →</a>`:''}</div>${r.items.length?`<ul class="map-nations">${r.items.map(a=>`<li>${resultLink(r,a.profile,base)}<span class="map-association">${[...new Set(a.connections.map(c=>label(c.associationType)))].map(e).join(' · ')}</span><details class="map-evidence"><summary>Connection &amp; source</summary>${a.connections.map(evidence).join('')}</details></li>`).join('')}</ul>`:'<p class="map-empty">No reviewed connections have been added here yet. This does not mean Indigenous peoples are absent. You can still explore the full directory while this regional index grows.</p>'}<p class="map-result-note">${e(note)} Directory names can overlap; the profiles explain their relationships.</p><a class="map-directory-link" href="${base}index.html#directory">Explore the full directory →</a>`;
+  const idaho=idahoCollection({region:byId.get('US-ID'),cwd,famousPeople,treatyCollection,studyGuides,e});
+  function results(r,base=''){
+    const profileRow=(a,group,record)=>`<li>${resultLink(r,a.profile,base,record)}<span class="map-association">${group?`<strong>${group}</strong> · `:''}${[...new Set(a.connections.map(c=>label(c.associationType)))].map(e).join(' · ')}</span><details class="map-evidence"><summary>Connection &amp; source</summary>${a.connections.map(evidence).join('')}</details></li>`;
+    if(r.id==='US-ID') return idaho.render(base,profileRow);
+    return `<div class="map-result-heading"><span class="eyebrow">Explore a place</span><h3>${e(r.name)}</h3><p>${r.items.length?`${r.items.length} directory ${r.items.length===1?'entry':'entries'} · Research in progress`:'Regional research is still being assembled.'}</p>${r.showCards?directoryLink(r,base):''}${!base&&studyGuidesByRegion.has(r.id)?`<a class="map-directory-link" href="regions/${r.key}/#regional-study-guides">Regional study guides →</a>`:''}</div>${r.items.length?`<ul class="map-nations">${r.items.map(a=>profileRow(a)).join('')}</ul>`:'<p class="map-empty">No reviewed connections have been added here yet. This does not mean Indigenous peoples are absent. You can still explore the full directory while this regional index grows.</p>'}<p class="map-result-note">${e(note)} Directory names can overlap; the profiles explain their relationships.</p><a class="map-directory-link" href="${base}index.html#directory">Explore the full directory →</a>`;
+  }
   // Spherical Albers equal-area projection, standard parallels 20° and 60° N.
   const rad=Math.PI/180,n=(Math.sin(20*rad)+Math.sin(60*rad))/2,C=Math.cos(20*rad)**2+2*n*Math.sin(20*rad),rho0=Math.sqrt(C-2*n*Math.sin(45*rad))/n;
   const project=([lon,lat])=>{if(lon>80)lon-=360;const rho=Math.sqrt(Math.max(0,C-2*n*Math.sin(lat*rad)))/n,t=n*(lon+100)*rad;return [rho*Math.sin(t),rho0-rho*Math.cos(t)];};
@@ -109,7 +115,7 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
       const [cx,cy]=xy(r.label).map(coordinate=>coordinate.toFixed(1));
       marker=`<circle class="map-island-hit-area" cx="${cx}" cy="${cy}" r="44" aria-hidden="true"/><circle class="map-island-marker" cx="${cx}" cy="${cy}" r="1.2" aria-hidden="true"/>`;
     }
-    return `<a href="regions/${r.key}/" class="${r.items.length?'has-results':'awaiting-results'}" data-map-region="${e(r.id)}"${r.group==='Caribbean'?' data-caribbean-region':''} aria-label="${e(r.name)} — ${names.length} directory ${names.length===1?'entry':'entries'}"><path d="${d}" fill-rule="evenodd"/>${marker}<title>${e(title)}</title></a>`;
+    return `<a href="regions/${r.key}/" class="${r.items.length?'has-results':'awaiting-results'}" data-map-region="${e(r.id)}"${r.group==='Caribbean'?' data-caribbean-region':''} aria-label="${e(r.name)} — ${r.id==='US-ID'?idaho.count+' items across five collections':names.length+' directory '+(names.length===1?'entry':'entries')}"><path d="${d}" fill-rule="evenodd"/>${marker}<title>${e(title)}</title></a>`;
   }).join('');
   const lakes=JSON.parse(fs.readFileSync(cwd+'/data/map-lakes.geojson','utf8'));
   const lakePaths=lakes.features.map(f=>`<path class="map-lake" data-lake-name="${e(f.properties.name||'Unnamed lake')}" d="${rings(f).map(ring=>ring.map((p,i)=>{const [x,y]=xy(p);return (i?'L':'M')+x.toFixed(1)+','+y.toFixed(1);}).join('')+'Z').join('')}" fill-rule="evenodd"><title>${e(f.properties.name||'Lake')}</title></path>`).join('');
@@ -121,7 +127,8 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     const guides=studyGuidesByRegion.get(r.id)||[];
     const studyLinks=guides.map(g=>`<li><a href="../../studies/${e(g.slug)}/">${e(g.title)}</a></li>`).join('');
     const studies=studyLinks?`<section class="prose" aria-labelledby="regional-study-guides"><h2 id="regional-study-guides">${e(r.name)} study guides</h2><ul>${studyLinks}</ul></section>`:'';
-    write(`regions/${r.key}/index.html`,document(r.name+' — Indigenous peoples',`Explore directory connections with ${r.name}, with supporting sources.`,`<main id="main" class="wrap"><section class="page-hero"><div class="eyebrow">Places in the Atlas</div><h1>${e(r.name)}</h1><p>Follow the names into the directory. These regional connections are a starting point for learning.</p><a href="../../index.html#map">← Back to the interactive map</a> · <a href="../">All regions</a>${studies?' · <a href="#regional-study-guides">Study guides</a>':''}</section>${studies}<section class="region-page">${results(r,'../../')}</section></main>`,'../../'));
+    const regionPage=document(r.name+' — Indigenous peoples',`Explore directory connections with ${r.name}, with supporting sources.`,`<main id="main" class="wrap"><section class="page-hero"><div class="eyebrow">Places in the Atlas</div><h1>${e(r.name)}</h1><p>${r.id==='US-ID'?'Explore Directory profiles, Famous People, Treaties, Historical Maps and Study Guides connected to Idaho.':'Follow the names into the directory. These regional connections are a starting point for learning.'}</p><a href="../../index.html#map">← Back to the interactive map</a> · <a href="../">All regions</a>${studies?' · <a href="#regional-study-guides">Study guides</a>':''}</section>${studies}<section class="region-page">${results(r,'../../')}</section></main>`,'../../');
+    write(`regions/${r.key}/index.html`,r.id==='US-ID'?regionPage.replace('map.js"','map.js?v=idaho-1"').replace('styles.css?v=home-entry-patterns-4','styles.css?v=idaho-1'):regionPage);
   }
   write('regions/index.html',document('Explore by region','A text alternative to the interactive map, with states, provinces and countries.',`<main id="main" class="wrap"><section class="page-hero"><div class="eyebrow">A place to begin</div><h1>Explore by region</h1><p>${e(note)}</p><a href="../index.html#map">← Interactive map</a></section><div class="region-index">${groups.map(g=>`<section id="${e(norm(g))}"><h2>${e(g)}</h2><ul>${regions.filter(r=>r.group===g).map(r=>`<li><a href="${r.key}/">${e(r.name)}</a><span>${new Set(r.items.map(a=>a.profile.slug)).size} entries</span></li>`).join('')}</ul></section>`).join('')}</div><p class="map-credit">${credits} <a href="../data/map-provenance.json">Boundary provenance</a> · <a href="../data/region-associations.json">Regional evidence index</a>.</p></main>`,'../'));
   write('data/region-associations.json',JSON.stringify(index,null,2));
