@@ -1,5 +1,11 @@
 # Nations Atlas
 
+The permanent [public access and development standards](AGENTS.md) apply to new and existing material. Keep the content in the initial HTML and include each new content type in the public indexes, their tests and the relevant research review.
+
+The [Pages release process](R2-MEDIA.md) applies the shared accessibility transforms to tracked pages. It rebuilds the [Atlas index](https://indigenousnorthamerica.org/atlas-index/), [public JSON catalogue](https://indigenousnorthamerica.org/atlas-index/records.json) and [XML sitemap](https://indigenousnorthamerica.org/sitemap.xml). Each JSON record has a group, title and URL. Resolve relative URLs against the supplied base. Regional records also list linked pages or anchors in reading order. Reading Room citations use a stable hash of the publisher URL on a citing profile. Keep legacy numbered anchors intact.
+
+Run `node scripts/r2-package.mjs ../atlas-review` with a new directory, then `node scripts/r2-verify.mjs ../atlas-review`. This runs the publication checks used by GitHub Pages. For the browser regression suite, start `node scripts/r2-serve.mjs ../atlas-review 4381` and in another terminal run `node scripts/test-access-browser.mjs` with Playwright and Chromium installed. Alternatively set ATLAS_PLAYWRIGHT to the Playwright module file and ATLAS_BROWSER to a Chromium executable. The suite checks keyboard navigation, regional listings, source links and paging on desktop and mobile with JavaScript on and off.
+
 Static research directory for Indigenous North America. Every entry in the original list is preserved as a separate access point. Additional supported entries are labeled. Entry counts are not a count of distinct nations.
 
 The October 23, 2026 release contains 31 expanded profiles, 37 brief cited overviews, five reviewed source guides, and 403 source guides. Twenty-two collections contain at least 12 substantive inspected works, including twelve of the 27 A entries. This does **not** mean those collections are complete or community-reviewed. Current regional research prioritizes Texas, Minnesota, and Idaho. Ojibwe (original entry 265) now has a Minnesota-focused guide with 13 substantive works, eight supporting references, seven cited sections, and an explicit **Still unfinished** adequacy assessment. Research and community review remain ongoing work.

@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 const [dest,port='4381']=process.argv.slice(2);
 assert(dest,'Usage: node scripts/r2-serve.mjs OUTPUT_DIR [PORT]');
 const root=realpathSync(resolve(dest,'pages'));
-const types={'.json':'application/json','.geojson':'application/geo+json','.js':'text/javascript',
+const types={'.xml':'application/xml','.txt':'text/plain','.json':'application/json','.geojson':'application/geo+json','.js':'text/javascript',
   '.html':'text/html; charset=utf-8','.css':'text/css','.svg':'image/svg+xml','.webp':'image/webp',
   '.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webmanifest':'application/manifest+json'};
 createServer((req,res)=>{

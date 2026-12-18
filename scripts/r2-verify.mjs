@@ -1,6 +1,8 @@
 // Validate the actual Pages folder, including embedded data, CSS and offline backups.
 import assert from 'node:assert/strict';
 import { refreshNavigation } from '../site-navigation.mjs';
+import { enhance } from './public-access.mjs';
+import { accessibilityChecks } from './verify-public-access.mjs';
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -15,6 +17,7 @@ const info = load('summary'), items = load('items'), changes = load('changed');
 const moved = new Map(items.map(m => [m.name, m]));
 const urls = new Map(items.map(m => [m.url, m]));
 const seen = new Set(), files = new Set();
+const access = accessibilityChecks(pages);
 let bytes = 0, pictures = 0, refs = 0;
 assert.equal(moved.size, info.objects);
 assert.equal(urls.size, items.length);
@@ -35,9 +38,12 @@ function check(folder = '') {
     const file = join(pages, name);
     files.add(name);
     bytes += statSync(file).size;
+    const generated = name.startsWith('atlas-index/') || name==='sitemap.xml' || name==='robots.txt';
+    if (name.endsWith('.html')) access.check(name,readFileSync(file,'utf8'));
+    if (generated && info.local) continue;
     if (info.local) {
       const source = readFileSync(join(original, name));
-      const expected = name.endsWith('.html') ? Buffer.from(refreshNavigation(source.toString('utf8'), name)) : source;
+      const expected = name.endsWith('.html') ? Buffer.from(enhance(refreshNavigation(source.toString('utf8'), name),name)) : source;
       assert(readFileSync(file).equals(expected), name);
       continue;
     }
@@ -74,6 +80,7 @@ function check(folder = '') {
   }
 }
 check();
+access.finish();
 const cards = JSON.parse(readFileSync(join(pages, 'data/directory-card-designs.json'))).designs;
 for (const {image} of cards) if (image?.startsWith('assets/')) assert(files.has(image), image);
 assert.equal(files.size, info.files);

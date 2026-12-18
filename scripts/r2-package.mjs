@@ -1,6 +1,7 @@
 // Produce an isolated Pages artifact from the complete, recoverable dist/ tree.
 import assert from 'node:assert/strict';
 import { refreshNavigation } from '../site-navigation.mjs';
+import { enhance, inventory, origin as site } from './public-access.mjs';
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve, sep } from 'node:path';
@@ -83,6 +84,7 @@ function rewrite(name, source) {
   return updated;
 }
 
+const access = inventory();
 function walk(folder = '') {
   for (const entry of readdirSync(join(input, folder), {withFileTypes: true})) {
     const name = folder + entry.name;
@@ -95,7 +97,9 @@ function walk(folder = '') {
     mkdirSync(dirname(out), {recursive: true});
     if (name.endsWith('.html') || (!local && /\.(json|js|css|svg|webmanifest)$/.test(name))) {
       const source = text(name);
-      const content = rewrite(name, name.endsWith('.html') ? refreshNavigation(source, name) : source);
+      const html = name.endsWith('.html');
+      const content = rewrite(name, html ? enhance(refreshNavigation(source, name), name) : source);
+      if (html) access.collect(name, content);
       writeFileSync(out, content);
       after += Buffer.byteLength(content);
     } else {
@@ -106,6 +110,15 @@ function walk(folder = '') {
   }
 }
 walk();
+const generated = access.finish(JSON.parse(text('data/sources.json')));
+if (!existsSync(join(input,'robots.txt'))) generated.set('robots.txt', 'Sitemap: '+site+'/sitemap.xml\n');
+for (const [name,content] of generated) {
+  const target = join(pages,name);
+  mkdirSync(dirname(target), {recursive:true});
+  writeFileSync(target,content,{flag:'wx'});
+  files++;
+  after += Buffer.byteLength(content);
+}
 const items = [...moved.values()];
 const summary = {origin, local, before, after, headroom: 1_000_000_000 - after, saved: before - after,
   files, objects: items.length, mediaBytes: items.reduce((n,x) => n+x.bytes, 0),
