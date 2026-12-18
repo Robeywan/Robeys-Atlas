@@ -55,7 +55,8 @@ function validatePortrait(person, dist) {
   const image = person.image;
   const preview = person.sourcePreview;
   if (preview && (image || !preview.publisher || !https(preview.url) || !https(preview.src) ||
-      !preview.alt || !preview.caption || !['Open Graph','Open Graph (publisher thumbnail)','oEmbed'].includes(preview.format) ||
+      !preview.alt || !preview.caption ||
+      !['Open Graph','Open Graph (publisher thumbnail)','oEmbed','Publisher thumbnail','Publisher portrait','Twitter Card'].includes(preview.format) ||
       ![preview.width,preview.height].every(size => Number.isSafeInteger(size) && size > 0)))
     throw Error('Invalid source preview for ' + person.slug);
   if (!image) return;
@@ -157,7 +158,9 @@ function sourceCard(preview) {
   const link = (preview.video ? 'Watch on YouTube · ' : 'View at ') + esc(preview.publisher);
   return '<figure class="person-picture" id="picture"><a href="' + url + '" tabindex="-1">' +
     '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(preview.src) +
-    '" width="' + preview.width + '" height="' + preview.height + '" alt="' + esc(preview.alt) +
+    '" width="' + preview.width + '" height="' + preview.height + '"' +
+    (preview.width < 150 ? ' style="max-width:' + preview.width + 'px;margin-inline:auto"' : '') +
+    ' alt="' + esc(preview.alt) +
     '" onerror="this.parentElement.hidden=true"></a>' +
     '<figcaption><strong>' + esc(preview.caption) + '</strong>' +
     (preview.credit ? esc(preview.credit) + ' · ' : '') +
