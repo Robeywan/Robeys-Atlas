@@ -35,3 +35,27 @@
   .famous-people-page .person-picture img{max-height:360px}
 }
 @media print{.famous-people-page .people-pages,.famous-people-page .people-filters{display:none}}
+.famous-people-page .people-search{margin:0 0 1.35rem;padding:1rem 1.25rem 1.2rem;border:1px solid #bc9559;border-top:4px solid #b5813c;border-radius:12px 3px;background:linear-gradient(120deg,#fff6df,#eddbb9)}
+.people-search label{display:block;margin:0 0 .55rem;font:600 1.35rem/1.3 var(--serif);color:#214c43}
+.people-search-row{display:flex;align-items:center;gap:.7rem;background:#fffcf4;border:1px solid #927e5e;border-radius:7px;padding:.35rem .4rem .35rem .95rem;color:#285b4e}
+.people-search-row svg{flex:none}
+.people-search-row input{flex:1;min-width:0;width:100%;margin:0;padding:.65rem 0;background:transparent;border:0;box-shadow:none;color:#233f37;font:1.1rem/1.45 var(--sans)}
+.people-search-row input::placeholder{color:#53685f;opacity:1}
+.people-search-row button{min-height:46px;margin:0;padding:.6rem 1.2rem;color:#fff5dc;background:#285b4e;border:1px solid #173f36;border-radius:5px;font:600 1rem/1.35 var(--sans);cursor:pointer}
+.people-search-row button:hover{background:#174438}
+.people-search-row [type=reset]{padding-inline:.5rem;background:transparent;color:#244e44;border:0;text-decoration:underline;text-underline-offset:3px}
+.people-search-row [type=reset]:hover{background:#e0ede4}
+.people-search-row input::-webkit-search-cancel-button{display:none}
+.famous-people-page .people-search [hidden],.famous-people-page .people-pages[hidden]{display:none}
+@media(max-width:37rem){
+  .famous-people-page .people-search{padding:.8rem}
+  .people-search-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.35rem;padding:.45rem}
+  .people-search-row input{grid-column:2/-1;font-size:1rem}
+  .people-search-row [type=reset]{grid-column:1/3;grid-row:2}
+  .people-search-row [type=submit]{grid-column:1/-1;grid-row:2}
+  .people-search-row [type=reset]:not([hidden])+button{grid-column:3}
+  .famous-people-page .guide-row :is(p,.guide-links){margin-left:-92px}
+  .famous-people-page .guide-row.person-without-picture :is(p,.guide-links){margin-left:0}
+  .famous-people-page .guide-row.person-without-picture h2{min-height:0}
+}
+@media print{.famous-people-page .people-search{display:none}}

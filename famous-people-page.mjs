@@ -53,6 +53,11 @@ function connectDirectory(people, dist, profiles) {
 
 function validatePortrait(person, dist) {
   const image = person.image;
+  const preview = person.sourcePreview;
+  if (preview && (image || !preview.publisher || !https(preview.url) || !https(preview.src) ||
+      !preview.alt || !preview.caption || !['Open Graph','Open Graph (publisher thumbnail)','oEmbed'].includes(preview.format) ||
+      ![preview.width,preview.height].every(size => Number.isSafeInteger(size) && size > 0)))
+    throw Error('Invalid source preview for ' + person.slug);
   if (!image) return;
   if (!image.alt || !image.caption || !image.credit || !image.license || !https(image.source) || !https(image.rights))
     throw Error('Missing source or reuse terms for ' + person.slug);
@@ -69,7 +74,7 @@ function documentHead(document, name, summary, content, route, schema, previous,
   const head = '<link rel="canonical" href="' + absolute(route) + '">' +
     '<meta property="og:url" content="' + absolute(route) + '">' +
     '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=1">' +
-    '<link rel="stylesheet" href="' + base + 'assets/famous-people.css?v=2">' +
+    '<link rel="stylesheet" href="' + base + 'assets/famous-people.css?v=' + (schema['@type']==='CollectionPage' ? '3' : '2') + '">' +
     '<link rel="alternate" type="application/json" title="Famous People data" href="' + base + root + 'people.json">' +
     (previous ? '<link rel="prev" href="' + absolute(previous) + '">' : '') +
     (next ? '<link rel="next" href="' + absolute(next) + '">' : '') +
@@ -86,7 +91,7 @@ function listing(person, base) {
     '<div><h2><a href="' + url + '">' + esc(person.name) + '</a></h2>' +
     '<p class="person-community">' + esc(person.community) + ' · ' + esc(person.field) + '</p>' +
     '<p>' + esc(person.summary) + '</p><div class="guide-links"><a href="' + url + '">Read guide <span aria-hidden="true">→</span></a>' +
-    (image ? '<a href="' + url + '#picture">Picture &amp; credit</a>' : '') +
+    (image || person.sourcePreview ? '<a href="' + url + '#picture">Picture &amp; credit</a>' : '') +
     '<a href="' + url + '#sources">Sources</a></div></div></article>';
 }
 
@@ -98,19 +103,27 @@ function browse(document, people, group, page, totals) {
   const current = people.slice(start,start + pageSize);
   const previous = page === 1 ? undefined : routeFor(group.id,page - 1);
   const next = page === pages ? undefined : routeFor(group.id,page + 1);
-  const filters = groups.map(g => '<a href="' + base + routeFor(g.id) + '"' +
+  const filters = groups.map(g => '<a data-group="' + g.id + '" href="' + base + routeFor(g.id) + '"' +
     (g.id === group.id ? ' aria-current="page"' : '') + '>' + g.label + ' (' + totals[g.id] + ')</a>').join('');
   const navigation = '<nav class="people-pages" aria-label="Profile pages">' +
     (previous ? '<a rel="prev" href="' + base + previous + '">Previous</a>' : '') +
     '<span>Page ' + page + ' of ' + pages + '</span>' +
     (next ? '<a rel="next" href="' + base + next + '">Next</a>' : '') + '</nav>';
   const about = 'Short study guides on Indigenous leaders, artists, athletes, writers and knowledge keepers across North America.';
+  const search = '<form role="search" class="people-search" hidden action="' + base + routeFor(group.id) +
+    '" data-index="' + base + root + 'search.json" data-page-size="' + pageSize + '">' +
+    '<label for="people-query">Search Famous People</label><div class="people-search-row">' +
+    '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">' +
+    '<circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg>' +
+    '<input id="people-query" name="q" type="search" placeholder="Name, community, or field" autocomplete="off" maxlength="120" aria-controls="people-results">' +
+    '<button type="reset" hidden>Clear</button><button type="submit">Search</button></div></form>' +
+    '<script defer src="' + base + 'assets/famous-people-search.js"></script>';
   const content = '<main id="main" class="wrap study-guides-page famous-people-page">' +
     '<section class="page-hero"><h1>' + title + '</h1><p>' + about + '</p></section>' +
-    '<section class="prose guide-library" aria-label="People to study"><div class="people-controls">' +
+    '<section class="prose guide-library" aria-label="People to study">' + search + '<div class="people-controls">' +
     '<nav class="people-filters" aria-label="Profile collections">' + filters + '</nav>' +
-    '<p class="people-count">Showing ' + (start + 1) + '–' + (start + current.length) + ' of ' + people.length + '</p></div>' +
-    '<div class="study-guide-entries">' + current.map(person => listing(person,base)).join('') + '</div>' +
+    '<p class="people-count" role="status" aria-atomic="true">Showing ' + (start + 1) + '–' + (start + current.length) + ' of ' + people.length + '</p></div>' +
+    '<div class="study-guide-entries" id="people-results">' + current.map(person => listing(person,base)).join('') + '</div>' +
     navigation + '</section></main>';
   const schema = {'@context':'https://schema.org','@type':'CollectionPage',name:title,url:absolute(route),inLanguage:'en',
     mainEntity:{'@type':'ItemList',numberOfItems:current.length,
@@ -136,6 +149,21 @@ export function profilePeopleSection(people) {
       '<span aria-hidden="true">↗</span></a>').join('') + '</div></section>';
 }
 
+// Keep publisher thumbnails on their own servers, only on the individual guide.
+// A plain source link remains usable if a preview goes offline.
+function sourceCard(preview) {
+  if (!preview) return '';
+  const url = esc(preview.url);
+  const link = (preview.video ? 'Watch on YouTube · ' : 'View at ') + esc(preview.publisher);
+  return '<figure class="person-picture" id="picture"><a href="' + url + '" tabindex="-1">' +
+    '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(preview.src) +
+    '" width="' + preview.width + '" height="' + preview.height + '" alt="' + esc(preview.alt) +
+    '" onerror="this.parentElement.hidden=true"></a>' +
+    '<figcaption><strong>' + esc(preview.caption) + '</strong>' +
+    (preview.credit ? esc(preview.credit) + ' · ' : '') +
+    '<a href="' + url + '">' + link + '</a></figcaption></figure>';
+}
+
 function guide(document, person) {
   const route = personRoute(person);
   const base = '../../';
@@ -144,19 +172,19 @@ function guide(document, person) {
   const paragraphs = read.map((item,i) => '<p>' + esc(item.text) + ' <sup><a href="#source-' + (i+1) + '" aria-label="Source ' + (i+1) + '">[' + (i+1) + ']</a></sup></p>').join('');
   const references = read.map((item,i) => '<li id="source-' + (i+1) + '"><a href="' + esc(item.url) + '">' + esc(item.title) + '</a></li>').join('');
   const portraitSource = person.portraitSource;
-  const portraitLink = portraitSource && portraitSource.url !== photo?.source
+  const portraitLink = portraitSource && portraitSource.url !== photo?.source && portraitSource.url !== person.sourcePreview?.url
     ? '<p class="person-portrait-source"><a href="' + esc(portraitSource.url) +
       '">View a portrait at ' + esc(portraitSource.publisher) + '</a></p>'
     : '';
   const image = photo ? '<figure id="picture" class="person-picture"><a href="' + base + photo.full.path + '" aria-label="Open the image of ' + esc(person.name) + '"><img src="' +
     base + photo.full.path + '" width="' + photo.full.width + '" height="' + photo.full.height + '" alt="' + esc(photo.alt) + '" decoding="async"></a>' +
     '<figcaption><strong>' + esc(photo.caption) + '</strong>' + esc(photo.credit) + ' · <a href="' + esc(photo.source) + '">Image record</a> · <a href="' +
-    esc(photo.rights) + '">' + esc(photo.license) + '</a> · Resized for the web.</figcaption></figure>' : '';
+    esc(photo.rights) + '">' + esc(photo.license) + '</a> · Resized for the web.</figcaption></figure>' : sourceCard(person.sourcePreview);
   const content = '<main id="main" class="wrap study-guides-page famous-people-page">' +
     '<div class="breadcrumb"><a href="' + base + root + '">' + title + '</a><span>/</span><span>' + esc(person.name) + '</span></div>' +
     '<section class="page-hero"><h1>' + esc(person.name) + '</h1><p class="person-facts">' + esc([person.community,person.field,person.dates].filter(Boolean).join(' · ')) +
     '</p><p><a href="#directory-profiles">See the Directory profiles</a></p></section>' +
-    '<article class="prose guide-library"><div class="people-guide-body' + (photo ? '' : ' person-without-picture') + '">' +
+    '<article class="prose guide-library"><div class="people-guide-body' + (image ? '' : ' person-without-picture') + '">' +
     '<div><h2>Life and Work</h2>' + paragraphs + portraitLink + '</div>' + image + '</div>' +
     directorySection(person, base) +
     (person.question ? '<section class="people-study-question"><h2>Study Question</h2><p>' + esc(person.question) + '</p></section>' : '') +
@@ -187,6 +215,11 @@ export function buildFamousPeople({collection,document,write}) {
       write(routeFor(group.id,page)+'index.html',browse(document,list,group,page,totals));
   }
   for (const person of sorted) write(personRoute(person)+'index.html',guide(document,person));
+  write(root+'search.json',JSON.stringify(sorted.map(p => ({
+    slug:p.slug, name:p.name, group:p.group, community:p.community, field:p.field, summary:p.summary,
+    nations:p.directoryProfiles.map(n => n.name),
+    thumbnail:p.image?.thumbnail, preview:p.sourcePreview ? true : undefined
+  })))+'\n');
   write(root+'people.json',JSON.stringify({collection:absolute(root),inLanguage:'en',pageSize,
     people:sorted.map(p=>({...p,nation:p.directory[0],url:absolute(personRoute(p))}))},null,2)+'\n');
 }
