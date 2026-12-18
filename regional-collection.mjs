@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-export function regionalCollection({region, cwd, famousPeople, treatyCollection, studyGuides, e}, {mapReadings, otherReadings, profileMaps, priority=()=>0}) {
+export function regionalCollection({region, cwd, famousPeople, treatyCollection, studyGuides, e}, {mapReadings, otherReadings, profileMaps, priority=()=>0, connection=names=>'Through '+names.join(' · ')}) {
   const {id:regionId, name, key} = region;
   const filter = name.toLowerCase();
   const profiles = new Map(region.items.map(({profile}) => [profile.slug, profile]));
@@ -10,7 +10,6 @@ export function regionalCollection({region, cwd, famousPeople, treatyCollection,
     ['Historical Maps', maps], ['Study Guides', studies]
   ]);
   const via = slugs => slugs.filter(slug => profiles.has(slug)).map(slug => profiles.get(slug).name);
-  const connection = names => 'Through ' + names.join(' · ');
 
   for (const item of region.items) {
     const record = treatyCollection.records.has(item.profile.slug);
@@ -47,7 +46,7 @@ export function regionalCollection({region, cwd, famousPeople, treatyCollection,
   for (const [slug, image, title, note, route='nations/'] of profileMaps) {
     const section = profiles.get(slug)?.sections.findIndex(s=>s.imageIds?.includes(image));
     if (!(section >= 0)) throw Error('Missing map '+image);
-    maps[route==='treaties/records/' ? 'unshift' : 'push']({href:route+slug+'/#section-'+(section+1),title,note});
+    maps[regionId==='US-ID' && route==='treaties/records/' ? 'unshift' : 'push']({href:route+slug+'/#section-'+(section+1),title,note});
   }
 
   for (const guide of studyGuides) {
