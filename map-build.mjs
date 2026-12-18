@@ -1,3 +1,4 @@
+import {utahCollection} from './utah-collection.mjs';
 import {arizonaCollection} from './arizona-collection.mjs';
 import {newMexicoCollection} from './new-mexico-collection.mjs';
 import {coloradoCollection} from './colorado-collection.mjs';
@@ -90,7 +91,7 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
   function directoryLink(region,base) {
     return `<a class="map-directory-link" href="${base}index.html?region=${encodeURIComponent(region.name)}#directory">View ${e(region.name)} directory cards →</a>`;
   }
-  const collections=new Map([['US-ID',idahoCollection],['US-MT',montanaCollection],['US-WY',wyomingCollection],['US-CO',coloradoCollection],['US-NM',newMexicoCollection],['US-AZ',arizonaCollection]].map(([id,build])=>
+  const collections=new Map([['US-ID',idahoCollection],['US-MT',montanaCollection],['US-WY',wyomingCollection],['US-CO',coloradoCollection],['US-NM',newMexicoCollection],['US-AZ',arizonaCollection],['US-UT',utahCollection]].map(([id,build])=>
     [id,build({region:byId.get(id),cwd,famousPeople,treatyCollection,studyGuides,e})]));
   function results(r,base=''){
     const profileRow=(a,group,record)=>`<li>${resultLink(r,a.profile,base,record)}<span class="map-association">${group?`<strong>${group}</strong> · `:''}${[...new Set(a.connections.map(c=>label(c.associationType)))].map(e).join(' · ')}</span><details class="map-evidence"><summary>Connection &amp; source</summary>${a.connections.map(evidence).join('')}</details></li>`;
@@ -133,8 +134,8 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     const guides=studyGuidesByRegion.get(r.id)||[];
     const studyLinks=guides.map(g=>`<li><a href="../../studies/${e(g.slug)}/">${e(g.title)}</a></li>`).join('');
     const studies=studyLinks?`<section class="prose" aria-labelledby="regional-study-guides"><h2 id="regional-study-guides">${e(r.name)} study guides</h2><ul>${studyLinks}</ul></section>`:'';
-    const regionPage=document(r.name+' — Indigenous peoples',`Explore directory connections with ${r.name}, with supporting sources.`,`<main id="main" class="wrap"><section class="page-hero"><div class="eyebrow">Places in the Atlas</div><h1>${e(r.name)}</h1><p>${collections.has(r.id)?'Explore Directory profiles, Famous People, Treaties, Historical Maps and Study Guides connected to '+e(r.name)+'.':'Follow the names into the directory. These regional connections are a starting point for learning.'}</p><a href="../../index.html${['US-MT','US-WY','US-CO','US-NM','US-AZ'].includes(r.id)?'?place='+r.id:''}#map">← Back to the interactive map</a> · <a href="../">All regions</a>${studies?' · <a href="#regional-study-guides">Study guides</a>':''}</section>${studies}<section class="region-page">${results(r,'../../')}</section></main>`,'../../');
-    write(`regions/${r.key}/index.html`,collections.has(r.id)?regionPage.replace('map.js"','map.js?v=arizona-1"').replace('styles.css?v=home-entry-patterns-4','styles.css?v=arizona-1'):regionPage);
+    const regionPage=document(r.name+' — Indigenous peoples',`Explore directory connections with ${r.name}, with supporting sources.`,`<main id="main" class="wrap"><section class="page-hero"><div class="eyebrow">Places in the Atlas</div><h1>${e(r.name)}</h1><p>${collections.has(r.id)?'Explore Directory profiles, Famous People, Treaties, Historical Maps and Study Guides connected to '+e(r.name)+'.':'Follow the names into the directory. These regional connections are a starting point for learning.'}</p><a href="../../index.html${['US-MT','US-WY','US-CO','US-NM','US-AZ','US-UT'].includes(r.id)?'?place='+r.id:''}#map">← Back to the interactive map</a> · <a href="../">All regions</a>${studies?' · <a href="#regional-study-guides">Study guides</a>':''}</section>${studies}<section class="region-page">${results(r,'../../')}</section></main>`,'../../');
+    write(`regions/${r.key}/index.html`,collections.has(r.id)?regionPage.replace('map.js"','map.js?v=utah-1"').replace('styles.css?v=home-entry-patterns-4','styles.css?v=utah-1'):regionPage);
   }
   write('regions/index.html',document('Explore by region','A text alternative to the interactive map, with states, provinces and countries.',`<main id="main" class="wrap"><section class="page-hero"><div class="eyebrow">A place to begin</div><h1>Explore by region</h1><p>${e(note)}</p><a href="../index.html#map">← Interactive map</a></section><div class="region-index">${groups.map(g=>`<section id="${e(norm(g))}"><h2>${e(g)}</h2><ul>${regions.filter(r=>r.group===g).map(r=>`<li><a href="${r.key}/">${e(r.name)}</a><span>${new Set(r.items.map(a=>a.profile.slug)).size} entries</span></li>`).join('')}</ul></section>`).join('')}</div><p class="map-credit">${credits} <a href="../data/map-provenance.json">Boundary provenance</a> · <a href="../data/region-associations.json">Regional evidence index</a>.</p></main>`,'../'));
   write('data/region-associations.json',JSON.stringify(index,null,2));
