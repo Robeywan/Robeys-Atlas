@@ -2,7 +2,7 @@ import fs from 'node:fs';
 
 export function regionalCollection({region, cwd, famousPeople, treatyCollection, studyGuides, e}, {mapReadings, otherReadings, otherPeople=new Map(), profileMaps, priority=()=>0, connection=names=>'Through '+names.join(' · ')}) {
   const {id:regionId, name, key} = region;
-  const filter = name.toLowerCase();
+  const filter = name.toLowerCase().replaceAll(' ', '-');
   const profiles = new Map(region.items.map(({profile}) => [profile.slug, profile]));
   const directory = [], people = [], treaties = [], maps = [], studies = [];
   const groups = new Map([

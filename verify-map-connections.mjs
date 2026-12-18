@@ -74,7 +74,8 @@ if (process.argv.includes('--fixtures-only')) {
       assert.equal(html.includes('data-montana-filter'),region.id==='US-MT','Montana filter is local');
       assert.equal(html.includes('data-wyoming-filter'),region.id==='US-WY','Wyoming filter is local');
       assert.equal(html.includes('data-colorado-filter'),region.id==='US-CO','Colorado filter is local');
-      if (!['US-ID','US-MT','US-WY','US-CO'].includes(region.id)) continue;
+      assert.equal(html.includes('data-new-mexico-filter'),region.id==='US-NM','New Mexico filter is local');
+      if (!['US-ID','US-MT','US-WY','US-CO','US-NM'].includes(region.id)) continue;
       const list = html.match(/<ul class="map-nations">([\s\S]*?)<\/ul>/)[1];
       const destinations = [...list.matchAll(/<li[^>]*><a href="([^"]+)"/g)].map(m=>m[1]);
       assert.equal(new Set(destinations).size,destinations.length,'Unique regional destinations');
@@ -82,7 +83,7 @@ if (process.argv.includes('--fixtures-only')) {
       for (const [name,path] of Object.entries({'Directory':'nations/','Famous People':'famous-people/','Treaties':'treaties/','Historical Maps':'historical-maps/','Study Guides':'studies/'})) {
         const links = list.split('</li>').filter(li=>li.includes('<strong>'+name+'</strong>'));
         assert(links.length && html.includes('>'+name+' ('+links.length+')</option>'),region.name+' collection count for '+name);
-        for(const link of links) assert(link.includes('href="'+base+path) || (name==='Historical Maps' && /treaties\/records\/fort-hall-[^"]+\/#section-\d+/.test(link) || name==='Historical Maps' && ['US-MT','US-WY','US-CO'].includes(region.id) && /nations\/[^"]+\/#section-\d+/.test(link)), region.name+' link for '+name);
+        for(const link of links) assert(link.includes('href="'+base+path) || (name==='Historical Maps' && /treaties\/records\/fort-hall-[^"]+\/#section-\d+/.test(link) || name==='Historical Maps' && ['US-MT','US-WY','US-CO','US-NM'].includes(region.id) && /nations\/[^"]+\/#section-\d+/.test(link)), region.name+' link for '+name);
       }
     }
     if (index.directoryRegionIds?.includes(region.id)) {
