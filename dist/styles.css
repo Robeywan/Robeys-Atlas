@@ -201,8 +201,8 @@ p:has(> a[download][href$="data/owner-map-links.json"]) { display:none !importan
   }
 }
 
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter):not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .8rem;margin:.65rem 0;font-weight:700}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter) select{min-height:44px;max-width:100%;padding:.45rem .7rem;border:1px solid var(--line);border-radius:5px;color:inherit;background:#fffcf4;font:inherit;font-weight:400}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter)~.map-nations>li>a{font-size:1.18rem;overflow-wrap:anywhere}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter)~.map-nations .map-association{font-size:.8rem;line-height:1.4}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter)~.map-nations .map-association strong{color:var(--rust)}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter):not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .8rem;margin:.65rem 0;font-weight:700}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter) select{min-height:44px;max-width:100%;padding:.45rem .7rem;border:1px solid var(--line);border-radius:5px;color:inherit;background:#fffcf4;font:inherit;font-weight:400}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter)~.map-nations>li>a{font-size:1.18rem;overflow-wrap:anywhere}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter)~.map-nations .map-association{font-size:.8rem;line-height:1.4}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter)~.map-nations .map-association strong{color:var(--rust)}
