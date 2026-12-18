@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-export function regionalCollection({region, cwd, famousPeople, treatyCollection, studyGuides, e}, {mapReadings, otherReadings, profileMaps, priority=()=>0, connection=names=>'Through '+names.join(' · ')}) {
+export function regionalCollection({region, cwd, famousPeople, treatyCollection, studyGuides, e}, {mapReadings, otherReadings, otherPeople=new Map(), profileMaps, priority=()=>0, connection=names=>'Through '+names.join(' · ')}) {
   const {id:regionId, name, key} = region;
   const filter = name.toLowerCase();
   const profiles = new Map(region.items.map(({profile}) => [profile.slug, profile]));
@@ -17,7 +17,7 @@ export function regionalCollection({region, cwd, famousPeople, treatyCollection,
   }
   for (const person of famousPeople.people) {
     const related = via(person.directory);
-    if (related.length) people.push({href:'famous-people/'+person.slug+'/', title:person.name, rank:priority(person,related), note:connection(related)});
+    if (related.length || otherPeople.has(person.slug)) people.push({href:'famous-people/'+person.slug+'/', title:person.name, rank:priority(person,related), note:otherPeople.get(person.slug) || connection(related)});
   }
   for (const guide of treatyCollection.guides) {
     const {parties=[], communities=[]} = guide.directoryProfiles || {};
