@@ -1,0 +1,50 @@
+{
+  "root": "dist",
+  "redirect": false,
+  "atlasPackage": true,
+  "probes": [
+    {
+      "file": "timeline/treaties/nez-perce-1863/index.html",
+      "selector": "button[data-mode=compare]",
+      "key": "Enter",
+      "expect": ".tc-range",
+      "name": "Compare outlines"
+    }
+  ],
+  "paths": [
+    "timeline/index.html",
+    "timeline/treaties/nez-perce-1863/index.html",
+    "timeline/nations/nez-perce-nimiipuu/index.html",
+    "timeline/places/wallowa-valley/index.html",
+    "timeline/events/nez-amsaaxpa-purchase/index.html",
+    "timeline/treaties/index.html",
+    "timeline/routes/index.html",
+    "timeline/data/index.html",
+    "nations/nez-perce-nimiipuu/index.html",
+    "treaties/nez-perce-1863/index.html",
+    "treaties/records/1807-treaty-of-detroit/index.html",
+    "treaties/index.html",
+    "treaties/page/2/index.html",
+    "treaties/records/index.html",
+    "treaties/records/page/2/index.html",
+    "famous-people/index.html",
+    "famous-people/page/2/index.html",
+    "famous-people/women/index.html",
+    "famous-people/aaja-chemnitz/index.html",
+    "study-guides/index.html",
+    "studies/abenaki-complete-study/index.html",
+    "regions/us-id/index.html",
+    "historical-maps/index.html",
+    "language-map/index.html",
+    "reading-leads/index.html",
+    "sources/index.html",
+    "install/index.html",
+    "contact/index.html",
+    "about/index.html",
+    "atlas-index/index.html",
+    "atlas-index/regions/index.html",
+    "atlas-index/sources/940/index.html",
+    "offline.html",
+    "nations/apache/index.html"
+  ]
+}

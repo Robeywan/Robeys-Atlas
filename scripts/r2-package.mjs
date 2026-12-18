@@ -1,5 +1,7 @@
 // Produce an isolated Pages artifact from the complete, recoverable dist/ tree.
 import assert from 'node:assert/strict';
+import { treatyCatalog } from './treaty-search.mjs';
+import { generateTimeline } from '../timeline/build.mjs';
 import { refreshNavigation } from '../site-navigation.mjs';
 import { enhance, inventory, origin as site } from './public-access.mjs';
 import { createHash } from 'node:crypto';
@@ -59,8 +61,8 @@ function rewrite(name, source) {
   }
   if (name === 'sw.js') {
     // Refresh the installed shell without invalidating saved pages or saved entries.
-    assert(source.includes("'shell-v3'"));
-    return source.replace("'shell-v3'", "'shell-v3-r2'");
+    assert(source.includes("'shell-v4'"));
+    return source.replace("'shell-v4'", "'shell-v4-r2'");
   }
   if (!source.includes('profile-visuals/')) return source;
   const hits = new Set();
@@ -85,9 +87,12 @@ function rewrite(name, source) {
 }
 
 const access = inventory();
+const timeline = generateTimeline();
 function walk(folder = '') {
   for (const entry of readdirSync(join(input, folder), {withFileTypes: true})) {
     const name = folder + entry.name;
+    if(name==='treaties/search.json')continue;
+    if(name==='timeline' && entry.isDirectory())continue; // Rebuilt from current records below.
     if (entry.isDirectory()) { walk(name + '/'); continue; }
     assert(entry.isFile(), 'Unexpected entry ' + name);
     const src = join(input, name), out = join(pages, name);
@@ -98,7 +103,7 @@ function walk(folder = '') {
     if (name.endsWith('.html') || (!local && /\.(json|js|css|svg|webmanifest)$/.test(name))) {
       const source = text(name);
       const html = name.endsWith('.html');
-      const content = rewrite(name, html ? enhance(refreshNavigation(source, name), name) : source);
+      const content = rewrite(name, html ? enhance(timeline.connect(refreshNavigation(source, name), name), name) : source);
       if (html) access.collect(name, content);
       writeFileSync(out, content);
       after += Buffer.byteLength(content);
@@ -110,7 +115,17 @@ function walk(folder = '') {
   }
 }
 walk();
+for (const [name,raw] of timeline.files) {
+  const html = name.endsWith('.html');
+  const content = html ? enhance(raw,name) : raw;
+  if (html) access.collect(name,content);
+  mkdirSync(dirname(join(pages,name)),{recursive:true});
+  writeFileSync(join(pages,name),content,{flag:'wx'});
+  after += Buffer.byteLength(content);
+  files++;
+}
 const generated = access.finish(JSON.parse(text('data/sources.json')));
+generated.set('treaties/search.json',treatyCatalog(text('treaties/guides.json')));
 if (!existsSync(join(input,'robots.txt'))) generated.set('robots.txt', 'Sitemap: '+site+'/sitemap.xml\n');
 for (const [name,content] of generated) {
   const target = join(pages,name);

@@ -1,0 +1,208 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import * as history from './history.mjs';
+import * as nez from './nez.mjs';
+import * as flight from './flight.mjs';
+import * as adhesions from './adhesions.mjs';
+
+const load=path=>JSON.parse(fs.readFileSync(new URL('../'+path,import.meta.url),'utf8'));
+const guides=load('data/treaty-guides.json'), references=load('data/treaty-profile-links.json');
+const profiles=new Map(load('dist/data/profiles.json').map(p=>[p.slug,p.name]));
+const visuals=load('data/treaty-visuals.json');
+const scans=new Map(visuals.images.filter(x=>x.kind==='Treaty scan'&&x.asset?.startsWith('assets/treaty-visuals/')).map(x=>[x.id,x]));
+const series='peace-and-friendship-1760-61', rideau='ca-upper-canada-27';
+const month='January February March April May June July August September October November December'.split(' ');
+const pad=n=>String(n).padStart(2,'0');
+const iso=(y,m,d)=>y+'-'+pad(month.indexOf(m)+1)+(d?'-'+pad(d):'');
+const review='2026-12-18';
+const uniq=a=>[...new Set(a)];
+const key=s=>s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+const isoDay=/^([A-Z][a-z]+) (\d+), (\d{4})$/;
+function parseDate(s) {
+  s=s.split(' · ')[0].replace(/^Effective /,'');
+  if(s==='Signed 2006')return {date:'2006'};
+  let m=s.match(isoDay);
+  if(m) return {date:iso(m[3],m[1],m[2])};
+  if(/^\d{4}$/.test(s))return {date:s};
+  if((m=s.match(/^(\d{4})–(\d{4})$/)))return {date:m[1],end:m[2]};
+  if((m=s.match(/^([A-Z][a-z]+)(?:–([A-Z][a-z]+))? (\d{4})$/)))return {date:iso(m[3],m[1]),...(m[2]?{end:iso(m[3],m[2])}:{})};
+  if(s==='April 19–23, 1848')return {date:'1848-04-19',end:'1848-04-23'};
+  if(s==='Traditionally dated to 1613')return {date:null,dateNote:s};
+
+  if(s==='1819 and 1822')return {date:'1822'};
+  if(s==='July 1, 1855 and January 25, 1856')return {date:'1855-07-01'};
+  throw Error('Review date precision for '+s);
+}
+function jurisdiction(g){
+  if(g.slug.startsWith('ca-')||/^numbered-/.test(g.slug))return 'Canada and predecessor jurisdictions';
+  if(g.slug.startsWith('us-'))return 'United States and predecessor jurisdictions';
+  if(g.slug.startsWith('vc-'))return 'Saint Vincent';
+  if(g.slug.startsWith('mx-'))return 'Mexico';
+  if(g.slug.startsWith('pa-'))return 'Panama';
+  if(/nez-perce/.test(g.slug))return 'United States and Nimiipuu treaty relations';
+  return g.region;
+}
+function placeReference(region,places){
+  if(!region||region==='United States and Indigenous homelands')return [];
+  const existing=history.regionalNames[region];
+  if(existing)return [existing];
+  const id='region-'+key(region);
+  places[id]??={name:region,region,accuracy:'Regional context from the cited guide. No point or boundary has been inferred.'};
+  return [id];
+}
+function publicSource(s,g){
+  const parts=s.title.split(' · ');
+  return {title:s.title,url:s.url,publisher:parts.length>1?parts[0]:'Atlas treaty source',detail:g.catalogueId||g.name};
+}
+function dateOrder(a,b){
+  if(!a.date||!b.date)return Number(!a.date)-Number(!b.date);
+  if(a.date.slice(0,7)===b.date.slice(0,7)&&a.stage&&b.stage&&(a.date.length===7||b.date.length===7))return 0;
+  return a.date<b.date?-1:a.date>b.date?1:0;
+}
+export function compile(overrides={}) {
+  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources};
+  const places=structuredClone({...history.places,...flight.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
+  for(const p of Object.values(places))if(Number.isFinite(p.lon)&&!p.date)Object.assign(p,{
+    date:p.source==='census'?'2024':review,method:p.source==='census'?'Rounded Gazetteer reference point':'Atlas archipelago label point',
+    attribution:sources[p.source].publisher,reuse:'Public domain'});
+  const markers=new Map(load('data/map-regions.geojson').features.map(f=>[f.id,f.properties]));
+  const special=structuredClone([...nez.events,...flight.events,...history.extra]);
+  const main=new Map(special.map(e=>[e.id,e]));
+  const addGuide=(slug,id)=>{(guideLinks[slug]??=[]).push(id)};
+  // Keep distinct records sharing a date. Only verified duplicate transcriptions are aliases.
+  for(const g of guides){
+    const id=g.slug,target=history.aliases[id]||id;
+    addGuide('treaties/'+id,target);
+    for(const x of g.records)addGuide('treaties/records/'+x,target);
+    if(id!==target)continue;
+    const refs=references[id]||{};
+    const links={};
+    for(const [field,role] of [['context','Related historical context'],['communities','Connected community'],['parties','People or nation identified in the guide']]){
+      for(const p of refs[field]||[])links[p]=role;
+    }
+    const ids=g.sources.map((s,i)=>{
+      const k=id+':'+(i+1);
+      sources[k]=publicSource(s,g);
+      return k;
+    });
+    const scan=(visuals.placements[id]||[]).map(v=>scans.get(v.id)).find(Boolean);
+    const t=treaties[id]={name:g.name,guides:[id],parties:g.parties,region:g.region,links,note:refs.note,
+      jurisdiction:jurisdiction(g),sources:ids,summary:g.summary,documentType:g.documentType||'Treaty guide',
+      articles:nez.articles[id]||(g.terms||[]).map((term,j)=>({label:term.text.match(/^Article [\dIVXLCDM]+/i)?.[0]||'Term '+(j+1),text:term.text,sources:term.citations.map(x=>ids[x-1])})),
+      scan, ...(id===series?{series:true}:{})};
+    if(id===series)continue;
+    if(id.endsWith('-22904')) {
+      t.note='This record prints an amended version of the February 7 agreement. The date identifies the underlying agreement. The timing of this amendment and the result of the required vote remain unverified here.';
+      t.name+=' · Amended text';
+
+    }
+    if(id.endsWith('-22722'))t.name+=' · Negotiated text';
+    if(id==='ca-surrenders-479'){
+      t.note='The guide uses the affidavit date. See the signed instrument and the conflicting registration entry below.';
+      reviews.push([id,'The printed registration precedes the signatures. Check Liber 175, folio 194.']);
+    }
+    if(main.has(id))continue;
+    const place=history.specific[id]||history.regionalNames[g.region];
+    const where=place?[place]:placeReference(g.region,places);
+    const dates=id.endsWith('-22904')?{date:null,dateNote:'Amendment date unverified'}:parseDate(g.date);
+    const type=!dates.date?'Undated record':g.date.startsWith('Effective')?'Effective date':g.date.startsWith('Signed')?'Signing':g.documentType||'Agreement';
+    const action={id,title:t.name,type,...dates,description:g.summary,places:where,actors:[g.parties],sources:ids.slice(0,Math.min(2,ids.length)),nations:Object.keys(links),treaties:{[id]:dates.date?'Treaty action — '+type+' as dated in the linked record.':t.note||'Tradition — The Onondaga Nation recounts this relationship. Its traditional dating is kept outside the dated sequence.'}};
+    if(!dates.date)reviews.push([id,dates.dateNote]);
+    if(g.date.includes('adhesion'))action.dateNote=g.date;
+    if(adhesions.mainDates?.[id])Object.assign(action,adhesions.mainDates[id]);
+    if(id===history.mining){
+      action.description='The April text proposed shared mining access in part of the reservation while reserving root grounds and agricultural tracts for Nimiipuu use. Article 2 limited residence to the south. The text alone does not establish that miners honored those conditions.';
+      action.treaties['nez-perce-1855']='Later negotiations — The proposal concerned access within the reservation described in 1855.';
+      action.treaties['nez-perce-1863']='Background — Mining access was contested before the Lapwai council.';
+    }
+    if(id===history.allotment){
+      action.description='Article I concerned unallotted lands inside the reservation. The agreement listed tracts to be retained. The agreement, congressional confirmation and the later opening of land to settlers occurred on different dates.';
+      action.treaties['nez-perce-1863']='Later land policy — Allotment changed control of land inside the smaller reservation.';
+    }
+    if(id===rideau)action.description='The 1822 Rideau instrument followed a provisional agreement in 1819. Ontario identifies the later tract as 27¼.';
+    if(id.endsWith('-22904'))action.description=t.note;
+    events.push(action);
+    const later=(date,type,description,relation)=>events.push({id:id+'-'+key(type),title:type+' · '+t.name,date,type,description,actors:[],places:[],sources:action.sources,nations:action.nations,treaties:{[id]:relation}});
+    if(g.date.includes('effective ')||g.date.includes('took effect')){
+      const date=parseDate(g.date.split(/effective |took effect /)[1]).date;
+      later(date,'Effective date',g.summary,'Implementation — The guide distinguishes the start of the agreement’s operation from its signing.');
+    }
+    if(g.date.includes('January 25, 1856'))later('1856-01-25','Second council date','The printed treaty of Olympia gives a second date for the same agreement.','Treaty action — Both dates appear in the record.');
+    // Only the Atlas's explicit controlled phrases, never years found in prose.
+    for(const [,kind,when] of g.context.matchAll(/records (ratification|registration|proclamation) on ([A-Z][a-z]+ \d{1,2}, \d{4})/g)){
+      const {date}=parseDate(when);
+      if(date<action.date){reviews.push([id,'Check earlier '+kind+' date in source']);continue}
+      const [type,description]={
+        ratification:['Ratification record','The printed edition labels this step “ratification.” The date can refer to Senate action. Separate presidential approval requires its own evidence.'],
+        proclamation:['Proclamation','The printed record dates the public proclamation to '+when+'. This date belongs to the proclamation and does not establish when individual promises were carried out.'],
+        registration:['Registration','The register recorded the instrument on '+when+'. Registration documents an administrative step. It does not by itself show the date of a sale or payment.']
+      }[kind];
+      later(date,type,description,'Later official action — '+(g.context.match(/\d+ Stat\. \d+/)?.[0]||g.catalogueId||g.name)+'.');
+    }
+  }
+  for(const [alias,canonical] of Object.entries(history.aliases)){
+    const t=treaties[canonical],g=guides.find(q=>q.slug===alias);
+    t.guides.push(alias);
+    sources[alias+':1']=publicSource(g.sources[0],g);
+    t.sources.push(alias+':1');
+    t.note='Both catalogue entries reproduce the May 14 proposal and point to the same Kappler scan, item 29739. The separate agreement of June 12 has its own timeline.';
+  }
+  function child(parent,id,name,parties,slugs,sourceIds,summary,kind){
+    const p=treaties[parent];
+    treaties[id]={name,parent,parties,region:p.region,jurisdiction:p.jurisdiction,links:Object.fromEntries(slugs.map(s=>[s,'Connected community'])),guides:p.guides,sources:sourceIds,summary,documentType:kind,articles:[]};
+    for(const [path,list] of Object.entries(guideLinks))if(list.includes(parent))addGuide(path,id);
+  }
+  for(const [suffix,date,delegation] of history.peaceSeries){
+    const id='peace-'+suffix+'-'+date.slice(0,4),first=suffix==='wolastoqiyik-peskotomuhkati';
+    const parties=delegation+(first?'':' Mi’kmaw')+' representatives and the British Crown';
+    const n=first?['wolastoqiyik','passamaquoddy']:['mikmaq'];
+    const sources=['peace',...(suffix==='lahave'?[series+':1']:[]),series+':4'];
+    const title='Peace and Friendship · '+delegation+' ('+date.slice(0,4)+')';
+    const description=first?'The Halifax agreement reaffirmed the earlier agreements of 1726 and 1749. It became a basis for negotiations with Mi’kmaw communities.':'The '+delegation+' delegation made a separate agreement with the British Crown. The negotiations concerned peace and trade. This series did not provide for a general surrender of Mi’kmaw land.';
+    child(series,id,title,parties,n,sources,description,'Peace and friendship');
+    events.push({id,title,date,type:'Peace and friendship',actors:[parties],nations:n,places:placeReference(treaties[series].region,places),sources,description,treaties:{[id]:'Treaty action — '+delegation+' agreement.',[series]:'One of the separate agreements in the 1760–61 series.'}});
+  }
+  const provisional='rideau-provisional-1819',r=treaties[rideau];
+  child(rideau,provisional,'Provisional Rideau agreement (1819)',r.parties,Object.keys(r.links),r.sources,r.summary,'Provisional agreement');
+  events.push({id:provisional,title:treaties[provisional].name,date:'1819',type:'Provisional agreement',actors:[r.parties],nations:Object.keys(r.links),places:placeReference(r.region,places),sources:r.sources,description:r.summary,treaties:{[provisional]:'Provisional arrangement — Treaty 27 in the federal transcript.',[rideau]:'Background — This provisional instrument preceded the 1822 agreement.'}});
+  for(const e of adhesions.events){
+    if(e.id!==e.adhesion)continue;
+    child(Object.keys(e.treaties)[0],e.id,e.title,e.actors.join(', '),e.nations,e.sources,e.description,'Adhesion');
+  }
+  for(const e of structuredClone(adhesions.events)) if(!e.adhesion)special.push(e);else special.push({...e,treaties:{...e.treaties,[e.adhesion]:e.type+' — '+e.title}});
+  events.push(...special);
+  for(const e of events){
+    if(overrides[e.id])Object.assign(e,overrides[e.id]);
+    const t=treaties[e.id]||treaties[Object.keys(e.treaties)[0]];
+    e.nations=uniq([...(e.nations||[]),...Object.keys(treaties[e.id]?.links||{})]);
+    e.region??=t?.region||places[e.places[0]]?.region||'North America';
+    e.jurisdiction??=e.nations.includes('nez-perce-nimiipuu')?'Nimiipuu history · '+e.region:t?.jurisdiction||e.region;
+    e.precision=({4:'year',7:'month',10:'day'})[e.date?.length]||'undated';
+    e.status=e.date?'Source-linked':'Uncertain dating';
+    e.reviewedAt=review;
+    e.actors??=[];
+    e.url='/timeline/'+(treaties[e.id]?'treaties/':'events/')+e.id+'/';
+    for(const id of e.nations){
+      assert(profiles.has(id),'Unknown profile '+id);
+      nations[id]??={name:profiles.get(id)};
+    }
+    if(e.id===main.get(e.id)?.id&&treaties[e.id])treaties[e.id].summary=e.description;
+  }
+  nations['nez-perce-nimiipuu'].overview={
+    title:'Nimiipuu homelands and government',
+    text:'Families followed fish, game and trade routes across the Columbia Plateau and east of the mountains. Councils advised leaders chosen for particular skills, including fishing and hunting. The Tribe describes the reservation as one part of a much wider homeland. Fishing places beyond it remain important under the treaties. Alongside its work for salmon and treaty rights, the Tribe supports learners of Nimipuutímt.',
+    sources:['np-history','np-government']
+  };
+  events.sort(dateOrder);
+  for(const [id,p] of Object.entries(places))if(!events.some(e=>e.places.includes(id)))delete places[id];
+  for(const [id,code] of Object.entries(history.regionalMarkers)){
+    const p=places[id];
+    if(!p)continue;
+    const {label:[lon,lat],name}=markers.get(code);
+    Object.assign(p,{lon,lat,region:name,code,source:'natural',date:review,method:'Modern Atlas regional label for '+name,
+      accuracy:'Regional reference only. The marker shows the label position for '+name+', not a historical site.',
+      attribution:'Made with Natural Earth.',reuse:'Public domain.'});
+  }
+  const summary={guides:guides.length,records:load('data/treaty-records.json').length,agreements:Object.values(treaties).filter(t=>!t.series).length,aliases:history.aliases,events:events.length,dated:events.filter(e=>e.date).length,nations:Object.keys(nations).length,places:Object.keys(places).length,reviews};
+  return {db:{events,treaties,nations,places,sources,routes:flight.routes,summary},guideLinks};
+}

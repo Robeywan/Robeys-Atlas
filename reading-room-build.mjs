@@ -30,9 +30,9 @@ export function buildReadingRoom({dist, sources, sourceCard, options, types, wri
   }
 
   const pager = () => `<nav class="source-pager" aria-label="Reading Room pages" hidden>
-    <button type="button" data-source-step="-1" disabled>Previous</button>
+    <button type="button" aria-controls="reading-room-cards" data-source-step="-1" disabled>Previous</button>
     <span data-source-page></span>
-    <button type="button" data-source-step="1">Next</button>
+    <button type="button" aria-controls="reading-room-cards" data-source-step="1">Next</button>
   </nav>`;
   const markup = `<main id="main" class="wrap" data-reading-room
       data-catalogue-version="${version}" data-source-total="${sources.length}" data-page-size="${pageSize}" data-batch-size="${batchSize}">
@@ -58,8 +58,8 @@ export function buildReadingRoom({dist, sources, sourceCard, options, types, wri
       </aside>
       <div class="source-list" data-source-list>
         <h2 class="map-sr-only">Sources</h2>
-        <p class="source-data-links"><a href="../data/catalogue-manifest.json">Data &amp; field guide</a>. Access and inspection limits are recorded per profile; linked works retain their own terms.</p>
-        <noscript><p>JavaScript enables paging and search. <a href="../data/sources.json">Browse the complete catalogue as data</a>.</p></noscript>
+        <p class="source-browse"><a href="https://indigenousnorthamerica.org/atlas-index/sources/">Browse all sources by title</a></p>
+        <noscript><p>Search requires JavaScript. <a href="../data/sources.json">Browse the complete catalogue as data</a>.</p></noscript>
         <div class="source-result-count" id="source-result-count" tabindex="-1" role="status" aria-live="polite">Showing 1–${Math.min(pageSize, sources.length)} of ${sources.length.toLocaleString('en-US')} sources</div>
         ${pager()}
         <div id="reading-room-cards">${cards.slice(0, pageSize).join('')}</div>

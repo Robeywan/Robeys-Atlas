@@ -1,3 +1,6 @@
+import {collectionPaging} from './collection-paging.mjs';
+import {treatySearch} from './treaty-search.mjs';
+import {fixAccess} from './access-fixes.mjs';
 // Publish only fields from public HTML and the public source catalogue.
 // No research files, search text, coordinates, form data or saved state.
 import assert from 'node:assert/strict';
@@ -21,7 +24,7 @@ const jsonld = data => '<script type="application/ld+json">'+JSON.stringify({
 const canonical = url => '<link rel="canonical" href="'+escape(url)+'">';
 const discover = '<link rel="index" href="'+index+'"><link rel="alternate" type="application/json" title="Atlas public index" href="'+catalog+'">';
 const groups = {
-  pages:'Atlas pages', regions:'Places and regional directories', nations:'Directory profiles',
+  pages:'Atlas pages', timeline:'Timeline', regions:'Places and regional directories', nations:'Directory profiles',
   'famous-people':'Famous People', treaties:'Treaties and treaty records', studies:'Study Guides',
   maps:'Historical Maps', sources:'Reading Room sources'
 };
@@ -36,7 +39,7 @@ const siteRef = {'@type':'WebSite','@id':origin+'/#website',name:site,url:origin
 function groupFor(path) {
   if (/\/page\/\d+\/$|^\/famous-people\/(men|women)\/$/.test(path) ||
       path === '/treaties/records/' || path === '/regions/coverage/') return 'pages';
-  return path.match(/^\/(nations|studies|famous-people|treaties|regions)\/[^/]/)?.[1] || 'pages';
+  return path.match(/^\/(timeline|nations|studies|famous-people|treaties|regions)\/[^/]/)?.[1] || 'pages';
 }
 
 function addCitations(html, refs) {
@@ -53,6 +56,8 @@ function addCitations(html, refs) {
 
 // Run before media rewriting, on both new and older committed snapshots.
 export function enhance(html, name) {
+  html = collectionPaging(treatySearch(html,name),name);
+  html = fixAccess(html,name).replace(/header-navigation\.css\?v=[\w-]+/g,'header-navigation.css?v=timeline-1');
   if (skip.has(name)) return html;
   const path = pathOf(name), url = origin+path;
   const end = html.indexOf('</head>');
@@ -63,6 +68,8 @@ export function enhance(html, name) {
   head += discover;
   let body = html.slice(end).replace('<div class="footer-links">','<div class="footer-links">'+link(index,'Atlas index'));
   if (path === '/sources/') {
+    // The public index is generated at packaging time. Keep local previews local.
+    body = body.replace('href="'+origin+index+'sources/"','href="'+index+'sources/"');
     body = body.replace('<noscript><p>JavaScript enables paging and search.',
       '<p>'+link(index+'sources/','Browse all sources by title')+'</p><noscript><p>Search requires JavaScript.');
   }
@@ -85,7 +92,7 @@ export function enhance(html, name) {
       if (refs.length) data.citation = refs.map(id => ({'@id':id,'@type':'CreativeWork'}));
       const links = new Set();
       const main = body.split('</main>',1)[0].split('<main').at(-1);
-      for (const [,href] of main.matchAll(/<a\b[^>]* href="((?:\.\.\/|\/)+(?:nations|regions|studies|treaties|famous-people)\/[\w/-]+\/)"/g)) {
+      for (const [,href] of main.matchAll(/<a\b[^>]* href="((?:\.\.\/|\/)+(?:nations|regions|studies|treaties|famous-people|timeline)\/[\w/-]+\/)"/g)) {
         const target = new URL(href,url);
         if (target.origin === origin && target.href !== url) links.add(target.href);
       }
@@ -100,7 +107,7 @@ function page(path,title,content) {
   const url = origin+path;
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
     '<title>'+escape(title)+' · '+site+'</title>'+canonical(url)+discover+
-    '<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/atlas-index/index.css">'+
+    '<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/header-navigation.css?v=timeline-1"><link rel="stylesheet" href="/atlas-index/index.css">'+
     jsonld({'@type':'CollectionPage','@id':url,url,name:title,isPartOf:siteRef,inLanguage:'en'})+
     '</head><body><a class="skip" href="#main">Skip to content</a><div class="wrap masthead-wrap"><header class="site-header">'+
     '<a class="brand" href="/" aria-label="'+site+' home"><img class="brand-photo-mark" src="/assets/robeys-atlas-header-emblem.jpg" width="1280" height="1280" alt="" decoding="async">'+
@@ -183,7 +190,7 @@ export function inventory() {
     function write(path,title,body) {
       assert(!urls.has(path),path);
       urls.add(path);
-      files.set(path.slice(1)+'index.html',page(path,title,body));
+      files.set(path.slice(1)+'index.html',fixAccess(page(path,title,body),path));
     }
     const sections = [];
     for (const [group,heading] of Object.entries(groups)) {

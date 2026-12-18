@@ -36,7 +36,7 @@ body:not(.custom-profile-page):not(.apache-collage-page)>main.wrap,body>main>.wr
 .profile-hero:not(.apache-basket-hero){background:linear-gradient(125deg,#f7e5c1,#e7eee0);padding:30px;border:1px solid #c7af7c;border-top:5px solid #b18445;border-radius:5px}
 .profile-facts{background:#dcebe0;border-color:#b17a4c;border-radius:3px;color:#345747}.fact dt{color:#805232}.profile-hero h1{color:#214f4d}.profile-hero .overview{color:#36574b}
 .contents{background:#e5dbc4;border:1px solid #c4a77a;border-top:4px solid #a06a3c;border-radius:4px;padding:18px;align-self:start}.contents>a{color:#3d5646}.contents>a:hover{color:#91472e}
-.profile-section{background:#fff2d4;border:1px solid #d4bd8e;border-left:4px solid #4c8875;border-radius:4px;padding:24px;margin-bottom:22px}.profile-section:nth-of-type(3n+2){background:#e9f0e2;border-left-color:#aa6a45}.profile-section:nth-of-type(3n){background:#f1e6ed;border-left-color:#7a5d85}.profile-section h2{color:#245952}.section-num{color:#a06d36}
+.profile-section{background:#fff2d4;border:1px solid #d4bd8e;border-left:4px solid #4c8875;border-radius:4px;padding:24px;margin-bottom:22px}.profile-section:nth-of-type(3n+2){background:#e9f0e2;border-left-color:#aa6a45}.profile-section:nth-of-type(3n){background:#f1e6ed;border-left-color:#7a5d85}.profile-section h2{color:#245952}.section-num{color:#714516}
 .relationship,.coverage-note,.research-gaps{background:#f2ddb5;border:1px solid #c6a372;border-left:5px solid #ac7046;border-radius:4px;color:#4b4c31}.coverage-note{background:#dfebe1;border-color:#98b5a2;border-left-color:#3b7c6e}.research-gaps h2{color:#7f4731}.coverage-note strong{color:#20564b}
 .custom-profile-page .profile-hero{background:linear-gradient(125deg,color-mix(in srgb,var(--profile-paper) 92%,#efc27a),color-mix(in srgb,var(--profile-paper) 90%,var(--profile-accent)));border-top-color:var(--profile-accent)}
 .custom-profile-page .profile-section,.custom-profile-page .profile-content>section{background:linear-gradient(120deg,color-mix(in srgb,var(--profile-paper) 91%,#efca88),color-mix(in srgb,var(--profile-paper) 94%,var(--profile-accent)));border-color:color-mix(in srgb,var(--profile-accent) 45%,#c6b792)}
@@ -112,3 +112,27 @@ input[type=checkbox]{accent-color:#24675f}.toast{background:#24565b;border:1px s
 
 .directory-source-total-note{max-width:72ch;margin:10px 0 18px;color:#243d38;font-size:12px;line-height:1.6}
 .directory-source-total-note a{color:inherit;text-underline-offset:3px}
+
+/* Leave room for user font and spacing settings on the home page. */
+.atlas-home-page :is(#map-title,.historic-promo,.reading-band,#directory,.map-toolbar,.map-results,.map-explore){overflow-wrap:anywhere}
+.atlas-home-page :is(#directory .filters,#directory .filter-group,.reading-band .wrap,.historic-promo,.map-toolbar)>*{min-width:0}
+.atlas-home-page #directory :is(.filter-group,.filter-label,.filter-check,select,.nation-link,.nation-link span){min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.atlas-home-page #directory .filter-checks,.atlas-home-page .map-toolbar{flex-wrap:wrap}
+.atlas-home-page #directory .alphabet button{min-width:0;padding-inline:1px;white-space:normal;overflow-wrap:anywhere}
+.atlas-home-page #historical-map-room{height:auto;min-height:max(550px,min(52vw,690px));aspect-ratio:auto}
+.atlas-home-page #directory .directory-heading-copy h2{line-height:1.14}
+/* Keep Directory labels to the left of the photo, including enlarged text. */
+.atlas-home-page #directory .directory-visual-card{container-type:inline-size}
+.atlas-home-page #directory .directory-visual-card .nation-link :is(div:first-child,.row-meta){
+  min-width:0;max-width:min(100%,calc(60cqw - 32px));overflow-wrap:anywhere;white-space:normal
+}
+.atlas-home-page #directory .directory-visual-card .nation-link :is(.nation-title,.nation-alt,.row-region,.tiny-label,.directory-card-credit){overflow-wrap:anywhere;white-space:normal}
+.atlas-home-page #historical-map-room .historic-primary{white-space:normal;max-width:100%}
+.atlas-home-page #reading-with-context .wrap>*{min-width:0}
+.atlas-home-page #reading-with-context :is(h2,a){overflow-wrap:anywhere;white-space:normal}
+@media(max-width:700px){
+ .atlas-home-page #directory .filters{grid-template-columns: minmax(0,1fr)}
+ .atlas-home-page #directory .alphabet{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(64px,3.5em)),1fr))}
+ .atlas-home-page main :is(a,figcaption,.map-zoom button){overflow-wrap:anywhere;white-space:normal}
+ .atlas-home-page #historical-map-room,.atlas-home-page #reading-with-context .wrap{grid-template-columns:minmax(0,1fr)}
+}

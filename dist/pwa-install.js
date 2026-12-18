@@ -141,7 +141,15 @@
   // to the active worker as soon as it is ready, including on a restored history visit.
   if ('serviceWorker' in navigator && window.isSecureContext) {
     function rememberPage(registration) {
+      // Imports and fetches on the first Timeline visit can precede worker control.
+      // Include only resources actually requested, never a query or a search term.
+      const timeline=document.getElementById('tl-app')?performance.getEntriesByType('resource')
+        .map(entry=>new URL(entry.name,location.href))
+        .filter(url=>url.origin===root.origin&&!url.search&&/^\/timeline\/[a-z0-9./-]+\.(js|json|geojson|webp)$/.test(url.pathname))
+        .map(url=>url.href):[];
       const dependencies = [
+        ...(document.querySelector('#tl-app [data-map-resources]')?.dataset.mapResources.split(' ')||[]),
+        ...timeline,
         ...Array.from(document.querySelectorAll('link[rel~="stylesheet"][href]'), link => link.href),
         ...Array.from(document.querySelectorAll('script[src]'), script => script.src),
         ...Array.from(document.images).slice(0, 12).map(img => img.currentSrc || img.src)
@@ -152,6 +160,7 @@
     }
     navigator.serviceWorker.register(new URL('sw.js', root), {scope: root.pathname}).then(() => navigator.serviceWorker.ready).then(registration => {
       rememberPage(registration);
+      window.addEventListener('atlas:timeline-ready',()=>rememberPage(registration),{once:true});
       window.addEventListener('pageshow', event => { if (event.persisted) rememberPage(registration); });
     }).catch(() => { /* Installation controls and normal online navigation still work. */ });
   }

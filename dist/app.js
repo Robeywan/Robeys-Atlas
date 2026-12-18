@@ -100,12 +100,25 @@ $$('a[download]').forEach(link=>{
 });
 const normalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'‘ʻʼ\-]/g,'').replace(/\s+/g,' ').trim();
 let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('nations-atlas-saved')||'[]'));}catch{}
-const syncSaved=()=>{$$('[data-bookmark]').forEach(b=>{const on=saved.has(b.dataset.bookmark);b.classList.toggle('is-saved',on);b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',(on?'Remove ':'Save ')+b.dataset.name+(on?' from reading list':' to reading list'));if(b.dataset.textButton!==undefined)b.textContent=on?'Saved to reading list':'Save to reading list';});$$('[data-saved-count]').forEach(x=>x.textContent=saved.size);};
+const syncSaved=()=>{
+  $$('[data-bookmark]').forEach(b=>{
+    const on=saved.has(b.dataset.bookmark);
+    b.classList.toggle('is-saved',on);
+    b.setAttribute('aria-pressed',String(on));
+    if(b.dataset.textButton!==undefined){
+      b.textContent=on?'Saved to reading list':'Save to reading list';
+      b.setAttribute('aria-label',b.textContent+' — '+b.dataset.name+(on?'. Press to remove.':''));
+    }else{
+      b.setAttribute('aria-label',(on?'Remove ':'Save ')+b.dataset.name+(on?' from reading list':' to reading list'));
+    }
+  });
+  $$('[data-saved-count]').forEach(x=>x.textContent=saved.size);
+};
 const toast=t=>{let x=$('.toast');if(!x){x=document.createElement('div');x.className='toast';x.setAttribute('role','status');document.body.append(x);}x.textContent=t;x.hidden=false;clearTimeout(window._toast);window._toast=setTimeout(()=>x.hidden=true,2600);};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-bookmark]');if(b){const id=b.dataset.bookmark;if(saved.has(id)){saved.delete(id);toast('Removed from your reading list');}else{saved.add(id);toast('Saved to your reading list');}try{localStorage.setItem('nations-atlas-saved',JSON.stringify([...saved]));}catch{toast('Storage is unavailable. Saved for this visit.');}syncSaved();if(window.refreshDirectory)window.refreshDirectory();}const p=e.target.closest('[data-print]');if(p)window.print();});
 window.addEventListener('storage',e=>{if(e.key==='nations-atlas-saved'){try{saved=new Set(JSON.parse(e.newValue||'[]'));syncSaved();if(window.refreshDirectory)window.refreshDirectory();}catch{}}});syncSaved();
 const directory=$('[data-directory]');
-if(directory){const rows=$$('[data-nation]',directory),q=$('#search'),region=$('#region'),status=$('#research-status'),sort=$('#sort'),added=$('#added-only'),onlySaved=$('#saved-only'),count=$('#result-count'),load=$('#load-more'),empty=$('#empty-results'),letterButtons=$$('[data-letter]');const batchSize=25;let letter='',limit=batchSize;
+if(directory){const rows=$$('[data-nation]',directory),q=$('#search'),region=$('#region'),status=$('#research-status'),sort=$('#sort'),added=$('#added-only'),onlySaved=$('#saved-only'),count=$('#result-count'),load=$('#load-more'),empty=$('#empty-results'),letterButtons=$$('button[data-letter]');const batchSize=25;let letter='',limit=batchSize;
 const params=new URLSearchParams(location.search);q.value=params.get('q')||'';onlySaved.checked=params.get('saved')==='1';added.checked=params.get('added')==='1';if(params.get('region'))region.value=params.get('region');if(params.get('depth'))status.value=params.get('depth');if(params.get('letter')){letter=params.get('letter');}
 const mappedRegions=new Map($$('option[data-map-directory]',region).map(option=>[normalize(option.value),option.value]));
 const savedTreatyRecords = $('#saved-treaty-records');

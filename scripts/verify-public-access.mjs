@@ -14,6 +14,10 @@ export function accessibilityChecks(pages) {
   const aliases = new Map(), regions = new Map();
   let count = 0;
   function check(name,html) {
+    assert.equal(html.match(/class="nav-tile nav-timeline(?: active)?"/g)?.length,1,'Timeline tab on '+name);
+    assert(/class="nav-tile nav-map[^>]*>[^]*?<\/a><a class="nav-tile nav-timeline/.test(html),name);
+    const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
+    assert.equal(ids.length,new Set(ids).size,'Duplicate HTML id on '+name);
     if (['404.html','offline.html','contact/thanks/index.html'].includes(name)) return;
     const path = '/'+name.replace(/index\.html$/,'');
     const url = origin+path;

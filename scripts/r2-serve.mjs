@@ -9,7 +9,7 @@ const root=realpathSync(resolve(dest,'pages'));
 const types={'.xml':'application/xml','.txt':'text/plain','.json':'application/json','.geojson':'application/geo+json','.js':'text/javascript',
   '.html':'text/html; charset=utf-8','.css':'text/css','.svg':'image/svg+xml','.webp':'image/webp',
   '.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webmanifest':'application/manifest+json'};
-createServer((req,res)=>{
+const server=createServer((req,res)=>{
   if (!['GET','HEAD'].includes(req.method)) return res.writeHead(405).end();
   try {
     let pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);
@@ -22,4 +22,4 @@ createServer((req,res)=>{
     if(req.method==='HEAD') return res.end();
     createReadStream(f).on('error',()=>res.destroy()).pipe(res);
   } catch { res.writeHead(404).end('Missing preview file'); }
-}).listen(Number(port),'127.0.0.1',()=>console.log('Preview http://127.0.0.1:'+port+'/'));
+}).listen(Number(port),'127.0.0.1',()=>{const url='http://127.0.0.1:'+server.address().port+'/';console.log('Preview '+url);process.send?.(url)});

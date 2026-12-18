@@ -3,3 +3,7 @@ node_modules/
 .sites-checkout/
 *.tar.gz
 *.zip
+
+# Timeline is built from the shared event database.
+/dist/timeline/
+/dist/treaties/search.json

@@ -44,6 +44,11 @@ jobs:
           node scripts/r2-package.mjs "$RUNNER_TEMP/atlas-pages" "${args[@]}"
           node scripts/r2-verify.mjs "$RUNNER_TEMP/atlas-pages"
           cat "$RUNNER_TEMP/atlas-pages/summary.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check WCAG 2.2 A and AA
+        run: |
+          npm ci --prefix .wcag --ignore-scripts --no-fund --no-audit
+          node .wcag/node_modules/playwright/cli.js install --with-deps --only-shell chromium
+          node scripts/access-release.mjs "$RUNNER_TEMP/atlas-pages"
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

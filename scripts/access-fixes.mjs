@@ -1,0 +1,23 @@
+// Apply in the common HTML pass so older snapshots and regenerated pages agree.
+export function fixAccess(html, name) {
+  // Keep the visible two-line title separated in its text alternative, too.
+  html = html.replace('Robey’s Atlas<span class="brand-small">', 'Robey’s Atlas <span class="brand-small">');
+  if (name === 'index.html') {
+    html = html.replace('<div id="map-results" tabindex="-1" aria-label=',
+      '<div id="map-results" tabindex="0" role="region" aria-label=');
+    html = html.replace('aria-label="Catawba map background: open its historical map record"',
+      'aria-label="Explore the map’s history ↗ (Catawba map)"');
+  }
+  if (name === 'index.html' || name === 'sources/index.html') {
+    // Both inputs already have descriptive names. Keep the label clickable
+    // and hide only its decorative magnifier from assistive technology.
+    html = html.replace(/(<label class="search-icon" for="(?:search|source-search)") aria-label="[^"]*">⌕<\/label>/,
+      '$1><span aria-hidden="true">⌕</span></label>');
+  }
+  html = html.replace(/(<div class="(?:profile-visual-banner[^"]*|apache-collage-intro)") aria-label=/g,
+    '$1 role="group" aria-label=');
+  if(name==='sources/index.html')html=html.replace('reading-room.js?v=1','reading-room.js?v=access-2');
+  html=html.replace(/site-color-theme\.css\?v=[\w-]+/g,'site-color-theme.css?v=contrast-1');
+  return html.replace(/(<script\b[^>]*\bsrc="(?:\.\.\/|\.\/|\/)*app\.js\?v=)[\w-]+"/,
+    '$1access-1"');
+}

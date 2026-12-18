@@ -82,6 +82,7 @@
     const previous = root.querySelector("[data-study-prev]");
     const next = root.querySelector("[data-study-next]");
     const status = root.querySelector("[data-study-status]");
+    const bottom = root.querySelector("[data-collection-pages]");
     const empty = root.querySelector("[data-study-empty]");
     const elements = Array.from(root.querySelectorAll("[data-study-entry]"));
     if (!search || !sort || !size || !previous || !next || !status || !empty) return false;
@@ -117,6 +118,12 @@
       next.disabled = view.nextDisabled;
       empty.hidden = view.totalMatches !== 0;
       status.textContent = statusText(view);
+      if (bottom) {
+        bottom.hidden = view.totalPages <= 1;
+        bottom.querySelector('[data-study-step="-1"]').hidden = view.previousDisabled;
+        bottom.querySelector('[data-study-step="1"]').hidden = view.nextDisabled;
+        bottom.querySelector("span").textContent = "Page " + view.page + " of " + view.totalPages;
+      }
     }
 
     function revealHash() {
@@ -136,7 +143,7 @@
         if (ancestor.tagName === "DETAILS") ancestor.open = true;
         ancestor = ancestor.parentElement;
       }
-      // Hash navigation alone scrolls; typing, sorting and pagination never move focus.
+      // A bookmarked guide should be visible even when it starts on another page.
       const scroll = function () { target.scrollIntoView({ block: "start" }); };
       if (window.requestAnimationFrame) window.requestAnimationFrame(scroll);
       else scroll();
@@ -157,13 +164,20 @@
       state = changeControls(state, { pageSize: pageSize(size.value) });
       render();
     });
-    previous.addEventListener("click", function () {
-      state.page -= 1;
+    function turn(step, button) {
+      state.page += step;
       render();
-    });
-    next.addEventListener("click", function () {
-      state.page += 1;
-      render();
+      // Return readers to the start of the new results, keeping Tab on the
+      // first guide. Leave a still-enabled top button available for repeats.
+      if (bottom && (bottom.contains(button) || button.disabled)) {
+        status.focus({ preventScroll: true });
+        status.scrollIntoView({ block: "start" });
+      }
+    }
+    previous.addEventListener("click", () => turn(-1, previous));
+    next.addEventListener("click", () => turn(1, next));
+    if (bottom) bottom.querySelectorAll("[data-study-step]").forEach(button => {
+      button.addEventListener("click", () => turn(Number(button.dataset.studyStep), button));
     });
     window.addEventListener("hashchange", revealHash);
     initialized.add(root);

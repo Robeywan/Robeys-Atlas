@@ -1,0 +1,33 @@
+{
+  "title": "Shaded relief of the Snake and Clearwater region",
+  "file": "terrain.webp",
+  "bbox": [
+    -119,
+    44.4,
+    -114.4,
+    47.2
+  ],
+  "width": 1800,
+  "height": 1400,
+  "projection": "Geographic longitude and latitude in degrees, WGS 84. North at top. Map the image edges linearly to the bounding box.",
+  "reviewed": "2026-12-18",
+  "accessed": "2026-12-18",
+  "description": "The Snake River crosses the western part of the map. The Clearwater joins it from the east. Mountain ranges flank the Wallowa Valley to the southwest. Modern relief provides orientation for the two treaty outlines.",
+  "source": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+  "sources": [
+    {
+      "title": "U.S. Geological Survey. 3DEP Bare Earth DEM Dynamic Service. The National Map.",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    },
+    {
+      "title": "U.S. Geological Survey. About 3DEP Products and Services.",
+      "url": "https://www.usgs.gov/3d-elevation-program/about-3dep-products-services"
+    }
+  ],
+  "date": "Modern composite retrieved December 18, 2026. Acquisition dates vary by location.",
+  "method": "Exported bare-earth elevations from the 3DEP image service as a 2300 by 1400 floating-point raster at 0.002° intervals using bilinear resampling. Combined northwest hillshading at four resolutions with elevation tints. Resampled the rendering to WebP.",
+  "accuracy": "Generalized modern terrain. Illumination and color exaggerate relief. No historical land cover, land ownership or elevation measurements are represented.",
+  "attribution": "Map services and data available from U.S. Geological Survey, National Geospatial Program.",
+  "reuse": "Public domain. The National Map requests credit to the U.S. Geological Survey.",
+  "terms": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+}

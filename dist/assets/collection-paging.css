@@ -1,0 +1,82 @@
+/* Bottom of the Study Guides and Famous People results only. */
+@media screen {
+  .guide-library [data-collection-pages]:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem 1rem;
+    margin: 1.4rem 0 0;
+    color: var(--ink);
+    font: 1rem/1.45 var(--sans);
+  }
+  .guide-library [data-collection-pages] :is(a,button):not([hidden]) {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+    max-width: 100%;
+    padding: .5rem 1rem;
+    border: 1px solid var(--green);
+    border-radius: .35rem;
+    font: 600 1rem/1.4 var(--sans);
+    overflow-wrap: anywhere;
+    background: var(--white);
+    color: var(--green);
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .guide-library [data-collection-pages] :is(a[rel="next"],button[data-study-step="1"]):not([hidden]) {
+    background: var(--green);
+    color: white;
+  }
+  .guide-library [data-collection-pages] :is(a,button):hover {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+  .guide-library [data-study-status] { scroll-margin-block-start: 1rem; }
+  .guide-library [data-study-status]:focus,
+  .guide-library [data-collection-pages] :is(a,button):focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+  }
+}
+@media screen and (max-width: 32rem) {
+  .guide-library [data-collection-pages] span {
+    order: -1;
+    flex-basis: 100%;
+    text-align: center;
+  }
+}
+/* At enlarged text sizes a side-by-side thumbnail leaves too little room
+   for the title. Use the width available inside the collection itself. */
+@media screen {
+  .study-guides-page .guide-library:has([data-collection-pages]) {
+    container-type: inline-size;
+  }
+}
+@container (max-width: 13rem) {
+  .study-guides-page .guide-library .guide-row { display: block; }
+  .study-guides-page .guide-library .guide-row .guide-thumb {
+    width: min(100%, 160px);
+    height: auto;
+    margin-bottom: .6rem;
+  }
+  .study-guides-page .guide-library .guide-row :is(h2, p, .guide-links) {
+    display: block;
+    margin-inline: 0;
+    min-height: 0;
+    overflow-wrap: anywhere;
+  }
+  .study-guides-page .guide-library .guide-links a { display: block; margin-block: .4rem; }
+  .famous-people-page .people-search { padding-inline: .3rem; }
+  .famous-people-page .people-search-row { display: grid; grid-template-columns: minmax(0,1fr); }
+  .famous-people-page .people-search-row svg { display: none; }
+  .famous-people-page .people-search-row :is(input,button),
+  .famous-people-page .people-search-row [type=reset]:not([hidden])+button {
+    grid-area: auto / 1;
+    min-width: 0;
+    padding-inline: .1rem;
+  }
+}
+@media print { [data-collection-pages] { display: none; } }

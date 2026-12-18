@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {treatySearch,treatyCatalog} from './scripts/treaty-search.mjs';
 import path from 'node:path';
 import { renderNavigation } from './site-navigation.mjs';
 
@@ -189,27 +190,17 @@ function indexPage(document, group, page, items, totals) {
     '<span>Page ' + page + ' of ' + pages + '</span>' +
     (next ? '<a rel="next" href="' + base + next + '">Next</a>' : '') +
     (page < pages - 1 ? '<a href="' + base + listingPath(group.key, pages) + '">Last</a>' : '') + '</nav>';
-  const initials = new Map();
-  if (!forRecords) items.forEach((item, index) => {
-    const letter = item.name.normalize('NFD').replace(/^\p{P}+/u, '').slice(0, 1).toUpperCase();
-    if (!/^[A-Z]$/.test(letter) || initials.has(letter)) return;
-    initials.set(letter, base + listingPath(group.key, Math.floor(index / pageSize) + 1) + '#' + item.slug);
-  });
-  const alphabetical = initials.size ? '<nav class="treaty-pagination" aria-label="Treaty guides by title">' +
-    [...initials].map(([letter, url]) => '<a href="' + esc(url) + '" aria-label="Treaty titles beginning with ' + letter +
-      '">' + letter + '</a>').join('') + '</nav>' : '';
   const body = '<main id="main" class="wrap study-guides-page treaties-page">' +
     '<section class="page-hero"><h1>Treaties</h1><p>' + about + '</p></section>' +
     '<section class="prose guide-library" aria-label="' + group.label + '"><div class="treaty-controls">' +
     '<nav class="treaty-pagination" aria-label="Treaty collections">' + tabs + '</nav>' +
     '<p>Showing ' + (start + 1) + '–' + (start + list.length) + ' of ' + items.length + '</p></div>' +
-    alphabetical +
     cards + pagesNav + '</section></main>';
   const schema = {'@context':'https://schema.org','@type':'CollectionPage',name:'Treaties',url:absolute(route),
     mainEntity:{'@type':'ItemList',numberOfItems:list.length,itemListElement:list.map((item,index) =>
       ({'@type':'ListItem',position:start+index+1,name:item.name,url:absolute(itemPath(item.slug))}))}};
   const title = 'Treaties' + (forRecords ? ' · Treaty Records' : '') + (page === 1 ? '' : ' · Page ' + page);
-  return htmlPage(document,route,title,about,body,schema,prev,next);
+  return treatySearch(htmlPage(document,route,title,about,body,schema,prev,next),route+'index.html');
 }
 
 function visualFigure(image, base) {
@@ -325,8 +316,10 @@ export function buildTreaties({collection,document,write,profilePage}) {
   }
   for (const guide of guides) write(guidePath(guide.slug)+'index.html',guidePage(document,guide,bySlug));
   for (const profile of oldGuides) write(recordPath(profile.slug)+'index.html',movedPage(profilePage(profile),profile.slug));
-  write(root+'guides.json',JSON.stringify({collection:absolute(root),pageSize,
+  const catalog=JSON.stringify({collection:absolute(root),pageSize,
     guides:guides.map(guide=>({...guide,url:absolute(guidePath(guide.slug))})),
     records:oldGuides.map(profile=>({name:profile.name,region:profile.region,url:absolute(recordPath(profile.slug)),
-      formerUrl:absolute('nations/'+profile.slug+'/')}))},null,2)+'\n');
+      formerUrl:absolute('nations/'+profile.slug+'/')}))},null,2)+'\n';
+  write(root+'guides.json',catalog);
+  write(root+'search.json',treatyCatalog(catalog));
 }

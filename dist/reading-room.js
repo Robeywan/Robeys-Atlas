@@ -12,6 +12,8 @@
   const empty = find('#no-sources');
   const error = find('#source-load-error');
   const retry = find('#source-retry');
+  // Keep recovery adjacent to the results status, even in older HTML snapshots.
+  status.after(error);
   const pagers = [...room.querySelectorAll('.source-pager')];
   const total = Number(room.dataset.sourceTotal);
   const pageSize = Number(room.dataset.pageSize);
@@ -123,6 +125,7 @@
       const indices = matches ? matches.slice(start, start + length) : Array.from({length}, (_, index) => start + index);
       await showCards(indices, current);
       if (current !== updateId) return;
+      list.hidden = false;
       showRange(count, start, length, pages);
       if (saveUrl) setUrl();
       if (anchor) document.getElementById(anchor)?.scrollIntoView();
@@ -130,6 +133,10 @@
     } catch {
       if (current !== updateId) return;
       browseFailed = true;
+      list.hidden = true;
+      empty.hidden = true;
+      for (const pager of pagers) pager.hidden = true;
+      status.textContent = '';
       error.hidden = false;
       if (focus) retry.focus();
     } finally {

@@ -1,0 +1,37 @@
+{
+  "title": "Continental overview of North America",
+  "file": "continent.webp",
+  "bbox": [
+    -170,
+    5,
+    -48,
+    77
+  ],
+  "width": 2128,
+  "height": 1472,
+  "projection": "Geographic longitude and latitude in degrees, WGS 84. North at top. Map the image edges linearly to the bounding box.",
+  "reviewed": "2026-12-18",
+  "accessed": "2026-12-18",
+  "description": "An overview of the Pacific and Atlantic coasts, mountainous west, Great Lakes, Caribbean and Central America. The frame crops parts of the Aleutians, high Arctic and Greenland.",
+  "source": "https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/",
+  "sources": [
+    {
+      "title": "Natural Earth. Shaded Relief Basic at 1:50 million. SR_50M, archive marked 2.0.0.",
+      "url": "https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/"
+    },
+    {
+      "title": "Natural Earth. Land at 1:50 million. Archive version 4.1.0.",
+      "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/"
+    },
+    {
+      "title": "Natural Earth. Lakes and Reservoirs at 1:50 million. Archive version 5.0.0.",
+      "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-lakes/"
+    }
+  ],
+  "date": "Modern reference layers retrieved December 18, 2026. Version numbers follow the files in each archive.",
+  "method": "Cropped the 10,800 by 5,400 global shaded-relief image to the stated edges. Rasterized the land and lake layers on the same grid, tinted land and water, and resampled for the overview.",
+  "accuracy": "Generalized contemporary physical geography. Coastlines, reservoirs and relief can differ from historic conditions. Small islands and waterways may be omitted or exaggerated.",
+  "attribution": "Made with Natural Earth. Shaded Relief Basic, Land, and Lakes and Reservoirs, 1:50 million.",
+  "reuse": "Natural Earth data are in the public domain. Modification and redistribution are permitted.",
+  "terms": "https://www.naturalearthdata.com/about/terms-of-use/"
+}

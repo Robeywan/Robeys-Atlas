@@ -43,9 +43,10 @@
     return node;
   }
 
-  function link(text, url) {
+  function link(text, url, rel) {
     const a = element('a',text);
     a.href = url;
+    if (rel) a.rel = rel;
     return a;
   }
 
@@ -152,9 +153,9 @@
       (total === 1 ? ' match' : ' matches') : 'No matching profiles';
     pager.replaceChildren();
     pager.hidden = pages <= 1;
-    if (page > 1) pager.append(link('Previous',URLFor(form.action,page-1)));
+    if (page > 1) pager.append(link('Previous',URLFor(form.action,page-1),'prev'));
     if (pages > 1) pager.append(element('span','Page '+page+' of '+pages));
-    if (page < pages) pager.append(link('Next',URLFor(form.action,page+1)));
+    if (page < pages) pager.append(link('Next',URLFor(form.action,page+1),'next'));
   }
 
   function run(page = 1) {

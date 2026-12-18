@@ -1,0 +1,18 @@
+/* Search and paging remain local to the treaty listings. */
+.treaties-page .guide-library [hidden]{display:none!important}
+.treaties-page #treaty-finder{margin:1.25rem 0 .75rem;padding:clamp(14px,3vw,24px);color:#163c35;background:#fff9e9;border:1px solid #786847;border-radius:7px}
+.treaties-page #treaty-finder label{font:bold 1.25rem/1.4 Georgia,serif}
+.treaties-page #treaty-finder div{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.5rem}
+.treaties-page #treaty-search{flex:1 1 16rem;min-width:0;max-width:100%;padding:.7rem;border:1px solid #385846;border-radius:4px;background:white;color:#17332c;font:1rem/1.5 Arial,sans-serif}
+.treaties-page #treaty-search::placeholder{color:#505953;opacity:1}
+.treaties-page :is(#treaty-finder,#treaty-steps) button,.treaties-page #treaty-browse .treaty-pagination a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;padding:.6rem .9rem;background:#1a5147;color:#fffbed;border:1px solid #17473e;border-radius:4px;text-decoration:none;font:600 1rem/1.4 Arial,sans-serif;cursor:pointer}
+.treaties-page #treaty-finder #treaty-clear{background:#fff9e9;color:#17473e}
+.treaties-page #treaty-finder #treaty-help{font:1rem/1.5 Arial,sans-serif;color:#304842;margin:.6rem 0 0}
+.treaties-page #treaty-status:empty{margin:0}
+.treaties-page #treaty-status:not(:empty),.treaties-page #treaty-browse>p:first-child,.treaties-page :is(#treaty-steps,#treaty-browse) .treaty-pagination span,.treaties-page #treaty-steps span{font:600 1rem/1.5 Arial,sans-serif;color:#163c35;background:#fff9e9;padding:.5rem}
+.treaties-page #treaty-status{scroll-margin-block:2rem}
+.treaties-page :is(#treaty-browse .treaty-pagination,#treaty-steps){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 2rem}
+.treaties-page #treaty-steps button:disabled{background:#f1ead9;color:#4a5149;cursor:default}
+.treaties-page .guide-library :is(button,input,a):focus-visible,.treaties-page #treaty-status:focus{outline:3px solid #164c91!important;outline-offset:3px;box-shadow:0 0 0 3px white}
+.treaties-page .guide-library :is(h2,p,a,button,label){overflow-wrap:anywhere;white-space:normal}
+@media(max-width:540px){.treaties-page #treaty-search{flex-basis:100%}.treaties-page #treaty-finder button{flex:1}}

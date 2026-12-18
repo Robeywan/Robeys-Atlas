@@ -1,5 +1,8 @@
 // Validate the actual Pages folder, including embedded data, CSS and offline backups.
 import assert from 'node:assert/strict';
+import { treatyCatalog, checkTreatyListing } from './treaty-search.mjs';
+import { generateTimeline } from '../timeline/build.mjs';
+import { verifyTimeline } from '../timeline/verify.mjs';
 import { refreshNavigation } from '../site-navigation.mjs';
 import { enhance } from './public-access.mjs';
 import { accessibilityChecks } from './verify-public-access.mjs';
@@ -18,6 +21,7 @@ const moved = new Map(items.map(m => [m.name, m]));
 const urls = new Map(items.map(m => [m.url, m]));
 const seen = new Set(), files = new Set();
 const access = accessibilityChecks(pages);
+const timeline = generateTimeline();
 let bytes = 0, pictures = 0, refs = 0;
 assert.equal(moved.size, info.objects);
 assert.equal(urls.size, items.length);
@@ -39,11 +43,21 @@ function check(folder = '') {
     files.add(name);
     bytes += statSync(file).size;
     const generated = name.startsWith('atlas-index/') || name==='sitemap.xml' || name==='robots.txt';
-    if (name.endsWith('.html')) access.check(name,readFileSync(file,'utf8'));
+    if (name.endsWith('.html')) {
+      const page=readFileSync(file,'utf8');
+      access.check(name,page);
+      checkTreatyListing(name,page);
+    }
+    if(name==='treaties/search.json')continue;
     if (generated && info.local) continue;
+    if (name.startsWith('timeline/')) {
+      const content = timeline.files.get(name);
+      assert(content && readFileSync(file).equals(Buffer.from(name.endsWith('.html') ? enhance(content,name) : content)),name);
+      continue;
+    }
     if (info.local) {
       const source = readFileSync(join(original, name));
-      const expected = name.endsWith('.html') ? Buffer.from(enhance(refreshNavigation(source.toString('utf8'), name),name)) : source;
+      const expected = name.endsWith('.html') ? Buffer.from(enhance(timeline.connect(refreshNavigation(source.toString('utf8'), name),name),name)) : source;
       assert(readFileSync(file).equals(expected), name);
       continue;
     }
@@ -80,7 +94,9 @@ function check(folder = '') {
   }
 }
 check();
+assert.equal(readFileSync(join(pages,'treaties/search.json'),'utf8'),treatyCatalog(readFileSync(join(pages,'treaties/guides.json'),'utf8')));
 access.finish();
+verifyTimeline(timeline,pages);
 const cards = JSON.parse(readFileSync(join(pages, 'data/directory-card-designs.json'))).designs;
 for (const {image} of cards) if (image?.startsWith('assets/')) assert(files.has(image), image);
 assert.equal(files.size, info.files);

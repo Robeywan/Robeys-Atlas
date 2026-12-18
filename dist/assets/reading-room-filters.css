@@ -18,7 +18,34 @@
 .source-page-layout>.filters:focus-visible{outline:3px solid #184e52;outline-offset:4px}
 
 .search-box[data-source-control][hidden],.source-page-layout>.filters[data-source-control][hidden],.source-pager[hidden]{display:none}
-.source-pager{display:flex;align-items:center;justify-content:space-between;gap:.65rem;margin:.75rem 0;font-size:.9rem}
-.source-pager button,#source-retry{min-height:42px;padding:.4rem .8rem;border:1px solid #47736a;border-radius:4px;background:#fffaf0;color:#203f37}
-.source-pager button:not(:disabled):hover,#source-retry:hover{background:#fff1d5}
-.source-result-count:focus-visible{outline:3px solid #184e52;outline-offset:4px}
+.source-list .source-browse,.source-list .source-pager,.source-list .source-result-count{
+  box-sizing:border-box;background:#fff3da;color:#203f37;border:1px solid #47736a;border-radius:6px;
+  padding:.75rem 1rem;margin:.75rem 0;font-size:1rem;line-height:1.5
+}
+.source-list .source-browse{margin-top:0}
+.source-browse a{color:#174d48;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.source-browse a:hover{color:#713b23}
+.source-list .source-pager:not([hidden]){display:grid;grid-template-columns:1fr auto 1fr;gap:.75rem;align-items:center}
+.source-pager [data-source-page]{text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.source-pager button,#source-retry{
+  min-height:44px;padding:.5rem 1rem;border:2px solid #20534c;border-radius:5px;
+  background:#20534c;color:#fff;font:700 1rem/1.4 var(--sans);cursor:pointer
+}
+.source-pager button{min-width:min(100%,7rem);overflow-wrap:anywhere}
+.source-pager button:first-child{justify-self:start}
+.source-pager button:last-child{justify-self:end}
+.source-pager button:disabled{background:#f0ede3;color:#555e56;border-color:#7c837a;opacity:1;cursor:default}
+.source-pager button:enabled:hover,#source-retry:hover{background:#103933;border-color:#103933}
+.source-list :is(.source-browse a,.source-pager button,.source-result-count,#source-retry):focus-visible{
+  outline:3px solid #713b23;outline-offset:3px;box-shadow:0 0 0 3px #fff
+}
+@media(max-width:34rem){
+  .source-list .source-pager:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr));padding:.75rem}
+  .source-pager [data-source-page]{grid-row:1;grid-column:1/-1}
+  .source-pager button{width:100%;padding-inline:.25rem}
+}
+@media(forced-colors:active){
+  .source-list :is(.source-browse a,.source-pager button,.source-result-count,#source-retry):focus-visible{
+    outline-color:Highlight;box-shadow:none
+  }
+}

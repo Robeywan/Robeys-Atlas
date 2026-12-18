@@ -6,8 +6,8 @@ const treatments = new Map(data.treatments.map(treatment => [treatment.slug, tre
 for (const profile of all) {
   const treatment = treatments.get(profile.slug);
   const html = read(`dist/nations/${profile.slug}/index.html`);
-  assert.equal(html.includes('class="custom-profile-page"'), Boolean(treatment) && profile.originalId !== 16, profile.slug);
-  if (!treatment || profile.originalId === 16) continue;
+  assert.equal(html.includes('class="custom-profile-page"'), Boolean(treatment), profile.slug);
+  if (!treatment) continue;
 
   assert(html.includes('profile-image-credits'), profile.slug);
   const placed = new Set(profile.sections.flatMap(section => section.imageIds || []));
@@ -38,7 +38,9 @@ for (const profile of all) {
     }
   }
 }
-assert(assets.length>=10);const deferred=JSON.parse(read('data/profile-visual-assets.json')).deferred||[];assert(!assets.some(a=>deferred.some(d=>d.sourceUrl===a.sourceUrl)));assert(read('dist/nations/apache/index.html').includes('apache-collage-intro'));
+assert(assets.length>=10);const deferred=JSON.parse(read('data/profile-visual-assets.json')).deferred||[];assert(!assets.some(a=>deferred.some(d=>d.sourceUrl===a.sourceUrl)));const apache=read('dist/nations/apache/index.html');
+assert(apache.includes('id="apache-image-credits"') && !apache.includes('apache-basket-hero'));
+assert.equal((apache.match(/class="profile-reading-images object-gallery"[^]*?<\/div>/)?.[0].match(/<figure /g)||[]).length,3);
 
 const updatedPhotoOption = process.argv.indexOf('--updated-photos');
 if (updatedPhotoOption !== -1) {
@@ -53,7 +55,7 @@ if (updatedPhotoOption !== -1) {
     assert(fs.existsSync('dist/' + design.image), slug + ' needs a published card image');
     const guide = read('dist/nations/' + slug + '/index.html');
     if (profile.originalId === 16) {
-      assert(guide.includes('apache-collage-intro'), slug + ' needs its credited photo gallery');
+      assert(guide.includes('object-gallery') && guide.includes('id="apache-image-credits"'), slug + ' needs its credited photo gallery');
     } else {
       const treatment = treatments.get(slug);
       assert(treatment?.images?.length && /profile-visual-photographs|profile-reading-image/.test(guide), slug + ' needs a guide photograph');
@@ -65,4 +67,4 @@ if (updatedPhotoOption !== -1) {
   }
 }
 
-console.log(JSON.stringify({...data.summary,profileRoutesAndCredits:'passed',apachePrototype:'preserved',deferredImages:'not published'}));
+console.log(JSON.stringify({...data.summary,profileRoutesAndCredits:'passed',apacheGallery:'preserved in standard layout',deferredImages:'not published'}));

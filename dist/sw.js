@@ -3,7 +3,7 @@
 
 const scope = new URL(self.registration.scope);
 const cachePrefix = 'robeys-atlas-pwa:' + scope.href + ':';
-const shellCache = cachePrefix + 'shell-v3';
+const shellCache = cachePrefix + 'shell-v4';
 const pageCache = cachePrefix + 'pages-v1';
 const assetCache = cachePrefix + 'assets-v1';
 const activeCaches = new Set([shellCache, pageCache, assetCache]);
@@ -14,7 +14,7 @@ const coreFiles = [
   'directory-cards.css', 'profile-visuals.css', 'assets/header-navigation.css',
   'assets/site-color-theme.css', 'assets/generated-background.css',
   'assets/language-map-feature.css', 'assets/source-accessibility.css',
-  'assets/robeys-atlas-header-emblem.jpg'
+  'assets/header-stepped-pattern.svg', 'assets/robeys-atlas-header-emblem.jpg'
 ];
 const corePaths = new Set(coreFiles.map(path => new URL(path, scope).pathname));
 const MiB = 1024 * 1024;
@@ -47,7 +47,7 @@ function relativePath(url) {
 function researchPage(url) {
   const path = relativePath(url);
   return path !== null && (path === '' || path === 'index.html' ||
-    /^(?:nations|regions|sources|about|historical-maps|language-map|reading-leads|studies|study-guides|treaties|famous-people)\/(?:[\w%.-]+\/)*(?:index\.html)?$/u.test(path));
+    /^(?:timeline|nations|regions|sources|about|historical-maps|language-map|reading-leads|studies|study-guides|treaties|famous-people)\/(?:[\w%.-]+\/)*(?:index\.html)?$/u.test(path));
 }
 
 function localAsset(url) {
@@ -55,6 +55,7 @@ function localAsset(url) {
   if (!path || url.username || url.password) return false;
   if (corePaths.has(url.pathname)) return !['offline.html','install/'].includes(path);
   return path === 'historical-maps.js' ||
+      /^timeline\/[\w./-]+\.(?:css|js|json|geojson|webp)$/.test(path) ||
     /^(?:assets|icons)\/[\w%./-]+\.(?:css|js|svg|png|jpe?g|webp|avif|woff2?)$/i.test(path);
 }
 
