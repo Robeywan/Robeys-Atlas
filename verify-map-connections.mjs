@@ -70,16 +70,17 @@ if (process.argv.includes('--fixtures-only')) {
     assert.deepEqual(listSlugs(template,''),slugs,'Selection-template destinations match canonical connections for '+region.id);
     assert.deepEqual(listSlugs(page,'../../'),slugs,'Static-region destinations match canonical connections for '+region.id);
     for (const [html,base] of [[template,''],[page,'../../']]) {
-      assert.equal(html.includes('data-idaho-filter'),region.id==='US-ID','Only Idaho combines collections');
-      if (region.id!=='US-ID') continue;
+      assert.equal(html.includes('data-idaho-filter'),region.id==='US-ID','Idaho filter is local');
+      assert.equal(html.includes('data-montana-filter'),region.id==='US-MT','Montana filter is local');
+      if (!['US-ID','US-MT'].includes(region.id)) continue;
       const list = html.match(/<ul class="map-nations">([\s\S]*?)<\/ul>/)[1];
       const destinations = [...list.matchAll(/<li[^>]*><a href="([^"]+)"/g)].map(m=>m[1]);
-      assert.equal(new Set(destinations).size,destinations.length,'Unique Idaho destinations');
-      assert(html.includes('All collections ('+destinations.length+')'),'Idaho total matches links');
+      assert.equal(new Set(destinations).size,destinations.length,'Unique regional destinations');
+      assert(html.includes('All collections ('+destinations.length+')'),region.name+' total matches links');
       for (const [name,path] of Object.entries({'Directory':'nations/','Famous People':'famous-people/','Treaties':'treaties/','Historical Maps':'historical-maps/','Study Guides':'studies/'})) {
         const links = list.split('</li>').filter(li=>li.includes('<strong>'+name+'</strong>'));
-        assert(links.length && html.includes('>'+name+' ('+links.length+')</option>'),'Idaho collection count for '+name);
-        for(const link of links) assert(link.includes('href="'+base+path) || (name==='Historical Maps' && /treaties\/records\/fort-hall-[^"]+\/#section-\d+/.test(link)), 'Idaho link for '+name);
+        assert(links.length && html.includes('>'+name+' ('+links.length+')</option>'),region.name+' collection count for '+name);
+        for(const link of links) assert(link.includes('href="'+base+path) || (name==='Historical Maps' && /treaties\/records\/fort-hall-[^"]+\/#section-\d+/.test(link) || name==='Historical Maps' && region.id==='US-MT' && /nations\/[^"]+\/#section-\d+/.test(link)), region.name+' link for '+name);
       }
     }
     if (index.directoryRegionIds?.includes(region.id)) {

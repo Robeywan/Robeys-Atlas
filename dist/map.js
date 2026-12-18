@@ -36,7 +36,7 @@ function mountMapPagination({container,list,items,label,inPanel,announce,focusTa
   previous.addEventListener('click',()=>render(state.page-1,{focus:true}));
   next.addEventListener('click',()=>render(state.page+1,{focus:true}));
  }
- const filter=container.querySelector('[data-idaho-filter]');
+ const filter=container.querySelector('[data-idaho-filter],[data-montana-filter]');
  if(filter){
   const all=items;
   filter.closest('label').hidden=false;
