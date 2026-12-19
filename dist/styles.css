@@ -188,7 +188,7 @@ p:has(> a[download][href$="data/owner-map-links.json"]) { display:none !importan
 @media print{.profile-photo-open > span,.profile-photo-viewer[open]{display:none}}
 
 /* Sourced regional listings use the same images as their directory cards. */
-.map-result-heading .map-directory-link{display:inline-block;margin:.35rem 0 .65rem;font-weight:700}
+.region-chronology{margin-top:.65rem}.region-chronology .map-directory-link{font-size:1rem;min-height:2rem;padding:.35rem .15rem}.region-chronology .map-directory-link,.map-result-heading .map-directory-link{display:inline-block;margin:.35rem 0 .65rem;font-weight:700}
 .map-nations>li>a.map-card-link{display:grid;grid-template-columns:clamp(46px,12vw,64px) minmax(0,1fr) auto;gap:10px;align-items:start;overflow-wrap:anywhere}
 .map-card-link img{width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;border-radius:4px;border:1px solid #a3af94}
 .map-card-link small{display:block;margin-top:.3rem;font:500 .8rem/1.35 system-ui,sans-serif;color:#465c50}
@@ -206,8 +206,12 @@ p:has(> a[download][href$="data/owner-map-links.json"]) { display:none !importan
   }
 }
 
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter):not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .8rem;margin:.65rem 0;font-weight:700}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter) select{min-height:44px;max-width:100%;padding:.45rem .7rem;border:1px solid var(--line);border-radius:5px;color:inherit;background:#fffcf4;font:inherit;font-weight:400}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter)~.map-nations>li>a{font-size:1.18rem;overflow-wrap:anywhere}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter)~.map-nations .map-association{font-size:.8rem;line-height:1.4}
-:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter)~.map-nations .map-association strong{color:var(--rust)}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter,.washington-filter):not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .8rem;margin:.65rem 0;font-weight:700}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter,.washington-filter) select{min-height:44px;max-width:100%;padding:.45rem .7rem;border:1px solid var(--line);border-radius:5px;color:inherit;background:#fffcf4;font:inherit;font-weight:400}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter,.washington-filter)~.map-nations>li>a{font-size:1.18rem;overflow-wrap:anywhere}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter,.washington-filter)~.map-nations .map-association{font-size:.8rem;line-height:1.4}
+:is(.idaho-filter,.montana-filter,.wyoming-filter,.colorado-filter,.new-mexico-filter,.arizona-filter,.utah-filter,.nevada-filter,.california-filter,.oregon-filter,.washington-filter)~.map-nations .map-association strong{color:var(--rust)}
+/* Keep long region names visible inside the illustrated heading. */
+.page-hero:has(.region-chronology) h1{overflow-wrap:anywhere;text-wrap:balance;font-size:clamp(1.6rem,8.8vw,4.0625rem)}
+.region-chronology a.map-directory-link{overflow-wrap:anywhere}
+@media(forced-colors:active){.page-hero:has(.region-chronology){background:Canvas;color:CanvasText}}

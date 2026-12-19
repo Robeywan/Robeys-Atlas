@@ -218,12 +218,31 @@ async function journey(width, javaScriptEnabled) {
       await page.waitForURL(url('regions/#US-ID'))
       assert(await page.locator('#US-ID a[href="/regions/us-id/"]').isVisible())
       await page.locator('#US-ID a[href="/timeline/reservations/2445r/"]').press('Enter')
+      await page.waitForURL(url('reservations/2445r/'))
+      await page.waitForLoadState('load')
+      await page.evaluate(() => document.fonts.ready)
       const back = page.locator('.tl-map-back a[href="/timeline/regions/#US-ID"]')
       assert(await back.isVisible() && (await back.innerText()).includes('Back to Idaho region'))
       await checkWidth(page)
       await back.press('Enter')
       await page.waitForURL(url('regions/#US-ID'))
       await checkWidth(page)
+      assert.deepEqual(errors, [])
+      for (const id of ['us-or', 'us-wa', 'ca-bc']) {
+        await page.goto(new URL('/regions/' + id + '/', base).href)
+        assert(await page.locator('.page-hero h1').evaluate(el =>
+          el.scrollWidth <= el.clientWidth + 1 && el.getBoundingClientRect().right <= innerWidth + 1
+        ), 'Clipped region name on ' + id)
+        const links = page.getByRole('navigation', { name: 'Regional history' }).getByRole('link')
+        assert.equal(await links.count(), 2)
+        assert(await links.first().isVisible() && await links.last().isVisible())
+        await links.first().focus()
+        assert(await links.first().evaluate(el => document.activeElement === el))
+        await checkWidth(page)
+        await page.keyboard.press('Enter')
+        await page.waitForURL(url('regions/' + id + '/'))
+        await checkWidth(page)
+      }
       assert.deepEqual(errors, [])
       totals.staticIndexes++
       return

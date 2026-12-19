@@ -13,8 +13,11 @@ import * as flight from './flight.mjs';
 import * as adhesions from './adhesions.mjs';
 
 const load=path=>JSON.parse(fs.readFileSync(new URL('../'+path,import.meta.url),'utf8'));
+const west=load('timeline/western-histories.json');
 const guides=load('data/treaty-guides.json'), references=load('data/treaty-profile-links.json');
-const profiles=new Map(load('dist/data/profiles.json').map(p=>[p.slug,p.name]));
+// Treaty records retain their permanent guide paths. They are not nations.
+const treatyRecords=new Set(guides.flatMap(g=>g.records));
+const profiles=new Map(load('dist/data/profiles.json').filter(p=>!treatyRecords.has(p.slug)).map(p=>[p.slug,p.name]));
 const visuals=load('data/treaty-visuals.json');
 const scans=new Map(visuals.images.filter(x=>x.kind==='Treaty scan'&&x.asset?.startsWith('assets/treaty-visuals/')).map(x=>[x.id,x]));
 const series='peace-and-friendship-1760-61', rideau='ca-upper-canada-27';
@@ -67,14 +70,14 @@ function dateOrder(a,b){
   return a.date<b.date?-1:a.date>b.date?1:0;
 }
 export function compile(overrides={}) {
-  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources,...oregon.sources};
-  const places=structuredClone({...history.places,...flight.places,...oregon.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
+  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources,...oregon.sources,...west.sources};
+  const places=structuredClone({...history.places,...flight.places,...oregon.places,...west.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
   for(const p of Object.values(places))if(Number.isFinite(p.lon)&&!p.date)Object.assign(p,{
     date:p.source==='census'?'2024':review,method:p.source==='census'?'Rounded Gazetteer reference point':'Atlas archipelago label point',
     attribution:sources[p.source].publisher,reuse:'Public domain'});
   const modern=load('data/map-regions.geojson');
   const markers=new Map(modern.features.map(f=>[f.id,f.properties]));
-  const special=structuredClone([...nez.events,...flight.events,...history.extra,...oregon.events]);
+  const special=structuredClone([...nez.events,...flight.events,...history.extra,...oregon.events,...west.events]);
   const main=new Map(special.map(e=>[e.id,e]));
   const addGuide=(slug,id)=>{(guideLinks[slug]??=[]).push(id)};
   // Keep distinct records sharing a date. Only verified duplicate transcriptions are aliases.
@@ -116,7 +119,7 @@ export function compile(overrides={}) {
     const type=!dates.date?'Undated record':g.date.startsWith('Effective')?'Effective date':g.date.startsWith('Signed')?'Signing':g.documentType||'Agreement';
     const action={id,title:t.name,type,...dates,description:g.summary,places:where,actors:[g.parties],sources:ids.slice(0,Math.min(2,ids.length)),nations:Object.keys(links),treaties:{[id]:dates.date?'Treaty action — '+type+' as dated in the linked record.':t.note||'Tradition — The Onondaga Nation recounts this relationship. Its traditional dating is kept outside the dated sequence.'}};
     if(!dates.date)reviews.push([id,dates.dateNote]);
-    if(['22528','22529','22246'].includes(g.catalogueId?.split(' · ').at(-1))){
+    if(id.startsWith('us-treaty-with-the-makah-')||['22528','22529','22246'].includes(g.catalogueId?.split(' · ').at(-1))){
       action.sources=ids;
       action.reviewedAt='2026-12-19';
     }
@@ -253,7 +256,7 @@ export function compile(overrides={}) {
   const fishery=places['context-columbia-river-fisheries-columbia-river-basin'];
   fishery.additionalSources.push('or-zone');
   fishery.accuracy=commission.placeNote+' The commission describes a treaty fishery on the Oregon and Washington border. ';
-  for(const record of oregon.events){
+  for(const record of [...oregon.events,...west.events]){
     const p=places[record.places[0]];
     p.additionalSources=uniq([...(p.additionalSources||[]),...record.sources]).filter(k=>k!==p.source);
   }

@@ -59,6 +59,9 @@ const server=http.createServer((req,res)=>{
 async function test(){
  walk();if(!files.length)throw Error('No HTML in output');
  if(!files.includes('index.html')&&!setup.entry)throw Error('Missing entry page');
+ const inventory=new Set(files);
+ const missing=[setup.entry||'index.html',...(setup.paths||[]),...(setup.probes||[]).map(p=>p.file),...process.argv.slice(3)].filter(f=>!inventory.has(f));
+ if(missing.length)throw Error('Missing accessibility test pages: '+[...new Set(missing)].join(', '));
  for(const f of files)structure(f);
  const pages=new Set([setup.entry||'index.html',...(setup.paths||[]),...process.argv.slice(3)]);
  if(files.length<=12)files.forEach(f=>pages.add(f));
@@ -75,7 +78,9 @@ async function test(){
  report.browser=browser.version();
  try{
   // Bound concurrency and keep all three viewport checks for every layout.
-  const jobs=[...pages].flatMap(file=>[1366,320,768].map(width=>({file,width})));
+  const cases=[...pages].flatMap(file=>[1366,320,768].map(width=>({file,width})));
+  const interactive=new Set((setup.probes||[]).map(p=>p.file));
+  let jobs=cases.filter(c=>interactive.has(c.file));
   async function worker(){
    while(jobs.length){
    const {file,width}=jobs.shift();
@@ -113,9 +118,11 @@ async function test(){
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');
     for(const probe of (setup.probes||[]).filter(p=>p.file===file&&(!p.width||p.width===width))){
      const control=page.locator(probe.selector).first();
+     await control.waitFor({state:'visible'});
      await control.focus();
+     if(!await control.evaluate(el=>el===document.activeElement))throw Error('Focus failed on '+probe.name);
      if(probe.text)await page.keyboard.type(probe.text);
-     if(probe.key)await page.keyboard.press(probe.key);
+     if(probe.key)await control.press(probe.key);
      await page.waitForTimeout(350);
      if(probe.expect)await page.locator(probe.expect).first().waitFor({state:'visible',timeout:4000});
      await scan(probe.name);
@@ -123,10 +130,17 @@ async function test(){
     }
     if(rec.runtime)throw Error('Uncaught page error. Check required services and scripts.');
    }catch(e){report.errors.push([file,width,e.message.split('\n')[0].slice(0,160)])}
-   finally{await page.close();if(process.env.WCAG_REPORT)fs.writeFileSync(process.env.WCAG_REPORT,JSON.stringify(report,null,2))}
+   finally{await page.close();if(process.env.WCAG_REPORT&&(report.errors.length||report.checks.length%12===0||rec.violations.length))fs.writeFileSync(process.env.WCAG_REPORT,JSON.stringify(report,null,2))}
    }
   }
-  await Promise.all(Array.from({length:3},worker));
+  // Keep every case. Allow larger machines to process independent pages concurrently.
+  const concurrency=Math.min(6,Math.max(3,Math.floor(require('node:os').availableParallelism()*0.75)));
+  // Keep keyboard input isolated during the interactive journeys. All
+  // viewport cases still run, including full axe scans after each action.
+  await worker();
+  jobs=cases.filter(c=>!interactive.has(c.file));
+  await Promise.all(Array.from({length:concurrency},worker));
+  if(report.checks.length!==cases.length)throw Error('Incomplete browser case coverage');
  }finally{await browser.close()}
 }
 test().catch(e=>report.errors.push([e.message.split('\n')[0]])).finally(()=>{

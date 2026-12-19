@@ -115,6 +115,42 @@ export function verifyTimeline({files,db,guideLinks},pages){
     }
   }
   assert.equal(linked.size,outlines.length);
+  const western=JSON.parse(readFileSync(new URL('western-histories.json',import.meta.url)));
+  const related=JSON.parse(readFileSync(new URL('western-reservation-links.json',import.meta.url)));
+  const reviewed=new Set(western.events.map(e=>e.id));
+  assert.equal(reviewed.size,western.events.length);
+  assert(reviewed.size>=130);
+  assert.equal(regions['US-WA'].reservations.length,28);
+  assert(regions['US-WA'].events.filter(id=>reviewed.has(id)).length>=35);
+  for(const code of 'WA ID MT WY CO NM AZ UT NV CA AK HI ND SD NE KS OK TX'.split(' ')){
+    const state=regions['US-'+code];
+    assert(state.events.some(id=>reviewed.has(id)),code);
+    for(const key of state.reservations)assert(related[key],key);
+  }
+  for(const [key,{profiles,sources:refs}] of Object.entries(related)){
+    const url='/timeline/reservations/'+key.toLowerCase()+'/';
+    const doc=files.get(url.slice(1)+'index.html');
+    assert(doc&&profiles.length&&refs.length,key);
+    for(const ref of refs)assert(ref.startsWith('https://')&&doc.includes(ref.replaceAll('&','&amp;')),key);
+    for(const slug of profiles){
+      const route='nations/'+slug+'/';
+      assert(doc.includes('href="/'+route+'"'),key+' '+slug);
+      if(pages)assert(readFileSync(join(pages,route,'index.html'),'utf8').includes('href="'+url+'"'),slug+' '+key);
+    }
+  }
+  // The legacy catalogue URLs say Makah. The texts identify the Omaha.
+  for(const slug of ['us-treaty-with-the-makah-1815-0115','us-treaty-with-the-makah-tribe-1825-0260']){
+    const records=events.filter(e=>e.id===slug||e.id.startsWith(slug+'-'));
+    assert.equal(records.length,2);
+    for(const item of records){
+      assert(item.nations.includes('omaha')&&!item.nations.includes('makah')&&item.sources.length>=3,slug);
+      assert(!regions['US-WA'].events.includes(item.id));
+    }
+    if(pages){
+      assert(readFileSync(join(pages,'nations/omaha/index.html'),'utf8').includes('/treaties/'+slug+'/'));
+      for(const page of ['regions/us-wa','nations/makah'])assert(!readFileSync(join(pages,page,'index.html'),'utf8').includes('/treaties/'+slug+'/'));
+    }
+  }
   const oregon=regions['US-OR'];
   assert.equal(oregon.reservations.length,10);
   const clatsop=events.find(e=>e.id==='us-treaty-with-the-clatsop-1851-22246');

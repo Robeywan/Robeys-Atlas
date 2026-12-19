@@ -9,6 +9,8 @@ export const reservePath=id=>path('reservations',id.toLowerCase());
 const route=f=>link(reservePath(f.id),f.properties.name);
 // Explicit cross-references to existing Atlas community records. Never assign
 // events by spatial containment, or draw modern geometry for a treaty date.
+const western=JSON.parse(readFileSync(new URL('western-reservation-links.json',import.meta.url)));
+const directory=new Map(JSON.parse(readFileSync(new URL('../dist/data/profiles.json',import.meta.url))).map(p=>[p.slug,p.name]));
 const related={
  '2445R':['nez-perce-nimiipuu'],
  '1860R':['sissetonwahpeton-oyate-of-the-lake-traverse-reservation-south-dakota'],
@@ -25,9 +27,12 @@ const related={
  '0760R':['confederated-tribes-of-the-colville-reservation'],
  '3010R':['pyramid-lake-paiute-tribe-of-the-pyramid-lake-reservation-nevada']
 };
+for(const [key,{profiles}] of Object.entries(western)){
+ related[key]=[...new Set([...(related[key]||[]),...profiles])];
+}
 export function reserveLinks(nation){
- const f=reservations.find(f=>related[f.id]?.includes(nation));
- return f?'<p>2024 Census reference map · '+route(f)+'</p>':'';
+ const matches=reservations.filter(f=>related[f.id]?.includes(nation));
+ return matches.length?'<p>2024 Census reference '+(matches.length>1?'maps':'map')+' · '+matches.map(route).join(' · ')+'</p>':'';
 }
 export const tribalMap='https://www.epa.gov/system/files/documents/2024-04/nez-perce-tribe-pcap.pdf#page=7';
 export const note='<p>The shaded outlines follow Charles Royce’s 1899 federal atlas. The '+link(tribalMap,'Nez Perce Tribe’s treaty map (PDF, p. 7)')+' shows a different northwestern course for 1855 and more detail along the Clearwater in 1863. Compare the '+link('https://cdil.lib.uidaho.edu/nimiipuu-l3/maps/','Nimíipuu maps')+' and the '+link(reservePath('2445R'),'separate 2024 Census map')+'.</p>';
@@ -86,13 +91,18 @@ export function reservationPages(add,db,areas){
   '<ul class="tl-list" id="tl-reserves">'+rows.join('')+'</ul><p>'+link(geo,'All reservation outlines and methods (GeoJSON)')+'</p>',false);
  for(const f of reservations){
   const {states,name,land,water,category}=f.properties;
-  const connections=(related[f.id]||[]).map(id=>link(path('nations',id),db.nations[id].name)).join(' · ');
+  const connections=(related[f.id]||[]).flatMap(id=>[
+    ...(db.nations[id]?[link(path('nations',id),db.nations[id].name)]:[]),
+    link('/nations/'+id+'/',directory.get(id)+' · Directory')
+  ]).join(' · ');
+  const references=western[f.id]?.sources.map((url,i)=>link(url,'Source '+(i+1)+' · '+new URL(url).hostname.replace(/^www\./,''))).join(' · ');
   const nez=f.id==='2445R'?'<p>'+link('/timeline/treaties/nez-perce-1863/?mode=compare','Compare the 1855 and 1863 treaty outlines')+' · '+link(path('places','nez-perce-reservation'),'Reservation chronology')+'</p>'+note.replace(' and the '+link(reservePath('2445R'),'separate 2024 Census map'),''):'';
   const area=n=>n.toLocaleString('en-US')+' m²';
   add(reservePath(f.id),name+' · 2024 map','<p>'+link(base,'Browse all reservation maps')+' · '+esc(states.join(' · '))+'</p>'+
     '<nav class="tl-map-back" aria-label="Return to the region">'+states.map(backToState).join('')+'</nav>'+
     '<div id="tl-reservation-map" class="tl-map" data-geoid="'+f.id+'" hidden></div>'+
-    '<div class="tl-map-pair">'+outline(f)+'</div>'+explanation+surroundings(f.id)+(connections?'<h2>Related histories</h2><p>'+connections+'</p>':'')+nez+
+    '<div class="tl-map-pair">'+outline(f)+'</div>'+explanation+surroundings(f.id)+(connections?'<h2>Related histories</h2><p>'+connections+'</p>'+
+      (references?'<p>These profiles provide community context. The links do not define the extent of a nation’s lands.</p><p>'+references+'</p>':''):'')+nez+
     '<h2 id="tl-notes">Source and scale</h2><p>U.S. Census Bureau · '+category+' reservation category · GEOID '+f.id+'. Land '+area(land)+', water '+area(water)+'. The figures use the original 2024 TIGER/Line file. '+'The geographic data retains every vertex of the Census reservation component. Rendering at screen scale can hide small features.'+'</p>'+
     '<p>'+link('/timeline/geo/reservations-'+f.id+'.geojson',name+' (GeoJSON)')+' · '+link(data.sources[0],'TIGER/Line 2024')+' · '+link(data.source,'Original boundaries (ZIP)')+' · '+link(geo,'Atlas outlines and methods (GeoJSON)')+' · '+link(data.sources[category==='Federal'?3:4],'Census names and identifiers')+'</p>',false);
  }

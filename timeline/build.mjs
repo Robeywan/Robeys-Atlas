@@ -177,9 +177,10 @@ export function generateTimeline(overrides,originals=new Map()){
       const refs=Object.entries(places).filter(([,p])=>p.code?.toLowerCase()===slug);
       for(const [id] of refs)targets.push(['places',id]);
     }
-    if(!targets.length&&!regional)return html;
+    const maps=key==='nations/'+slug?reserveLinks(slug):'';
+    if(!targets.length&&!regional&&!maps)return html;
     const direct=targets.length?'<p data-tl-link>'+targets.map(([g,id])=>link(path(g,id),'View timeline'+(targets.length===1?'':' · '+db[g][id].name))).join(' / ')+'</p>':'';
-    return html.replace('</h1>',()=>'</h1>'+direct+regional);
+    return html.replace('</h1>',()=>'</h1>'+direct+maps+regional);
   }
   return {db,files,connect,guideLinks};
 }
