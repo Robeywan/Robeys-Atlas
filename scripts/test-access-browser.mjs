@@ -56,6 +56,28 @@ try {
     const id = new URL(page.url()).hash;
     await page.locator(id).waitFor();
     assert(await page.locator(id+' a').first().getAttribute('href'));
+    // Check a wrapped citation next to a lazy photo with wider text metrics.
+    // A spacing-only pass can otherwise depend on the installed system fonts.
+    if (width < 500) {
+      await page.setViewportSize({width:320,height:850});
+      await open('/nations/american-indian-movement/');
+      await page.waitForLoadState('load');
+      await page.locator('.citations').evaluateAll(rows => {
+        for (const row of rows) row.style.letterSpacing = '.12em';
+      });
+      const sources = page.locator('.citations > a.citation');
+      assert(await sources.count() > 0);
+      const photos = page.locator('button.profile-photo-open');
+      if (javaScriptEnabled) assert(await photos.count() > 0);
+      const tiny = await sources.or(photos).evaluateAll(nodes => nodes.filter(node => {
+        const {width,height} = node.getBoundingClientRect();
+        return width < 24 || height < 24;
+      }).map(node => node.getAttribute('href') || node.getAttribute('aria-label')));
+      assert.deepEqual(tiny, [], 'Small profile targets with wrapped text');
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Profile overflow at 320px');
+      await follow('.citations > a.citation');
+      await page.locator(new URL(page.url()).hash).waitFor();
+    }
     assert.deepEqual(errors,[]);
     console.log({width,javaScriptEnabled,region:'Idaho',source:id});
     await context.close();

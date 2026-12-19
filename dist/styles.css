@@ -168,8 +168,13 @@ p:has(> a[download][href$="data/owner-reading-leads.json"]),
 p:has(> a[download][href$="data/owner-map-links.json"]) { display:none !important; }
 
 
-/* Enlarge the credited photographs already displayed on a directory page. */
-.profile-photo-open{display:block;width:100%;position:relative;padding:0;border:0;background:transparent;cursor:zoom-in;color:inherit;font:inherit}
+/* Profile links can wrap differently when the reader uses a fallback font.
+   Give each link its own target independent of neighboring text or images. */
+.citations > a.citation,.contents > a{min-width:24px;min-height:30px;overflow-wrap:anywhere}
+.citations > a.citation{display:flex;align-items:center}
+
+/* Reserve a usable button even before a lazy photograph has loaded. */
+.profile-photo-open{display:block;width:100%;min-height:3.5rem;position:relative;padding:0;border:0;background:transparent;cursor:zoom-in;color:inherit;font:inherit}
 .profile-photo-open > span{position:absolute;right:.5rem;bottom:.5rem;padding:.25rem .55rem;border-radius:.25rem;background:#193b30;color:#fff;font:600 .8rem/1.4 system-ui,sans-serif}
 .profile-photo-open:focus-visible,.profile-photo-viewer button:focus-visible{outline:3px solid #ba762b;outline-offset:2px}
 .profile-photo-viewer{box-sizing:border-box;width:min(94vw,70rem);max-width:94vw;max-height:94vh;max-height:94dvh;overflow:auto;margin:auto;padding:1rem;border:0;border-radius:.5rem;background:#fffaf0;color:#193b30}
