@@ -33,6 +33,7 @@ try{
     server.once('error',reject);
   });
   await test('scripts/test-wcag.mjs',url,join(reports,'layouts.json'));
+  await test('scripts/test-app-icons.mjs',url);
   await test('scripts/test-access-interactions.mjs',url,join(reports,'interactions.json'));
   await test('scripts/test-treaty-search.mjs',url,join(reports,'treaty-search.json'));
   await test('scripts/test-collection-paging.mjs',url,join(reports,'collection-paging.json'));

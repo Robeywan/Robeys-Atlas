@@ -1,5 +1,9 @@
+import {appIconVersion} from '../pwa-shell.mjs';
+
 // Apply in the common HTML pass so older snapshots and regenerated pages agree.
 export function fixAccess(html, name) {
+  html = html.replace(/(\bicons\/(?:apple-touch-icon|icon-192|icon-512|icon-maskable-512)\.png\?v=)[\w-]+(?=")/g,
+    '$1'+appIconVersion);
   // Keep the visible two-line title separated in its text alternative, too.
   html = html.replace('Robey’s Atlas<span class="brand-small">', 'Robey’s Atlas <span class="brand-small">');
   if (name === 'index.html') {

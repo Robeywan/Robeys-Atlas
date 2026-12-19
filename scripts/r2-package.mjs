@@ -65,8 +65,9 @@ function rewrite(name, source) {
   }
   if (name === 'sw.js') {
     // Refresh the installed shell without invalidating saved pages or saved entries.
-    assert(source.includes("'shell-v4'"));
-    return source.replace("'shell-v4'", "'shell-v4-r2'");
+    const shellVersion = /('shell-v[0-9]+)'/;
+    assert(shellVersion.test(source), 'Missing service worker shell version');
+    return source.replace(shellVersion, "$1-r2'");
   }
   if (!source.includes('profile-visuals/')&&!source.includes('historical-maps/')&&!source.includes('indigenous-american-nations-16th-century-2024.jpg')) return source;
   const hits = new Set();

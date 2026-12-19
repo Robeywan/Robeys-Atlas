@@ -1,8 +1,10 @@
 // Shared by all generated Atlas documents, including profiles reached directly.
+export const appIconVersion = 'atlas-sitting-bull-1';
+
 export function atlasAppHead(base) {
   return [
     `<link rel="manifest" href="${base}manifest.webmanifest">`,
-    `<link rel="apple-touch-icon" sizes="180x180" href="${base}icons/apple-touch-icon.png?v=atlas-geronimo-1">`,
+    `<link rel="apple-touch-icon" sizes="180x180" href="${base}icons/apple-touch-icon.png?v=${appIconVersion}">`,
     '<meta name="mobile-web-app-capable" content="yes">',
     '<meta name="apple-mobile-web-app-capable" content="yes">',
     '<meta name="apple-mobile-web-app-title" content="Indigenous North America">',
