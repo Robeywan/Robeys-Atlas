@@ -4207,6 +4207,38 @@
       "rightsLabel": "CC BY-SA 3.0",
       "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "reproduction": "Complete frame resized for display."
+    },
+    {
+      "id": "historic-sd-rice-dakota-territory-1872",
+      "kind": "Historical map",
+      "title": "Rice’s sectional map of Dakota Territory, 1872",
+      "caption": "The published map shows survey grids, the Missouri River, and the counties and places selected by the compilers. Its administrative lines belong to the period and purpose of the publication.",
+      "alt": "A tall map with the curving Missouri River running down Dakota Territory and a survey grid in the southeast.",
+      "asset": "assets/profile-visuals/sd-loc-dakota.jpg",
+      "width": 1367,
+      "height": 1750,
+      "credit": "G. Jay Rice and Fred Sturnegk · Library of Congress · Public domain",
+      "sourceUrl": "https://www.loc.gov/item/2012593215/",
+      "sourceLabel": "Library of Congress map record",
+      "rightsLabel": "Public domain, 1872 publication",
+      "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reproduction": "Full sheet resized for display."
+    },
+    {
+      "id": "historic-sd-bailey-black-hills-1886",
+      "kind": "Historical map",
+      "title": "Map of the Black Hills of Dakota, 1886",
+      "caption": "Bailey locates routes and explorers by name. The map shows county lines and hachured relief. Its categories establish the mapmaker’s perspective on the Black Hills in 1886.",
+      "alt": "An 1886 map of the Black Hills with colored county lines, fine terrain marks and routes across the hills.",
+      "asset": "assets/profile-visuals/sd-loc-black-hills.jpg",
+      "width": 1750,
+      "height": 1572,
+      "credit": "Gilbert Ellis Bailey · Library of Congress · Public domain",
+      "sourceUrl": "https://www.loc.gov/item/2017586282/",
+      "sourceLabel": "Library of Congress map record",
+      "rightsLabel": "Public domain, 1886 publication",
+      "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reproduction": "Full sheet resized for display."
     }
   ],
   "placements": {
@@ -5356,6 +5388,10 @@
       {
         "id": "map-north-platte",
         "section": "context"
+      },
+      {
+        "id": "historic-sd-bailey-black-hills-1886",
+        "section": "context"
       }
     ],
     "medicine-lodge-1867": [
@@ -5542,6 +5578,10 @@
         "id": "royce-plate-11",
         "section": "terms",
         "caption": "Charles C. Royce’s later map indexes recorded land transactions by schedule number. Match the number in the source notes to the numbered tract on the plate."
+      },
+      {
+        "id": "historic-sd-rice-dakota-territory-1872",
+        "section": "context"
       }
     ],
     "us-treaty-with-the-cherokee-1804-0073": [
@@ -6454,6 +6494,24 @@
     "us-treaty-with-the-ponca-1858-0772": [
       {
         "id": "historical-nebraska-territory-survey-1857",
+        "section": "context"
+      }
+    ],
+    "us-treaty-with-the-sioux-lower-brule-band-1865-0885": [
+      {
+        "id": "historic-sd-rice-dakota-territory-1872",
+        "section": "context"
+      }
+    ],
+    "us-treaty-with-the-blackfeet-sioux-1865-0898": [
+      {
+        "id": "historic-sd-rice-dakota-territory-1872",
+        "section": "context"
+      }
+    ],
+    "us-treaty-with-the-northern-cheyenne-and-northern-arapaho-1868-1012": [
+      {
+        "id": "historic-sd-bailey-black-hills-1886",
         "section": "context"
       }
     ]

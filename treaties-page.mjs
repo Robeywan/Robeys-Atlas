@@ -262,8 +262,12 @@ function guidePage(document, guide, bySlug) {
     ? '<dt>Document type</dt><dd>' + esc(guide.documentType) + '</dd><dt>Catalogue reference</dt><dd>' +
       esc(guide.catalogueId) + '</dd>' : '';
   const hasProfiles = Object.keys(guide.directoryProfiles).length > 0;
-  const regionalLink=guide.regionIds?.includes('US-NE')?
-    '<p><a href="' + base + 'regions/us-ne/">Nebraska regional Directory</a> · <a href="' + base + 'timeline/regions/us-ne/">Nebraska Timeline</a></p>':'';
+  const regionalLink=[['US-NE','Nebraska'], ['US-SD','South Dakota']]
+    .filter(([id])=>guide.regionIds?.includes(id)).map(([id,name])=>{
+      const path=id.toLowerCase()+'/';
+      return '<p><a href="'+base+'regions/'+path+'">'+name+' regional Directory</a> · ' +
+        '<a href="'+base+'timeline/regions/'+path+'">'+name+' Timeline</a></p>';
+    }).join('');
   const body = '<main id="main" class="wrap study-guides-page treaties-page"><div class="breadcrumb"><a href="' + base +
     root + '">Treaties</a><span>/</span><span>' + esc(guide.name) + '</span></div>' +
     '<section class="page-hero"><h1>' + esc(guide.name) + '</h1><p>' + esc(guide.date + ' · ' + guide.region) + '</p></section>' +

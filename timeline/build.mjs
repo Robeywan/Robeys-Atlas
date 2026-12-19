@@ -161,6 +161,16 @@ export function generateTimeline(overrides,originals=new Map()){
     credits(db.illustrations)+'<h2>Geography and credits</h2><p>Map services and data available from U.S. Geological Survey, National Geospatial Program. Made with Natural Earth. See the following files for accuracy, methods and reuse conditions. Treaty polygons show separate reconstructions. A line between stops is schematic. No change is interpolated between documented dates.</p>'+
     list(['reservations.geojson','nez-perce-2024.geojson','places.geojson','routes.geojson','nez-perce.geojson','rivers.geojson','modern.geojson','terrain.json','continent.json','detail.json','towns.json','water.geojson','place-areas.geojson','overview-rivers.geojson','centers.geojson'].map(k=>link(home+'geo/'+k,k)))+regionalKey(),false);
   exportData(files,db);
+  const eventLinks=new Map();
+  for(const event of events){
+    for(const [field,folder] of [['people','famous-people'],['studies','studies']]){
+      for(const slug of event[field]||[]){
+        const key=folder+'/'+slug;
+        if(!eventLinks.has(key))eventLinks.set(key,[]);
+        eventLinks.get(key).push(link(event.url,event.title));
+      }
+    }
+  }
   function connect(html,name){
     if(html.includes('data-tl-link'))return html;
     const key=name.replace(/\/index.html$/,''), slug=key.split('/')[1];
@@ -178,9 +188,11 @@ export function generateTimeline(overrides,originals=new Map()){
       for(const [id] of refs)targets.push(['places',id]);
     }
     const maps=key==='nations/'+slug?reserveLinks(slug):'';
-    if(!targets.length&&!regional&&!maps)return html;
+    const histories=eventLinks.get(key);
+    const historyLinks=histories?.length?'<p data-tl-link>'+histories.join(' · ')+'</p>':'';
+    if(!targets.length&&!regional&&!maps&&!historyLinks)return html;
     const direct=targets.length?'<p data-tl-link>'+targets.map(([g,id])=>link(path(g,id),'View timeline'+(targets.length===1?'':' · '+db[g][id].name))).join(' / ')+'</p>':'';
-    return html.replace('</h1>',()=>'</h1>'+direct+maps+regional);
+    return html.replace('</h1>',()=>'</h1>'+direct+maps+regional+historyLinks);
   }
   return {db,files,connect,guideLinks};
 }

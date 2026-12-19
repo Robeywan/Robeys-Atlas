@@ -24,6 +24,13 @@ export function contextPicture(id){
  if(p)return {image:include(art.get(p.id)),...(p.caption?{caption:p.caption}:{})};
 }
 const eventImages={
+ 'sd-black-elk-wilderness-stewardship-2026':'sd-cheyenne-river-2026-signing',
+ 'sd-crazy-horse-museum-first-exhibit-1965':'sd-crazy-horse-welcome',
+ 'sd-wind-cave-federal-park-1903':'sd-wind-cave-bison',
+ 'sd-badlands-south-unit-1976':'sd-white-river-center-nps',
+ 'sd-good-earth-state-park-established-2013':'iax-good-earth-state-park-and-blood-run-a07-undated',
+ 'sd-oglala-college-accredited-1983':'sd-historycenter-2011',
+ 'sd-missouri-first-protected-reach-1978':'sd-loc-dakota',
  'ne-genoa-school-1884':'ne-genoa-2010',
  'ne-genoa-school-1934':'ne-genoa-2010',
  'ne-picotte-hospital-1913':'ne-picotte-hospital-walthill',

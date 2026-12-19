@@ -35,6 +35,8 @@ export function relations(db,e,scope){
     (e.places.length?'<p><b>Places and regions</b> · '+connections(db,'places',e.places)+'</p>':'')+
     (e.contextPlaces?.length?'<p><b>Related places and regions</b> · '+connections(db,'places',e.contextPlaces)+'</p>':'')+
     (e.nations.length?'<p><b>Related profiles</b> · '+connections(db,'nations',e.nations)+'</p>':'')+
+    (e.people?.length?'<p><b>Related people</b> · '+e.people.map(id=>link('/famous-people/'+id+'/',db.relatedPeople[id])).join(' · ')+'</p>':'')+
+    (e.studies?.length?'<p><b>Study guides</b> · '+e.studies.map(id=>link('/studies/'+id+'/',db.relatedStudies[id])).join(' · ')+'</p>':'')+
     ids.map(id=>'<p>'+connections(db,'treaties',[id])+' · '+esc(e.treaties[id])+'</p>').join('');
 }
 export function entry(db,e,scope='',primary=false){

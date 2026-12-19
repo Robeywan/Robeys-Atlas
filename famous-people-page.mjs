@@ -174,8 +174,12 @@ function guide(document, person) {
   const read = person.reading;
   const paragraphs = read.map((item,i) => '<p>' + esc(item.text) + ' <sup><a href="#source-' + (i+1) + '" aria-label="Source ' + (i+1) + '">[' + (i+1) + ']</a></sup></p>').join('');
   const references = read.map((item,i) => '<li id="source-' + (i+1) + '"><a href="' + esc(item.url) + '">' + esc(item.title) + '</a></li>').join('');
-  const regionalLink=person.regionIds?.includes('US-NE')?
-    '<p><a href="' + base + 'regions/us-ne/">Nebraska regional Directory</a> · <a href="' + base + 'timeline/regions/us-ne/">Nebraska Timeline</a></p>':'';
+  const regionalLink=[['US-NE','Nebraska'], ['US-SD','South Dakota']]
+    .filter(([id])=>person.regionIds?.includes(id)).map(([id,name])=>{
+      const path=id.toLowerCase()+'/';
+      return '<p><a href="'+base+'regions/'+path+'">'+name+' regional Directory</a> · ' +
+        '<a href="'+base+'timeline/regions/'+path+'">'+name+' Timeline</a></p>';
+    }).join('');
   const portraitSource = person.portraitSource;
   const portraitLink = portraitSource && portraitSource.url !== photo?.source && portraitSource.url !== person.sourcePreview?.url
     ? '<p class="person-portrait-source"><a href="' + esc(portraitSource.url) +

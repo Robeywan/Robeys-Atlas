@@ -119,6 +119,8 @@ export function verifyTimeline({files,db,guideLinks},pages){
   const related=JSON.parse(readFileSync(new URL('western-reservation-links.json',import.meta.url)));
   const kansasRelations=JSON.parse(readFileSync(new URL('kansas-reservation-links.json',import.meta.url)));
   assert.deepEqual(Object.keys(kansasRelations),regions['US-KS'].reservations);
+  const sdMaps=JSON.parse(readFileSync(new URL('south-dakota-reservation-links.json',import.meta.url)));
+  assert.deepEqual(Object.keys(sdMaps).sort(),[...regions['US-SD'].reservations].sort());
   const reviewed=new Set(western.events.map(e=>e.id));
   assert.equal(reviewed.size,western.events.length);
   assert(reviewed.size>=130);
@@ -129,7 +131,7 @@ export function verifyTimeline({files,db,guideLinks},pages){
     assert(state.events.some(id=>reviewed.has(id)),code);
     for(const key of state.reservations)assert(related[key],key);
   }
-  for(const [key,{profiles,sources:refs}] of [...Object.entries(related),...Object.entries(kansasRelations)]){
+  for(const [key,{profiles,sources:refs}] of [...Object.entries(related),...Object.entries(kansasRelations),...Object.entries(sdMaps)]){
     const url='/timeline/reservations/'+key.toLowerCase()+'/';
     const doc=files.get(url.slice(1)+'index.html');
     assert(doc&&profiles.length&&refs.length,key);
@@ -251,6 +253,25 @@ export function verifyTimeline({files,db,guideLinks},pages){
     for(const place of record.contextPlaces)assert(event.contextPlaces.includes(place),id);
     if(record.contextPlaces.length&&id.startsWith('us-treaty-with-the-'))assert.deepEqual(event.places,['washington-dc'],id);
   }
+  const sd=JSON.parse(readFileSync(new URL('south-dakota-histories.json',import.meta.url)));
+  for(const record of sd.events){
+    const event=events.find(e=>e.id===record.id);
+    assert(event&&regions['US-SD'].events.includes(event.id),record.id);
+    assert.equal(event.date,record.date,event.id);
+    assert.deepEqual(locations(event),locations(record),event.id);
+    const html=files.get(event.url.slice(1)+'index.html');
+    for(const id of record.sources)assert(html.includes(esc(sources[id].url)),event.id);
+    for(const [key,route,names] of [['people','famous-people',db.relatedPeople], ['studies','studies',db.relatedStudies]]){
+      for(const slug of event[key]||[]){
+        assert(names[slug]&&html.includes('href="/'+route+'/'+slug+'/"'),slug);
+        if(pages)assert(readFileSync(join(pages,route,slug,'index.html'),'utf8').includes('href="'+event.url+'"'),event.id);
+      }
+    }
+  }
+  const fortSully='us-treaty-with-the-blackfeet-sioux-1865-0898';
+  const sihasapa=events.filter(e=>e.id===fortSully||e.id.startsWith(fortSully+'-'));
+  assert.equal(sihasapa.length,3);
+  for(const e of sihasapa)assert(e.nations.includes('lakota')&&!e.nations.includes('blackfoot'),e.id);
   // The 1878 signature sheets alone do not supply these places. Check that
   // the other accounts are cited on the actual, readable historical records.
   for(const [id,date,key,source] of [

@@ -1610,7 +1610,8 @@
         }
       ],
       "regionIds": [
-        "US-NE"
+        "US-NE",
+        "US-SD"
       ],
       "visuals": [
         {
@@ -2272,6 +2273,13 @@
             6,
             7
           ]
+        },
+        {
+          "text": "Standing Rock describes the 1877 taking of the Black Hills and the 1889 division of the Great Sioux Reservation. The 1980 Supreme Court ruling separately addressed compensation for the taking.",
+          "citations": [
+            3,
+            8
+          ]
         }
       ],
       "sources": [
@@ -2305,6 +2313,10 @@
         {
           "title": "Ponca Tribe of Indians of Oklahoma · History",
           "url": "https://www.ponca-nsn.gov/histoy.html"
+        },
+        {
+          "title": "Supreme Court of the United States, Library of Congress · United States v. Sioux Nation of Indians, 448 U.S. 371",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep448/usrep448371/usrep448371.pdf#page=3"
         }
       ],
       "terms": [
@@ -2316,7 +2328,8 @@
         }
       ],
       "regionIds": [
-        "US-NE"
+        "US-NE",
+        "US-SD"
       ],
       "visuals": [
         {
@@ -2375,6 +2388,24 @@
           "sourceLabel": "Basemap source",
           "section": "context",
           "url": "https://indigenousnorthamerica.org/assets/treaty-visuals/map-north-platte.webp"
+        },
+        {
+          "id": "historic-sd-bailey-black-hills-1886",
+          "kind": "Historical map",
+          "title": "Map of the Black Hills of Dakota, 1886",
+          "caption": "Bailey locates routes and explorers by name. The map shows county lines and hachured relief. Its categories establish the mapmaker’s perspective on the Black Hills in 1886.",
+          "alt": "An 1886 map of the Black Hills with colored county lines, fine terrain marks and routes across the hills.",
+          "asset": "assets/profile-visuals/sd-loc-black-hills.jpg",
+          "width": 1750,
+          "height": 1572,
+          "credit": "Gilbert Ellis Bailey · Library of Congress · Public domain",
+          "sourceUrl": "https://www.loc.gov/item/2017586282/",
+          "sourceLabel": "Library of Congress map record",
+          "rightsLabel": "Public domain, 1886 publication",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "reproduction": "Full sheet resized for display.",
+          "section": "context",
+          "url": "https://indigenousnorthamerica.org/assets/profile-visuals/sd-loc-black-hills.jpg"
         }
       ],
       "directoryProfiles": {
@@ -2444,6 +2475,16 @@
         ],
         "context": [
           {
+            "slug": "black-hills-national-forest-and-tribal-relationships",
+            "name": "Black Hills National Forest and Tribal Relationships",
+            "url": "https://indigenousnorthamerica.org/nations/black-hills-national-forest-and-tribal-relationships/"
+          },
+          {
+            "slug": "fort-laramie-national-historic-site",
+            "name": "Fort Laramie National Historic Site",
+            "url": "https://indigenousnorthamerica.org/nations/fort-laramie-national-historic-site/"
+          },
+          {
             "slug": "ponca",
             "name": "Ponca",
             "url": "https://indigenousnorthamerica.org/nations/ponca/"
@@ -2472,6 +2513,14 @@
         {
           "title": "Ponca Tribe of Indians of Oklahoma · History",
           "url": "https://www.ponca-nsn.gov/histoy.html"
+        },
+        {
+          "title": "Standing Rock Sioux Tribe · History",
+          "url": "https://www.standingrock.org/about/history/"
+        },
+        {
+          "title": "Supreme Court of the United States, Library of Congress · United States v. Sioux Nation of Indians, 448 U.S. 371",
+          "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep448/usrep448371/usrep448371.pdf#page=3"
         }
       ],
       "directoryProfileNote": "The treaty names specific Lakota and Dakota bands. Its “Blackfeet” are the Sihásapa Lakota. The Ponca entries document the effect on the Ponca reserve and forced removal.",
@@ -4783,7 +4832,7 @@
       "documentType": "Signed agreement",
       "catalogueId": "OSU · Agreement with the Cheyenne River Sioux, 1954 · 22473",
       "records": [],
-      "summary": "This agreement addresses land transfer, boundaries, and reserved lands.",
+      "summary": "The 1954 federal law addressed Cheyenne River lands taken for the Oahe project. It required ratification by at least three-quarters of adult members of the Tribe. The law took effect after ratification in 1955.",
       "context": "This agreement dates from the period after Congress ended U.S. treaty-making with Indigenous nations. Trace approval and implementation through any acts or later agreements referenced in the record.",
       "question": "Which land is included, and what does each party undertake in return?",
       "background": [
@@ -4833,6 +4882,13 @@
             1,
             3
           ]
+        },
+        {
+          "text": "The Interior Secretary proclaimed the act effective on April 6, 1955 after the Tribe ratified it. The federal accounting report records the sequence and the subsequent relocation.",
+          "citations": [
+            5,
+            4
+          ]
         }
       ],
       "sources": [
@@ -4847,7 +4903,18 @@
         {
           "title": "U.S. Bureau of Indian Affairs · agreements after 1871",
           "url": "https://www.bia.gov/faqs/does-united-states-still-make-treaties-indian-tribes"
+        },
+        {
+          "title": "Cheyenne River Sioux Tribe · History",
+          "url": "https://www.cheyenneriversioux.com/history"
+        },
+        {
+          "title": "U.S. Government Accountability Office · Cheyenne River Sioux Tribe’s Additional Compensation Claim for the Oahe Dam, appendix II",
+          "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-RCED-98-39/pdf/GAOREPORTS-RCED-98-39.pdf#page=23"
         }
+      ],
+      "regionIds": [
+        "US-SD"
       ],
       "visuals": [],
       "directoryProfiles": {
@@ -4863,6 +4930,14 @@
         {
           "title": "Primary text · Agreement with the Cheyenne River Sioux, 1954 · Oklahoma State University Libraries",
           "url": "https://treaties.okstate.edu/treaties/agreement-with-the-cheyenne-river-sioux-1954-22473"
+        },
+        {
+          "title": "Cheyenne River Sioux Tribe · History",
+          "url": "https://www.cheyenneriversioux.com/history"
+        },
+        {
+          "title": "U.S. Government Accountability Office · Cheyenne River Sioux Tribe’s Additional Compensation Claim for the Oahe Dam, appendix II",
+          "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-RCED-98-39/pdf/GAOREPORTS-RCED-98-39.pdf#page=23"
         }
       ],
       "url": "https://indigenousnorthamerica.org/treaties/us-agreement-with-the-cheyenne-river-sioux-1954-22473/"
@@ -13773,6 +13848,9 @@
           "title": "U.S. National Archives · how to read unratified treaty files",
           "url": "https://www.archives.gov/research/native-americans/treaties/viewing-treaties"
         }
+      ],
+      "regionIds": [
+        "US-SD"
       ],
       "visuals": [],
       "directoryProfiles": {},
@@ -41375,6 +41453,9 @@
           "url": "https://www.mnhs.org/usdakotawar/stories/history/treaties/minnesota-treaties"
         }
       ],
+      "regionIds": [
+        "US-SD"
+      ],
       "visuals": [
         {
           "id": "scan-mendota-1851",
@@ -41482,6 +41563,13 @@
             "slug": "shakopee-mdewakanton-sioux-community",
             "name": "Shakopee Mdewakanton Sioux Community",
             "url": "https://indigenousnorthamerica.org/nations/shakopee-mdewakanton-sioux-community/"
+          }
+        ],
+        "context": [
+          {
+            "slug": "dakota-confinement-and-exile-after-1862",
+            "name": "Dakota confinement and exile after 1862",
+            "url": "https://indigenousnorthamerica.org/nations/dakota-confinement-and-exile-after-1862/"
           }
         ]
       },
@@ -43059,6 +43147,9 @@
           "url": "https://www.mnhs.org/usdakotawar/river-stories"
         }
       ],
+      "regionIds": [
+        "US-SD"
+      ],
       "visuals": [
         {
           "id": "scan-traverse-des-sioux-1851",
@@ -43147,6 +43238,13 @@
             "slug": "upper-sioux-community",
             "name": "Upper Sioux Community",
             "url": "https://indigenousnorthamerica.org/nations/upper-sioux-community/"
+          }
+        ],
+        "context": [
+          {
+            "slug": "dakota-confinement-and-exile-after-1862",
+            "name": "Dakota confinement and exile after 1862",
+            "url": "https://indigenousnorthamerica.org/nations/dakota-confinement-and-exile-after-1862/"
           }
         ]
       },
@@ -44640,42 +44738,41 @@
       "name": "Treaty with the Blackfeet Sioux (October 19, 1865)",
       "date": "October 19, 1865",
       "region": "Fort Sully, Dakota Territory",
-      "parties": "Blackfeet and Sioux (as named in the record) · United States",
+      "parties": "Sihasapa (Blackfeet) Lakota · United States",
       "documentType": "Ratified U.S. treaty",
       "catalogueId": "NARA 178930944",
       "records": [],
-      "summary": "At Fort Sully, Dakota Territory, this treaty text addresses annual payments.",
+      "summary": "Sihasapa Lakota signers and United States commissioners concluded the agreement at Fort Sully. The signed text addressed overland travel and conditional annual deliveries. In 1866 the Senate amended Article IV and the president proclaimed the amended treaty.",
       "context": "The published record records ratification on March 5, 1866, records proclamation on March 17, 1866, and prints the instrument at 14 Stat. 727.",
       "question": "Who would receive the annual payment, for how long, and who would decide how it was used?",
       "background": [
         {
-          "text": "The source indexes Blackfeet and Sioux (as named in the record) with this instrument at Fort Sully, Dakota Territory. The National Archives preserves the original treaty file as number 345.",
+          "text": "U.S. commissioners and Sihasapa Lakota leaders concluded this treaty at Fort Sully in Dakota Territory. Standing Rock’s account identifies the Sihasapa as a Lakota people. The Indigenous Digital Archive links the signed record to Standing Rock.",
           "citations": [
-            1,
-            2
+            3,
+            6
           ]
         }
       ],
       "terms": [
         {
-          "text": "Article 4 addresses continuing payments or distributions.",
+          "text": "Article I and II concern hostilities involving U.S. citizens and other Indigenous peoples. Article III assigns disputes over peace and war to the U.S. president or his delegate.",
           "citations": [
-            1
+            5
           ]
         },
         {
-          "text": "Article 4 addresses payments and the terms attached to them.",
+          "text": "Article IV required withdrawal from existing and future overland routes. The signed article specified annual deliveries worth $7,000 for twenty years, subject to compliance with the treaty. The secretary of the interior would choose the goods.",
           "citations": [
-            1
+            5
           ]
         }
       ],
       "aftermath": [
         {
-          "text": "The published record records ratification on March 5, 1866, records proclamation on March 17, 1866, and prints the instrument at 14 Stat. 727.",
+          "text": "On March 5, 1866, the Senate advised ratification after striking words in Article IV about interference with U.S. travelers and their property. The withdrawal and conditional deliveries remained in the amended text. President Andrew Johnson proclaimed the treaty on March 17.",
           "citations": [
-            1,
-            2
+            5
           ]
         }
       ],
@@ -44687,15 +44784,65 @@
         {
           "title": "Original treaty file · U.S. National Archives",
           "url": "https://catalog.archives.gov/id/178930944"
+        },
+        {
+          "title": "Standing Rock Sioux Tribe · About",
+          "url": "https://www.standingrock.org/about/"
+        },
+        {
+          "title": "Cheyenne River Sioux Tribe · History",
+          "url": "https://www.cheyenneriversioux.com/history"
+        },
+        {
+          "title": "U.S. Statutes at Large, Government Publishing Office · Treaty with the Blackfeet Band of Dakota or Sioux Indians, 14 Stat. 727",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-14/pdf/STATUTE-14-Pg727.pdf#page=1"
+        },
+        {
+          "title": "Indigenous Digital Archive · Ratified Indian Treaty 345, Fort Sully, October 19, 1865",
+          "url": "https://digitreaties.org/treaties/treaty/178930944/"
         }
       ],
-      "visuals": [],
+      "regionIds": [
+        "US-SD"
+      ],
+      "visuals": [
+        {
+          "id": "historic-sd-rice-dakota-territory-1872",
+          "kind": "Historical map",
+          "title": "Rice’s sectional map of Dakota Territory, 1872",
+          "caption": "The published map shows survey grids, the Missouri River, and the counties and places selected by the compilers. Its administrative lines belong to the period and purpose of the publication.",
+          "alt": "A tall map with the curving Missouri River running down Dakota Territory and a survey grid in the southeast.",
+          "asset": "assets/profile-visuals/sd-loc-dakota.jpg",
+          "width": 1367,
+          "height": 1750,
+          "credit": "G. Jay Rice and Fred Sturnegk · Library of Congress · Public domain",
+          "sourceUrl": "https://www.loc.gov/item/2012593215/",
+          "sourceLabel": "Library of Congress map record",
+          "rightsLabel": "Public domain, 1872 publication",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "reproduction": "Full sheet resized for display.",
+          "section": "context",
+          "url": "https://indigenousnorthamerica.org/assets/profile-visuals/sd-loc-dakota.jpg"
+        }
+      ],
       "directoryProfiles": {
         "parties": [
           {
-            "slug": "blackfoot",
-            "name": "Blackfoot",
-            "url": "https://indigenousnorthamerica.org/nations/blackfoot/"
+            "slug": "lakota",
+            "name": "Lakota",
+            "url": "https://indigenousnorthamerica.org/nations/lakota/"
+          }
+        ],
+        "communities": [
+          {
+            "slug": "cheyenne-river-sioux-tribe-of-the-cheyenne-river-reservation-south-dakota",
+            "name": "Cheyenne River Sioux Tribe of the Cheyenne River Reservation, South Dakota",
+            "url": "https://indigenousnorthamerica.org/nations/cheyenne-river-sioux-tribe-of-the-cheyenne-river-reservation-south-dakota/"
+          },
+          {
+            "slug": "standing-rock-sioux-tribe",
+            "name": "Standing Rock Sioux Tribe",
+            "url": "https://indigenousnorthamerica.org/nations/standing-rock-sioux-tribe/"
           }
         ]
       },
@@ -44703,8 +44850,25 @@
         {
           "title": "Primary text · Treaty with the Blackfeet Sioux, 1865 · Oklahoma State University Libraries",
           "url": "https://treaties.okstate.edu/treaties/treaty-with-the-blackfeet-sioux-1865-0898"
+        },
+        {
+          "title": "Standing Rock Sioux Tribe · About",
+          "url": "https://www.standingrock.org/about/"
+        },
+        {
+          "title": "Cheyenne River Sioux Tribe · History",
+          "url": "https://www.cheyenneriversioux.com/history"
+        },
+        {
+          "title": "U.S. Statutes at Large, Government Publishing Office · Treaty with the Blackfeet Band of Dakota or Sioux Indians, 14 Stat. 727",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-14/pdf/STATUTE-14-Pg727.pdf#page=1"
+        },
+        {
+          "title": "Indigenous Digital Archive · Ratified Indian Treaty 345, Fort Sully, October 19, 1865",
+          "url": "https://digitreaties.org/treaties/treaty/178930944/"
         }
       ],
+      "directoryProfileNote": "The treaty names the Sihasapa Lakota, whose history is documented by Standing Rock and Cheyenne River. The named parties are the Sihasapa signers and U.S. commissioners.",
       "url": "https://indigenousnorthamerica.org/treaties/us-treaty-with-the-blackfeet-sioux-1865-0898/"
     },
     {
@@ -63956,6 +64120,13 @@
             1,
             2
           ]
+        },
+        {
+          "text": "The May 10 agreement was a distinct instrument. Read its Article II with the April treaty and the 1867 Medicine Lodge agreement to see the two places that the text offered for residence.",
+          "citations": [
+            1,
+            3
+          ]
         }
       ],
       "terms": [
@@ -64007,9 +64178,35 @@
         {
           "title": "Original treaty file · U.S. National Archives",
           "url": "https://catalog.archives.gov/id/179036083"
+        },
+        {
+          "title": "U.S. National Archives · Treaty of Fort Laramie (1868)",
+          "url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty"
         }
       ],
-      "visuals": [],
+      "regionIds": [
+        "US-SD"
+      ],
+      "visuals": [
+        {
+          "id": "historic-sd-bailey-black-hills-1886",
+          "kind": "Historical map",
+          "title": "Map of the Black Hills of Dakota, 1886",
+          "caption": "Bailey locates routes and explorers by name. The map shows county lines and hachured relief. Its categories establish the mapmaker’s perspective on the Black Hills in 1886.",
+          "alt": "An 1886 map of the Black Hills with colored county lines, fine terrain marks and routes across the hills.",
+          "asset": "assets/profile-visuals/sd-loc-black-hills.jpg",
+          "width": 1750,
+          "height": 1572,
+          "credit": "Gilbert Ellis Bailey · Library of Congress · Public domain",
+          "sourceUrl": "https://www.loc.gov/item/2017586282/",
+          "sourceLabel": "Library of Congress map record",
+          "rightsLabel": "Public domain, 1886 publication",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "reproduction": "Full sheet resized for display.",
+          "section": "context",
+          "url": "https://indigenousnorthamerica.org/assets/profile-visuals/sd-loc-black-hills.jpg"
+        }
+      ],
       "directoryProfiles": {
         "parties": [
           {
@@ -64022,12 +64219,40 @@
             "name": "Cheyenne",
             "url": "https://indigenousnorthamerica.org/nations/cheyenne/"
           }
+        ],
+        "context": [
+          {
+            "slug": "black-hills-national-forest-and-tribal-relationships",
+            "name": "Black Hills National Forest and Tribal Relationships",
+            "url": "https://indigenousnorthamerica.org/nations/black-hills-national-forest-and-tribal-relationships/"
+          },
+          {
+            "slug": "fort-laramie-national-historic-site",
+            "name": "Fort Laramie National Historic Site",
+            "url": "https://indigenousnorthamerica.org/nations/fort-laramie-national-historic-site/"
+          }
+        ],
+        "communities": [
+          {
+            "slug": "northern-arapaho-tribe-of-the-wind-river-reservation-wyoming",
+            "name": "Northern Arapaho Tribe of the Wind River Reservation, Wyoming",
+            "url": "https://indigenousnorthamerica.org/nations/northern-arapaho-tribe-of-the-wind-river-reservation-wyoming/"
+          },
+          {
+            "slug": "northern-cheyenne-tribe-of-the-northern-cheyenne-indian-reservation-montana",
+            "name": "Northern Cheyenne Tribe of the Northern Cheyenne Indian Reservation, Montana",
+            "url": "https://indigenousnorthamerica.org/nations/northern-cheyenne-tribe-of-the-northern-cheyenne-indian-reservation-montana/"
+          }
         ]
       },
       "directoryProfileSources": [
         {
           "title": "Primary text · Treaty with the Northern Cheyenne and Northern Arapaho, 1868 · Oklahoma State University Libraries",
           "url": "https://treaties.okstate.edu/treaties/treaty-with-the-northern-cheyenne-and-northern-arapaho-1868-1012"
+        },
+        {
+          "title": "U.S. National Archives · Treaty of Fort Laramie (1868)",
+          "url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty"
         }
       ],
       "url": "https://indigenousnorthamerica.org/treaties/us-treaty-with-the-northern-cheyenne-and-northern-arapaho-1868-1012/"
@@ -78867,6 +79092,9 @@
           "url": "https://catalog.archives.gov/id/178931001"
         }
       ],
+      "regionIds": [
+        "US-SD"
+      ],
       "visuals": [],
       "directoryProfiles": {
         "parties": [
@@ -78945,7 +79173,29 @@
           "url": "https://catalog.archives.gov/id/178930895"
         }
       ],
-      "visuals": [],
+      "regionIds": [
+        "US-SD"
+      ],
+      "visuals": [
+        {
+          "id": "historic-sd-rice-dakota-territory-1872",
+          "kind": "Historical map",
+          "title": "Rice’s sectional map of Dakota Territory, 1872",
+          "caption": "The published map shows survey grids, the Missouri River, and the counties and places selected by the compilers. Its administrative lines belong to the period and purpose of the publication.",
+          "alt": "A tall map with the curving Missouri River running down Dakota Territory and a survey grid in the southeast.",
+          "asset": "assets/profile-visuals/sd-loc-dakota.jpg",
+          "width": 1367,
+          "height": 1750,
+          "credit": "G. Jay Rice and Fred Sturnegk · Library of Congress · Public domain",
+          "sourceUrl": "https://www.loc.gov/item/2012593215/",
+          "sourceLabel": "Library of Congress map record",
+          "rightsLabel": "Public domain, 1872 publication",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "reproduction": "Full sheet resized for display.",
+          "section": "context",
+          "url": "https://indigenousnorthamerica.org/assets/profile-visuals/sd-loc-dakota.jpg"
+        }
+      ],
       "directoryProfiles": {
         "parties": [
           {
@@ -79016,6 +79266,9 @@
           "title": "Original treaty file · U.S. National Archives",
           "url": "https://catalog.archives.gov/id/178930831"
         }
+      ],
+      "regionIds": [
+        "US-SD"
       ],
       "visuals": [],
       "directoryProfiles": {
@@ -79095,6 +79348,9 @@
           "url": "https://catalog.archives.gov/id/178931046"
         }
       ],
+      "regionIds": [
+        "US-SD"
+      ],
       "visuals": [],
       "directoryProfiles": {
         "parties": [
@@ -79173,6 +79429,9 @@
           "url": "https://catalog.archives.gov/id/178930956"
         }
       ],
+      "regionIds": [
+        "US-SD"
+      ],
       "visuals": [],
       "directoryProfiles": {
         "parties": [
@@ -79200,7 +79459,7 @@
       "documentType": "Ratified U.S. treaty",
       "catalogueId": "NARA 58234673",
       "records": [],
-      "summary": "At Washington, District of Columbia, this treaty text addresses land transfer, reserved lands, and land allotment.",
+      "summary": "The Sisseton and Wahpeton agreement was concluded at Washington, D.C. Article III sets out the Lake Traverse tract in present-day South Dakota and North Dakota. Article IV sets out a separate tract at Devil’s Lake.",
       "context": "The published record prints the instrument at 15 Stat. 505.",
       "question": "Which land is included, and what does each party undertake in return?",
       "background": [
@@ -79242,6 +79501,13 @@
           "citations": [
             1
           ]
+        },
+        {
+          "text": "Article III describes the Lake Traverse tract and Article IV describes a separate tract at Devil’s Lake. The Oyate’s government history describes the Lake Traverse community and its later constitutional council.",
+          "citations": [
+            1,
+            3
+          ]
         }
       ],
       "aftermath": [
@@ -79261,7 +79527,14 @@
         {
           "title": "Original treaty file · U.S. National Archives",
           "url": "https://catalog.archives.gov/id/58234673"
+        },
+        {
+          "title": "Sisseton Wahpeton Oyate · Government",
+          "url": "https://swo-nsn.gov/government/"
         }
+      ],
+      "regionIds": [
+        "US-SD"
       ],
       "visuals": [],
       "directoryProfiles": {
@@ -79271,14 +79544,31 @@
             "name": "Dakota",
             "url": "https://indigenousnorthamerica.org/nations/dakota/"
           }
+        ],
+        "communities": [
+          {
+            "slug": "sissetonwahpeton-oyate-of-the-lake-traverse-reservation-south-dakota",
+            "name": "Sisseton-Wahpeton Oyate of the Lake Traverse Reservation, South Dakota",
+            "url": "https://indigenousnorthamerica.org/nations/sissetonwahpeton-oyate-of-the-lake-traverse-reservation-south-dakota/"
+          },
+          {
+            "slug": "spirit-lake-tribe-north-dakota",
+            "name": "Spirit Lake Tribe, North Dakota",
+            "url": "https://indigenousnorthamerica.org/nations/spirit-lake-tribe-north-dakota/"
+          }
         ]
       },
       "directoryProfileSources": [
         {
           "title": "Primary text · Treaty with the Sioux-Sisseton and Wahpeton Bands, 1867 · Oklahoma State University Libraries",
           "url": "https://treaties.okstate.edu/treaties/treaty-with-the-sioux-sisseton-and-wahpeton-bands-1867-0956"
+        },
+        {
+          "title": "Sisseton Wahpeton Oyate · Government",
+          "url": "https://swo-nsn.gov/government/"
         }
       ],
+      "directoryProfileNote": "The Sisseton and Wahpeton signers are named in the 1867 instrument. Sisseton Wahpeton Oyate describes the Lake Traverse tract and the later constitutional council.",
       "url": "https://indigenousnorthamerica.org/treaties/us-treaty-with-the-sioux-sisseton-and-wahpeton-bands-1867-0956/"
     },
     {
@@ -79340,6 +79630,9 @@
           "title": "Original treaty file · U.S. National Archives",
           "url": "https://catalog.archives.gov/id/178930933"
         }
+      ],
+      "regionIds": [
+        "US-SD"
       ],
       "visuals": [],
       "directoryProfiles": {
@@ -79419,6 +79712,9 @@
           "url": "https://catalog.archives.gov/id/178931031"
         }
       ],
+      "regionIds": [
+        "US-SD"
+      ],
       "visuals": [],
       "directoryProfiles": {
         "parties": [
@@ -79496,6 +79792,9 @@
           "title": "Original treaty file · U.S. National Archives",
           "url": "https://catalog.archives.gov/id/178931017"
         }
+      ],
+      "regionIds": [
+        "US-SD"
       ],
       "visuals": [],
       "directoryProfiles": {
@@ -84832,7 +85131,7 @@
       "documentType": "Ratified U.S. treaty",
       "catalogueId": "NARA 178710468",
       "records": [],
-      "summary": "At Washington, District of Columbia, this treaty text addresses land transfer, reserved lands, and annual payments.",
+      "summary": "Ihanktonwan delegates signed at Washington, D.C. The United States obtained a large cession in what is now southeastern South Dakota. The treaty reserved a tract on the Missouri River and specified annuities and agricultural and educational provisions.",
       "context": "The published record records ratification on February 16, 1859, records proclamation on February 26, 1859, and prints the instrument at 11 Stat. 743. The later Royce schedule maps land transactions associated with this date and the nation named in the document. Compare the mapped tract with the geographic descriptions in the text.",
       "question": "Which land is included, and what does each party undertake in return?",
       "background": [
@@ -84889,6 +85188,13 @@
           "citations": [
             3
           ]
+        },
+        {
+          "text": "The National Park Service dates the move to the reservation to July 10, 1859. This date follows federal ratification and proclamation and belongs to the relocation.",
+          "citations": [
+            1,
+            4
+          ]
         }
       ],
       "sources": [
@@ -84903,7 +85209,18 @@
         {
           "title": "Library of Congress map · Royce schedule entries 410, 411, 412",
           "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370m:g3701m:g3701em:gct00002:ca000011/full/pct:25/0/default.jpg"
+        },
+        {
+          "title": "National Park Service · Yankton Sioux Treaty Monument",
+          "url": "https://home.nps.gov/mnrr/learn/historyculture/yankton-sioux-treaty-monument.htm"
+        },
+        {
+          "title": "Yankton Sioux Tribe Economic Development Department · YST Economic Development Department",
+          "url": "https://www.ysteconomicdevelopment.net/"
         }
+      ],
+      "regionIds": [
+        "US-SD"
       ],
       "visuals": [
         {
@@ -84922,6 +85239,24 @@
           "rightsUrl": "https://www.loc.gov/static/collections/century-of-lawmaking/articles-and-essays/century-presentations/indian-land-cessions/",
           "section": "terms",
           "url": "https://indigenousnorthamerica.org/assets/treaty-visuals/royce-plate-11.jpg"
+        },
+        {
+          "id": "historic-sd-rice-dakota-territory-1872",
+          "kind": "Historical map",
+          "title": "Rice’s sectional map of Dakota Territory, 1872",
+          "caption": "The published map shows survey grids, the Missouri River, and the counties and places selected by the compilers. Its administrative lines belong to the period and purpose of the publication.",
+          "alt": "A tall map with the curving Missouri River running down Dakota Territory and a survey grid in the southeast.",
+          "asset": "assets/profile-visuals/sd-loc-dakota.jpg",
+          "width": 1367,
+          "height": 1750,
+          "credit": "G. Jay Rice and Fred Sturnegk · Library of Congress · Public domain",
+          "sourceUrl": "https://www.loc.gov/item/2012593215/",
+          "sourceLabel": "Library of Congress map record",
+          "rightsLabel": "Public domain, 1872 publication",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "reproduction": "Full sheet resized for display.",
+          "section": "context",
+          "url": "https://indigenousnorthamerica.org/assets/profile-visuals/sd-loc-dakota.jpg"
         }
       ],
       "directoryProfiles": {
@@ -84931,12 +85266,27 @@
             "name": "Yankton Sioux Tribe",
             "url": "https://indigenousnorthamerica.org/nations/yankton-sioux-tribe/"
           }
+        ],
+        "context": [
+          {
+            "slug": "missouri-national-recreational-river",
+            "name": "Missouri National Recreational River",
+            "url": "https://indigenousnorthamerica.org/nations/missouri-national-recreational-river/"
+          }
         ]
       },
       "directoryProfileSources": [
         {
           "title": "Primary text · Treaty with the Yankton Sioux, 1858 · Oklahoma State University Libraries",
           "url": "https://treaties.okstate.edu/treaties/treaty-with-the-yankton-sioux-1858-0776"
+        },
+        {
+          "title": "National Park Service · Yankton Sioux Treaty Monument",
+          "url": "https://home.nps.gov/mnrr/learn/historyculture/yankton-sioux-treaty-monument.htm"
+        },
+        {
+          "title": "Yankton Sioux Tribe Economic Development Department · YST Economic Development Department",
+          "url": "https://www.ysteconomicdevelopment.net/"
         }
       ],
       "url": "https://indigenousnorthamerica.org/treaties/us-treaty-with-the-yankton-sioux-1858-0776/"

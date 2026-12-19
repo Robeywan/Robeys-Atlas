@@ -11,8 +11,9 @@ const route=f=>link(reservePath(f.id),f.properties.name);
 // events by spatial containment, or draw modern geometry for a treaty date.
 const western=JSON.parse(readFileSync(new URL('western-reservation-links.json',import.meta.url)));
 const kansas=JSON.parse(readFileSync(new URL('kansas-reservation-links.json',import.meta.url)));
+const southDakota=JSON.parse(readFileSync(new URL('south-dakota-reservation-links.json',import.meta.url)));
 const reviewedRelations={...western};
-for(const [id,relation] of Object.entries(kansas)){
+for(const [id,relation] of [...Object.entries(kansas),...Object.entries(southDakota)]){
  const prior=reviewedRelations[id];
  reviewedRelations[id]={
   profiles:[...new Set([...(prior?.profiles||[]),...relation.profiles])],

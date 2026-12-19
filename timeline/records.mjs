@@ -16,6 +16,10 @@ const load=path=>JSON.parse(fs.readFileSync(new URL('../'+path,import.meta.url),
 const west=load('timeline/western-histories.json');
 const kansas=load('timeline/kansas-histories.json');
 const nebraska=load('timeline/nebraska-histories.json');
+const southDakota=load('timeline/south-dakota-histories.json');
+const regionalCorrections=[...Object.entries(nebraska.context),...Object.entries(southDakota.context)];
+const relatedPeople=Object.fromEntries(load('data/famous-people.json').map(p=>[p.slug,p.name]));
+const relatedStudies=Object.fromEntries(load('data/study-lessons.json').guides.filter(g=>g.slug).map(g=>[g.slug,g.title]));
 const guides=load('data/treaty-guides.json'), references=load('data/treaty-profile-links.json');
 // Treaty records retain their permanent guide paths. They are not nations.
 const treatyRecords=new Set(guides.flatMap(g=>g.records));
@@ -87,14 +91,14 @@ function dateOrder(a,b){
   return a.date<b.date?-1:a.date>b.date?1:0;
 }
 export function compile(overrides={}) {
-  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources,...oregon.sources,...west.sources,...kansas.sources,...nebraska.sources};
-  const places=structuredClone({...history.places,...flight.places,...oregon.places,...west.places,...kansas.places,...nebraska.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
+  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources,...oregon.sources,...west.sources,...kansas.sources,...nebraska.sources,...southDakota.sources};
+  const places=structuredClone({...history.places,...flight.places,...oregon.places,...west.places,...kansas.places,...nebraska.places,...southDakota.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
   for(const p of Object.values(places))if(Number.isFinite(p.lon)&&!p.date)Object.assign(p,{
     date:p.source==='census'?'2024':review,method:p.source==='census'?'Rounded Gazetteer reference point':'Atlas archipelago label point',
     attribution:sources[p.source].publisher,reuse:'Public domain'});
   const modern=load('data/map-regions.geojson');
   const markers=new Map(modern.features.map(f=>[f.id,f.properties]));
-  const special=structuredClone([...nez.events,...flight.events,...history.extra,...oregon.events,...west.events,...kansas.events,...nebraska.events]);
+  const special=structuredClone([...nez.events,...flight.events,...history.extra,...oregon.events,...west.events,...kansas.events,...nebraska.events,...southDakota.events]);
   const main=new Map(special.map(e=>[e.id,e]));
   const addGuide=(slug,id)=>{(guideLinks[slug]??=[]).push(id)};
   // Keep distinct records sharing a date. Only verified duplicate transcriptions are aliases.
@@ -212,9 +216,9 @@ export function compile(overrides={}) {
   }
   for(const e of structuredClone(adhesions.events)) if(!e.adhesion)special.push(e);else special.push({...e,treaties:{...e.treaties,[e.adhesion]:e.type+' — '+e.title}});
   events.push(...special);
-  for(const [id,{contextPlaces, sources:refs, relatedTreaties, ...correction}] of Object.entries(nebraska.context)){
+  for(const [id,{contextPlaces, sources:refs, relatedTreaties, ...correction}] of regionalCorrections){
     const event=events.find(e=>e.id===id);
-    assert(event,'Unknown Nebraska event '+id);
+    assert(event,'Unknown regional event '+id);
     Object.assign(event,correction,{sources:uniq([...event.sources,...refs])});
     if(relatedTreaties)Object.assign(event.treaties,relatedTreaties);
     if(contextPlaces.length){
@@ -242,7 +246,7 @@ export function compile(overrides={}) {
       assert(profiles.has(id),'Unknown profile '+id);
       nations[id]??={name:profiles.get(id)};
     }
-    if(treaties[e.id]&&(main.has(e.id)||nebraska.context[e.id]?.description))treaties[e.id].summary=e.description;
+    if(treaties[e.id]&&(main.has(e.id)||regionalCorrections.some(([id,c])=>id===e.id&&c.description)))treaties[e.id].summary=e.description;
   }
   nations['nez-perce-nimiipuu'].overview={
     title:'Nimiipuu homelands and government',
@@ -291,8 +295,8 @@ export function compile(overrides={}) {
   const fishery=places['context-columbia-river-fisheries-columbia-river-basin'];
   fishery.additionalSources.push('or-zone');
   fishery.accuracy=commission.placeNote+' The commission describes a treaty fishery on the Oregon and Washington border. ';
-  const evidencedPlaces=[...oregon.events,...west.events,...kansas.events,...nebraska.events,
-    ...events.filter(e=>Object.hasOwn(nebraska.context,e.id))];
+  const evidencedPlaces=[...oregon.events,...west.events,...kansas.events,...nebraska.events,...southDakota.events,
+    ...events.filter(e=>regionalCorrections.some(([id])=>id===e.id))];
   for(const record of evidencedPlaces){
     for(const id of new Set([...record.places,...(record.contextPlaces||[])])){
       const p=places[id];
@@ -327,5 +331,5 @@ export function compile(overrides={}) {
   places['region-creek-agency'].accuracy='The editions use the same agency name for two different periods. This shared heading does not establish a single site.';
   places.kooskia.accuracy+=' The town marker falls close to the generalized edge of the 1863 outline. Looking Glass’s village was on the reservation. The marker does not locate it.';
   const summary={guides:guides.length,records:load('data/treaty-records.json').length,agreements:Object.values(treaties).filter(t=>!t.series).length,aliases:history.aliases,events:events.length,dated:events.filter(e=>e.date).length,nations:Object.keys(nations).length,places:Object.keys(places).length,reviews};
-  return {db:{events,treaties,nations,places,sources,scenes,illustrations,routes:flight.routes,summary},guideLinks};
+  return {db:{events,treaties,nations,places,sources,scenes,illustrations,relatedPeople,relatedStudies,routes:flight.routes,summary},guideLinks};
 }
