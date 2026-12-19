@@ -31,9 +31,9 @@ export const scenes={
  flight:'d500-nez-perce-flight-nps-2021'
 };
 for(const id of Object.values(scenes))include(art.get(id)||photos.find(i=>i.id===id));
-export function credits(){
+export function credits(images=illustrations){
  return '<h2 id="scenes">Pictures in the Timeline headings</h2><p>The headings show details of photographs, documents and maps from the Atlas collection. They illustrate the viewing modes. Each event identifies its own places and evidence.</p><ul class="tl-list">'+Object.entries(scenes).map(([mode,id])=>{
-   const i=illustrations[id];
-   return '<li id="scene-'+mode+'">'+link('/'+i.asset,i.title)+' · '+link(i.sourceUrl,i.credit)+' · '+link(i.rightsUrl,i.rightsLabel)+'</li>';
+   const i=images[id];
+   return '<li id="scene-'+mode+'">'+link(i.fullUrl||'/'+i.asset,i.title)+' · '+link(i.sourceUrl,i.credit)+' · '+link(i.rightsUrl,i.rightsLabel)+'</li>';
  }).join('')+'</ul>';
 }

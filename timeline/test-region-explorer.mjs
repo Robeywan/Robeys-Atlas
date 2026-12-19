@@ -68,8 +68,8 @@ async function scan(page) {
 
 // Use screen coordinates from the rendered polygon. Its bounding box may also
 // contain neighboring regions. Reject edges, holes and overlaid controls.
-async function spot(page) {
-  const path = page.locator(shape(idaho))
+async function spot(page, selector = shape(idaho)) {
+  const path = page.locator(selector)
   await page.locator('.tc-stage').evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
   await settle(page)
   return path.evaluate(el => {
@@ -83,10 +83,10 @@ async function spot(page) {
     for (const d of [5, 3, 1]) {
       for (let y = t + d; y < b - d; y += d) for (let x = l + d; x < r - d; x += d) {
         if ([-d, 0, d].every(a => [-d, 0, d].every(c => inside(x + a, y + c) &&
-          stage.contains(document.elementFromPoint(x + a, y + c))))) return { x, y }
+          el === document.elementFromPoint(x + a, y + c)))) return { x, y }
       }
     }
-    throw Error('No unobstructed interior of Idaho for pointer selection')
+    throw Error('No unobstructed interior for pointer selection on ' + el.dataset.region + ' / ' + el.dataset.reservation)
   })
 }
 
@@ -152,6 +152,23 @@ async function results(page, id) {
   assert.deepEqual(await visibleEvents(page), list.slice(0, 15))
 }
 
+async function returnToMap(page, id, tap = false) {
+  const link = page.locator('.tl-map-back a').first()
+  await link.waitFor()
+  assert(await link.and(page.getByRole('link', { name: 'Back to ' + names.get(id) + ' map', exact: true })).isVisible())
+  assert.equal(await link.getAttribute('href'), '/timeline/?area=' + id + '#tl-app')
+  const box = await link.boundingBox()
+  assert(box.height >= 44 && box.y + box.height <= (await page.locator('.tc-stage').boundingBox()).y)
+  await checkWidth(page)
+  if (tap) await link.tap()
+  else await link.press('Enter')
+  await page.locator(shape(id) + '.is-current').waitFor()
+  await page.waitForFunction(() => document.activeElement?.matches('.tc-stage'))
+  const map = await page.locator('.tc-stage').boundingBox()
+  assert(map.y >= -1 && map.y < page.viewportSize().height / 2, 'Regional map must be in view after return')
+  assert.equal(area(page), id)
+}
+
 async function journey(width, javaScriptEnabled) {
   const mobile = width <= 390
   const context = await browser.newContext({ viewport: { width, height: mobile ? 844 : 960 }, javaScriptEnabled,
@@ -198,6 +215,12 @@ async function journey(width, javaScriptEnabled) {
       await page.locator('#region-list a[href="#US-ID"]').press('Enter')
       await page.waitForURL(url('regions/#US-ID'))
       assert(await page.locator('#US-ID a[href="/regions/us-id/"]').isVisible())
+      await page.locator('#US-ID a[href="/timeline/reservations/2445r/"]').press('Enter')
+      const back = page.locator('.tl-map-back a[href="/timeline/regions/#US-ID"]')
+      assert(await back.isVisible() && (await back.innerText()).includes('Back to Idaho region'))
+      await checkWidth(page)
+      await back.press('Enter')
+      await page.waitForURL(url('regions/#US-ID'))
       await checkWidth(page)
       assert.deepEqual(errors, [])
       totals.staticIndexes++
@@ -260,6 +283,34 @@ async function journey(width, javaScriptEnabled) {
     await page.locator('#tl-items button').first().press('Enter')
     await page.locator('#tl-region-return').press('Enter')
     await regional(page, idaho, initial[idaho])
+    const target = await spot(page, '.tc-components path[data-reservation="1185R"]')
+    if (mobile) await page.touchscreen.tap(target.x, target.y)
+    else await page.mouse.click(target.x, target.y)
+    await page.waitForURL(url('reservations/1185r/'))
+    await page.locator('.tc-reserve-boundary[data-geoid="1185R"]').waitFor()
+    await settle(page)
+    const visibleBack = await page.locator('.tl-map-back a').first().boundingBox()
+    assert(visibleBack.y >= 0 && visibleBack.y + visibleBack.height <= page.viewportSize().height)
+    await scan(page)
+    await returnToMap(page, idaho, mobile)
+    await regional(page, idaho, initial[idaho])
+    // The Clearwater place pins overlap this outline at the statewide scale.
+    await layers.press('Enter')
+    await root.getByRole('checkbox', { name: 'Place markers' }).uncheck()
+    await page.keyboard.press('Escape')
+    await settle(page)
+    const nez = await spot(page, '.tc-components path[data-reservation="2445R"]')
+    if (mobile) await page.touchscreen.tap(nez.x, nez.y)
+    else await page.mouse.click(nez.x, nez.y)
+    await page.waitForURL(url('reservations/2445r/'))
+    await page.locator('.tc-reserve-boundary[data-geoid="2445R"]').waitFor()
+    await returnToMap(page, idaho, mobile)
+    await regional(page, idaho, initial[idaho])
+    await page.locator('#tl-reader a[href="/timeline/places/lapwai/?mode=place"]').press('Enter')
+    await page.waitForURL(url('places/lapwai/?mode=place'))
+    await page.locator('.tc-stage').waitFor()
+    await returnToMap(page, idaho)
+    await regional(page, idaho, initial[idaho])
     await page.locator('#tl-reader a[href="/timeline/reservations/2445r/"]').press('Enter')
     await page.locator('.tc-reserve-boundary[data-geoid="2445R"]').waitFor()
     await page.goBack()
@@ -287,6 +338,17 @@ async function journey(width, javaScriptEnabled) {
     await clear.press('Enter')
     await unselected()
     await checkWidth(page)
+    // Duck Valley spans two states. The originating state comes first, even
+    // when it isn't the first name in the Census list.
+    await select.selectOption('US-NV')
+    await open.press('Enter')
+    await page.locator('#tl-reader a[href="/timeline/reservations/0965r/"]').press('Enter')
+    await page.locator('.tc-reserve-boundary[data-geoid="0965R"]').waitFor()
+    assert.equal(await page.locator('.tl-map-back a').count(), 2)
+    await returnToMap(page, 'US-NV')
+    await page.goto(url('reservations/2445r/'))
+    await page.locator('.tc-reserve-boundary[data-geoid="2445R"]').waitFor()
+    await returnToMap(page, idaho)
     assert.deepEqual(errors, [])
   } catch (error) {
     console.error({ width, javaScriptEnabled, url: page.url(), errors })

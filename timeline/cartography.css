@@ -370,7 +370,15 @@
 .tc-root .tc-pan button {border:1px solid #61776e;min-height:38px;width:40px;border-radius:6px;font-size:18px}
 .tc-root button.tc-view {position:absolute;left:50%;top:12px;transform:translateX(-50%);padding:10px 12px;
  border-radius:6px;border:1px solid #8b8267;box-shadow:var(--raised);z-index:4}
-.tl #tl-reservation-map {margin:1.25rem auto;border:1px solid #80653e;box-shadow:0 5px 14px #482c1221}
+.tl .tl-map-back {display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0;padding:0 0 10px;border:0;scroll-margin-top:3rem}
+.tl #tl-app .tl-map-back {padding:10px 2.3%}
+.tl .tl-map-back a {display:inline-flex;gap:.5em;align-items:center;max-width:100%;min-height:44px;
+ padding:9px 14px;border:1px solid #174c44;border-radius:6px;font-weight:700;line-height:1.35}
+.tl .tl-map-back a:first-child {background:#174c44;color:#fff;text-decoration:none}
+.tl .tl-map-back a:hover {text-decoration:underline}
+.tl .tl-map-back a:first-child:hover {background:#063731}
+.tl .tl-map-back a span {font-size:1.25em;line-height:1}
+.tl #tl-reservation-map {margin:0 auto 1.25rem;border:1px solid #80653e;box-shadow:0 5px 14px #482c1221}
 .tl #tl-reservation-map:not([hidden]) + .tl-map-pair {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
 .tl .tl-map-pair .tl-outline{margin:0 auto;min-width:0}
 .tl .tl-map-pair .tl-position {min-width:0;justify-content:center}

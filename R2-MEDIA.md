@@ -1,12 +1,16 @@
 # Atlas media on Cloudflare R2
 
-GitHub Pages serves the website. The [Pages workflow](.github/workflows/static.yml) prepares a smaller package from the complete, committed `dist/` tree. HTML, the interactive and historical maps, directory images, captions, credits and scripts stay on Pages. The full-size versions of selected profile and study images come from `https://media.robeys-atlas.workers.dev`. The website domain and its DNS records are independent of the Worker.
+GitHub Pages serves the website. The [Pages workflow](.github/workflows/static.yml) prepares a smaller package from the complete, committed `dist/` tree. HTML, interactive map geometry, terrain, directory previews, captions, credits and scripts stay on Pages. Selected full-size photos, study images and historical maps come from `https://media.robeys-atlas.workers.dev`. The website domain and its DNS records are independent of the Worker.
 
 The first package, based on the Yukon revision `42a7bdef`, moved 2,446 images (495,626,047 bytes). The generated Pages folder measured 491,186,148 bytes including URL and fallback changes. The check uses a conservative budget of 1,000,000,000 bytes. The original images stay in the repository for local builds, recovery and future hosting options. This change reduces the published package size only.
 
 ## Publish routine updates
 
-Continue updating and testing `dist/` as before. A push to main packages it without Cloudflare credentials. Only photos whose exact SHA-256 and path match [the verified list](scripts/r2-verified.sha256) and have a separate matching local card image move off Pages. A changed or new file stays local. Each run reports how many images are waiting for transfer. A package over budget fails before upload.
+Continue updating and testing `dist/` as before. A push to main packages it without Cloudflare credentials. Each original must match [the verified list](scripts/r2-verified.sha256) by SHA-256 and path, and have a checked local alternative. A changed or new file stays local. Each run reports the number waiting for transfer. A package over budget fails before upload.
+
+The first group uses separate `-card.jpg` files. For large JPEGs shared by full views and cards, [the preview manifest](scripts/r2-previews.json) records the original and web copy digests and the web copy dimensions. The build writes the small copy to the original Pages path so saved links, CSS and card lists still work. Larger images are available through the full-size links and viewers. The gallery and Timeline always show local previews. Keep the original file in `dist/`. To prepare another entry, check reuse and metadata, preserve orientation and the entire composition, make a proportional JPEG preview without personal metadata, and store it under `scripts/r2-previews/<preview-sha256>.jpg`. Add an entry to the manifest and run the normal package and online verification steps. The existing read-only Worker uses a common JPEG namespace for both photographs and maps. The source folder may differ from the key. Use the exact key reported in the package.
+
+Run `node .wcag/release.cjs` for release. The shared checks include profile viewing, full-image links, historical map zoom, a blocked media host, JavaScript-disabled access and offline return. Remote responses in the browser regression tests are simulated using verified source bytes. Check new uploads separately with the real Worker before recording them.
 
 Use Node.js 22 or later and a fresh output directory to reproduce the deployment.
 

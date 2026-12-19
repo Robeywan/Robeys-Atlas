@@ -2,6 +2,59 @@ import {atlasMap} from './atlas-map.js';
 import {readGeo} from './detail.js';
 import {esc,link,path} from './render.js';
 
+// Use only a validated area from the adjacent same-origin Timeline entry.
+// Never follow a return URL from a query parameter, referrer or storage.
+function priorMap(){
+  const nav=window.navigation;
+  const previous=nav?.currentEntry&&nav.entries()[nav.currentEntry.index-1];
+  const source=previous?.url||document.referrer;
+  if(!source)return {};
+  const u=new URL(source);
+  if(u.origin!==location.origin||u.pathname!=='/timeline/'||(u.hash&&u.hash!=='#tl-app')||u.searchParams.get('explore')==='event'||
+    (u.searchParams.get('mode')||'history')!=='history')return {};
+  return {id:u.searchParams.get('area'),key:previous?.url?previous.key:null};
+}
+
+export function backToMap(link,id,name){
+  const arrow=document.createElement('span');
+  arrow.setAttribute('aria-hidden','true');
+  arrow.textContent='←';
+  link.replaceChildren(arrow,' Back to '+name+' map');
+  link.href='/timeline/?area='+encodeURIComponent(id)+'#tl-app';
+  const from=priorMap();
+  if(from.id!==id)return;
+  link.parentNode.prepend(link);
+  // On small screens the whole map may start below the fold. Keep the return
+  // link with the map on arrival, without overriding a fragment or a reload.
+  if(!location.hash&&performance.getEntriesByType('navigation')[0]?.type==='navigate'){
+    requestAnimationFrame(()=>{
+      if(scrollY||document.activeElement!==document.body||!link.isConnected)return;
+      link.focus({preventScroll:true});
+      link.parentNode.scrollIntoView({block:'start',behavior:'instant'});
+    });
+  }
+  // Keep the actual filtered results and browser history if the immediately
+  // preceding area can still be verified. Modified clicks use the native link.
+  link.addEventListener('click',event=>{
+    if(!from.key||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    if(priorMap().key!==from.key)return;
+    event.preventDefault();
+    history.back();
+  });
+}
+
+export function placeReturn(index,place){
+  const {id}=priorMap();
+  if(!id||!Object.hasOwn(index,id)||!index[id].places.includes(place))return;
+  const nav=document.createElement('nav');
+  nav.className='tl-map-back';
+  nav.setAttribute('aria-label','Return to the region');
+  const link=document.createElement('a');
+  nav.append(link);
+  backToMap(link,id,index[id].name);
+  return nav;
+}
+
 export async function loadRegions(get){
   const [index,reservations,regions,lakes,rivers]=await Promise.all([
     get('region-index'),get('reservation-names'),readGeo('modern.geojson'),readGeo('lakes.geojson'),readGeo('overview-rivers.geojson')

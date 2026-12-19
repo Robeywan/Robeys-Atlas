@@ -1,8 +1,12 @@
 import {readGeo,loadContext} from './detail.js';
 import {drawMap} from './cartography.js';
+import {backToMap} from './region-browser.js';
 
 const container=document.querySelector('#tl-reservation-map');
 const id=container.dataset.geoid;
+for(const link of document.querySelectorAll('.tl-map-back [data-area]')){
+  backToMap(link,link.dataset.area,link.dataset.state);
+}
 Promise.all([loadContext(),readGeo('reservations.geojson')]).then(([lookup,{features}])=>{
   const reserve=features.find(f=>f.id===id), context=lookup(id);
   if(!reserve||!context)throw Error('No matching map for '+id);

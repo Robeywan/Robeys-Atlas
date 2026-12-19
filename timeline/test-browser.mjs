@@ -124,15 +124,28 @@ async function journey(browser, width, javaScriptEnabled) {
       new URL(el.href).pathname === '/timeline/' && !el.target), 'Timeline beside The Map on ' + here)
     if (active) {
       assert.equal(await nav.getAttribute('aria-current'), 'page', here)
+      const { pathname } = new URL(here)
       const canonical = await loc('link[rel=canonical]').getAttribute('href')
-      assert.equal(canonical, 'https://indigenousnorthamerica.org' + new URL(here).pathname)
+      assert.equal(canonical, 'https://indigenousnorthamerica.org' + pathname)
       const schemas = await loc('script[type="application/ld+json"]').allTextContents()
       assert(schemas.length && schemas.every(json => JSON.parse(json)), 'JSON-LD on ' + here)
+      if (/^\/timeline\/(?:page\/\d+\/)?$/.test(pathname)) {
+        assert.equal(await loc('.tl-heading, .tl-tools, .tl-credit, main [aria-label="Breadcrumb"]').count(), 0, here)
+        assert.equal(await page.getByRole('heading', { level: 1, name: /Historical Timeline.*All North America/ }).count(), 1)
+        assert(await loc('main h1').evaluate(el => el.offsetWidth <= 1 && el.offsetHeight <= 1), here)
+        assert(await loc('#tl-text .tl-landscape-credit[href^="https://"]').isVisible(), here)
+        for (const path of [urls.treaty, '/timeline/reservations/', ...(pathname === urls.home ? ['#tl-text', '#tl-notes'] : [])]) {
+          assert(await loc('#tl-text nav ' + href(path)).first().isVisible(), 'Missing index link to ' + path)
+        }
+      } else if (pathname.startsWith(urls.home)) {
+        assert(await loc('.tl-heading h1').isVisible(), here)
+        assert(await loc('.tl-heading .tl-credit').isVisible(), here)
+      }
     }
   }
   async function textView() {
     if (javaScriptEnabled && !/^#(?:tl-text|event-.*)$/.test(new URL(page.url()).hash)) {
-      await key(loc('.tl-tools a[href="#tl-text"]'))
+      await key(loc('.tl-tools a[href="#tl-text"], #tl-text nav a[href="#tl-text"]'))
       await page.waitForURL(u => u.hash === '#tl-text')
     }
     await loc('#tl-text .tl-seq').waitFor()
@@ -513,12 +526,24 @@ async function journey(browser, width, javaScriptEnabled) {
     await results(rows, number, true)
   }
   async function checkPagination() {
+    const skip = loc('main > .tl-skip[href="#tl-text"]')
+    if (javaScriptEnabled) await ready()
+    await key(skip)
+    await page.waitForURL(u => u.hash === '#tl-text')
+    await textPage(urls.home, events, 1)
     if (!javaScriptEnabled) {
-      await textPage(urls.home, events, 1)
       await turnTextPage(urls.home, events, 2)
       await turnTextPage(urls.home, events, 1, 'prev')
       return
     }
+    await key(loc('#tl-text .tl-return'))
+    await page.waitForURL(u => u.hash === '#tl-app')
+    await open(urls.home + '?area=US-ID')
+    await ready()
+    await audit()
+    assert.equal(await loc('#tl-map-region').inputValue(), 'US-ID')
+    await key(loc('#tl-all-regions'))
+    await page.waitForURL(u => u.pathname === urls.home && !u.searchParams.has('area'))
     await ready()
     await results(events, 1)
     await turnPage('next', events, 2)

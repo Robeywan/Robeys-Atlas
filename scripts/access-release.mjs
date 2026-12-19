@@ -36,6 +36,7 @@ try{
   await test('scripts/test-access-interactions.mjs',url,join(reports,'interactions.json'));
   await test('scripts/test-treaty-search.mjs',url,join(reports,'treaty-search.json'));
   await test('scripts/test-collection-paging.mjs',url,join(reports,'collection-paging.json'));
+  await test('scripts/test-r2-media.mjs',url,dest);
   await test('scripts/test-access-browser.mjs',url);
   await test('timeline/test-browser.mjs',url,join(reports,'views'));
   await test('timeline/test-reservation-zoom.mjs',url);

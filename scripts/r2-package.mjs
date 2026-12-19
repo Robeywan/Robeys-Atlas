@@ -8,6 +8,7 @@ import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { addOriginals, mediaName, previewBytes, publishMedia } from './r2-media.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const input = resolve(here, '../dist');
@@ -23,8 +24,8 @@ const cards = new Set(JSON.parse(text('data/directory-card-designs.json')).desig
 const verified = new Map();
 for (const line of readFileSync(join(here, 'r2-verified.sha256'), 'utf8').trim().split(/\r?\n/)) {
   if (!line) continue;
-  const m = /^([a-f0-9]{64})  (assets\/profile-visuals\/[\w.-]+\.jpe?g)$/.exec(line);
-  assert(m && !verified.has(m[2]), 'Invalid or duplicate image in r2-verified.sha256');
+  const m = /^([a-f0-9]{64})  (assets\/[\w./-]+)$/.exec(line);
+  assert(m && mediaName.test(m[2]) && !verified.has(m[2]), 'Invalid or duplicate image in r2-verified.sha256');
   verified.set(m[2], m[1]);
 }
 
@@ -46,6 +47,9 @@ for (const {asset: name, cardAsset: card} of images) {
   else pending.push(row);
 }
 for (const {card} of moved.values()) assert(!moved.has(card), card);
+if(!local)addOriginals(input,origin,verified,moved,pending);
+const originals=new Map([...moved].filter(([name,row])=>name===row.card));
+for(const row of moved.values())assert(!originals.has(row.card)||row.card===row.name,row.name);
 const fallback = readFileSync(join(here, 'r2-fallback.js'), 'utf8');
 const assetPattern = /(^|["';(])((?:https:\/\/indigenousnorthamerica\.org\/|(?:\.\.\/|\.\/|\/)*))((?:assets\/)?profile-visuals\/[\w.-]+\.jpe?g)(?=["'\\&)?#])/gi;
 const changed = {};
@@ -64,13 +68,13 @@ function rewrite(name, source) {
     assert(source.includes("'shell-v4'"));
     return source.replace("'shell-v4'", "'shell-v4-r2'");
   }
-  if (!source.includes('profile-visuals/')) return source;
+  if (!source.includes('profile-visuals/')&&!source.includes('historical-maps/')&&!source.includes('indigenous-american-nations-16th-century-2024.jpg')) return source;
   const hits = new Set();
   const html = name.endsWith('.html');
   const updated = source.replace(assetPattern, (whole, quote, base, relative, offset) => {
     const path = relative.startsWith('assets/') ? relative : 'assets/' + relative;
     const item = moved.get(path);
-    if (!item) return whole;
+    if (!item || item.card===path) return whole;
     const prev = source.slice(Math.max(0, offset-70), offset);
     if (name === 'assets/homepage-map-readability.css' || prev.endsWith('--profile-photo:url(&quot')) {
       return quote + base + (relative.startsWith('assets/') ? item.card : item.card.slice(7));
@@ -82,12 +86,13 @@ function rewrite(name, source) {
     }
     return quote + item.url;
   });
+  const result=publishMedia(name,updated,originals,hits);
   if (hits.size) changed[name] = [...hits];
-  return updated;
+  return result;
 }
 
 const access = inventory();
-const timeline = generateTimeline();
+const timeline = generateTimeline(undefined,originals);
 function walk(folder = '') {
   for (const entry of readdirSync(join(input, folder), {withFileTypes: true})) {
     const name = folder + entry.name;
@@ -98,7 +103,17 @@ function walk(folder = '') {
     const src = join(input, name), out = join(pages, name);
     const n = statSync(src).size;
     before += n;
-    if (moved.has(name)) continue;
+    if (moved.has(name)) {
+      if(originals.has(name)){
+        const thumb=previewBytes(moved.get(name));
+        assert(thumb.length<n,name);
+        mkdirSync(dirname(out),{recursive:true});
+        writeFileSync(out,thumb);
+        after+=thumb.length;
+        files++;
+      }
+      continue;
+    }
     mkdirSync(dirname(out), {recursive: true});
     if (name.endsWith('.html') || (!local && /\.(json|js|css|svg|webmanifest)$/.test(name))) {
       const source = text(name);
@@ -137,6 +152,7 @@ for (const [name,content] of generated) {
 const items = [...moved.values()];
 const summary = {origin, local, before, after, headroom: 1_000_000_000 - after, saved: before - after,
   files, objects: items.length, mediaBytes: items.reduce((n,x) => n+x.bytes, 0),
+  scaledPreviews: originals.size,
   changedHTML: Object.keys(changed).filter(s => s.endsWith('.html')).length, pending: pending.length};
 for (const [file, data] of Object.entries({summary, items, pending, changed})) {
   writeFileSync(join(dest, file+'.json'), JSON.stringify(data, null, 2)+'\n');

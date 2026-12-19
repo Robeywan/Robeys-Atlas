@@ -1,5 +1,5 @@
 import {drawContext} from './detail.js';
-import {loadRegions} from './region-browser.js';
+import {loadRegions,placeReturn} from './region-browser.js';
 import {locations,areaNote,mapNote,picture,pageSize,pageLabel,esc,link,read,stamp,scan,articles,evidence,sortNames,path,comparison,connections,relations,label} from './render.js';
 
 const root=document.querySelector('#tl-app');
@@ -52,6 +52,10 @@ function start(db,regionalMaps){
     '<section id="tl-results" aria-labelledby="tl-result-title"><h2 id="tl-result-title" tabindex="-1">Dated events</h2><div id="tl-items"></div>'+
     '<nav class="tl-pages" id="tl-pages" aria-label="Event results pages"><button id="tl-prev-page" type="button">Previous page</button><span id="tl-page-label"></span><button id="tl-next-page" type="button">Next page</button></nav></section>';
   const map=root.querySelector('.tl-map');
+  if(scope==='place'&&regionalMaps){
+    const back=placeReturn(regionalMaps.index,current[1]);
+    if(back)map.parentNode.before(back);
+  }
   let state={},rows=[],dated=[],selected,step=-1,timer;
   const urlState=()=>{
     const params=new URLSearchParams(location.search);
@@ -202,12 +206,17 @@ function start(db,regionalMaps){
     };
     const inRegion=region?Object.fromEntries(region.places.filter(k=>Number.isFinite(places[k].lon)).map(k=>[k,places[k]])):{};
     drawContext(map,browsing?{view,atlas:regionalMaps.atlas,area:state.area,places:inRegion,onRegion:chooseRegion,onPlace:showPlace,
-      reservations:region?.reservations,onReservation:id=>location.assign(path('reservations',id.toLowerCase()))}:
+      reservations:region?.reservations,onReservation:id=>{
+        markMapReturn();
+        location.assign(path('reservations',id.toLowerCase()));
+      }}:
       {areas,places:marked,selected:state.place?[state.place]:e?.places||[],view,outlines,routes:routeSet,onPlace:showPlace},local);
-    const scene=browsing?'history':nimScope?({history:'clearwater',compare:'comparison',place:'clearwater',nation:'lapwai'}[m]||m):m;
     const h=document.querySelector('.tl-heading');
-    h.dataset.scene=scene;
-    h.querySelector('.tl-credit').href='/timeline/data/#scene-'+scene;
+    if(h){
+      const scene=browsing?'history':nimScope?({history:'clearwater',compare:'comparison',place:'clearwater',nation:'lapwai'}[m]||m):m;
+      h.dataset.scene=scene;
+      h.querySelector('.tl-credit').href='/timeline/data/#scene-'+scene;
+    }
     root.dataset.mode=m;
     const panel=$('reader');
     if(browsing&&region)panel.innerHTML=regionalMaps.maps(state.area,db,rows.length);
@@ -280,6 +289,21 @@ function start(db,regionalMaps){
   $('form').onsubmit=submit;
   $('filters').onchange=event=>{if(event.target.tagName==='SELECT')submit(event)};
   const empty=()=>({...Object.fromEntries(filters.map(k=>[k,''])),event:'',mode:'history',area:'',explore:''});
+  function focusMap(){
+    map.querySelector('.tc-stage')?.focus({preventScroll:true});
+    map.scrollIntoView({block:'center',behavior:'instant'});
+  }
+  function markMapReturn(){
+    // The marker belongs only to the initiating history entry. No site-wide
+    // return target is saved, and no change is made to a shared detail URL.
+    history.replaceState({mapArea:state.area},'');
+  }
+  function resumeMap(){
+    if(!state.area||state.mode!=='history'||state.explore==='event')return;
+    if(location.hash==='#tl-app'||(!location.hash&&history.state?.mapArea===state.area)){
+      requestAnimationFrame(focusMap);
+    }
+  }
   function chooseRegion(id){
     if(id&&!Object.hasOwn(regionalMaps.index,id))return;
     if(scope){
@@ -307,11 +331,16 @@ function start(db,regionalMaps){
   $('prev-page').onclick=()=>turnPage(-1);
   $('next-page').onclick=()=>turnPage(1);
   root.addEventListener('click',event=>{
+    const link=event.target.closest('.tl-area a[href]');
+    if(link&&link.origin===location.origin&&/^\/timeline\/(reservations|places)\//.test(link.pathname)&&
+      !event.defaultPrevented&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey&&!link.target){
+      markMapReturn();
+    }
     const b=event.target.closest('button');
     if(!b)return;
     if(b.id==='tl-region-return'){
       transition({...empty(),area:state.area});
-      $('reader').focus();
+      focusMap();
     }
     if(b.closest('.tl-modes')&&b.dataset.mode)transition({mode:b.dataset.mode,explore:''});
     if(b.dataset.event){
@@ -340,7 +369,9 @@ function start(db,regionalMaps){
   }
   window.addEventListener('hashchange',view);
   window.addEventListener('popstate',restore);
+  window.addEventListener('pageshow',event=>{if(event.persisted)resumeMap()});
   restore();
+  resumeMap();
   root.classList.add('tl-ready');
   if(map.querySelector('[data-map-resources]'))window.dispatchEvent(new Event('atlas:timeline-ready'));
 }

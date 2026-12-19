@@ -63,7 +63,15 @@ function outline(f){
   '<figcaption>'+title+'. '+info+'</figcaption></figure><div class="tl-position">'+location+
   '<p><strong>'+esc(states.join(' · '))+'</strong><br>The circle locates the area on a continental map. It marks the center of the map frame and may fall outside the reservation. Relief by Natural Earth.</p></div>';
 }
-export function reservationPages(add,db){
+export function reservationPages(add,db,areas){
+ const codes=new Map(areas.filter(f=>f.id.startsWith('US-')&&f.id!=='US-DC').map(f=>[f.properties.name,f.id]));
+ // These ordinary links work with scripts disabled, including every state of
+ // a cross-border map. The interactive view upgrades them to area map links.
+ const backToState=name=>{
+  const id=codes.get(name);
+  if(!id)throw Error('Unknown reservation state '+name);
+  return '<a href="/timeline/regions/#'+id+'" data-area="'+id+'" data-state="'+esc(name)+'"><span aria-hidden="true">←</span> Back to '+esc(name)+' region</a>';
+ };
  const rows=reservations.map(f=>'<li>'+route(f)+'<br><span>'+esc(f.properties.states.join(' · '))+'</span></li>');
  const search='<div id="tl-reserve-tools" hidden><label for="tl-reserve-filter">Find a reservation by name or state</label> <input id="tl-reserve-filter" type="search" autocomplete="off"><p role="status" id="tl-reserve-count"></p></div><script src="/timeline/reservations.js" defer></script>';
  add(base,'Reservation maps','<h2>United States · 2024</h2>'+explanation+
@@ -75,6 +83,7 @@ export function reservationPages(add,db){
   const nez=f.id==='2445R'?'<p>'+link('/timeline/treaties/nez-perce-1863/?mode=compare','Compare the 1855 and 1863 treaty outlines')+' · '+link(path('places','nez-perce-reservation'),'Reservation chronology')+'</p>'+note.replace(' and the '+link(reservePath('2445R'),'separate 2024 Census map'),''):'';
   const area=n=>n.toLocaleString('en-US')+' m²';
   add(reservePath(f.id),name+' · 2024 map','<p>'+link(base,'Browse all reservation maps')+' · '+esc(states.join(' · '))+'</p>'+
+    '<nav class="tl-map-back" aria-label="Return to the region">'+states.map(backToState).join('')+'</nav>'+
     '<div id="tl-reservation-map" class="tl-map" data-geoid="'+f.id+'" hidden></div>'+
     '<div class="tl-map-pair">'+outline(f)+'</div>'+explanation+surroundings(f.id)+(connections?'<h2>Related histories</h2><p>'+connections+'</p>':'')+nez+
     '<h2 id="tl-notes">Source and scale</h2><p>U.S. Census Bureau · '+category+' reservation category · GEOID '+f.id+'. Land '+area(land)+', water '+area(water)+'. The figures use the original 2024 TIGER/Line file. The outline is simplified for display.</p>'+

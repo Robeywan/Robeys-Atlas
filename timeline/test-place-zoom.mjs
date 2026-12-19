@@ -145,7 +145,8 @@ async function journey(width) {
       const response = await page.goto(url.href)
       assert(response.ok() && new URL(page.url()).pathname === url.pathname)
       assert.equal(await page.getByRole('heading', { level: 1 }).count(), 1)
-      const name = id ? places[id].name : 'All North America'
+      const name = id ? places[id].name : 'Historical Timeline · All North America'
+      if (!id) assert.equal(await page.locator('.tl-heading, .tl-tools').count(), 0, 'Place queries retain the banner-free overview')
       assert(await page.getByRole('heading', { level: 1, name, exact: true }).isVisible(), name)
       await root.locator(image + '[href="' + src(frame) + '"]').waitFor()
       await root.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))

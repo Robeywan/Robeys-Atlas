@@ -11,6 +11,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { readPreviews, previewBytes, mediaName } from './r2-media.mjs';
 
 assert(process.argv[2], 'Pass the package output directory');
 const root = resolve(process.argv[2]);
@@ -22,24 +23,34 @@ const moved = new Map(items.map(m => [m.name, m]));
 const urls = new Map(items.map(m => [m.url, m]));
 const seen = new Set(), files = new Set();
 const access = accessibilityChecks(pages);
-const timeline = generateTimeline();
+const previews=readPreviews();
+const originals=new Map(items.filter(m=>m.name===m.card).map(m=>[m.name,m]));
+assert.equal(info.scaledPreviews,originals.size);
+const timeline = generateTimeline(undefined,originals);
 let bytes = 0, pictures = 0, refs = 0;
 assert.equal(moved.size, info.objects);
 assert.equal(urls.size, items.length);
 assert(info.local ? !items.length : items.length > 0);
 for (const m of items) {
+  assert(mediaName.test(m.name));
   const source = readFileSync(join(original, m.name));
   assert.equal(source.length, m.bytes);
   assert.equal(createHash('sha256').update(source).digest('hex'), m.sha256);
   assert.equal(m.url, info.origin + '/photos/' + m.sha256.slice(0,16) + '/' + m.name.split('/').pop());
-  assert(!existsSync(join(pages, m.name)));
+  assert.equal(m.key,'preview/'+m.sha256.slice(0,16)+'/assets/profile-visuals/'+m.name.split('/').pop());
+  if(originals.has(m.name)){
+    const meta=previews.get(m.name);
+    assert(meta && meta.original===m.sha256 && meta.preview===m.preview && meta.width===m.width && meta.height===m.height,m.name);
+    const bytes=readFileSync(join(pages,m.name));
+    assert(bytes.length<source.length && bytes.equals(previewBytes(meta)),m.name);
+  }else assert(!existsSync(join(pages, m.name)));
   assert(statSync(join(pages, m.card)).size > 0, m.card);
 }
 function check(folder = '') {
   for (const f of readdirSync(join(pages, folder), {withFileTypes: true})) {
     const name = folder + f.name;
     if (f.isDirectory()) { check(name + '/'); continue; }
-    assert(f.isFile() && !moved.has(name), name);
+    assert(f.isFile() && (!moved.has(name)||originals.has(name)), name);
     const file = join(pages, name);
     files.add(name);
     bytes += statSync(file).size;
@@ -66,7 +77,7 @@ function check(folder = '') {
     const text = readFileSync(file, 'utf8');
     if (name.endsWith('.json')) JSON.parse(text);
     for (const [,path] of text.matchAll(/(?:assets\/)?(profile-visuals\/[\w.-]+\.jpe?g)\b/gi)) {
-      assert(!moved.has('assets/' + path), 'Local reference to moved image ' + path + ' in ' + name);
+      assert(!moved.has('assets/' + path)||originals.has('assets/' + path), 'Local reference to moved image ' + path + ' in ' + name);
     }
     const used = new Set();
     for (const match of text.matchAll(/https:\/\/media\.robeys-atlas\.workers\.dev\/photos\/[a-f0-9]+\/[\w.-]+/g)) {
@@ -78,10 +89,17 @@ function check(folder = '') {
     }
     assert.deepEqual(used, new Set(changes[name] || []), name);
     if (name.endsWith('.html')) {
+      for(const [,href,attrs] of text.matchAll(/<a\b[^>]*?\bhref="([^"]+)"([^>]*)>/gi)){
+        const image=urls.get(href);
+        if(image && originals.has(image.name))assert(attrs.includes('data-atlas-preview="/'+image.card+'"'),name+' '+href);
+      }
+      if(/^nations\//.test(name))for(const [,path] of text.matchAll(/<figure\b[^>]*profile-reading-image[^>]*>\s*<img src="(?:\.\.\/)*(assets\/profile-visuals\/[\w.-]+\.jpe?g)"/gi))
+        assert(!originals.has(path),'Full photo missing '+name+' '+path);
       for (const [,json] of text.matchAll(/<script type="application\/ld\+json">([^]*?)<\/script>/gi)) JSON.parse(json);
       for (const [,src, attrs] of text.matchAll(/<img\b[^>]*?\bsrc="([^"]+)"([^>]*)>/gi)) {
         if (!src.startsWith(info.origin)) continue;
         assert(attrs.includes('data-atlas-preview="/' + urls.get(src).card + '"'), name);
+        if(originals.has(urls.get(src).name))assert(text.includes('<noscript><a href="/'+urls.get(src).card+'">'),name);
         pictures++;
       }
     }

@@ -152,6 +152,7 @@
         ...timeline,
         ...Array.from(document.querySelectorAll('link[rel~="stylesheet"][href]'), link => link.href),
         ...Array.from(document.querySelectorAll('script[src]'), script => script.src),
+        ...(document.querySelector('.tl-landscape-credit') ? [new URL('assets/lamar-valley.webp',root).href] : []),
         ...Array.from(document.images).slice(0, 12).map(img => img.currentSrc || img.src)
       ].filter(src => src && new URL(src, location.href).origin === root.origin);
       registration.active?.postMessage({

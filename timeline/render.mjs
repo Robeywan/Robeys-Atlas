@@ -17,9 +17,13 @@ export const evidence=(db,ids)=>'<ol class="tl-notes">'+[...new Set(ids)].map(id
   if(!v)throw Error('Missing source '+id);
   return '<li>'+(v.publisher&& !v.title.startsWith(v.publisher)?esc(v.publisher)+'. ':'')+'“'+link(v.url,v.title)+'.” '+esc(v.detail)+'</li>';
 }).join('')+'</ol>';
+function imageLink(i){
+  const local='/'+esc(i.asset);
+  return i.fullUrl?'<a href="'+esc(i.fullUrl)+'" data-atlas-preview="'+local+'">':'<a href="'+local+'">';
+}
 export function scan(t){
   const s=t.scan;
-  return s?'<figure><a href="/'+esc(s.asset)+'"><img alt="'+esc(s.alt)+'" width="'+s.width+'" height="'+s.height+'" loading="lazy" src="/'+esc(s.asset)+'"></a><figcaption>'+esc(s.caption)+' '+link(s.sourceUrl,s.credit)+' · '+link(s.rightsUrl,s.rightsLabel)+'</figcaption></figure>':'';
+  return s?'<figure>'+imageLink(s)+'<img alt="'+esc(s.alt)+'" width="'+s.width+'" height="'+s.height+'" loading="lazy" src="/'+esc(s.asset)+'"></a><figcaption>'+esc(s.caption)+' '+link(s.sourceUrl,s.credit)+' · '+link(s.rightsUrl,s.rightsLabel)+'</figcaption></figure>':'';
 }
 export function articles(db,t){
   if(!t.articles.length)return '';
@@ -49,7 +53,7 @@ export const example='/timeline/treaties/nez-perce-1863/';
 export const mapNote='<p class="tl-context">The overlays follow Royce’s 1899 federal atlas. The northwest edge in 1855 and the Clearwater bend in 1863 differ from the '+link('https://www.epa.gov/system/files/documents/2024-04/nez-perce-tribe-pcap.pdf#page=7','Nez Perce Tribe’s map (PDF, p. 7)')+'. '+link('/timeline/reservations/2445r/','See the separate 2024 reference map')+'.</p>';
 export function picture(db,p){
  const i=p&&db.illustrations[p.image];
- return i?'<figure class="tl-evidence"><a href="/'+esc(i.asset)+'"><img src="/'+esc(i.asset)+'" alt="'+esc(i.alt)+'" loading="lazy"></a><figcaption>'+esc(p.caption||i.caption)+' '+link(i.sourceUrl,i.credit)+' · '+link(i.rightsUrl,i.rightsLabel)+'</figcaption></figure>':'';
+ return i?'<figure class="tl-evidence">'+imageLink(i)+'<img src="/'+esc(i.asset)+'" alt="'+esc(i.alt)+'" loading="lazy"></a><figcaption>'+esc(p.caption||i.caption)+' '+link(i.sourceUrl,i.credit)+' · '+link(i.rightsUrl,i.rightsLabel)+'</figcaption></figure>':'';
 }
 export const locations=e=>[...e.places,...(e.contextPlaces||[])];
 export function areaNote(db,e){

@@ -12,8 +12,9 @@ const failed = [];
 async function verify() {
   while (!stopped && cursor < rows.length) {
     const item = rows[cursor++];
-    assert(/^assets\/profile-visuals\/[\w-][\w.-]*\.jpe?g$/.test(item.name));
+    assert(/^assets\/(?:(?:profile-visuals|historical-maps)\/[\w-][\w.-]*\.jpe?g|indigenous-american-nations-16th-century-2024\.jpg)$/.test(item.name));
     assert(/^[a-f0-9]{64}$/.test(item.sha256));
+    assert.equal(item.key, 'preview/' + item.sha256.slice(0,16) + '/assets/profile-visuals/' + item.name.split('/').pop());
     const url = new URL(item.url);
     assert.equal(url.origin, 'https://media.robeys-atlas.workers.dev');
     assert.equal(url.pathname, '/photos/' + item.sha256.slice(0,16) + '/' + item.name.split('/').pop());
