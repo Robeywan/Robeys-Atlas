@@ -85,7 +85,7 @@ export function studyDocument(document, guides, guide) {
   const head = '<link rel="canonical" href="'+url+'"><meta property="og:url" content="'+url+'">'+
     '<link rel="alternate" type="application/json" title="Study guide collection" href="'+base+'study-guides/guides.json">'+
     (index?'<link rel="stylesheet" href="../assets/study-guides-browse.css?v=1"><script defer src="../assets/study-guides-browse.js?v=2"></script>':'')+
-    '<link rel="stylesheet" href="'+base+'assets/study-guide-reading.css?v=1">'+
+    '<link rel="stylesheet" href="'+base+'assets/study-guide-reading.css?v=2">'+
     '<script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>';
   const title = index ? 'Study guides' : guide.title;
   const description = index ? 'Explore illustrated readings on Indigenous histories, homelands and living communities. Follow the evidence through named sources and questions.' : guide.summary;
@@ -246,7 +246,8 @@ function renderGuide(g, guides) {
       '" aria-label="Source '+(i+1)+', '+esc(r.source)+'">['+(i+1)+']</a></p>').join('')+'</section>'+
     picture(g.photo)+'</div><div class="guide-column">'+
     '<aside class="guide-question" aria-labelledby="question"><h2 id="question">Question to explore</h2><p>'+esc(g.question)+'</p></aside>'+
-    refs.lesson+related+(g.study ? refs.more+more : more+'<section class="guide-bibliography">'+refs.more+'</section>')+'</div>'+
+    refs.lesson+related+((g.regionIds||[]).includes('US-KS') ?
+      '<p><a href="../../timeline/regions/us-ks/">Kansas Timeline</a> · <a href="../../regions/us-ks/">Kansas regional directory</a></p>' : '')+(g.study ? refs.more+more : more+'<section class="guide-bibliography">'+refs.more+'</section>')+'</div>'+
     '<nav class="guide-end" aria-label="More guides">'+back+'<a href="../'+next.route+'/">Next guide · '+esc(next.title)+' →</a></nav>'+
     '<a class="guide-top" href="#guide-top">↑ Top of guide</a></article></main>';
 }

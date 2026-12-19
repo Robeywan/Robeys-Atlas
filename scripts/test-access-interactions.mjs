@@ -231,6 +231,44 @@ async function directory({ page, loc, key, scan, focused, contrastMode, check })
   await focused('#region-map')
 }
 
+async function readingReflow({ page, check, contrastMode }) {
+  const spacing = await page.addStyleTag({ content:
+    'html{font-size:200%!important}'+
+    'body *{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}'+
+    'main p{margin-block-end:2em!important}' })
+  const measure = () => page.evaluate(() => {
+    const { scrollWidth, clientWidth } = document.documentElement
+    const text = [...document.querySelectorAll('main h1, main h2, main h3')]
+      .filter(heading => heading.getClientRects().length && getComputedStyle(heading).position !== 'absolute')
+      .map(heading => heading.scrollWidth - heading.clientWidth)
+    return Math.max(0, scrollWidth - clientWidth, ...text)
+  })
+  check(await measure() <= 1, 'Reading content overflows with enlarged and spaced text')
+  await contrastMode()
+  check(await measure() <= 1, 'Reading content overflows in forced colors with enlarged and spaced text')
+  await spacing.evaluate(style => style.remove())
+}
+
+async function regionalTimeline({ page, loc, focused, contrastMode, check }) {
+  const selector = '.region-chronology a'
+  await loc(selector).first().focus()
+  const minimum = await loc(selector).first().evaluate(link => {
+    const bounds = link.getBoundingClientRect()
+    const backing = getComputedStyle(link.closest('.page-hero')).backgroundImage
+    const colors = (backing.match(/rgba?\([^)]+\)/g)||[]).map(color => color.match(/[\d.]+/g).map(Number).slice(0, 3))
+    const light = rgb => rgb.map(value => value / 255).reduce((sum, value, i) =>
+      sum + (value <= .04045 ? value / 12.92 : ((value + .055) / 1.055) ** 2.4) * [.2126, .7152, .0722][i], 0)
+    const foreground = light(getComputedStyle(link).outlineColor.match(/\d+/g).slice(0, 3).map(Number))
+    const adjacent = Math.max(...colors.map(light))
+    if (bounds.width <= 0 || !colors.length || foreground <= adjacent) return 0
+    return (foreground + .05) / (adjacent + .05)
+  })
+  check(minimum >= 3, 'Regional Timeline focus contrast falls below 3 to 1 on the dark heading')
+  await focused(selector + ':first-child')
+  await contrastMode()
+  await focused(selector + ':first-child')
+}
+
 const browser = await chromium.launch({ headless: true, executablePath: process.env.ATLAS_BROWSER })
 try {
   for (const width of widths) {
@@ -244,6 +282,9 @@ try {
     await exercise(context, width, '/timeline/treaties/nez-perce-1863/', timeline)
     await exercise(context, width, '/sources/', reading)
     await exercise(context, width, '/', directory)
+    await exercise(context, width, '/regions/us-ks/', regionalTimeline)
+    await exercise(context, width, '/treaties/us-treaty-with-the-kiowa-and-comanche-1867-0977/', readingReflow)
+    await exercise(context, width, '/studies/kansas-medicine-lodge-three-agreements/', readingReflow)
     await context.close()
   }
 } finally {

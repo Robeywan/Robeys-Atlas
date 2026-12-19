@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-16",
   "mapCount": 75,
-  "linkedEntryCount": 75,
+  "linkedEntryCount": 77,
   "connections": [
     {
       "originalId": 42,
@@ -1379,6 +1379,23 @@
       "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/KS/24000/KS_Lawrence%20East_511810_1950_24000_geo.pdf"
     },
     {
+      "profileSlug": "haskell-indian-nations-university",
+      "relationship": "Context for a documented place or treaty",
+      "period": "1950 campus setting",
+      "relevance": "The public topographic sheet labels Haskell Institute and shows how Lawrence met the Wakarusa floodplain in 1950.",
+      "reviewedAt": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.haskell.edu/about/history/",
+          "label": "Haskell’s account of the campus and its institutional names"
+        }
+      ],
+      "profileName": "Haskell Indian Nations University",
+      "mapId": "historical-haskell-lawrence-east-1950",
+      "mapTitle": "Haskell Institute and south Lawrence, 1950",
+      "mapRecordUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/KS/24000/KS_Lawrence%20East_511810_1950_24000_geo.pdf"
+    },
+    {
       "profileSlug": "indian-family-health-clinic",
       "relationship": "Historical geography of Indian Family Health Clinic",
       "period": "1951 · 1:62,500",
@@ -1665,6 +1682,23 @@
         }
       ],
       "profileName": "Apache",
+      "mapId": "hist-p100-comanche-allotment-era",
+      "mapTitle": "Comanche, Kiowa, Apache and Wichita reservations in Oklahoma Territory",
+      "mapRecordUrl": "https://www.loc.gov/resource/g4021e.ct011164/"
+    },
+    {
+      "profileSlug": "kiowa-apache",
+      "relationship": "Context for a documented place or treaty",
+      "period": "1867 council and later allotment",
+      "relevance": "The map labels later reservation geography in Indian Territory. Read it alongside the 1867 supplement about shared land and services.",
+      "reviewedAt": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://treaties.okstate.edu/treaties/treaty-with-the-kiowa-comanche-and-apache-1867-0982",
+          "label": "Treaty with Kiowa, Comanche and Apache, October 21, 1867"
+        }
+      ],
+      "profileName": "Kiowa Apache",
       "mapId": "hist-p100-comanche-allotment-era",
       "mapTitle": "Comanche, Kiowa, Apache and Wichita reservations in Oklahoma Territory",
       "mapRecordUrl": "https://www.loc.gov/resource/g4021e.ct011164/"

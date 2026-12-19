@@ -68,7 +68,7 @@
 .guide-table tr:nth-child(even) { background:#eee6ce }
 .guide-table td a { overflow-wrap:anywhere }
 .guide-end { margin:3rem auto 0; justify-content:space-between; border-top:1px solid var(--line); padding-top:1.25rem }
-.guide-reader .guide-top { display:block; margin:1rem 0 0 auto; width:max-content; border:1px solid #95aa9b; background:#f8f5e9; border-radius:.3rem; font-size:.85rem; padding:.35rem .65rem; z-index:2 }
+.guide-reader .guide-top { display:block; margin:1rem 0 0 auto; width:fit-content; max-width:100%; border:1px solid #95aa9b; background:#f8f5e9; border-radius:.3rem; font-size:.85rem; padding:.35rem .65rem; z-index:2 }
 @media(max-width:48rem) {
   .guide-start { grid-template-columns:minmax(0,1fr) }
   .guide-reader { font-size:1rem; line-height:1.68 }

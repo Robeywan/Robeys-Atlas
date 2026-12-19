@@ -112,8 +112,8 @@ async function decoded(image, expected) {
   assert(await image.isVisible())
 }
 
-async function openPage(page, path) {
-  const response = await page.goto(url(path), { waitUntil: 'load' })
+async function openPage(page, path, waitUntil = 'load') {
+  const response = await page.goto(url(path), { waitUntil })
   assert(response.ok() && page.url() === url(path), path)
   assert.equal(await page.getByRole('heading', { level: 1 }).count(), 1)
 }
@@ -180,7 +180,10 @@ async function profile(page, blocked, js) {
 }
 
 async function landscape(page, blocked, js) {
-  await openPage(page, '/')
+  // With scripting off, Chromium loads unrelated lazy directory cards eagerly.
+  // Wait for the document, then verify the map and its stylesheet and image.
+  await openPage(page, '/', 'domcontentloaded')
+  await page.evaluate(() => document.fonts.ready.then(() => true))
   const view = page.locator('[data-historical-map-viewer]')
   const img = view.locator('img')
   assert(await view.and(page.getByRole('region', { name: /zoom.*map/i })).isVisible())

@@ -154,8 +154,8 @@ function htmlPage(document, route, title, description, body, schema, prev, next)
   const base = pathToRoot(route);
   const head = '<link rel="canonical" href="' + absolute(route) + '">' +
     '<meta property="og:url" content="' + absolute(route) + '">' +
-    '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=1">' +
-    '<link rel="stylesheet" href="' + base + 'assets/treaties.css?v=4">' +
+    '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=2">' +
+    '<link rel="stylesheet" href="' + base + 'assets/treaties.css?v=5">' +
     '<link rel="alternate" type="application/json" title="Treaties data" href="' + base + root + 'guides.json">' +
     (prev ? '<link rel="prev" href="' + absolute(prev) + '">' : '') +
     (next ? '<link rel="next" href="' + absolute(next) + '">' : '') +

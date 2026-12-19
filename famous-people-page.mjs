@@ -74,7 +74,7 @@ function documentHead(document, name, summary, content, route, schema, previous,
   const base = '../'.repeat(route.split('/').length - 1);
   const head = '<link rel="canonical" href="' + absolute(route) + '">' +
     '<meta property="og:url" content="' + absolute(route) + '">' +
-    '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=1">' +
+    '<link rel="stylesheet" href="' + base + 'assets/study-guide-reading.css?v=2">' +
     '<link rel="stylesheet" href="' + base + 'assets/famous-people.css?v=' + (schema['@type']==='CollectionPage' ? '3' : '2') + '">' +
     '<link rel="alternate" type="application/json" title="Famous People data" href="' + base + root + 'people.json">' +
     (previous ? '<link rel="prev" href="' + absolute(previous) + '">' : '') +

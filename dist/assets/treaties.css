@@ -5,6 +5,7 @@
 .treaties-page .treaty-pagination a[aria-current] { background:#244e44; color:white }
 .treaties-page .treaty-pagination a:hover { background:#e3ecdc; color:#173a30 }
 .treaties-page a:focus-visible { outline:3px solid #20736c; outline-offset:3px }
+.treaties-page :is(.page-hero, .guide-library) { overflow-wrap:anywhere }
 .treaties-page .treaty-card { border-bottom:1px solid var(--line); padding:1.3rem 0; overflow-wrap:anywhere }
 .treaties-page .treaty-card h2 { margin:0 0 .3rem }
 .treaties-page .treaty-card .treaty-meta { color:#40584d; margin:0 0 .55rem; font-size:.93rem }

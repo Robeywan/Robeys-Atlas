@@ -117,6 +117,8 @@ export function verifyTimeline({files,db,guideLinks},pages){
   assert.equal(linked.size,outlines.length);
   const western=JSON.parse(readFileSync(new URL('western-histories.json',import.meta.url)));
   const related=JSON.parse(readFileSync(new URL('western-reservation-links.json',import.meta.url)));
+  const kansasRelations=JSON.parse(readFileSync(new URL('kansas-reservation-links.json',import.meta.url)));
+  assert.deepEqual(Object.keys(kansasRelations),regions['US-KS'].reservations);
   const reviewed=new Set(western.events.map(e=>e.id));
   assert.equal(reviewed.size,western.events.length);
   assert(reviewed.size>=130);
@@ -127,7 +129,7 @@ export function verifyTimeline({files,db,guideLinks},pages){
     assert(state.events.some(id=>reviewed.has(id)),code);
     for(const key of state.reservations)assert(related[key],key);
   }
-  for(const [key,{profiles,sources:refs}] of Object.entries(related)){
+  for(const [key,{profiles,sources:refs}] of [...Object.entries(related),...Object.entries(kansasRelations)]){
     const url='/timeline/reservations/'+key.toLowerCase()+'/';
     const doc=files.get(url.slice(1)+'index.html');
     assert(doc&&profiles.length&&refs.length,key);

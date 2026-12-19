@@ -10,6 +10,15 @@ const route=f=>link(reservePath(f.id),f.properties.name);
 // Explicit cross-references to existing Atlas community records. Never assign
 // events by spatial containment, or draw modern geometry for a treaty date.
 const western=JSON.parse(readFileSync(new URL('western-reservation-links.json',import.meta.url)));
+const kansas=JSON.parse(readFileSync(new URL('kansas-reservation-links.json',import.meta.url)));
+const reviewedRelations={...western};
+for(const [id,relation] of Object.entries(kansas)){
+ const prior=reviewedRelations[id];
+ reviewedRelations[id]={
+  profiles:[...new Set([...(prior?.profiles||[]),...relation.profiles])],
+  sources:[...new Set([...(prior?.sources||[]),...relation.sources])]
+ };
+}
 const directory=new Map(JSON.parse(readFileSync(new URL('../dist/data/profiles.json',import.meta.url))).map(p=>[p.slug,p.name]));
 const related={
  '2445R':['nez-perce-nimiipuu'],
@@ -27,7 +36,7 @@ const related={
  '0760R':['confederated-tribes-of-the-colville-reservation'],
  '3010R':['pyramid-lake-paiute-tribe-of-the-pyramid-lake-reservation-nevada']
 };
-for(const [key,{profiles}] of Object.entries(western)){
+for(const [key,{profiles}] of Object.entries(reviewedRelations)){
  related[key]=[...new Set([...(related[key]||[]),...profiles])];
 }
 export function reserveLinks(nation){
@@ -95,7 +104,7 @@ export function reservationPages(add,db,areas){
     ...(db.nations[id]?[link(path('nations',id),db.nations[id].name)]:[]),
     link('/nations/'+id+'/',directory.get(id)+' · Directory')
   ]).join(' · ');
-  const references=western[f.id]?.sources.map((url,i)=>link(url,'Source '+(i+1)+' · '+new URL(url).hostname.replace(/^www\./,''))).join(' · ');
+  const references=reviewedRelations[f.id]?.sources.map((url,i)=>link(url,'Source '+(i+1)+' · '+new URL(url).hostname.replace(/^www\./,''))).join(' · ');
   const nez=f.id==='2445R'?'<p>'+link('/timeline/treaties/nez-perce-1863/?mode=compare','Compare the 1855 and 1863 treaty outlines')+' · '+link(path('places','nez-perce-reservation'),'Reservation chronology')+'</p>'+note.replace(' and the '+link(reservePath('2445R'),'separate 2024 Census map'),''):'';
   const area=n=>n.toLocaleString('en-US')+' m²';
   add(reservePath(f.id),name+' · 2024 map','<p>'+link(base,'Browse all reservation maps')+' · '+esc(states.join(' · '))+'</p>'+

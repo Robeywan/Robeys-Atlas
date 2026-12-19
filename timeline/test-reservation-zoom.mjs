@@ -30,7 +30,7 @@ for (const [id, f] of catalog) {
   const points = f.geometry.coordinates.flat(f.geometry.type === 'Polygon' ? 1 : 2)
   assert(points.every(([x, y]) => w <= x && x <= e && s <= y && y <= n), 'Relief excludes part of ' + id)
 }
-const sample = ['2445R', '1955R', '3100R', '2175R', '2430R']
+const sample = ['2445R', '1955R', '3100R', '2175R', '2430R', '1590R', '1770R', '2980R', '3285R']
 const axe = readFileSync(process.env.ATLAS_AXE || '.wcag/node_modules/axe-core/axe.min.js')
 assert.equal(createHash('sha256').update(axe).digest('hex'),
   '29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c', 'Expected axe-core 4.14.1')
@@ -374,7 +374,7 @@ async function journey(ids, width, javaScriptEnabled, full = false) {
 try {
   for (const width of [1280, 320]) {
     await journey(sample, width, true, true)
-    await journey(['2445R', '3100R'], width, false)
+    await journey(['2445R', '3100R', '1590R', '3285R'], width, false)
   }
   if (all) {
     const more = [...catalog.keys()].filter(id => !sample.includes(id))

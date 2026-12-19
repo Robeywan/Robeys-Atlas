@@ -17,7 +17,12 @@ export function fixAccess(html, name) {
   html = html.replace(/(<div class="(?:profile-visual-banner[^"]*|apache-collage-intro)") aria-label=/g,
     '$1 role="group" aria-label=');
   if(name==='sources/index.html')html=html.replace('reading-room.js?v=1','reading-room.js?v=access-2');
+  if(/^regions\/[a-z0-9-]+\/index\.html$/.test(name)&&html.includes('class="region-chronology"')){
+    html=html.replace(/styles\.css\?v=[\w-]+/,'styles.css?v=region-focus-1');
+  }
   html=html.replace(/site-color-theme\.css\?v=[\w-]+/g,'site-color-theme.css?v=contrast-1');
+  html=html.replace(/study-guide-reading\.css\?v=[\w-]+/g,'study-guide-reading.css?v=2')
+    .replace(/treaties\.css\?v=[\w-]+/g,'treaties.css?v=5');
   return html.replace(/(<script\b[^>]*\bsrc="(?:\.\.\/|\.\/|\/)*app\.js\?v=)[\w-]+"/,
     '$1access-1"');
 }

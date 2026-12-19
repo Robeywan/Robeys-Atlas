@@ -81,7 +81,8 @@ if (process.argv.includes('--fixtures-only')) {
       assert.equal(html.includes('data-california-filter'),region.id==='US-CA','California filter is local');
       assert.equal(html.includes('data-oregon-filter'),region.id==='US-OR','Oregon filter is local');
       assert.equal(html.includes('data-washington-filter'),region.id==='US-WA','Washington filter is local');
-      if (!['US-ID','US-MT','US-WY','US-CO','US-NM','US-AZ','US-UT','US-NV','US-CA','US-OR','US-WA'].includes(region.id)) continue;
+      assert.equal(html.includes('data-kansas-filter'),region.id==='US-KS','Kansas filter is local');
+      if (!['US-ID','US-MT','US-WY','US-CO','US-NM','US-AZ','US-UT','US-NV','US-CA','US-OR','US-WA','US-KS'].includes(region.id)) continue;
       const list = html.match(/<ul class="map-nations">([\s\S]*?)<\/ul>/)[1];
       const destinations = [...list.matchAll(/<li[^>]*><a href="([^"]+)"/g)].map(m=>m[1]);
       assert.equal(new Set(destinations).size,destinations.length,'Unique regional destinations');
@@ -89,7 +90,7 @@ if (process.argv.includes('--fixtures-only')) {
       for (const [name,path] of Object.entries({'Directory':'nations/','Famous People':'famous-people/','Treaties':'treaties/','Historical Maps':'historical-maps/','Study Guides':'studies/'})) {
         const links = list.split('</li>').filter(li=>li.includes('<strong>'+name+'</strong>'));
         assert(links.length && html.includes('>'+name+' ('+links.length+')</option>'),region.name+' collection count for '+name);
-        for(const link of links) assert(link.includes('href="'+base+path) || (name==='Historical Maps' && /treaties\/records\/fort-hall-[^"]+\/#section-\d+/.test(link) || name==='Historical Maps' && ['US-MT','US-WY','US-CO','US-NM','US-AZ','US-UT','US-NV','US-CA','US-OR','US-WA'].includes(region.id) && /nations\/[^"]+\/#section-\d+/.test(link)), region.name+' link for '+name);
+        for(const link of links) assert(link.includes('href="'+base+path) || (name==='Historical Maps' && /treaties\/records\/fort-hall-[^"]+\/#section-\d+/.test(link) || name==='Historical Maps' && ['US-MT','US-WY','US-CO','US-NM','US-AZ','US-UT','US-NV','US-CA','US-OR','US-WA','US-KS'].includes(region.id) && /nations\/[^"]+\/#section-\d+/.test(link)), region.name+' link for '+name);
       }
     }
     if (index.directoryRegionIds?.includes(region.id)) {
@@ -101,7 +102,7 @@ if (process.argv.includes('--fixtures-only')) {
         const card=cards.find(c=>c.slug===profile.slug);
         assert(profile.sources.length && card?.image && card.credit && card.source && card.rightsUrl,'Sources and credited card for '+profile.slug);
         for (const [html,base] of [[template,''],[page,'../../']]) {
-          const route=['US-ID','US-WY'].includes(region.id) && records.has(profile.slug)?'treaties/records/':'nations/';
+          const route=['US-ID','US-WY','US-KS'].includes(region.id) && records.has(profile.slug)?'treaties/records/':'nations/';
           const link='<a href="'+base+route+profile.slug+'/" class="map-card-link">';
           const start=html.indexOf(link);
           const item=html.slice(start,html.indexOf('</li>',start));

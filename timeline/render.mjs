@@ -33,7 +33,7 @@ export function relations(db,e,scope){
   const ids=Object.keys(e.treaties).filter(id=>id!==scope);
   return (e.actors.length?'<p><b>Participants</b> · '+esc(e.actors.join(', '))+'</p>':'')+
     (e.places.length?'<p><b>Places and regions</b> · '+connections(db,'places',e.places)+'</p>':'')+
-    (e.contextPlaces?.length?'<p><b>Treaty context</b> · '+connections(db,'places',e.contextPlaces)+'. These places belong to the agreement. The site of this later action is unconfirmed.</p>':'')+
+    (e.contextPlaces?.length?'<p><b>Related places and regions</b> · '+connections(db,'places',e.contextPlaces)+'</p>':'')+
     (e.nations.length?'<p><b>Related profiles</b> · '+connections(db,'nations',e.nations)+'</p>':'')+
     ids.map(id=>'<p>'+connections(db,'treaties',[id])+' · '+esc(e.treaties[id])+'</p>').join('');
 }
@@ -43,7 +43,7 @@ export function entry(db,e,scope='',primary=false){
   return '<li id="event-'+e.id+'"><div class="tl-date">'+stamp(e)+'</div><div><'+tag+'>'+(primary?esc(e.title):link(e.url,e.title))+'</'+tag+'>'+
     (e.dateNote?'<p>'+esc(e.dateNote)+'</p>':'')+'<p>'+esc(e.description)+'</p>'+
     (e.placeNote?'<p>'+esc(e.placeNote)+'</p>':'')+
-    (scope.place&&e.contextPlaces?.includes(scope.place)||scope.regionalPlaces&&e.contextPlaces?.some(k=>scope.regionalPlaces.has(k))&&!e.places.some(k=>scope.regionalPlaces.has(k))?'<p class="tl-context">Related treaty action. Its location is unconfirmed.</p>':'')+
+    (scope.place&&e.contextPlaces?.includes(scope.place)||scope.regionalPlaces&&e.contextPlaces?.some(k=>scope.regionalPlaces.has(k))&&!e.places.some(k=>scope.regionalPlaces.has(k))?'<p class="tl-context">This event is linked through its geographic context.</p>':'')+
     (scope.treaty?'<p class="tl-context">'+esc(e.treaties[scope.treaty])+'</p>':role?'<p class="tl-context">'+esc(role)+'</p>':'')+
     (primary?relations(db,e,scope.treaty)+'<p>'+esc(e.type)+' · '+esc(e.jurisdiction)+' · '+esc(e.status)+' · Reviewed '+time(e.reviewedAt)+'</p>':'')+'</div></li>';
 }
@@ -59,5 +59,5 @@ export const locations=e=>[...e.places,...(e.contextPlaces||[])];
 export function areaNote(db,e){
  const regions=[...new Set(locations(e).flatMap(id=>db.places[id].regionNames||[]))];
  if(!regions.length)return '';
- return '<p class="tl-context"><strong>Modern geographic reference</strong> · '+esc(regions.join(', '))+'. '+(e.contextPlaces?.length?'This area concerns the agreement. The location of this later action is unconfirmed. ':'')+'Shading gives regional context only. It does not mark a meeting site, homeland or treaty boundary.</p>';
+ return '<p class="tl-context"><strong>Modern geographic reference</strong> · '+esc(regions.join(', '))+'. '+(e.contextPlaces?.length?'The record identifies these places for context. ':'')+'Shading gives regional context only. It does not mark a meeting site, homeland or treaty boundary.</p>';
 }

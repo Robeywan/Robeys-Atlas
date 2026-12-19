@@ -229,7 +229,7 @@ function start(db,regionalMaps){
       const summary='<div class="tl-date">'+stamp(e)+' · '+esc(e.type)+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.description)+'</p>'+(e.placeNote?'<p>'+esc(e.placeNote)+'</p>':'');
       const where=e.places.map(id=>link(path('places',id),places[id].name)+' · '+esc(places[id].accuracy)).join('<br>');
       const open='<p class="tl-open">'+link(e.url,'Open record')+(t?' · '+read(t):'')+' · '+link(e.url+'#tl-notes','Sources')+'</p>';
-      const noPoint=areas.length?areaNote(db,e):e.places.some(k=>marked[k])?'':e.contextPlaces?.length?'<p>The agreement’s geographic context is linked below. The location of this later action is unconfirmed.</p>':'<p>No verified point for this event. Other markers show the wider selection.</p>';
+      const noPoint=areas.length?areaNote(db,e):e.places.some(k=>marked[k])?'':e.contextPlaces?.length?'<p>The related geographic context is linked below.</p>':'<p>No verified point for this event. Other markers show the wider selection.</p>';
       const related=t&&e.treaties[tId]?'<p class="tl-context">'+esc(e.treaties[tId])+'</p>':'';
       const place=where?'<p>'+where+'</p>':'';
       let extra='';
