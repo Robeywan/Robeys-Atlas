@@ -1,4 +1,5 @@
 import {extraCouncils} from './extra-councils.mjs';
+import {addLocations} from './locations.mjs';
 import {adhesionPlaces} from './adhesion-places.mjs';
 import {councilPlaces,councilRegions} from './council-places.mjs';
 import {contextPicture,scenes,illustrations} from './visuals.mjs';
@@ -236,8 +237,9 @@ export function compile(overrides={}) {
     e.places=[k];
     e.placeNote=accuracy;
   }
+  addLocations(events,places,sources);
   const areas=resolveRegions(places,modern);
-  for(const [id,p] of Object.entries(places))if(!events.some(e=>e.places.includes(id)))delete places[id];
+  for(const id of Object.keys(places))if(!events.some(e=>e.places.includes(id)||e.contextPlaces?.includes(id)))delete places[id];
   for(const [id,p] of Object.entries(places)){
     const codes=areas[id]||p.regionIds;
     if(!codes)continue;

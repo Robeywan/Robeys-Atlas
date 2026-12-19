@@ -10,6 +10,12 @@ export const sources={
 };
 export const places={};
 const cities=[
+ ['chico','Chico','California','06',-121.82,39.76,'City reference near the Chico Creek council. The point does not locate the ranch or the meeting.'],
+ ['temecula','Temecula','California','06',-117.13,33.49,'The modern city gives regional orientation only. The marker does not identify the historical village.'],
+ ['yreka','Yreka','California','06',-122.63,41.72,'City reference for an agreement described as near Yreka. The meeting place is not plotted.'],
+ ['fort-defiance','Fort Defiance','Arizona','04',-109.07,35.75,'Present-day Census designated place. The marker does not locate a military post or a council.'],
+ ['sandpoint','Sandpoint','Idaho',16,-116.56,48.28,'Modern city reference for the Sand Point named in the agreement. No particular council ground is identified.'],
+ ['kansas-city-kansas','Kansas City, Kansas','Kansas',20,-94.74,39.12,'Modern city reference for lands near the meeting of the Kansas and Missouri rivers. The marker identifies neither the tract nor a signing place.'],
  ['walla-walla','Walla Walla','Washington',53,-118.34,46.07],
  ['lapwai','Lapwai','Idaho',16,-116.80,46.40],
  ['pierce','Pierce','Idaho',16,-115.80,46.50],

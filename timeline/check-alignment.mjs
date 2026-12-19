@@ -3,6 +3,7 @@
 // Tests geometry relative to the documented geographic image edges. Historical
 // interpretation, bearing in the field and legibility still need separate review.
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -26,10 +27,10 @@ class Element {
   children = []
   style = {}
   dataset = {}
-  classList = { toggle() {} }
+  classList = { toggle() {}, add: name => { this.className += ' ' + name } }
   listeners = {}
   get childNodes() { return this.children }
-  append(node) { node.parent = this; this.children.push(node) }
+  append(node) { if (node.parent) node.remove(); node.parent = this; this.children.push(node) }
   replaceChildren() { this.children = [] }
   setAttribute(k, v) { this.attrs[k] = String(v) }
   getAttribute(k) { return this.attrs[k] }
@@ -37,6 +38,10 @@ class Element {
   getContext() { return { measureText: s => ({ width: s.length * 7 }) } }
   getBoundingClientRect() { return { left: 0, top: 0 } }
   querySelectorAll() { return [] }
+  querySelector(selector) {
+    assert.equal(selector, '.is-current')
+    return this.children.find(n => n.attrs.class?.split(' ').includes('is-current'))
+  }
   remove() { this.parent.children = this.parent.children.filter(n => n !== this) }
   all() { return [this, ...this.children.flatMap(child => child.all())] }
   byClass(cls) { return this.all().filter(n => (n.className || n.attrs.class || '').split(' ').includes('tc-' + cls)) }
@@ -99,6 +104,33 @@ const paths = ({ type, coordinates }) => type === 'LineString' ? [coordinates]
   : type === 'MultiPolygon' ? coordinates.flat() : coordinates
 const inFrame = ([x, y], [west, south, east, north]) =>
   west <= x && x <= east && south <= y && y <= north
+
+// Translate the origin before taking the cross product. Some small interior
+// rings are otherwise lost to cancellation on a continental coordinate grid.
+function twiceArea(points) {
+  const [x0, y0] = points[0]
+  return points.slice(1).reduce((sum, [x, y], i) =>
+    sum + (x - x0) * (points[i][1] - y0) - (y - y0) * (points[i][0] - x0), 0)
+}
+
+function polygonCheck(feature, d, project, tolerance, close) {
+  const rings = paths(feature.geometry)
+  const pieces = d.match(/M[^M]+Z/g)
+  assert.equal(pieces?.length, rings.length, 'Lost a ring in ' + feature.id)
+  for (const [i, ring] of rings.entries()) {
+    const vertices = pieces[i].slice(1, -1).split('L').map(pair => pair.split(',').map(Number))
+    const expected = ring.map(project)
+    // Static SVG paths use Z in place of the duplicated closing point.
+    if (vertices.length === ring.length - 1) vertices.push(vertices[0])
+    assert.equal(vertices.length, ring.length, feature.id)
+    for (const [j, [x, y]] of vertices.entries()) {
+      close(x, expected[j][0], feature.id, tolerance)
+      close(y, expected[j][1], feature.id, tolerance)
+    }
+    const ratio = twiceArea(vertices) / twiceArea(expected)
+    assert(Math.abs(ratio - 1) < .01, 'Collapsed, reversed or distorted ring ' + i + ' in ' + feature.id)
+  }
+}
 
 export async function checkAlignment(pages) {
   const generated = pages ? null : (await import('./build.mjs')).generateTimeline().files
@@ -296,8 +328,117 @@ export async function checkAlignment(pages) {
     }
   }
   assert(labels > 0, 'No river labels rendered')
+
+  // The approved 2024 components (including names, areas and membership)
+  // were checked against the original TIGER/Line, BAS and Gazetteer files.
+  // Repeat that independent audit before changing this edition or digest.
+  const reservations = geo('reservations.geojson')
+  assert.equal(reservations.sha256, '75e7bc8ccc1799f4813492f180d641ae2f8e3c98c7c2c137dbd0aa0845ee70cb')
+  assert.equal(createHash('sha256').update(JSON.stringify(reservations.features)).digest('hex'),
+    'b82d54656ce4e64e5397d10d725a9abe7156f476e8139bbd9a50127bd3bdf14c', 'Recheck Census edition')
+  const catalog = new Map(reservations.features.map(f => [f.id, f]))
+  const membership = json('region-index.json')
+  const projection = readFileSync(new URL('./atlas-map.js', import.meta.url))
+  assert(read('atlas-map.js').equals(projection), 'Regional projection and package differ')
+  const atlasMap = runInNewContext(projection.toString().replace('export function atlasMap', 'function atlasMap') +
+    '\natlasMap', {}, { filename: 'timeline/atlas-map.js' })
+  const atlas = atlasMap(modern, geo('lakes.geojson').features, geo('overview-rivers.geojson').features)
+  // Control points in the 1000 × 790 homepage Albers projection. A change
+  // to the projection or the regional extent requires new reference values.
+  for (const [lon, lat, x, y] of [[-120, 35, 418.877767, 514.259706], [-100, 45, 556.973266, 433.808222],
+    [-80, 40, 685.142697, 467.881551]]) {
+    const [left, top] = atlas.xy([lon, lat])
+    close(left, x, 'Atlas longitude')
+    close(top, y, 'Atlas latitude')
+  }
+  let associations = 0
+  for (const [id, region] of regions) {
+    const expected = reservations.features.filter(f => id !== 'US-DC' && id.startsWith('US-') &&
+      f.properties.states.includes(region.properties.name)).map(f => f.id)
+    assert.deepEqual(membership[id].reservations, expected, id + ' Census links')
+    if (!expected.length) continue
+    for (const [w, h] of [[780, 520], [320, 360]]) {
+      const local = Object.fromEntries(membership[id].places.filter(k => coordinates.has(k)).map(k => [k, places[k]]))
+      const { root } = await draw(w, h, { atlas, area: id, reservations: expected, places: local })
+      const plane = root.byClass('plane')[0]
+      const [x, y, scale] = plane.attrs.transform.match(/[-\d.]+/g).map(Number)
+      const anchors = new Map(root.byClass('leader').map(g => [g.attrs['data-place-anchor'], g]))
+      for (const pin of root.byClass('pin')) {
+        const key = pin.dataset.place
+        const [left, top] = atlas.xy(coordinates.get(key))
+        const px = x + scale * left, py = y + scale * top
+        if (!inFrame([px, py], [0, 0, w, h])) continue
+        assert(!pin.hidden, 'Missing place on regional map ' + key)
+        const leader = anchors.get(key)
+        const tx = parseFloat(pin.style.left), ty = parseFloat(pin.style.top)
+        if (leader) {
+          assert.equal(leader.attrs['pointer-events'], 'none', 'Leader blocks a reservation')
+          const [line, dot] = leader.children
+          close(+line.attrs.x1, px, key)
+          close(+line.attrs.y1, py, key)
+          close(+line.attrs.x2, tx, key)
+          close(+line.attrs.y2, ty, key)
+          close(+dot.attrs.cx, px, key)
+          close(+dot.attrs.cy, py, key)
+        } else {
+          close(tx, px, key)
+          close(ty, py, key)
+        }
+      }
+      const overlays = plane.byClass('components')[0].children
+      assert.deepEqual(overlays.map(p => p.attrs['data-reservation']), expected, id)
+      for (const path of overlays) {
+        assert.equal(path.attrs['fill-rule'], 'evenodd')
+        const feature = catalog.get(path.attrs['data-reservation'])
+        polygonCheck(feature, path.attrs.d, point => {
+          const [a, b] = atlas.xy(point)
+          assert(inFrame([x + scale * a, y + scale * b], [0, 0, w, h]), 'Clipped ' + feature.id + ' in ' + id)
+          return [a, b]
+        }, .00000051, close)
+      }
+    }
+    associations += expected.length
+  }
+  assert.equal(associations, reservations.features.reduce((n, f) => n + f.properties.states.length, 0))
+  const detail = geo('detail.json').frames
+  for (const [id, reserve] of catalog) {
+    const frame = detail[id]
+    assert.equal(frame.file, 'relief/' + id + '.webp')
+    assert.deepEqual(dimensions(read('geo/' + frame.file)), [frame.width, frame.height], id)
+    const [w, s, e, n] = frame.bbox
+    const { root } = await draw(320, 360, { view: 'detail', reserve, frame })
+    const image = root.byClass('relief')[0].attrs
+    assert.equal(image.href, '/timeline/geo/' + frame.file)
+    assert.equal(image.preserveAspectRatio, 'none')
+    const path = root.byClass('reserve-boundary')[0].attrs
+    assert.equal(path['data-geoid'], id)
+    assert.equal(path['fill-rule'], 'evenodd')
+    polygonCheck(reserve, path.d, point => {
+      assert(inFrame(point, frame.bbox), 'Outside relief extent ' + id)
+      const projected = [+image.x + image.width * (point[0] - w) / (e - w),
+        +image.y + image.height * (n - point[1]) / (n - s)]
+      assert(inFrame(projected, [0, 0, 320, 360]), 'Clipped reservation ' + id)
+      return projected
+    }, .0000051, close)
+    const points = paths(reserve.geometry).flat()
+    const xs = points.map(p => p[0]), ys = points.map(p => p[1])
+    const lon = (Math.min(...xs) + Math.max(...xs)) / 2, lat = (Math.min(...ys) + Math.max(...ys)) / 2
+    const ratio = Math.cos(lat * Math.PI / 180)
+    const scale = Math.min(732 / ((Math.max(...xs) - Math.min(...xs)) * ratio), 412 / (Math.max(...ys) - Math.min(...ys)))
+    const html = read('reservations/' + id.toLowerCase() + '/index.html').toString()
+    const outline = html.match(/<path d="(M[^"]+)" fill="#267266" fill-rule="evenodd"/)
+    assert(outline, 'Static reservation outline ' + id)
+    polygonCheck(reserve, outline[1], ([x, y]) => [400 + (x - lon) * scale * ratio, 230 + (lat - y) * scale],
+      .000501, close)
+    const locator = html.match(/class="tl-locator">.*?<span style="left:([\d.]+)%;top:([\d.]+)%"/)
+    const [west, south, east, north] = continent.bbox
+    assert(locator, 'Missing location reference ' + id)
+    close(+locator[1], 100 * (lon - west) / (east - west), id + ' locator longitude', .00051)
+    close(+locator[2], 100 * (north - lat) / (north - south), id + ' locator latitude', .00051)
+  }
   const report = { frames, checks, labels, maxPixelError: Number(maxError.toFixed(5)), routes: routes.length,
-    points: coordinates.size, rivers: rivers.length, outlines: areas.length, modern: modern.length }
+    points: coordinates.size, rivers: rivers.length, outlines: areas.length, modern: modern.length,
+    reservationFrames: catalog.size, regionalOverlays: associations }
   console.log('Timeline alignment relative to published image extents', report)
   return report
 }

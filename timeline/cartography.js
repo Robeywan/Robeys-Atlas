@@ -138,6 +138,7 @@ function makeFrame(container, options, state) {
   const masks = [0,1].map(i=>svg(svg(defs,'clipPath',{id:'side'+key+'-'+i}),'rect',{}));
   const background = atlas?null:svg(s,'image',{class:'tc-relief',href:base+(frame?.file || (regional?'terrain':'continent')+'.webp'),preserveAspectRatio:'none'});
   let plane,lakes,streamsLayer,hover,bermuda,islandDot,components;
+  const componentPaths=[];
   const outlinesHere=options.reservations||[];
   if(atlas){
     plane=svg(s,'g',{class:'tc-plane'});
@@ -167,13 +168,18 @@ function makeFrame(container, options, state) {
         const overlays=features.filter(f=>ids.has(f.id)).map(atlas.reservationShape);
         if(overlays.length!==ids.size)throw Error('Incomplete reservation set');
         for(const f of overlays){
+          // A shared reservation can extend far beyond the chosen state.
+          // Fit the complete component, including all detached parts.
+          if(chosen)for(let i=0;i<4;i++)fit[i]=(i<2?Math.min:Math.max)(fit[i],f.bounds[i]);
           const path=svg(components,'path',{d:f.d,'data-reservation':f.id,'fill-rule':'evenodd'});
+          componentPaths.push({path,bounds:f.bounds});
           path.addEventListener('pointerenter',event=>{
             if(event.pointerType==='touch'||event.buttons)return;
             hover.textContent=f.name+' · 2024';hover.hidden=false;
           });
           path.addEventListener('pointerleave',()=>{hover.hidden=true});
         }
+        renderSoon();
       }).catch(()=>failure('reservation outlines'));
     }
     const island=atlas.regions.find(r=>r.id==='BM');
@@ -302,7 +308,8 @@ function makeFrame(container, options, state) {
     link(note,'Lakes',base+'lakes.geojson');
     link(note,'Rivers',base+'overview-rivers.geojson');
     if(components){
-      node(note,'p','','Select a teal outline to open its detailed map, or use the reservation list in the reading panel. Small or multipart outlines are easier to see at higher zoom. Separate off-reservation trust lands are excluded.');
+      node(note,'p','','Select an outline to open its detailed map, or use the reservation list in the reading panel. Small outlines have a wider pale edge for visibility. Zoom in to see their shapes. Separate off-reservation trust lands are excluded.');
+      if(points.length)node(note,'p','','Where markers overlap, a line connects the button to its mapped location. You can also choose any mapped place in Layers.');
       link(note,'2024 Census reservation components',base+'reservations.geojson');
     }
   }else if (regional) {
@@ -390,7 +397,7 @@ function makeFrame(container, options, state) {
   }
   // Only the stops belonging to displayed journeys determine the routes frame.
   const stops = drawnRoutes.flatMap(r=>r.places.map(id=>indexed.get(id)?.xy).filter(Boolean));
-  const fit = chosen?chosen.bounds:reserve ? bboxOf(outlinePaths(reserve.geometry).flat()) : view==='routes' && stops.length ? bboxOf(stops) : extent;
+  const fit = chosen?[...chosen.bounds]:reserve ? bboxOf(outlinePaths(reserve.geometry).flat()) : view==='routes' && stops.length ? bboxOf(stops) : extent;
   if(state.areas!==areas.map(a=>a.id).join(',')){
     Object.assign(state,{areas:areas.map(a=>a.id).join(','),zoom:1,cx:null,cy:null});
   }
@@ -408,7 +415,7 @@ function makeFrame(container, options, state) {
     if (focus) openedBy?.focus({preventScroll:true});
   }
   function pick(p,pin,event) {
-    const [x,y]=project(p.xy);
+    const x=parseFloat(pin.style.left),y=parseFloat(pin.style.top);
     const hits=placed.filter(pt=>Math.hypot(pt.x-x,pt.y-y)<16);
     if (!event.detail || hits.length<=1) return options.onPlace?.(p.id);
     closePicker();
@@ -452,7 +459,7 @@ function makeFrame(container, options, state) {
       if (!pin.matches(':focus-visible')) return;
       if (labelOnly) labelOnly.remove();
       labelOnly=node(root,'span','pinTip',p.name);
-      const [x,y]=project(p.xy);
+      const x=parseFloat(pin.style.left),y=parseFloat(pin.style.top);
       labelOnly.style.left=clamp(x,102,width-102)+'px';
       labelOnly.style.top=(y>70?y-48:y+19)+'px';
     });
@@ -461,10 +468,10 @@ function makeFrame(container, options, state) {
     return pin;
   }
   function project([lon,lat]) { return [mapX+(lon-west)*sx, mapY+(north-lat)*sy]; }
-  function geoPath(geometry) {
+  function geoPath(geometry,digits=1) {
     return outlinePaths(geometry).map(ring=>'M'+ring.map(p=>{
       const [x,y]=project(p);
-      return x.toFixed(1)+','+y.toFixed(1);
+      return x.toFixed(digits)+','+y.toFixed(digits);
     }).join('L')+(geometry.type.endsWith('Polygon')?'Z':'')).join('');
   }
   function drawBounds(year,cut) {
@@ -648,7 +655,7 @@ function makeFrame(container, options, state) {
     for(const f of streams)svg(drawing,'path',{d:geoPath(f.geometry),class:'tc-stream tc-local-water'});
     if((reserve&&show('reservation'))||(reference&&show('reference'))){
       const polygon=reserve||reference;
-      const d=geoPath(polygon.geometry);
+      const d=geoPath(polygon.geometry,5);
       svg(drawing,'path',{d,class:'tc-census-halo'});
       svg(drawing,'path',{d,class:statistical?'tc-statistical-area':'tc-reserve-boundary','data-geoid':polygon.id,'fill-rule':'evenodd'});
     }
@@ -665,7 +672,7 @@ function makeFrame(container, options, state) {
     }
     if(boundaries&&show('census')){
       for(const f of datasets['nez-perce-2024']||[]){
-        const d=geoPath(f.geometry);
+        const d=geoPath(f.geometry,5);
         svg(drawing,'path',{d,class:'tc-census-halo'});
         svg(drawing,'path',{d,class:'tc-census-boundary','data-geoid':f.id});
       }
@@ -687,9 +694,41 @@ function makeFrame(container, options, state) {
     const visible=[];
     const controls=blocked.slice();
 
+    // Keep a clear target on small Census outlines. Only the button moves.
+    // The dot at the end of the leader stays on the original projected point.
+    const clear=controls.slice();
+    if(show('components'))for(const {path,bounds:[w,s,e,n]} of componentPaths){
+      const [l,t]=project([w,n]),[r,b]=project([e,s]);
+      path.classList.toggle('tc-compact',Math.min(r-l,b-t)<4);
+      if(r-l>76&&b-t>76)continue;
+      const box=[l-2,t-2,r+2,b+2];
+      clear.push(box);
+      blocked.push(box);
+    }
+    function position(x,y,p){
+      const free=(a,b)=>a>=18&&a<=width-18&&b>=18&&b<=height-18&&
+        !overlap([a-17,b-17,a+17,b+17],clear);
+      if(free(x,y))return [x,y];
+      for(let radius=22;radius<=110;radius+=11){
+        for(let i=0;i<16;i++){
+          const angle=i*Math.PI/8;
+          const a=x+radius*Math.cos(angle),b=y+radius*Math.sin(angle);
+          if(!free(a,b))continue;
+          const group=svg(drawing,'g',{class:'tc-leader','pointer-events':'none','data-place-anchor':p.id});
+          svg(group,'line',{x1:x,y1:y,x2:a,y2:b});
+          svg(group,'circle',{cx:x,cy:y,r:1.7});
+          return [a,b];
+        }
+      }
+      return [x,y];
+    }
     for (const p of points) {
-      const [x,y]=project(p.xy);
+      let [x,y]=project(p.xy);
       const pin=placeButton(p);
+      if(components&&show('components')&&show('markers')&&inside([x,y],[0,0,width,height])){
+        [x,y]=position(x,y,p);
+        clear.push([x-17,y-17,x+17,y+17]);
+      }
       pin.hidden=!show('markers')||x<0||y<0||x>width||y>height||
         ((frame||atlas)&&!p.active&&overlap([x-17,y-17,x+17,y+17],controls));
       if (pin.hidden) continue;
@@ -868,6 +907,9 @@ function makeFrame(container, options, state) {
     return [(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(a[0]-b[0],a[1]-b[1])];
   }
   let press;
+  // A tap replaces the regional SVG on pointerup. Suppress the subsequent
+  // synthetic click, which could activate a new marker under the same finger.
+  if(atlas)stage.addEventListener('touchstart',e=>e.preventDefault(),{passive:false});
   stage.addEventListener('pointerdown',e=>{
     if (e.button!==0) return;
     if(atlas){

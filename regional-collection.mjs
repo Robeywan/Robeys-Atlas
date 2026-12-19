@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-export function regionalCollection({region, cwd, famousPeople, treatyCollection, studyGuides, e}, {mapReadings, otherReadings, otherPeople=new Map(), profileMaps, priority=()=>0, connection=names=>'Through '+names.join(' · ')}) {
+export function regionalCollection({region, cwd, famousPeople, treatyCollection, studyGuides, e}, {mapReadings, otherReadings, otherPeople=new Map(), otherTreaties=new Map(), profileMaps, priority=()=>0, connection=names=>'Through '+names.join(' · ')}) {
   const {id:regionId, name, key} = region;
   const filter = name.toLowerCase().replaceAll(' ', '-');
   const profiles = new Map(region.items.map(({profile}) => [profile.slug, profile]));
@@ -23,9 +23,11 @@ export function regionalCollection({region, cwd, famousPeople, treatyCollection,
     const {parties=[], communities=[]} = guide.directoryProfiles || {};
     const related = via([...parties,...communities].map(p => p.slug));
     const records = via(guide.records || []);
-    if (related.length || records.length) treaties.push({
+    // An independently documented council location can be known even when
+    // present-day links to the signatories remain uncertain.
+    if (related.length || records.length || otherTreaties.has(guide.slug)) treaties.push({
       href:'treaties/'+guide.slug+'/', title:guide.name, rank:priority(guide,related),
-      note:[guide.date, connection(related.length ? related : records)].filter(Boolean).join(' · ')
+      note:[guide.date, otherTreaties.get(guide.slug) || connection(related.length ? related : records)].filter(Boolean).join(' · ')
     });
   }
 

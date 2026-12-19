@@ -155,7 +155,48 @@ export function verifyTimeline({files,db,guideLinks},pages){
     assert(events.find(e=>e.id===id).places.length,id);
   }
   for(const e of events.filter(e=>e.contextPlaces))assert(!e.places.length,e.id);
-  assert(!events.find(e=>e.id==='adh-6-michel').places.length);
+  // The 1878 signature sheets alone do not supply these places. Check that
+  // the other accounts are cited on the actual, readable historical records.
+  for(const [id,date,key,source] of [
+    ['adh-6-michel','1878-09-18','fort-edmonton','loc-michel'],
+    ['adh-6-cree-memorandum','1878-08-19','sounding-lake','loc-frog-lake']
+  ]){
+    const e=events.find(e=>e.id===id);
+    assert.equal(e.date,date);
+    assert.deepEqual(e.places,[key]);
+    assert.deepEqual(places[key].regionIds,['CA-AB']);
+    assert(!Number.isFinite(places[key].lon)&&e.sources.includes(source));
+    assert(files.get(e.url.slice(1)+'index.html').includes(sources[source].url),id);
+  }
+  const california=events.filter(e=>e.places.includes('region-california')&&e.type==='Unratified treaty'&&/^185[12]/.test(e.date));
+  assert.equal(california.length,18);
+  for(const e of california){
+    assert(e.places.length===2&&regions['US-CA'].events.includes(e.id),e.id);
+    const [local]=e.places;
+    assert(places[local].source===e.sources[0]||places[local].additionalSources.includes(e.sources[0]),local);
+    assert(files.get(e.url.slice(1)+'index.html').includes(path('places',local)),local);
+  }
+  for(const [id,key] of [
+    ['us-treaty-with-the-mi-chop-da-es-kuin-etc-1851-21831','chico'],
+    ['us-treaty-with-the-san-louis-rey-etc-1852-21839','temecula'],
+    ['us-agreement-with-the-modoc-1864-22664','yreka'],
+    ['us-treaty-with-the-navajo-1858-22609','fort-defiance'],
+    ['us-agreement-with-the-lower-pend-d-oreille-or-kalispel-1887-22710','sandpoint'],
+    ['us-agreement-with-the-delawares-and-wyandot-1843-1048','kansas-city-kansas']
+  ]){
+    const e=events.find(e=>e.id===id);
+    assert(e.places[0]===key&&e.placeNote&&frames[key]&&places[key].source==='census',id);
+  }
+  for(const [id,key] of [
+    ['us-agreement-with-the-delawares-and-wyandot-1843-1048-ratification-record','kansas-city-kansas'],
+    ['us-agreement-with-the-seminole-1897-22396','meeting-muskogee-oklahoma'],
+    ['us-agreement-with-the-red-lake-and-pembina-chippewa-1902-22422','meeting-red-lake-agency-minnesota'],
+    ['us-agreement-with-the-choctaw-and-chickasaw-1901-22904','meeting-muskogee-oklahoma']
+  ]){
+    const e=events.find(e=>e.id===id);
+    assert.deepEqual(e.contextPlaces,[key],id);
+    assert(!e.places.length,id);
+  }
   assert.equal(new Set(outlines.map(f=>f.id)).size,outlines.length);
   for(const {id,properties:p,geometry:g} of outlines){
     const url=path('reservations',id.toLowerCase());

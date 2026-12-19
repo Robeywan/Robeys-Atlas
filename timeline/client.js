@@ -184,7 +184,11 @@ function start(db,regionalMaps){
     const view=browsing?'atlas':regional?'regional':routeSet.length?'routes':'continent';
     const outlines=!regional?'none':m==='compare'?'compare':e.id===early?'1855':e.id===later?'both':'none';
     const locs=e?locations(e):[];
-    const areas=[...new Set(locs.flatMap(id=>places[id].regionIds||[]))].map(id=>{
+    // An agreement can belong to both a local town and a regional chronology.
+    // The regional page keeps its shading. The agreement can focus the town.
+    const points=e?.places.filter(id=>Number.isFinite(places[id].lon))||[];
+    const usePoint=points.length===1&&(!state.place||state.place===points[0]);
+    const areas=[...new Set(usePoint?[]:locs.flatMap(id=>places[id].regionIds||[]))].map(id=>{
       const p=places[locs.find(k=>places[k].regionIds?.includes(id))];
       return {id,name:p.regionNames[p.regionIds.indexOf(id)]};
     });
@@ -192,8 +196,8 @@ function start(db,regionalMaps){
     if(regional&&outlines!=='none')for(const id of ['lapwai','wallowa-valley','walla-walla'])keys.add(id);
     if(!e?.places.length&&e?.contextPlaces&&!routeSet.length)keys.clear();
     const marked=Object.fromEntries([...keys].filter(k=>Number.isFinite(places[k].lon)).map(k=>[k,places[k]]));
-    const single=e?.places.length===1&&(state.treaty||state.nation||scope==='event'||m==='place'||m==='treaty'||m==='nation')?e.places[0]:null;
-    const focus=state.place||single||(region&&e?.places.length===1?e.places[0]:null);
+    const single=usePoint&&(state.treaty||state.nation||scope==='event'||m==='place'||m==='treaty'||m==='nation'||region);
+    const focus=state.place||(single?points[0]:null);
     const local=view==='continent'&&!areas.length&&marked[focus]?focus:null;
     const showPlace=(id,readPlace)=>{
       if(browsing){

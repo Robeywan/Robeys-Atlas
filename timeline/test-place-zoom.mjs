@@ -30,7 +30,7 @@ for (const { id, geometry, properties } of features) {
   assert([w, s, e, n].every(Number.isFinite) && w < lon && lon < e && s < lat && lat < n, 'Bounds for ' + id)
   for (const i of frame.towns) assert(towns[i], 'Town index for ' + id)
 }
-const sample = ['walla-walla', 'lapwai', 'quapaw', 'bahamas']
+const sample = ['walla-walla', 'lapwai', 'quapaw', 'bahamas', 'tolo-lake', 'temecula', 'chico']
 const cases = process.argv.includes('--all') ? ids : sample
 const { chromium } = await import(process.env.ATLAS_PLAYWRIGHT
   ? pathToFileURL(process.env.ATLAS_PLAYWRIGHT).href : 'playwright')

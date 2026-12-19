@@ -22,19 +22,21 @@ export function atlasMap(regions,lakes,rivers){
     const [x,y]=project(point);
     return [30+(x-minX)*scale,30+(maxY-y)*scale];
   };
-  const line=points=>points.map(([x,y],i)=>(i?'L':'M')+x.toFixed(1)+','+y.toFixed(1)).join('');
-  const shape=f=>{
+  const line=(points,digits=1)=>points.map(([x,y],i)=>(i?'L':'M')+x.toFixed(digits)+','+y.toFixed(digits)).join('');
+  const shape=(f,digits=1)=>{
     const parts=rings(f.geometry).map(r=>r.map(xy));
     const [w,t,e,b]=bounds(parts.flat());
-    return {id:f.id,name:f.properties.name,d:parts.map(p=>line(p)+'Z').join(''),bounds:[w,-b,e,-t]};
+    return {id:f.id,name:f.properties.name,d:parts.map(p=>line(p,digits)+'Z').join(''),bounds:[w,-b,e,-t]};
   };
   const reservations=new Map();
   const reservationShape=f=>{
-    if(!reservations.has(f.id))reservations.set(f.id,shape(f));
+    // Paths are built before zooming. The overview's one-decimal grid can
+    // collapse entire small reservations, detached parts and interior rings.
+    if(!reservations.has(f.id))reservations.set(f.id,shape(f,6));
     return reservations.get(f.id);
   };
   return {width:1000,height,scale,xy,reservationShape,
     regions:regions.map(f=>({...shape(f),center:xy(f.properties.label)})),
-    lakes:lakes.map(shape),
+    lakes:lakes.map(f=>shape(f)),
     rivers:rivers.map(f=>({name:f.properties.name,rank:f.properties.scalerank,d:line(f.geometry.coordinates.map(xy))}))};
 }

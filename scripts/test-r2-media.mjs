@@ -258,8 +258,16 @@ async function gallery(page, blocked, js) {
 }
 
 async function saved(page, path, row) {
-  await page.waitForFunction(async ([path, thumb]) => Boolean(navigator.serviceWorker.controller &&
-    await caches.match(path) && await caches.match(thumb)), [url(path), preview(row)])
+  // A Promise is truthy even when the cache checks inside it resolve to false.
+  // Inspect the resolved result before disconnecting from the preview.
+  const deadline = Date.now() + 15000
+  do {
+    const ready = await page.evaluate(async ([path, thumb]) => Boolean(navigator.serviceWorker.controller &&
+      await caches.match(path) && await caches.match(thumb)), [url(path), preview(row)])
+    if (ready) return
+    await new Promise(resolve => setTimeout(resolve, 100))
+  } while (Date.now() < deadline)
+  assert.fail('Missing offline page or preview for ' + path)
 }
 
 async function linkedMap(page) {

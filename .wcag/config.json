@@ -37,6 +37,13 @@
       "key": "Enter",
       "expect": "#tl-items ol[start=\"1\"]",
       "name": "Previous event page"
+    },
+    {
+      "file": "regions/us-ca/index.html",
+      "selector": "select[data-california-filter]",
+      "key": "ArrowDown",
+      "expect": ".map-nations li:not([hidden]) a",
+      "name": "California Directory filter"
     }
   ],
   "paths": [
@@ -115,6 +122,23 @@
     "atlas-index/regions/index.html",
     "atlas-index/sources/940/index.html",
     "offline.html",
-    "nations/apache/index.html"
+    "nations/apache/index.html",
+    "regions/us-ca/index.html",
+    "nations/yaqui/index.html",
+    "nations/karuk/index.html",
+    "nations/pulikla-tribe-of-yurok-people/index.html",
+    "nations/morongo-band-of-mission-indians-california/index.html",
+    "nations/dakota/index.html",
+    "nations/american-indian-movement/index.html",
+    "famous-people/john-trudell/index.html",
+    "treaties/us-treaty-with-the-ca-la-na-po-etc-1851-21833/index.html",
+    "studies/oregon-and-grand-ronde-restoration/index.html",
+    "timeline/reservations/1490r/index.html",
+    "timeline/places/chico/index.html",
+    "timeline/places/temecula/index.html",
+    "timeline/places/sandpoint/index.html",
+    "timeline/places/fort-defiance/index.html",
+    "timeline/places/yreka/index.html",
+    "timeline/places/kansas-city-kansas/index.html"
   ]
 }

@@ -44,7 +44,14 @@ function outline(f){
  // transform for exteriors and holes. Let the SVG viewBox handle resizing.
  const cos=Math.cos(lat*Math.PI/180);
  const scale=Math.min(732/((right-left)*cos),412/(top-bottom));
- const d=rings.map(r=>'M'+r.slice(0,-1).map(([x,y])=>[(400+(x-lon)*scale*cos).toFixed(2),(230+(lat-y)*scale).toFixed(2)].join(',')).join('L')+'Z').join('');
+ const d=rings.map(r=>{
+  const projected=r.slice(0,-1).map(([x,y])=>[400+(x-lon)*scale*cos,230+(lat-y)*scale]);
+  // Reserve extra precision for parts and openings smaller than a viewBox unit.
+  const [x0,y0]=projected[0];
+  const twiceArea=projected.slice(1).reduce((sum,[x,y],i)=>sum+(x-x0)*(projected[i][1]-y0)-(y-y0)*(projected[i][0]-x0),0);
+  const digits=Math.abs(twiceArea)<2?5:3;
+  return 'M'+projected.map(p=>p.map(v=>+v.toFixed(digits)).join(',')).join('L')+'Z';
+ }).join('');
  const km=111.32/scale;
  const magnitude=10**Math.floor(Math.log10(150*km));
  const unit=[5,2,1].find(i=>i*magnitude<=150*km)*magnitude;

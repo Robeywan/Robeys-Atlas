@@ -1,4 +1,7 @@
 /* Timeline map controls and labels. Keep the rest of the Atlas independent. */
+/* A view change replaces the full SVG and relative image bounds. Keep the
+   browser's document scroll anchor outside this changing set of layers. */
+html:has(.tl-map .tc-view) {overflow-anchor:none}
 .tl-map .tc-root {
   --pin-ink: #123e38;
   --paper: #fffdf5;
@@ -433,7 +436,11 @@
 }
 
 .tc-atlas .tc-components path{fill:#186356;fill-opacity:.9;stroke:#f2ffeb;stroke-width:1;cursor:pointer}
+.tc-atlas .tc-leader{stroke:#123e38;stroke-width:1;fill:#fffdf5}
+@media(forced-colors:active){.tc-atlas .tc-leader{stroke:CanvasText;fill:Canvas}}
 .tc-atlas .tc-components path:hover{fill:#07332d;stroke-width:2}
+.tc-atlas .tc-components path.tc-compact{paint-order:stroke fill;stroke-width:3}
+.tc-atlas .tc-components path.tc-compact:hover{stroke-width:5}
 .tc-atlas .tc-legend .tc-reserve{background:#186356;border-color:#0c463f}
 @container (min-width:23.1em) and (max-width:560px){
  .tc-root.tc-atlas .tc-zoom{top:53px;left:8px;grid-template-columns:36px}

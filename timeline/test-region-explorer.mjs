@@ -294,11 +294,31 @@ async function journey(width, javaScriptEnabled) {
     await scan(page)
     await returnToMap(page, idaho, mobile)
     await regional(page, idaho, initial[idaho])
-    // The Clearwater place pins overlap this outline at the statewide scale.
+    // Keep every place reachable and the small Nez Perce outline selectable
+    // without having to turn off the marker layer.
+    const pins = root.locator('button.tc-pin:not([hidden])')
+    const choices = root.locator('.tc-layers select option[value]:not([value=""])')
+    assert.equal(await pins.count(), await choices.count())
+    assert(await root.locator('.tc-leader').count() > 0)
+    await pins.first().focus()
+    for (const id of await choices.evaluateAll(options => options.map(o => o.value))) {
+      assert(await pins.and(root.locator('[data-place="' + id + '"]')).isVisible(), id)
+    }
+    for (let i = 0; i < await pins.count(); i++) {
+      assert(await pins.nth(i).evaluate(el => el === document.activeElement && el.matches(':focus-visible')))
+      await page.keyboard.press('ArrowRight')
+    }
+    assert(await pins.first().evaluate(el => el === document.activeElement))
     await layers.press('Enter')
-    await root.getByRole('checkbox', { name: 'Place markers' }).uncheck()
+    const markers = root.getByRole('checkbox', { name: 'Place markers' })
+    await markers.uncheck()
+    await settle(page)
+    assert.equal(await pins.count(), 0)
+    assert.equal(await root.locator('.tc-leader').count(), 0)
+    await markers.check()
     await page.keyboard.press('Escape')
     await settle(page)
+    assert.equal(await pins.count(), await choices.count())
     const nez = await spot(page, '.tc-components path[data-reservation="2445R"]')
     if (mobile) await page.touchscreen.tap(nez.x, nez.y)
     else await page.mouse.click(nez.x, nez.y)
