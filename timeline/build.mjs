@@ -1,5 +1,7 @@
 import {reservations,reservationPages,reserveLinks,note} from './reservations.mjs';
 import {credits} from './visuals.mjs';
+import {regionPages,areas} from './region-pages.mjs';
+import {frames,surroundings,regionalKey} from './local-context.mjs';
 import {locations,picture} from './render.mjs';
 import {readFileSync} from 'node:fs';
 import {renderNavigation} from '../site-navigation.mjs';
@@ -21,7 +23,8 @@ function page(url,title,body,interactive=true,event){
   if(event)data.mainEntity={'@type':'Event',name:event.title,...(event.date?{startDate:event.date}:{}),...(event.end?{endDate:event.end}:{})};
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
     '<title>'+esc(title)+' · Timeline · Robey’s Atlas</title>'+atlasAppHead('/')+style('styles.css')+style('assets/header-navigation.css?v=timeline-1')+style('timeline/timeline.css')+
-    (interactive?style('timeline/cartography.css')+'<script type="module" src="/timeline/client.js"></script>':'')+
+    (interactive?style('timeline/cartography.css')+'<script type="module" src="/timeline/client.js"></script>':
+      group==='reservations'&&parent?style('timeline/cartography.css')+'<script type="module" src="/timeline/reserve-map.js"></script>':'')+
     '<script type="application/ld+json">'+JSON.stringify(data).replaceAll('<','\\u003c')+'</script></head><body class="tl-page"><a class="skip" href="#main">Skip to content</a>'+
     atlasAppLink('/')+'<div class="wrap masthead-wrap"><header class="site-header"><a class="brand" href="/" aria-label="Robey’s Atlas of Indigenous North America home"><img class="brand-photo-mark" src="/assets/robeys-atlas-header-emblem.jpg" width="1280" height="1280" alt=""><span class="brand-name">Robey’s Atlas<span class="brand-small">of Indigenous North America</span></span></a>'+
     renderNavigation('/','timeline')+'</header></div><main id="main" class="tl"><div class="tl-heading" data-scene="'+scene+'"><div>'+crumbs+'<h1>'+esc(title)+'</h1></div>'+
@@ -41,11 +44,11 @@ function exportData(files,db){
   const current=reservations.find(f=>f.id==='2445R');
   const recent=JSON.parse(get('geo/reservations.geojson'));
   put('geo/nez-perce-2024.geojson',{...recent,title:'Nez Perce Reservation · 2024 Census reference only',features:[current]});
-  const modern=JSON.parse(get('../data/map-regions.geojson'));
-  put('geo/modern.geojson',{...geo('Present-day reference only',modern.features.map(({id,geometry,properties:{name}})=>({type:'Feature',id,properties:{name},geometry}))),
+  put('geo/modern.geojson',{...geo('Present-day reference only',areas.map(({id,geometry,properties:{name,label,group}})=>({type:'Feature',id,properties:{name,label,group},geometry}))),
     source:'Atlas regional map, data/map-regions.geojson',date:'2026-12-18',method:'Generalized Atlas administrative units for orientation.',accuracy:'Small-scale reference. No historical extent or legal jurisdiction implied.',attribution:'Made with Natural Earth.',reuse:'Natural Earth public domain.'});
   for(const file of ['continent.json','continent.webp','terrain.json','terrain.webp','rivers.geojson','nez-perce.geojson','reservations.geojson'])files.set('timeline/geo/'+file,get('geo/'+file));
-  for(const file of ['cartography.js','cartography.css','timeline.css','reservations.js','client.js','render.mjs'])files.set('timeline/'+file.replace('.mjs','.js'),get(file));
+  for(const file of ['detail.json','towns.json','water.geojson','place-areas.geojson','overview-rivers.geojson','centers.geojson',...Object.values(frames).map(f=>f.file)])files.set('timeline/geo/'+file,get('geo/'+file));
+  for(const file of ['cartography.js','cartography.css','timeline.css','reservations.js','client.js','detail.js','reserve-map.js','atlas-map.js','region-browser.js','render.mjs'])files.set('timeline/'+file.replace('.mjs','.js'),get(file));
 }
 export function generateTimeline(overrides){
   const {db,guideLinks}=compile(overrides);
@@ -84,7 +87,8 @@ export function generateTimeline(overrides){
   const notes='<h2 id="tl-notes">Sources and notes</h2>';
   const notice=notes+'<p>Open each dated record for its evidence and related histories. A year or month without a day reflects the precision of the source. Records with overlapping dates may be simultaneous. Unresolved dates appear last and stay off the time axis.</p>';
   const scope='<p>'+summary.dated+' dated events from 1492 onward. These selections reflect the Atlas’s treaty holdings, especially the United States and Canada. They cover only part of the histories of Mexico, Central America and the Caribbean. Indigenous histories extend far beyond these records. A gap in the dates or map is a gap in coverage.</p>';
-  paged(home,'All North America',events,'<h2>Historical Timeline</h2>'+scope+notice);
+  regionPages(add,files,db);
+  paged(home,'All North America',events,'<h2>Historical Timeline</h2><p>'+link('/timeline/regions/','Browse Timeline maps and events by region')+'</p>'+scope+notice);
   const list=rows=>'<ul class="tl-list">'+rows.map(v=>'<li>'+v+'</li>').join('')+'</ul>';
   for(const [group,labels] of Object.entries({treaties,nations,places})){
     const url=path(group);
@@ -120,7 +124,7 @@ export function generateTimeline(overrides){
     const rows=events.filter(e=>locations(e).includes(id));
     const profiles=Object.keys(placeProfiles).filter(k=>placeProfiles[k]===id);
     paged(path('places',id),p.name,rows,'<h2>What happened here?</h2><p>'+esc(p.region)+' · '+esc(p.accuracy)+' Events mention this place or concern the wider area. A marker alone does not identify a signing site.</p>'+
-      (id==='nez-perce-reservation'?reserveLinks('nez-perce-nimiipuu')+note:'')+
+      surroundings(id)+(id==='nez-perce-reservation'?reserveLinks('nez-perce-nimiipuu')+note:'')+
       (p.evidenceUrl?'<p>'+link(p.evidenceUrl,'Source for the modern geographic reference')+'</p>':'')+
       (p.code?'<p>'+link('/regions/'+p.code.toLowerCase()+'/','Regional directory')+'</p>':'')+
       profiles.map(k=>'<p>'+link('/nations/'+k+'/','Related Directory profile')+'</p>').join(''),notice+(p.source?evidence(db,[p.source,...(p.additionalSources||[])]):''),{place:id});
@@ -133,7 +137,7 @@ export function generateTimeline(overrides){
     '<h2>Open questions</h2>'+list(summary.reviews.map(([id,s])=>link(path('treaties',id),treaties[id].name)+' · '+esc(s)))+
     '<h2>Download records</h2>'+list(['events','treaties','sources','catalog'].map((k,i)=>link(home+k+'.json',['Events','Agreements and article notes','Source references','Nations, places, routes and coverage'][i]+' (JSON)')))+
     credits()+'<h2>Geography and credits</h2><p>Map services and data available from U.S. Geological Survey, National Geospatial Program. Made with Natural Earth. See the following files for accuracy, methods and reuse conditions. Treaty polygons show separate reconstructions. A line between stops is schematic. No change is interpolated between documented dates.</p>'+
-    list(['reservations.geojson','nez-perce-2024.geojson','places.geojson','routes.geojson','nez-perce.geojson','rivers.geojson','modern.geojson','terrain.json','continent.json'].map(k=>link(home+'geo/'+k,k))),false);
+    list(['reservations.geojson','nez-perce-2024.geojson','places.geojson','routes.geojson','nez-perce.geojson','rivers.geojson','modern.geojson','terrain.json','continent.json','detail.json','towns.json','water.geojson','place-areas.geojson','overview-rivers.geojson','centers.geojson'].map(k=>link(home+'geo/'+k,k)))+regionalKey(),false);
   exportData(files,db);
   function connect(html,name){
     if(html.includes('data-tl-link'))return html;

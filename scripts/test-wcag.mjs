@@ -27,6 +27,7 @@ const sample = paths.length ? paths : [
   '/historical-maps/', '/language-map/', '/sources/', '/reading-leads/', '/install/',
   '/atlas-index/', '/atlas-index/regions/', '/atlas-index/sources/940/',
   '/offline.html', '/timeline/', '/timeline/?page=2', '/timeline/?from=1877&to=1877&page=2',
+    '/timeline/regions/','/timeline/?area=US-ID','/timeline/?area=CA-BC','/timeline/?area=US-AK','/timeline/?area=BM',
     '/timeline/page/2/', '/timeline/events/page/2/', '/timeline/treaties/nez-perce-1863/page/2/', '/timeline/treaties/nez-perce-1863/', '/timeline/events/dug-bar/',
     '/timeline/places/wallowa-valley/', '/timeline/nations/nez-perce-nimiipuu/?mode=nation', '/timeline/treaties/nez-perce-1863/?mode=compare',
     '/timeline/treaties/nez-perce-1863/?mode=routes&event=dug-bar','/timeline/treaties/nez-perce-1863/?mode=treaty',
@@ -59,14 +60,21 @@ try {
         await page.waitForLoadState('load', { timeout: 45000 })
         if (await page.locator('#tl-app').count()) {
           await page.locator('#tl-reader h2').first().waitFor()
-          await page.waitForFunction(() =>
+          await page.waitForFunction(() => document.querySelector('.tc-atlas') ?
+            document.querySelectorAll('.tc-graphic path.tc-region').length >= 106 &&
+            document.querySelectorAll('.tc-graphic path.tc-lake').length >= 194 :
             Number(document.querySelector('.tc-graphic image')?.getAttribute('width')) > 0)
           await page.waitForLoadState('networkidle')
           await page.evaluate(async () => {
             const map = document.querySelector('.tc-graphic image')
-            const relief = new Image()
-            relief.src = map.getAttribute('href')
-            await relief.decode()
+            if (map) {
+              const relief = new Image()
+              relief.src = map.getAttribute('href')
+              await relief.decode()
+            } else {
+              const paths = document.querySelectorAll('.tc-plane path.tc-region,.tc-plane path.tc-lake')
+              if (paths.length < 300 || [...paths].some(p => !p.getAttribute('d') || /NaN|Infinity/.test(p.getAttribute('d')))) throw Error('Invalid regional geography')
+            }
             await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
           })
           assert.doesNotMatch(await page.locator('.tc-status').innerText(), /Unavailable/i)

@@ -203,3 +203,34 @@
 @media print{.tl-credit,#tl-reserve-tools,.tl .tl-return{display:none!important}.tl-outline svg path{fill:#d4e0db;stroke:black}}
 
 .tl-heading[data-scene="comparison"]{--scene:url("/assets/historical-maps/nez-perce-wallowa-1873.jpg");--tone:#593c22}
+
+.tl .tl-near {padding:.75rem 1rem;margin:1rem 0;background:#f4efdf;border-left:4px solid #805d29;color:#163c36}
+.tl .tl-near summary {cursor:pointer;font-weight:bold;min-height:28px}
+.tl .tl-near p {overflow-wrap:anywhere}
+
+.tl .tl-map-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;background:#f7efdf;
+ border-top:1px solid var(--rim);padding:10px 2.3%}
+.tl .tl-map-tools label{font-weight:700}
+.tl .tl-map-tools select{width:min(18rem,100%);min-width:0;max-width:100%}
+.tl #tl-open-region{background:#174c44;color:#fff}
+.tl #tl-open-region:hover{background:#063731}
+.tl .tl-map-tools a{margin-left:auto;font-size:.96rem}
+.tl .tl-area h2{margin:0 0 .25rem}
+.tl .tl-area h3{padding-block-start:.65em;border-top:1px solid #bba77e;color:#723715}
+.tl .tl-area p,.tl .tl-intro p{font-size:.95rem;margin:.45rem 0 .85rem}
+.tl .tl-intro{border-bottom:2px solid #bc9455;margin-bottom:1rem}
+.tl .tl-intro strong{color:#703819;font:600 1.25em Georgia,serif}
+.tl .tl-map-links{list-style:none;padding:0;margin:0 0 1.1rem}
+.tl .tl-map-links li{border-bottom:1px solid #d2ddce}
+.tl .tl-map-links li a{display:block;padding:6px 2px;min-height:34px;line-height:1.4;overflow-wrap:anywhere}
+.tl .tl-map-links li a:hover{background:#e3f0e8}
+.tl #tl-region-return{margin-bottom:1rem}
+.tl #region-list{margin-bottom:1.5rem}
+.tl #region-list~section{padding-block:1rem;border-bottom:1px solid var(--rim)}
+@media(max-width:650px){
+ .tl .tl-map-tools{padding:10px 4%;gap:7px}
+ .tl .tl-map-tools label{width:100%}
+ .tl .tl-map-tools select{flex:1 1 135px}
+ .tl .tl-map-tools a{margin-left:0}
+ .tl .tl-map-tools button{padding-inline:9px}
+}

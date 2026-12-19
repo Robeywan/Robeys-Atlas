@@ -1,4 +1,5 @@
-import {drawMap} from './cartography.js';
+import {drawContext} from './detail.js';
+import {loadRegions} from './region-browser.js';
 import {locations,areaNote,mapNote,picture,pageSize,pageLabel,esc,link,read,stamp,scan,articles,evidence,sortNames,path,comparison,connections,relations,label} from './render.js';
 
 const root=document.querySelector('#tl-app');
@@ -16,7 +17,7 @@ const menu=(id,title,options)=>'<label>'+title+'<select id="tl-'+id+'">'+option(
 const heading=(title,body)=>'<h3>'+esc(title)+'</h3>'+body;
 const notice='<p>There is no documented example for this selection. '+link('/timeline/','Browse all records')+'.</p>';
 const nim='nez-perce-nimiipuu',early='nez-perce-1855',later='nez-perce-1863';
-function start(db){
+function start(db,regionalMaps){
   const {events,nations,treaties,places,routes}=db;
   function savedCount(){
     try{
@@ -42,7 +43,7 @@ function start(db){
     '<details id="tl-filters"><summary>Filters</summary><div>'+suggest('treaty','Treaty')+suggest('nation','Nation or community')+suggest('place','Place')+menu('region','Region',choices(regions))+menu('type','Event type',choices(e=>e.type))+
     '<label>From year<input type="number" id="tl-from" min="1" max="9999"></label><label>To year<input type="number" id="tl-to" min="1" max="9999"></label><button>Apply filters</button></div></details>'+
     '<button type="button" id="tl-reset">Clear filters</button><span role="status" id="tl-status"></span></form>'+
-    '<p id="tl-selection"></p><a class="tl-skip" href="#tl-reader">Skip map to reading panel</a>'+
+    '<p id="tl-selection"></p>'+(regionalMaps?.toolbar||'<p>Regional map unavailable. '+link('/timeline/regions/','Browse regions in text')+'</p>')+'<a class="tl-skip" href="#tl-reader">Skip map to reading panel</a>'+
     '<div class="tl-stage"><div class="tl-map"></div><section id="tl-reader" tabindex="0" aria-label="Reading panel"></section></div>'+
     '<section class="tl-controls" aria-label="History playback"><div class="tl-commands"><button id="tl-play">Play history</button><button id="tl-back">Previous</button><button id="tl-next">Next</button><button id="tl-restart">Restart</button>'+
     '<label>Speed <select id="tl-speed">'+option('1','1×')+option('0.5','½×')+option('2','2×')+option('4','4×')+'</select></label>'+
@@ -62,6 +63,8 @@ function start(db){
     s.mode=Object.hasOwn(names,params.get('mode'))?params.get('mode'):'history';
     s.event=params.get('event')||(!params.has('all')&&scope==='event'?current[1]:'');
     s.page=Number(params.get('page'));
+    s.area=regionalMaps&&Object.hasOwn(regionalMaps.index,params.get('area'))?params.get('area'):'';
+    s.explore=params.get('explore')==='event'?'event':'';
     return s;
   };
   const remember=replace=>{
@@ -89,6 +92,7 @@ function start(db){
     if(!auto)pause();
     if(!dated[n])return;
     state.event=dated[n].id;
+    state.explore='event';
     selected=dated[n];
     const number=pageFor(selected);
     if(state.page!==number){
@@ -107,8 +111,14 @@ function start(db){
     remember(replace);
   }
   function refresh(){
+    const region=regionalMaps?.index[state.area];
+    const matches=region?new Set(region.events):null;
+    if(regionalMaps){
+      $('map-region').value=state.area;
+    }
     const terms=fold(state.q).split(' ').filter(Boolean);
     rows=events.filter((e,i)=>
+      (!matches||matches.has(e.id))&&
       (!state.treaty||Object.hasOwn(e.treaties,state.treaty))&&(!state.nation||e.nations.includes(state.nation))&&
       (!state.place||locations(e).includes(state.place))&&(!state.region||regions(e).includes(state.region))&&
       (!state.from||e.date&&Number((e.end||e.date).slice(0,4))>=+state.from)&&(!state.to||e.date&&Number(e.date.slice(0,4))<=+state.to)&&
@@ -132,7 +142,7 @@ function start(db){
     const start=(state.page-1)*pageSize;
     const visible=rows.slice(start,start+pageSize);
     const range=rows.length? (start+1)+'–'+(start+visible.length)+' of '+rows.length : '0';
-    $('result-title').textContent=(filters.some(k=>state[k])?'Matching':'All')+' events · '+range;
+    $('result-title').textContent=(regionalMaps?.index[state.area]?.name||(filters.some(k=>state[k])?'Matching':'All'))+' events · '+range;
     $('items').innerHTML=visible.length?'<ol start="'+(start+1)+'">'+visible.map(e=>'<li><button data-event="'+e.id+'" aria-label="'+esc(label(e)+' · '+e.title)+'">'+stamp(e)+'</button><div>'+link(e.url,e.title)+(treaties[e.id]&&e.title!==treaties[e.id].name?' · '+esc(treaties[e.id].name):'')+'<p>'+esc(e.description)+'</p></div></li>').join('')+'</ol>':'<p>No matching records. Broaden the dates or clear a filter.</p>';
     $('pages').hidden=rows.length<=pageSize;
     $('page-label').textContent=rows.length?pageLabel(state.page,rows.length):'';
@@ -145,6 +155,7 @@ function start(db){
     pause();
     selected=first;
     state.event=first.id;
+    state.explore='';
     state.page+=direction;
     remember(false);
     showList();
@@ -154,6 +165,7 @@ function start(db){
   }
   function paint(){
     const e=selected,m=state.mode;
+    if(regionalMaps)$('all-regions').hidden=!state.area&&!scope&&!filters.some(k=>state[k])&&!state.explore&&m==='history';
     step=dated.indexOf(e);
     $('selection').innerHTML=filters.filter(k=>state[k]).map(k=>entries[k]?link(path(k==='treaty'?'treaties':k+'s',state[k]),entries[k][state[k]].name):esc(({q:'Search',from:'From',to:'To'})[k]||'')+' '+esc(state[k])).join(' · ');
     const tId=state.treaty||(treaties[e?.id]?e.id:Object.keys(e?.treaties||{})[0]);
@@ -161,8 +173,11 @@ function start(db){
     const nimScope=!!(e?.nations.includes(nim)&&(!state.treaty||[early,later].includes(state.treaty)));
     const compare=nimScope&&[early,later].some(id=>Object.hasOwn(e.treaties,id)||state.treaty===id);
     const routeSet=m==='routes'&&e?.nations.includes(nim)?routes.filter(r=>r.events.some(k=>rows.some(ev=>ev.id===k))):[];
-    const regional=compare&&m!=='routes'&&(m==='compare'||e.places.some(k=>{const p=places[k];return p.lon>=-119&&p.lon<=-114.4&&p.lat>=44.4&&p.lat<=47.2}));
-    const view=regional?'regional':routeSet.length?'routes':'continent';
+    const regional=compare&&m!=='routes'&&(m==='compare'||(!state.place&&e.places.some(k=>{const p=places[k];return p.lon>=-119&&p.lon<=-114.4&&p.lat>=44.4&&p.lat<=47.2})));
+    const region=regionalMaps?.index[state.area];
+    const browsing=regionalMaps&&m==='history'&&state.explore!=='event'&&
+      (region||(!scope&&!filters.some(k=>state[k])));
+    const view=browsing?'atlas':regional?'regional':routeSet.length?'routes':'continent';
     const outlines=!regional?'none':m==='compare'?'compare':e.id===early?'1855':e.id===later?'both':'none';
     const locs=e?locations(e):[];
     const areas=[...new Set(locs.flatMap(id=>places[id].regionIds||[]))].map(id=>{
@@ -173,17 +188,30 @@ function start(db){
     if(regional&&outlines!=='none')for(const id of ['lapwai','wallowa-valley','walla-walla'])keys.add(id);
     if(!e?.places.length&&e?.contextPlaces&&!routeSet.length)keys.clear();
     const marked=Object.fromEntries([...keys].filter(k=>Number.isFinite(places[k].lon)).map(k=>[k,places[k]]));
-    drawMap(map,{areas,places:marked,selected:state.place?[state.place]:e?.places||[],view,outlines,routes:routeSet,onPlace:(id,readPlace)=>{
+    const single=e?.places.length===1&&(state.treaty||state.nation||scope==='event'||m==='place'||m==='treaty'||m==='nation')?e.places[0]:null;
+    const focus=state.place||single||(region&&e?.places.length===1?e.places[0]:null);
+    const local=view==='continent'&&!areas.length&&marked[focus]?focus:null;
+    const showPlace=(id,readPlace)=>{
+      if(browsing){
+        transition({...empty(),area:state.area,mode:'place',place:id});
+        if(readPlace)$('reader').focus();
+        return;
+      }
       transition({mode:'place',place:id,event:e?.places.includes(id)?e.id:'',q:'',...(rows.some(r=>locations(r).includes(id))?{}:{treaty:'',nation:'',region:'',type:'',from:'',to:''})});
       if(readPlace)$('reader').focus();
-    }});
-    const scene=nimScope?({history:'clearwater',compare:'comparison',place:'clearwater',nation:'lapwai'}[m]||m):m;
+    };
+    const inRegion=region?Object.fromEntries(region.places.filter(k=>Number.isFinite(places[k].lon)).map(k=>[k,places[k]])):{};
+    drawContext(map,browsing?{view,atlas:regionalMaps.atlas,area:state.area,places:inRegion,onRegion:chooseRegion,onPlace:showPlace,
+      reservations:region?.reservations,onReservation:id=>location.assign(path('reservations',id.toLowerCase()))}:
+      {areas,places:marked,selected:state.place?[state.place]:e?.places||[],view,outlines,routes:routeSet,onPlace:showPlace},local);
+    const scene=browsing?'history':nimScope?({history:'clearwater',compare:'comparison',place:'clearwater',nation:'lapwai'}[m]||m):m;
     const h=document.querySelector('.tl-heading');
     h.dataset.scene=scene;
     h.querySelector('.tl-credit').href='/timeline/data/#scene-'+scene;
     root.dataset.mode=m;
     const panel=$('reader');
-    if(!e)panel.innerHTML='<h2>No events found</h2>'+notice;
+    if(browsing&&region)panel.innerHTML=regionalMaps.maps(state.area,db,rows.length);
+    else if(!e)panel.innerHTML='<h2>No events found</h2>'+notice;
     else {
       const summary='<div class="tl-date">'+stamp(e)+' · '+esc(e.type)+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.description)+'</p>'+(e.placeNote?'<p>'+esc(e.placeNote)+'</p>':'');
       const where=e.places.map(id=>link(path('places',id),places[id].name)+' · '+esc(places[id].accuracy)).join('<br>');
@@ -207,6 +235,8 @@ function start(db){
       panel.innerHTML=summary+(outlines!=='none'?mapNote:'')+(m!=='history'&&m!=='place'?noPoint:'')+
         picture(db,art)+extra+(m!=='history'&&m!=='treaty'?open:'')+relations(db,e,tId)+heading('Sources for this event',evidence(db,e.sources));
     }
+    if(browsing&&!region)panel.insertAdjacentHTML('afterbegin','<div class="tl-intro"><strong>Explore the map</strong><p>Choose a state, province or region to see its events and zoomable maps. Modern borders are guides to the collection.</p></div>');
+    if(region&&!browsing)panel.insertAdjacentHTML('afterbegin','<button type="button" id="tl-region-return">Back to '+esc(region.name)+' maps</button>');
     panel.scrollTop=0;
     $('count').textContent=step>=0?'Step '+(step+1)+' of '+dated.length+' · evenly spaced events':'Outside the dated sequence';
     $('back').disabled=step<=0;
@@ -224,6 +254,10 @@ function start(db){
     for(const b of root.querySelectorAll('[data-event]'))b.setAttribute('aria-current',String(b.dataset.event===e?.id));
     if(restore)$('steps').querySelector('[aria-current=true]')?.focus({preventScroll:true});
     if(!timer){
+      if(browsing&&region){
+        $('status').textContent=region.name+' · '+rows.length+' records · '+region.reservations.length+' reservation maps';
+        return;
+      }
       $('status').textContent=rows.length+' records'+(e?' · '+label(e):'');
       if(e){
         const title=document.createElement('span');
@@ -245,7 +279,24 @@ function start(db){
   }
   $('form').onsubmit=submit;
   $('filters').onchange=event=>{if(event.target.tagName==='SELECT')submit(event)};
-  $('reset').onclick=()=>transition({...Object.fromEntries(filters.map(k=>[k,''])),event:'',mode:'history'});
+  const empty=()=>({...Object.fromEntries(filters.map(k=>[k,''])),event:'',mode:'history',area:'',explore:''});
+  function chooseRegion(id){
+    if(id&&!Object.hasOwn(regionalMaps.index,id))return;
+    if(scope){
+      location.assign('/timeline/'+(id?'?area='+encodeURIComponent(id):''));
+      return;
+    }
+    transition({...empty(),area:id});
+    if(id){
+      $('reader').focus({preventScroll:true});
+      if($('reader').getBoundingClientRect().top>innerHeight*.80)map.scrollIntoView({block:'start',behavior:'instant'});
+    }else $('map-region').focus({preventScroll:true});
+  }
+  if(regionalMaps){
+    $('open-region').onclick=()=>chooseRegion($('map-region').value);
+    $('all-regions').onclick=()=>chooseRegion('');
+  }
+  $('reset').onclick=()=>transition(empty());
   $('play').onclick=play;
   $('speed').onchange=()=>{if(timer){pause();play()}};
   $('slider').oninput=()=>move(+$('slider').value,false,true);
@@ -258,10 +309,14 @@ function start(db){
   root.addEventListener('click',event=>{
     const b=event.target.closest('button');
     if(!b)return;
-    if(b.closest('.tl-modes')&&b.dataset.mode)transition({mode:b.dataset.mode});
+    if(b.id==='tl-region-return'){
+      transition({...empty(),area:state.area});
+      $('reader').focus();
+    }
+    if(b.closest('.tl-modes')&&b.dataset.mode)transition({mode:b.dataset.mode,explore:''});
     if(b.dataset.event){
       const focus=$('reader').contains(b)||$('items').contains(b);
-      transition({event:b.dataset.event});
+      transition({event:b.dataset.event,explore:'event'});
       if(focus)$('reader').focus();
     }
   });
@@ -287,10 +342,10 @@ function start(db){
   window.addEventListener('popstate',restore);
   restore();
   root.classList.add('tl-ready');
-  window.dispatchEvent(new Event('atlas:timeline-ready'));
+  if(map.querySelector('[data-map-resources]'))window.dispatchEvent(new Event('atlas:timeline-ready'));
 }
-Promise.all(['events','catalog','treaties','sources'].map(get))
-  .then(([events,catalog,treaties,sources])=>start({events,...catalog,treaties,sources}))
+Promise.all([...['events','catalog','treaties','sources'].map(get),loadRegions(get).catch(error=>{console.error(error);return null;})])
+  .then(([events,catalog,treaties,sources,regions])=>start({events,...catalog,treaties,sources},regions))
   .catch(error=>{
     console.error(error);
     root.innerHTML='<p role="alert">Interactive view unavailable. '+link('#tl-text','Read the text chronology')+'.</p>';

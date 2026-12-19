@@ -4,6 +4,7 @@ const local = [-119, 44.4, -114.4, 47.2];
 const overview = [-170, 5, -48, 77];
 const cached = new Map();
 const viewers = new WeakMap();
+const streamBounds = new WeakMap();
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const corpus = {
   regional: 'Snake and Clearwater region',
@@ -102,32 +103,93 @@ function makeFrame(container, options, state) {
   const regional = view === 'regional';
   const compare = regional && outlines === 'compare';
   const boundaries = regional && ['1855','1863','both','compare'].includes(outlines);
-  const extent = regional ? local : overview;
+  const {frame,reserve,nearby=[],water=[],reference}=options;
+  const {atlas,area}=options;
+  const chosen=atlas?.regions.find(r=>r.id===area);
+  const wide=options.orientation&&!frame&&!regional&&!atlas;
+  const statistical=reference?.properties.type==='statistical';
+  const extent = atlas?[0,-atlas.height,atlas.width,0]:frame?.bbox || (regional ? local : overview);
   const [west,south,east,north] = extent;
   const active = new Set(selected);
   const points = Object.entries(places).map(([id,p]) =>
     ({ id, name:p.name, region:p.region, xy:[p.lon,p.lat], active:active.has(id) }))
-    .filter(p => inside(p.xy, extent)).sort((a,b)=>Number(b.active)-Number(a.active));
+    .map(p=>{
+      if(!atlas)return p;
+      const [x,y]=atlas.xy(p.xy);
+      return {...p,xy:[x,-y]};
+    }).filter(p => inside(p.xy, extent)).sort((a,b)=>Number(b.active)-Number(a.active));
   const indexed = new Map(points.map(p=>[p.id,p]));
   const drawnRoutes = routes.filter(r=>r.places.some(id=>indexed.has(id)));
   const key = ++serial;
   const root = node(container, 'div', 'root');
   root.setAttribute('role','group');
-  root.setAttribute('aria-label', corpus[view] + ' map');
+  if(atlas)root.classList.add('tc-atlas');
+  root.setAttribute('aria-label', (atlas?chosen?.name||'North America regions':reserve?.properties.name || (frame ? points[0]?.name : corpus[view])) + ' map');
   const stage = node(root,'div','stage');
   stage.tabIndex = 0;
   stage.setAttribute('role','group');
   stage.setAttribute('aria-label','Map canvas. Use arrow keys to pan, + and − to zoom, or 0 to reset. The Layers menu lists places.');
+  if(atlas)stage.setAttribute('aria-label','Choose a region on the map or with the region selector above. Use the arrow keys to pan, + and − to zoom and 0 to reset the view.');
   const s = svg(stage, 'svg', { 'aria-hidden':true, class:'tc-graphic', width:'100%',height:'100%' });
   const defs = svg(s,'defs',{});
   const hatch = svg(defs,'pattern',{id:'hatch'+key, width:7,height:7,patternUnits:'userSpaceOnUse',patternTransform:'rotate(33)'});
   svg(hatch,'rect',{width:7,height:7,fill:'#db982e','fill-opacity':.32});
   svg(hatch,'path',{d:'M0 0V7',stroke:'#9a571d','stroke-width':1.6,'stroke-opacity':.59});
   const masks = [0,1].map(i=>svg(svg(defs,'clipPath',{id:'side'+key+'-'+i}),'rect',{}));
-  const background = svg(s,'image',{href:base+(regional?'terrain':'continent')+'.webp',preserveAspectRatio:'none'});
+  const background = atlas?null:svg(s,'image',{class:'tc-relief',href:base+(frame?.file || (regional?'terrain':'continent')+'.webp'),preserveAspectRatio:'none'});
+  let plane,lakes,streamsLayer,hover,bermuda,islandDot,components;
+  const outlinesHere=options.reservations||[];
+  if(atlas){
+    plane=svg(s,'g',{class:'tc-plane'});
+    hover=node(root,'div','hover');
+    hover.hidden=true;
+    hover.setAttribute('aria-hidden','true');
+    const land=svg(plane,'g',{'fill-rule':'evenodd'});
+    for(const region of atlas.regions){
+      const attrs={'data-region':region.id,class:'tc-region'+(region===chosen?' is-current':'')};
+      const outline=svg(land,'path',{...attrs,d:region.d,'fill-rule':'evenodd'});
+      outline.addEventListener('pointerenter',event=>{
+        if(event.pointerType==='touch'||event.buttons)return;
+        hover.textContent=region.name;hover.hidden=false;
+      });
+      outline.addEventListener('pointerleave',()=>{hover.hidden=true});
+    }
+    if(chosen)land.append(land.querySelector('.is-current'));
+    streamsLayer=svg(plane,'g',{class:'tc-atlas-rivers'});
+    for(const river of atlas.rivers)svg(streamsLayer,'path',{d:river.d,'data-rank':river.rank});
+    lakes=svg(plane,'g',{class:'tc-lakes'});
+    for(const lake of atlas.lakes)svg(lakes,'path',{class:'tc-lake',d:lake.d,'fill-rule':'evenodd','data-lake-name':lake.name||'Lake'});
+    if(outlinesHere.length){
+      components=svg(plane,'g',{class:'tc-components'});
+      const ids=new Set(outlinesHere);
+      layer('reservations').then(features=>{
+        if(!root.isConnected)return;
+        const overlays=features.filter(f=>ids.has(f.id)).map(atlas.reservationShape);
+        if(overlays.length!==ids.size)throw Error('Incomplete reservation set');
+        for(const f of overlays){
+          const path=svg(components,'path',{d:f.d,'data-reservation':f.id,'fill-rule':'evenodd'});
+          path.addEventListener('pointerenter',event=>{
+            if(event.pointerType==='touch'||event.buttons)return;
+            hover.textContent=f.name+' · 2024';hover.hidden=false;
+          });
+          path.addEventListener('pointerleave',()=>{hover.hidden=true});
+        }
+      }).catch(()=>failure('reservation outlines'));
+    }
+    const island=atlas.regions.find(r=>r.id==='BM');
+    if(island){
+      const [cx,cy]=island.center;
+      bermuda=svg(plane,'circle',{cx,cy,'data-region':'BM',class:'tc-island-target'});
+      islandDot=svg(plane,'circle',{cx,cy,r:1.2,class:'tc-island-dot'});
+    }
+  }
   const drawing = svg(s,'g',{});
   const layers = detail(root,'layers','Layers');
   const taps = node(root,'div','zoom');
+  if(options.switchView){
+    const text=frame?'North America':'Local map';
+    button(root,text,text,options.switchView,'view');
+  }
   compass(root);
   const legend = node(root,'div','legend');
   const scaleBar = node(root,'div','scale');
@@ -142,11 +204,11 @@ function makeFrame(container, options, state) {
     errors.add(name);
     status.textContent = 'Unavailable: '+[...errors].join(', ')+'. See Map notes.';
   }
-  background.addEventListener('error',()=>failure('shaded relief'));
+  background?.addEventListener('error',()=>failure('shaded relief'));
   const datasets = {};
-  const defaults = { terrain:true, rivers:true, outlines:true, modern:false, context:true, census:false, markers:true, routes:true, labels:true };
+  const defaults = { terrain:true, rivers:true, outlines:true, modern:false, context:true, census:false, markers:true, routes:true, labels:true, towns:true, reservation:true, reference:true };
   let width = 0, height = 0, cx, cy, sx, sy, mapX, mapY;
-  let baseZoom=1, actualZoom=1;
+  let baseZoom=1, actualZoom=1, limit=12;
   let paintRequest = 0, divider, range, choices;
   const renderSoon = () => {
     if (!paintRequest) paintRequest = requestAnimationFrame(redraw);
@@ -161,15 +223,18 @@ function makeFrame(container, options, state) {
   }
   // Publish the current frame's asset list before the asynchronous requests
   // finish. A new service worker can take control midway through a draw.
-  const resources=[background.getAttribute('href')];
+  const resources=atlas?[base+'modern.geojson',base+'lakes.geojson',base+'overview-rivers.geojson','/timeline/region-index.json','/timeline/reservation-names.json']:[background.getAttribute('href')];
   if(regional)resources.push(base+'rivers.geojson');
   if(boundaries)resources.push(base+'nez-perce.geojson',base+'nez-perce-2024.geojson');
-  if(show('modern')||areas.length)resources.push(base+'modern.geojson');
+  if(!frame&&(show('modern')||areas.length))resources.push(base+'modern.geojson');
+  if(frame||options.switchView)resources.push(base+'detail.json',base+'towns.json',base+'water.geojson',base+'place-areas.geojson');
+  if(wide){resources.push(base+'overview-rivers.geojson',base+'centers.geojson');get('overview-rivers');get('centers');}
+  if(reserve||components)resources.push(base+'reservations.geojson');
   root.dataset.mapResources=resources.join(' ');
   if (regional) get('rivers');
   if (boundaries) {get('nez-perce');get('nez-perce-2024');}
-  if (show('modern')||areas.length) get('modern');
-  function show(name) { return state.layers[name] ?? defaults[name]; }
+  if (!frame&&!atlas&&(show('modern')||areas.length)) get('modern');
+  function show(name) { return state.layers[name] ?? defaults[name] ?? true; }
   function toggle(name,label) {
     const row = node(layers,'label','check');
     const c = node(row,'input');
@@ -182,15 +247,24 @@ function makeFrame(container, options, state) {
     });
     row.append(document.createTextNode(label));
   }
-  toggle('terrain','Shaded relief');
+  if(atlas){
+    toggle('lakes','Lakes');
+    if(components)toggle('components','2024 reservation outlines');
+    toggle('rivers','Major rivers when zoomed in');
+  }else toggle('terrain',frame?.coast?'Coastlines':'Shaded relief');
+  if(reserve)toggle('reservation','2024 reservation outline');
+  if(reference)toggle('reference',statistical?'2024 Quapaw statistical area':'2024 reservation outline');
+  if(nearby.length||reserve||wide)toggle('towns',wide?'Modern cities when zoomed in':'Nearby towns');
+  if(reserve&&!nearby.some(p=>inside(p,extent)))node(layers,'p','','Nearby towns are outside this frame. See Map notes for their names.');
+  if(water.length||wide)toggle('rivers','Waterways at regional scale');
   if (regional) toggle('rivers','Modern rivers');
   if (boundaries && !compare) toggle('outlines','Treaty outlines');
   if (drawnRoutes.length) toggle('routes','Journey connections');
   if(areas.length)toggle('context','Highlight modern reference areas');
   if(boundaries)toggle('census','2024 Census reservation outline');
-  toggle('modern','Present-day borders');
-  toggle('markers','Place markers');
-  toggle('labels','Labels');
+  if(!frame&&!atlas)toggle('modern','Present-day borders');
+  if(!reserve&&(!atlas||points.length))toggle('markers','Place markers');
+  if(!atlas||points.length)toggle('labels','Labels');
   if (points.length) {
     const row = node(layers,'label','choose','Choose a mapped place');
     const select = node(row,'select');
@@ -206,7 +280,11 @@ function makeFrame(container, options, state) {
     openPlace.disabled=true;
     select.addEventListener('change',()=>{openPlace.disabled=!indexed.has(select.value)});
   }
-  node(layers,'p','','Zoom by wheel, pinch or buttons. Drag to pan. On a marker use the arrow keys to move between visible places.');
+  node(layers,'p','','Zoom by wheel, pinch or buttons. Drag or use these controls to pan.'+(points.length?' Use arrow keys on a marker to visit other visible places.':''));
+  const directions=node(layers,'div','pan');
+  for(const [dir,symbol,x,y] of [['west','←',1,0],['north','↑',0,1],['south','↓',0,-1],['east','→',-1,0]]){
+    button(directions,'Pan '+dir,symbol,()=>pan(x*width*.2,y*height*.2));
+  }
   node(note,'strong','','Map sources');
   if (boundaries) {
     node(note,'p','','Approximate treaty reservations by year of signing. Proclamations followed in 1859 and 1867. Some bands rejected the 1863 treaty. These outlines cannot determine title, jurisdiction or the full extent of Nimiipuu lands and rights.');
@@ -216,17 +294,55 @@ function makeFrame(container, options, state) {
     node(note,'p','','The optional dashed line follows the U.S. Census Bureau’s 2024 reservation component. It stays fixed across the divider and is independent of the treaty maps.');
     link(note,'2024 Census reference, methods and data','/timeline/reservations/2445r/');
   }
-  if (regional) {
+  if(atlas){
+    node(note,'p','','Modern borders help you find records. They do not define Indigenous homelands or treaty boundaries. The regional list includes agreements and later events linked through their geographic context.');
+    node(note,'p','','Atlas regional outlines, lakes and selected rivers. Made with Natural Earth. These generalized references cannot establish a historical location or river channel.');
+    link(note,'Regions and local maps in text','/timeline/regions/');
+    link(note,'Regional outlines',base+'modern.geojson');
+    link(note,'Lakes',base+'lakes.geojson');
+    link(note,'Rivers',base+'overview-rivers.geojson');
+    if(components){
+      node(note,'p','','Select a teal outline to open its detailed map, or use the reservation list in the reading panel. Small or multipart outlines are easier to see at higher zoom. Separate off-reservation trust lands are excluded.');
+      link(note,'2024 Census reservation components',base+'reservations.geojson');
+    }
+  }else if (regional) {
     node(note,'p','','Modern relief and selected rivers. Historical channels may differ. Map services and data available from U.S. Geological Survey, National Geospatial Program.');
     link(note,'Elevation and methods',base+'terrain.json');
     link(note,'River coordinates',base+'rivers.geojson');
+  } else if(frame){
+    if(reserve){
+      node(note,'p','',reserve.properties.name+' · Generalized 2024 Census reservation component. This outline cannot determine land ownership, historical boundaries or jurisdiction.');
+      link(note,'Census outlines and methods',base+'reservations.geojson');
+    }else node(note,'p','','The marker is a general reference. Zooming does not locate a historical event more precisely.');
+    if(reference){
+      node(note,'p','',reference.properties.name+' · '+(statistical?'The dashed outline is the 2024 Census statistical area. It cannot establish the boundaries of the historical reservation.':'2024 Census reference for modern orientation only. Historical boundaries can differ.'));
+      link(note,'2024 Census map data',base+'place-areas.geojson');
+      if(statistical)link(note,'Quapaw Nation transportation plan · map 1-4 (PDF)','https://www.quapawnation.com/DocumentCenter/View/9847/Long-Range-Transportation-Plan#page=22');
+      else link(note,'Full reservation map','/timeline/reservations/'+reference.id.toLowerCase()+'/');
+    }
+    node(note,'p','',frame.coast?'Modern coastlines generalized by Natural Earth.':'Modern shaded relief. Map services and data available from U.S. Geological Survey, National Geospatial Program. Blank areas may lack elevation coverage.');
+    link(note,'Local map sources and frames',base+'detail.json');
+    if(nearby.length){
+      node(note,'p','','Selected modern Census places for orientation. Some lie beyond the map edge. '+nearby.map(t=>t[2]+', '+t[3]).join(' · '));
+      link(note,'Census place references',base+'towns.json');
+    }
+    if(water.length){
+      node(note,'p','','Selected USGS waterways are generalized. They disappear at close zoom. '+[...new Set(water.map(f=>f.properties.name))].join(' · '));
+      link(note,'Waterways and methods',base+'water.geojson');
+    }
   } else {
     node(note,'p','','Generalized physical geography, cropped near the Arctic and the Aleutians. Made with Natural Earth.');
     link(note,'Relief and coastlines',base+'continent.json');
+    if(wide){
+      node(note,'p','','Zoom for selected modern cities and rivers. These are broad references only. Positions and river courses can differ by kilometres.');
+      link(note,'City names and coordinates',base+'centers.geojson');
+      link(note,'Regional map labels in text','/timeline/data/');
+      link(note,'Rivers and methods',base+'overview-rivers.geojson');
+    }
   }
   if(areas.length)node(note,'p','','Modern orientation only · '+areas.map(a=>a.name).join(', ')+'. Highlighting is approximate and can extend well beyond the place named in the record.');
-  node(note,'p','','Optional borders show present-day references from Natural Earth. Distances are approximate near the center of the map.');
-  link(note,'Present-day borders',base+'modern.geojson');
+  if(!atlas)node(note,'p','',(frame?'':'Optional borders show present-day references from Natural Earth. ')+'Distances are approximate near the center of the map.');
+  if(!frame&&!atlas)link(note,'Present-day borders',base+'modern.geojson');
   if (drawnRoutes.length) {
     node(note,'p','','Dashed lines join documented stops in sequence. They do not trace exact paths.');
     for (const r of drawnRoutes) {
@@ -274,7 +390,7 @@ function makeFrame(container, options, state) {
   }
   // Only the stops belonging to displayed journeys determine the routes frame.
   const stops = drawnRoutes.flatMap(r=>r.places.map(id=>indexed.get(id)?.xy).filter(Boolean));
-  const fit = view==='routes' && stops.length ? bboxOf(stops) : extent;
+  const fit = chosen?chosen.bounds:reserve ? bboxOf(outlinePaths(reserve.geometry).flat()) : view==='routes' && stops.length ? bboxOf(stops) : extent;
   if(state.areas!==areas.map(a=>a.id).join(',')){
     Object.assign(state,{areas:areas.map(a=>a.id).join(','),zoom:1,cx:null,cy:null});
   }
@@ -377,6 +493,13 @@ function makeFrame(container, options, state) {
   }
   function drawKey(mode) {
     legend.replaceChildren();
+    if(atlas){
+      if(chosen)entry('chosen',chosen.name);
+      else node(legend,'strong','','Choose a region');
+      if(components&&show('components'))entry('reserve','2024 reservations');
+      node(legend,'small','','Modern borders');
+      return;
+    }
     legend.classList.toggle('tc-journeys',Boolean(drawnRoutes.length && show('routes')));
     if (boundaries && (compare || show('outlines'))) {
       if (mode!=='1863') entry('old',mode==='both'?'1855 land excluded in 1863':'1855 reservation');
@@ -398,11 +521,20 @@ function makeFrame(container, options, state) {
       entry('context',areas.length===1?areas[0].name:'Modern reference areas');
       node(legend,'small','','Modern geography only');
     }
+    if(reference&&show('reference')){
+      entry(statistical?'statistical':'reserve',statistical?'Statistical area':'Reservation');
+      node(legend,'small','','2024 Census');
+      if(show('markers'))entry('selected','Place reference');
+    }
     if (show('markers') && points.length && !legend.childNodes.length) {
       entry('point',points.length===1?'1 mapped place':points.length+' mapped places');
       if (points.some(p=>p.active)) entry('selected','Selected place');
     }
-    if (show('modern')) entry('modern',drawnRoutes.length?'Today’s borders':'Present-day borders');
+    if (reserve && show('reservation')) {
+      entry('reserve','2024 reservation');
+      node(legend,'small','','Census · Generalized');
+    }
+    if(!frame && show('modern')) entry('modern',drawnRoutes.length?'Today’s borders':'Present-day borders');
     legend.hidden=!legend.childNodes.length;
   }
   const type = document.createElement('canvas').getContext('2d');
@@ -414,7 +546,7 @@ function makeFrame(container, options, state) {
     const compact=width<520;
     // One fixed equirectangular grid per basemap. Fit the complete image on
     // any screen without stretching it, including after device rotation.
-    const ratio=Math.cos((south+north)*Math.PI/360);
+    const ratio=atlas?1:Math.cos((south+north)*Math.PI/360);
     const y0=Math.min(width/((east-west)*ratio),height/(north-south));
     const x0=y0*ratio;
     const coverage=(datasets.modern||[]).filter(f=>areaIds.has(f.id));
@@ -423,7 +555,11 @@ function makeFrame(container, options, state) {
     const autoFit=(view==='routes'&&stops.length)||positions.length;
     baseZoom=autoFit?Math.max(1,Math.min(9,(compact ? .66 : .79)*width/(x0*Math.max(focus[2]-focus[0],1)),
       .64*height/(y0*Math.max(focus[3]-focus[1],1)))):1;
-    const zoom=actualZoom=clamp(baseZoom*state.zoom,1,12);
+    if(reserve)baseZoom=Math.max(1,Math.min((compact ? .64 : .68)*width/(x0*(fit[2]-fit[0])),.59*height/(y0*(fit[3]-fit[1]))));
+    else if(frame)baseZoom=frame.coast?1:statistical?2.5:1.48;
+    if(chosen)baseZoom=Math.max(1,Math.min(94,.61*width/(x0*Math.max(.1,fit[2]-fit[0])),.63*height/(y0*Math.max(.1,fit[3]-fit[1]))));
+    limit=atlas?Math.max(54,baseZoom*2):frame?Math.max(12,baseZoom*6):areas.length?36:12;
+    const zoom=actualZoom=clamp(baseZoom*state.zoom,1,limit);
     sx=x0*zoom;
     sy=y0*zoom;
     const xPad=Math.min((east-west)/2,width/(2*sx));
@@ -440,9 +576,20 @@ function makeFrame(container, options, state) {
     reveal=false;
     mapX=width/2-(cx-west)*sx;
     mapY=height/2-(north-cy)*sy;
-    for (const [k,v] of Object.entries({x:mapX,y:mapY,width:sx*(east-west),height:sy*(north-south),
+    if(atlas){
+      plane.setAttribute('transform','translate('+mapX+','+mapY+') scale('+sx+')');
+      lakes.style.display=show('lakes')?'':'none';
+      streamsLayer.style.display=show('rivers')&&zoom>1.55&&sx<12?'':'none';
+      streamsLayer.classList.toggle('tc-more',zoom>4);
+      if(components)components.style.display=show('components')?'':'none';
+      if(bermuda){
+        bermuda.setAttribute('r',16/sx);
+        islandDot.style.display=sx>3?'none':'';
+        bermuda.style.pointerEvents=sx>3?'none':'auto';
+      }
+    }else for (const [k,v] of Object.entries({x:mapX,y:mapY,width:sx*(east-west),height:sy*(north-south),
       visibility:show('terrain')?'visible':'hidden'})) background.setAttribute(k,v);
-    zoomIn.disabled=zoom>=12;
+    zoomIn.disabled=zoom>=limit-.0001;
     zoomOut.disabled=zoom<=1.0001;
     // With letterboxing, clip all overlays to the raster's extent.
     drawing.setAttribute('clip-path','inset('+Math.max(0,mapY)+'px '+Math.max(0,width-mapX-sx*(east-west))+'px '+Math.max(0,height-mapY-sy*(north-south))+'px '+Math.max(0,mapX)+'px) view-box');
@@ -467,23 +614,43 @@ function makeFrame(container, options, state) {
     const unit=Math.pow(10,Math.floor(Math.log10(ideal)));
     const scale=unit*(ideal/unit>=5?5:ideal/unit>=2?2:1);
     scaleBar.style.width=scale/kmPerPixel+'px';
-    scaleBar.textContent=scale.toLocaleString('en-US')+' km';
+    if(atlas){
+      scaleBar.className='tc-scale tc-factor';
+      scaleBar.style.width='auto';
+      scaleBar.textContent=zoom.toFixed(zoom<10?1:0)+'×';
+    }else scaleBar.textContent=scale<1?Math.round(scale*1000)+' m':scale.toLocaleString('en-US')+' km';
     const blocked=[];
     const rootRect=root.getBoundingClientRect();
-    for (const el of root.querySelectorAll('.tc-zoom,.tc-layers summary,.tc-credits summary,.tc-compare,.tc-legend,.tc-scale,.tc-compass,.tc-range')) {
+    for (const el of root.querySelectorAll('.tc-zoom,.tc-layers summary,.tc-credits summary,.tc-compare,.tc-view,.tc-legend,.tc-scale,.tc-compass,.tc-range')) {
       if (el.hidden) continue;
       const r=el.getBoundingClientRect();
-      blocked.push([r.left-rootRect.left-5,r.top-rootRect.top-5,r.right-rootRect.left+5,r.bottom-rootRect.top+5]);
+      blocked.push([r.left-rootRect.left-5,r.top-rootRect.top-(el===scaleBar?20:5),r.right-rootRect.left+5,r.bottom-rootRect.top+5]);
     }
     if (dual) blocked.push([split-21,height*.62-20,split+21,height*.62+20]);
     if(show('context'))for(const f of coverage){
       svg(drawing,'path',{d:geoPath(f.geometry),class:'tc-area-context','data-region':f.id,'fill-rule':'evenodd'});
     }
-    if (show('modern')) {
+    if (!frame && !atlas && show('modern')) {
       for (const f of datasets.modern||[]) {
         if (regional && !['Oregon','Washington','Idaho','Montana'].includes(f.properties.name)) continue;
         svg(drawing,'path',{d:geoPath(f.geometry),class:'tc-border'});
       }
+    }
+    const inView=f=>{
+      const box=streamBounds.get(f)||bboxOf(f.geometry.coordinates);
+      streamBounds.set(f,box);
+      const [a,b]=project([box[0],box[3]]),[c,d]=project([box[2],box[1]]);
+      return a<=width&&b<=height&&c>=0&&d>=0;
+    };
+    const streams=!show('rivers')?[]:wide?
+      (datasets['overview-rivers']||[]).filter(f=>kmPerPixel>=1.4&&kmPerPixel<10&&f.properties.scalerank<=(kmPerPixel>5?4:6)&&inView(f)):
+      kmPerPixel>=.18&&kmPerPixel<8?water.filter(inView):[];
+    for(const f of streams)svg(drawing,'path',{d:geoPath(f.geometry),class:'tc-stream tc-local-water'});
+    if((reserve&&show('reservation'))||(reference&&show('reference'))){
+      const polygon=reserve||reference;
+      const d=geoPath(polygon.geometry);
+      svg(drawing,'path',{d,class:'tc-census-halo'});
+      svg(drawing,'path',{d,class:statistical?'tc-statistical-area':'tc-reserve-boundary','data-geoid':polygon.id,'fill-rule':'evenodd'});
     }
     if (regional && show('rivers')) {
       const major=['Snake River','Clearwater River','Salmon River','Grande Ronde River','Wallowa River'];
@@ -518,11 +685,13 @@ function makeFrame(container, options, state) {
       }
     }
     const visible=[];
+    const controls=blocked.slice();
 
     for (const p of points) {
       const [x,y]=project(p.xy);
       const pin=placeButton(p);
-      pin.hidden=!show('markers')||x<0||y<0||x>width||y>height;
+      pin.hidden=!show('markers')||x<0||y<0||x>width||y>height||
+        ((frame||atlas)&&!p.active&&overlap([x-17,y-17,x+17,y+17],controls));
       if (pin.hidden) continue;
       pin.style.left=x+'px';
       pin.style.top=y+'px';
@@ -533,16 +702,20 @@ function makeFrame(container, options, state) {
     const current=placed.find(pt=>markerButtons.get(pt.p.id)===document.activeElement)||placed[0];
     for (const {p} of placed) markerButtons.get(p.id).tabIndex=p===current?.p?0:-1;
     if (!show('labels')) return;
+    // Match user text spacing in the collision tests and label backplates.
+    const spacing=typeof getComputedStyle==='function'?getComputedStyle(s):null;
+    const letter=parseFloat(spacing?.letterSpacing)||0,word=parseFloat(spacing?.wordSpacing)||0;
     function textLabel(text,x,y,style='place',offset=false,emphasis=false) {
       const named=style==='place', themed=style==='year';
       const font=themed?15:(compact?11:12);
       type.font=(named?'600 ':'')+font+'px '+(named?'Arial':'Georgia');
-      const w=Math.ceil(type.measureText(text).width)+(emphasis?18:10)+(style==='state'?12:0);
+      const w=Math.ceil(type.measureText(text).width+letter*text.length+word*(text.split(' ').length-1))+(emphasis?18:10)+(style==='state'?12:0);
       const h=emphasis?24:18;
       const choices=offset?[
         [x-w-11,y],[x+11,y],[x-w/2,y-21],[x-w/2,y+21],
         [x+9,y-18],[x-w-9,y-18],[x+9,y+18],[x-w-9,y+18]
       ]:[[x-w/2,y]];
+      if(statistical&&emphasis&&offset)choices.unshift([x-w/2,y+25]);
       for (const [a,b] of choices) {
         if (a<Math.max(2,mapX)||b-h/2<Math.max(2,mapY)||a+w>Math.min(width-2,mapX+sx*(east-west))||b+h/2>Math.min(height-2,mapY+sy*(north-south))) continue;
         const box=[a,b-h/2,a+w,b+h/2];
@@ -579,6 +752,30 @@ function makeFrame(container, options, state) {
       }
     }
     for (const {p,x,y} of visible.filter(v=>!v.p.active)) textLabel(compact||visible.length>8?shortName(p.name):p.name,x,y,'place',true);
+    const labeled=new Set();
+    for(const f of streams){
+      const name=f.properties.name;
+      if(labeled.has(name)||labeled.size>=(compact?2:5))continue;
+      const vertices=f.geometry.coordinates.map(project).filter(([x,y])=>x>0&&x<width&&y>0&&y<height);
+      if(vertices.length<2)continue;
+      const [a,b,c,d]=bboxOf(vertices);
+      if(Math.hypot(c-a,d-b)<60)continue;
+      for(const t of [.5,.3,.7,.12,.88]){
+        if(textLabel(name,...vertices[Math.floor(vertices.length*t)],'water')){labeled.add(name);break;}
+      }
+    }
+    const towns=wide&&kmPerPixel<10?(datasets.centers||[]).map(f=>[...f.geometry.coordinates,f.properties.name]):nearby;
+    let townCount=0;
+    if(show('towns'))for(const town of towns){
+      if(townCount>=(compact?11:22))break;
+      if(!inside(town,extent))continue;
+      const [x,y]=project(town),dot=[x-5,y-5,x+5,y+5];
+      if(x<5||x>width-5||y<5||y>height-5||overlap(dot,blocked))continue;
+      if(!textLabel(town[2],x,y,'town',true))continue;
+      svg(drawing,'circle',{cx:x,cy:y,r:3.4,class:'tc-town-dot'});
+      townCount++;
+      blocked.push(dot);
+    }
     if (regional) {
       if (show('rivers')) {
         for (const [name,lon,lat] of [['Snake River',-117.94,46.54],['Salmon River',-115.19,45.56],
@@ -607,7 +804,7 @@ function makeFrame(container, options, state) {
   }
   function magnify(factor, x=width/2, y=height/2, lastX=x, lastY=y) {
     const current=actualZoom;
-    const next=clamp(current*factor,1,12);
+    const next=clamp(current*factor,1,limit);
     const change=next/current;
     state.zoom=next/baseZoom;
     state.cx=cx+((lastX-width/2)-(x-width/2)/change)/sx;
@@ -641,6 +838,11 @@ function makeFrame(container, options, state) {
       }
     }
   });
+  root.addEventListener('focusin',e=>{
+    for(const panel of root.querySelectorAll('details[open]')){
+      if(!panel.contains(e.target))panel.open=false;
+    }
+  });
   root.addEventListener('pointerdown',e=>{
     if (picker&&!picker.contains(e.target)) closePicker();
     for (const panel of root.querySelectorAll('details[open]')) {
@@ -665,14 +867,24 @@ function makeFrame(container, options, state) {
     if (!b) return [...a,0];
     return [(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(a[0]-b[0],a[1]-b[1])];
   }
+  let press;
   stage.addEventListener('pointerdown',e=>{
     if (e.button!==0) return;
+    if(atlas){
+      hover.hidden=true;
+      const {region:id,reservation}=e.target.dataset;
+      press=(id||reservation)&&!touches.size?{id,reservation,x:e.clientX,y:e.clientY}:null;
+    }
     stage.setPointerCapture(e.pointerId);
     touches.set(e.pointerId,relative(e));
     stage.classList.add('tc-dragging');
   });
   stage.addEventListener('pointermove',e=>{
     if (!touches.has(e.pointerId)) return;
+    if(press){
+      if(Math.hypot(e.clientX-press.x,e.clientY-press.y)<6)return;
+      press=null;
+    }
     if (paintRequest) {
       cancelAnimationFrame(paintRequest);
       redraw();
@@ -684,8 +896,15 @@ function makeFrame(container, options, state) {
     else pan(x-prevX,y-prevY);
   });
   function end(e) {
+    if(!touches.has(e.pointerId))return;
     touches.delete(e.pointerId);
     if (!touches.size) stage.classList.remove('tc-dragging');
+    const target=press;
+    press=null;
+    if(e.type==='pointerup'&&target&&Math.hypot(e.clientX-target.x,e.clientY-target.y)<6){
+      if(target.reservation)options.onReservation(target.reservation);
+      else options.onRegion(target.id);
+    }
   }
   for (const event of ['pointercancel','pointerup','lostpointercapture']) stage.addEventListener(event,end);
   function update() {
@@ -705,7 +924,7 @@ function makeFrame(container, options, state) {
 /** Update an existing Timeline map without losing the reader’s local pan or layer choices. */
 export function drawMap(container, options) {
   const state=viewers.get(container)||{layers:{}};
-  const view=options.view||'continent';
+  const view=options.atlas?'atlas-'+(options.area||'all'):options.frame?.file||options.view||'continent';
   const pin=document.activeElement?.dataset.place;
   const restore=pin&&container.contains(document.activeElement);
   state.dispose?.();

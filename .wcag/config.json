@@ -4,6 +4,20 @@
   "atlasPackage": true,
   "probes": [
     {
+      "file": "timeline/index.html",
+      "selector": ".tc-atlas .tc-layers summary",
+      "key": "Enter",
+      "expect": ".tc-atlas .tc-layers .tc-sheet",
+      "name": "Atlas region layers"
+    },
+    {
+      "file": "timeline/reservations/2445r/index.html",
+      "selector": "#tl-reservation-map .tc-layers summary",
+      "key": "Enter",
+      "expect": "#tl-reservation-map .tc-layers .tc-sheet",
+      "name": "Reservation layers"
+    },
+    {
       "file": "timeline/treaties/nez-perce-1863/index.html",
       "selector": "button[data-mode=compare]",
       "key": "Enter",
@@ -53,7 +67,12 @@
     "timeline/treaties/index.html",
     "timeline/routes/index.html",
     "timeline/reservations/index.html",
+    "timeline/regions/index.html",
     "timeline/reservations/2445r/index.html",
+    "timeline/reservations/1955r/index.html",
+    "timeline/reservations/3100r/index.html",
+    "timeline/reservations/2175r/index.html",
+    "timeline/places/quapaw/index.html",
     "timeline/reservations/2430r/index.html",
     "timeline/places/region-california/index.html",
     "timeline/treaties/adh-3-shebandowan/index.html",

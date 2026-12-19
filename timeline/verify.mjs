@@ -86,6 +86,50 @@ export function verifyTimeline({files,db,guideLinks},pages){
     if(pages)assert(existsSync(join(pages,i.asset)),i.asset);
   }
   const outlines=JSON.parse(files.get('timeline/geo/reservations.geojson')).features;
+  const regions=JSON.parse(files.get('timeline/region-index.json'));
+  const regionalText=files.get('timeline/regions/index.html');
+  assert.deepEqual(new Set(Object.keys(regions)),modern);
+  assert.equal(JSON.parse(files.get('timeline/geo/lakes.geojson')).features.length,194);
+  const regionNames=JSON.parse(files.get('timeline/reservation-names.json'));
+  const linked=new Set();
+  for(const [id,row] of Object.entries(regions)){
+    assert(regionalText.includes('id="'+id+'"')&&regionalText.includes('href="/timeline/?area='+id+'"'),id);
+    const placesInRegion=new Set(row.places);
+    known(places,row.places);
+    assert.deepEqual(row.events,events.filter(e=>locations(e).some(key=>placesInRegion.has(key))).map(e=>e.id),id);
+    for(const key of row.reservations){
+      const f=outlines.find(f=>f.id===key);
+      assert(f&&f.properties.states.includes(row.name)&&regionNames[key]===f.properties.name,key);
+      linked.add(key);
+    }
+  }
+  assert.equal(linked.size,outlines.length);
+  const {frames}=JSON.parse(files.get('timeline/geo/detail.json'));
+  const {towns}=JSON.parse(files.get('timeline/geo/towns.json'));
+  const water=JSON.parse(files.get('timeline/geo/water.geojson')).features;
+  const pointIds=Object.keys(places).filter(id=>Number.isFinite(places[id].lon));
+  assert.deepEqual(Object.keys(frames).sort(),[...pointIds,...outlines.map(f=>f.id)].sort());
+  for(const [id,frame] of Object.entries(frames)){
+    assert.equal(frame.file,'relief/'+id+'.webp');
+    const raw=files.get('timeline/geo/'+frame.file);
+    assert(raw&&raw.subarray(8,12).toString()==='WEBP'&&frame.width>0&&frame.height>0,id);
+    const [w,s,e,n]=frame.bbox;
+    assert(frame.bbox.every(Number.isFinite)&&w<e&&s<n,id);
+    assert(frame.towns.every(i=>towns[i])&&frame.water.every(i=>water[i]),id);
+    if(places[id]){
+      const {lat,lon}=places[id];
+      assert(w<lon&&lon<e&&s<lat&&lat<n,id);
+      assert(files.get('timeline/places/'+id+'/index.html').includes('class="tl-near"'),id);
+    }
+  }
+  for(const f of JSON.parse(files.get('timeline/geo/place-areas.geojson')).features){
+    assert(pointIds.includes(f.properties.place));
+    if(f.properties.type==='statistical'){
+      assert.equal(f.id,'5810R');
+      assert.equal(f.properties.place,'quapaw');
+      assert(!outlines.some(o=>o.id===f.id));
+    }else assert.deepEqual(f.geometry,outlines.find(o=>o.id===f.id).geometry);
+  }
   // A shared archive file or neighboring council date does not imply a shared location.
   for(const [id,venue,source] of [
     ['us-treaty-with-the-creeks-1838-0524','region-fort-gibson-west-of-arkansas-includes-supplemental-article-of-june-13-1854','187789325'],
@@ -118,10 +162,13 @@ export function verifyTimeline({files,db,guideLinks},pages){
     const doc=files.get(url.slice(1)+'index.html');
     assert(/^\d{4}R$/.test(id)&&directory.includes('href="'+url+'"')&&p.states.length,id);
     assert(doc.includes('GEOID '+id)&&doc.includes('aria-labelledby="outline-title outline-description"'),id);
+    assert(doc.includes('id="tl-reservation-map"')&&doc.includes('data-geoid="'+id+'"')&&doc.includes('/timeline/reserve-map.js'),id);
     const rings=g.type==='Polygon'?g.coordinates:g.coordinates.flat();
     const outline=doc.match(/<path d="(M[^"]+)" fill="#267266"/)?.[1];
     assert(outline&&outline.split('Z').length-1===rings.length,id);
     const coords=rings.flat(),xs=coords.map(p=>p[0]),ys=coords.map(p=>p[1]);
+    const [left,bottom,right,top]=frames[id].bbox;
+    assert(coords.every(([x,y])=>x>=left&&x<=right&&y>=bottom&&y<=top),id);
     const w=Math.min(...xs),e=Math.max(...xs),s=Math.min(...ys),n=Math.max(...ys);
     const cos=Math.cos((s+n)*Math.PI/360),k=Math.min(732/((e-w)*cos),412/(n-s));
     const positions=outline.match(/[\d.]+,[\d.]+/g);

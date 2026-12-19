@@ -36,3 +36,21 @@ The optional 2024 layer for the Nez Perce comparison is extracted from that sing
 Run node timeline/check-alignment.mjs for projection checks without a browser. The package verifier repeats these checks on the generated files, including the relief frames, selected regional outlines, routes, river labels, divider positions and every reservation page. Compare with physical sources independently. Cartographic alignment tests cannot establish legal or historical accuracy.
 
 The decorative headings use documented images from the Atlas visual catalogues. Keep their credit anchors and rights links in sync with every new scene. Separate the decorative crops from event images. Use existing guide placements, credited captions and contextual alternatives for the latter.
+
+## Local maps and zoom
+
+The local viewer uses the same projection, keyboard shortcuts, pan, wheel and two-pointer gesture handling as the treaty comparison. Keep the HTML outline, locator, map references and event lists available independently of the viewer. The main Atlas map is separate.
+
+Each key in geo/detail.json is either a Census reservation component GEOID or a documented place with public coordinates. Its bounding box describes the edges of a single geographic image. Geographic x and y must be mapped independently to those edges using the shared projection. Treat the index, relief images, towns.json and water.geojson as one version. Rebuild the zero-based town and reach references if either ordered list changes. Check each source GeoTIFF’s tie point and pixel spacing before rendering relief. Use a separate coastline layer when terrain is unavailable. Never interpolate missing historical boundaries. The Quapaw statistical reference in place-areas.geojson is distinct from a reservation component.
+
+Regional views use centers.geojson and overview-rivers.geojson for modern context. The local water layer disappears at close scales because the USGS source is generalized. The pan and zoom controls enlarge the available material without adding geographic precision.
+
+Run the normal release check. For an exhaustive browser review, point timeline/test-place-zoom.mjs and timeline/test-reservation-zoom.mjs at a local packaged Atlas server and append --all to each invocation. Set ATLAS_PLAYWRIGHT, ATLAS_AXE and ATLAS_BROWSER as in scripts/access-release.mjs. Keep generated reports outside the site.
+
+## Timeline region selection
+
+Use the homepage map sources in data/map-regions.geojson and data/map-lakes.geojson. The Albers projection in atlas-map.js follows map-build.mjs. Preserve multipart geometry, wrap in Alaska, fill rules and the enlarged Bermuda target. Print and no-script access run through /timeline/regions/ and the linked place and reservation pages. Keep the regional dropdown equivalent to clicking a shape. Separate dragging and pinching from selecting a region.
+
+region-index.mjs joins curated place references and 2024 Census state lists. The event IDs retain chronological order. Keep event.places and event.contextPlaces distinct. No event location may be inferred solely from a nation, a place name match in prose or a modern outline. Multiple area memberships can refer to the same event. The area parameter uses the public region ID and retains the region through pagination, history navigation and playback.
+
+Run timeline/test-region-explorer.mjs against the packaged loopback server. It exercises the SVG, touch gestures, keyboard controls, browser history, pagination, the no-script regional index and accessible names. Review desktop, mobile and forced-color output independently.

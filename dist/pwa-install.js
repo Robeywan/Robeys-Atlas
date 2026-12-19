@@ -143,12 +143,12 @@
     function rememberPage(registration) {
       // Imports and fetches on the first Timeline visit can precede worker control.
       // Include only resources actually requested, never a query or a search term.
-      const timeline=document.getElementById('tl-app')?performance.getEntriesByType('resource')
+      const timeline=document.querySelector('#tl-app,#tl-reservation-map')?performance.getEntriesByType('resource')
         .map(entry=>new URL(entry.name,location.href))
-        .filter(url=>url.origin===root.origin&&!url.search&&/^\/timeline\/[a-z0-9./-]+\.(js|json|geojson|webp)$/.test(url.pathname))
+        .filter(url=>url.origin===root.origin&&!url.search&&/^\/timeline\/[a-z0-9./-]+\.(js|json|geojson|webp)$/i.test(url.pathname))
         .map(url=>url.href):[];
       const dependencies = [
-        ...(document.querySelector('#tl-app [data-map-resources]')?.dataset.mapResources.split(' ')||[]),
+        ...(document.querySelector('#tl-app [data-map-resources],#tl-reservation-map [data-map-resources]')?.dataset.mapResources.split(' ')||[]),
         ...timeline,
         ...Array.from(document.querySelectorAll('link[rel~="stylesheet"][href]'), link => link.href),
         ...Array.from(document.querySelectorAll('script[src]'), script => script.src),

@@ -1,5 +1,6 @@
 import {readFileSync} from 'node:fs';
 import {esc,link,path} from './render.mjs';
+import {surroundings} from './local-context.mjs';
 const data=JSON.parse(readFileSync(new URL('geo/reservations.geojson',import.meta.url)));
 export const reservations=data.features;
 const base=path('reservations');
@@ -74,7 +75,8 @@ export function reservationPages(add,db){
   const nez=f.id==='2445R'?'<p>'+link('/timeline/treaties/nez-perce-1863/?mode=compare','Compare the 1855 and 1863 treaty outlines')+' · '+link(path('places','nez-perce-reservation'),'Reservation chronology')+'</p>'+note.replace(' and the '+link(reservePath('2445R'),'separate 2024 Census map'),''):'';
   const area=n=>n.toLocaleString('en-US')+' m²';
   add(reservePath(f.id),name+' · 2024 map','<p>'+link(base,'Browse all reservation maps')+' · '+esc(states.join(' · '))+'</p>'+
-    outline(f)+explanation+(connections?'<h2>Related histories</h2><p>'+connections+'</p>':'')+nez+
+    '<div id="tl-reservation-map" class="tl-map" data-geoid="'+f.id+'" hidden></div>'+
+    '<div class="tl-map-pair">'+outline(f)+'</div>'+explanation+surroundings(f.id)+(connections?'<h2>Related histories</h2><p>'+connections+'</p>':'')+nez+
     '<h2 id="tl-notes">Source and scale</h2><p>U.S. Census Bureau · '+category+' reservation category · GEOID '+f.id+'. Land '+area(land)+', water '+area(water)+'. The figures use the original 2024 TIGER/Line file. The outline is simplified for display.</p>'+
     '<p>'+link(data.sources[0],'TIGER/Line 2024')+' · '+link(data.source,'Original boundaries (ZIP)')+' · '+link(geo,'Atlas outlines and methods (GeoJSON)')+' · '+link(data.sources[category==='Federal'?3:4],'Census names and identifiers')+'</p>',false);
  }

@@ -38,6 +38,9 @@ try{
   await test('scripts/test-collection-paging.mjs',url,join(reports,'collection-paging.json'));
   await test('scripts/test-access-browser.mjs',url);
   await test('timeline/test-browser.mjs',url,join(reports,'views'));
+  await test('timeline/test-reservation-zoom.mjs',url);
+  await test('timeline/test-place-zoom.mjs',url);
+  await test('timeline/test-region-explorer.mjs',url);
 }finally{
   server.kill();
 }
