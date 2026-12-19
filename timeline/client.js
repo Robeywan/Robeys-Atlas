@@ -244,7 +244,7 @@ function start(db,regionalMaps){
         extra=ids.length?(story?heading(story.title,'<p>'+esc(story.text)+'</p>'+evidence(db,story.sources)):'')+heading('Related histories',ids.map(id=>'<p>'+connections(db,'nations',[id])+' · '+link('/nations/'+id+'/','Directory profile')+'<br>'+esc(t?.links[id]||'Connected to this account')+'</p>').join('')):heading('No verified profile link',notice);
       }
       if(m==='place')extra=heading('Explore by place','<p>Use a marker or search by place name. Follow the place link for every connected record.</p>'+place+noPoint+(state.place?'<p>'+connections(db,'places',[state.place])+' · '+rows.length+' matching records</p>':''));
-      const art=e.id==='nez-wallowa-order'||e.id==='nez-wallowa-revocation'?{image:'historical-nez-perce-wallowa-1873'}:m==='routes'&&routeSet.length?{image:db.scenes.flight}:m==='nation'&&nimScope?{image:db.scenes.lapwai}:m==='place'&&locs.includes('lapwai')?{image:db.scenes.clearwater}:t?.visual;
+      const art=e.visual||(e.id==='nez-wallowa-order'||e.id==='nez-wallowa-revocation'?{image:'historical-nez-perce-wallowa-1873'}:m==='routes'&&routeSet.length?{image:db.scenes.flight}:m==='nation'&&nimScope?{image:db.scenes.lapwai}:m==='place'&&locs.includes('lapwai')?{image:db.scenes.clearwater}:t?.visual);
       panel.innerHTML=summary+(outlines!=='none'?mapNote:'')+(m!=='history'&&m!=='place'?noPoint:'')+
         picture(db,art)+extra+(m!=='history'&&m!=='treaty'?open:'')+relations(db,e,tId)+heading('Sources for this event',evidence(db,e.sources));
     }

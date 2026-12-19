@@ -262,6 +262,8 @@ function guidePage(document, guide, bySlug) {
     ? '<dt>Document type</dt><dd>' + esc(guide.documentType) + '</dd><dt>Catalogue reference</dt><dd>' +
       esc(guide.catalogueId) + '</dd>' : '';
   const hasProfiles = Object.keys(guide.directoryProfiles).length > 0;
+  const regionalLink=guide.regionIds?.includes('US-NE')?
+    '<p><a href="' + base + 'regions/us-ne/">Nebraska regional Directory</a> · <a href="' + base + 'timeline/regions/us-ne/">Nebraska Timeline</a></p>':'';
   const body = '<main id="main" class="wrap study-guides-page treaties-page"><div class="breadcrumb"><a href="' + base +
     root + '">Treaties</a><span>/</span><span>' + esc(guide.name) + '</span></div>' +
     '<section class="page-hero"><h1>' + esc(guide.name) + '</h1><p>' + esc(guide.date + ' · ' + guide.region) + '</p></section>' +
@@ -272,7 +274,7 @@ function guidePage(document, guide, bySlug) {
       guide.visuals.filter(image => image.section === 'terms'), base) +
     readingSection('aftermath', guide.documentType ? 'After the Signing' : 'What Happened Afterward', prose(guide.aftermath),
       guide.visuals.filter(image => image.section === 'context'), base) +
-    (hasProfiles ? directorySection(guide, base) : '') +
+    (hasProfiles ? directorySection(guide, base) : '') + regionalLink +
     '<section class="treaty-question"><h2>Study Question</h2><p>' + esc(guide.question) + '</p></section>' +
     (records ? '<section><h2>Related Atlas Records</h2><ul>' + records + '</ul></section>' : '') +
     '<section id="sources"><h2>Sources</h2><ol>' + links + '</ol></section></article></main>';

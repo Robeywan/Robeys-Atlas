@@ -174,6 +174,8 @@ function guide(document, person) {
   const read = person.reading;
   const paragraphs = read.map((item,i) => '<p>' + esc(item.text) + ' <sup><a href="#source-' + (i+1) + '" aria-label="Source ' + (i+1) + '">[' + (i+1) + ']</a></sup></p>').join('');
   const references = read.map((item,i) => '<li id="source-' + (i+1) + '"><a href="' + esc(item.url) + '">' + esc(item.title) + '</a></li>').join('');
+  const regionalLink=person.regionIds?.includes('US-NE')?
+    '<p><a href="' + base + 'regions/us-ne/">Nebraska regional Directory</a> · <a href="' + base + 'timeline/regions/us-ne/">Nebraska Timeline</a></p>':'';
   const portraitSource = person.portraitSource;
   const portraitLink = portraitSource && portraitSource.url !== photo?.source && portraitSource.url !== person.sourcePreview?.url
     ? '<p class="person-portrait-source"><a href="' + esc(portraitSource.url) +
@@ -189,7 +191,7 @@ function guide(document, person) {
     '</p><p><a href="#directory-profiles">See the Directory profiles</a></p></section>' +
     '<article class="prose guide-library"><div class="people-guide-body' + (image ? '' : ' person-without-picture') + '">' +
     '<div><h2>Life and Work</h2>' + paragraphs + portraitLink + '</div>' + image + '</div>' +
-    directorySection(person, base) +
+    directorySection(person, base) + regionalLink +
     (person.question ? '<section class="people-study-question"><h2>Study Question</h2><p>' + esc(person.question) + '</p></section>' : '') +
     '<section id="sources" class="people-references"><h2>Sources</h2><ol>' + references + '</ol></section></article></main>';
   const schema = {'@context':'https://schema.org','@type':'LearningResource',url:absolute(route),name:person.name,description:person.summary,inLanguage:'en',

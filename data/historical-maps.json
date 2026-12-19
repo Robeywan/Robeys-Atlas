@@ -1,6 +1,6 @@
 {
   "title": "Robey’s Atlas — Historical map room",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-19",
   "scope": "Authentic archival map records. Historical map viewpoints are not current Indigenous boundaries. Link-only records distinguish uninspected images and metadata-only leads.",
   "maps": [
     {
@@ -5058,6 +5058,145 @@
               "url": "https://pawneenation.org/wp-content/uploads/2022/04/1857-Treaty.pdf#page=1",
               "label": "Treaty of September 24, 1857",
               "detail": "The Nation’s public reading copy gives the terms and parties in the nineteenth-century document."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historical-nebraska-territory-survey-1857",
+      "title": "The Territory of Nebraska and U.S. public surveys, 1857",
+      "creator": "Quin, Smith & Van Zandt and Leopold Gast & Brother",
+      "dateLabel": "1857 · 1:316,800",
+      "year": 1857,
+      "archive": "Library of Congress, Geography and Map Division · G4190 1857 .Q5",
+      "recordUrl": "https://www.loc.gov/item/79694702/",
+      "viewerUrl": "https://commons.wikimedia.org/wiki/File:The_Territory_of_Nebraska_-_embracing_the_public_surveys_up_to_the_summer_of_1857_LOC_79694702.jpg",
+      "credit": "Quin, Smith & Van Zandt and Leopold Gast & Brother · Public domain",
+      "rights": {
+        "statement": "Public-domain map published in 1857.",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "annotation": "The sheet shows public survey grids and selected settlements along the Missouri. Its geography records the survey maker’s purpose and does not reproduce the terms of an Indigenous treaty.",
+      "perspective": "United States public land survey",
+      "regions": [
+        "Nebraska",
+        "Missouri River"
+      ],
+      "subjects": [
+        "Public surveys",
+        "Omaha",
+        "Otoe and Missouria",
+        "Great Nemaha River",
+        "Missouri River"
+      ],
+      "preview": {
+        "path": "assets/profile-visuals/ne-nebraska-territory-1857.jpg",
+        "width": 992,
+        "height": 1540,
+        "alt": "A hand-colored territorial map with a survey grid west of the curving Missouri River and colored areas along the river.",
+        "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/The_Territory_of_Nebraska_-_embracing_the_public_surveys_up_to_the_summer_of_1857_LOC_79694702.jpg",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "licenseLabel": "Public domain",
+        "changes": "Full sheet resized and recompressed for the web.",
+        "visualInspection": {
+          "scope": "The sheet shows public survey grids and selected settlements along the Missouri. Its geography records the survey maker’s purpose and does not reproduce the terms of an Indigenous treaty.",
+          "reviewedAt": "2026-12-19"
+        }
+      },
+      "inspection": {
+        "scope": "Reviewed the Library of Congress sheet with its title, date, grid and Missouri River references.",
+        "reviewedAt": "2026-12-19"
+      },
+      "profileLinks": [
+        {
+          "profileSlug": "omaha",
+          "relationship": "Historical cartographic context",
+          "relevance": "Omaha land cession and mid-century survey context",
+          "period": "1857 and treaty-era comparison",
+          "reviewedAt": "2026-12-19",
+          "evidence": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/STATUTE-10/pdf/STATUTE-10-Pg1043.pdf",
+              "label": "U.S. Statutes at Large · Treaty with the Omahas, March 16, 1854"
+            }
+          ]
+        },
+        {
+          "profileSlug": "omaha-tribe-of-nebraska",
+          "relationship": "Historical cartographic context",
+          "relevance": "Compare the Omaha accounts with the U.S. survey perspective",
+          "period": "1857 and treaty-era comparison",
+          "reviewedAt": "2026-12-19",
+          "evidence": [
+            {
+              "url": "https://www.omahatribe.com/tribe-departments/tribal-historic-preservation-office-thpo/",
+              "label": "Omaha Tribe of Nebraska · Tribal Historic Preservation Office"
+            }
+          ]
+        },
+        {
+          "profileSlug": "otoe",
+          "relationship": "Historical cartographic context",
+          "relevance": "Compare public survey categories with Otoe and Missouria land arrangements",
+          "period": "1857 and treaty-era comparison",
+          "reviewedAt": "2026-12-19",
+          "evidence": [
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-oto-and-missouri-1854-0608",
+              "label": "U.S. treaty text, transcribed by Oklahoma State University Libraries · Treaty with the Oto and Missouri, 1854 (March 15)"
+            }
+          ]
+        },
+        {
+          "profileSlug": "missouria",
+          "relationship": "Historical cartographic context",
+          "relevance": "Big Blue River country during the treaty era",
+          "period": "1857 and treaty-era comparison",
+          "reviewedAt": "2026-12-19",
+          "evidence": [
+            {
+              "url": "https://treaties.okstate.edu/treaties/treaty-with-the-confederated-oto-and-missouri-1854-0660",
+              "label": "U.S. treaty text, transcribed by Oklahoma State University Libraries · Treaty with the Confederated Oto and Missouri, 1854 (December 9)"
+            }
+          ]
+        },
+        {
+          "profileSlug": "iowa-ioway",
+          "relationship": "Historical cartographic context",
+          "relevance": "Compare the U.S. survey style with Ioway cartography",
+          "period": "1857 and treaty-era comparison",
+          "reviewedAt": "2026-12-19",
+          "evidence": [
+            {
+              "url": "https://iowaarchaeology.org/media/ioway/1837_Ioway_Map.html",
+              "label": "Office of the State Archaeologist, University of Iowa · 1837 Ioway Map"
+            }
+          ]
+        },
+        {
+          "profileSlug": "sac-and-fox",
+          "relationship": "Historical cartographic context",
+          "relevance": "The Missouri and Great Nemaha country",
+          "period": "1857 and treaty-era comparison",
+          "reviewedAt": "2026-12-19",
+          "evidence": [
+            {
+              "url": "https://www.sacandfoxks.com/history/tribe",
+              "label": "Sac and Fox Nation of Missouri in Kansas and Nebraska · History of the Tribe"
+            }
+          ]
+        },
+        {
+          "profileSlug": "hochunk",
+          "relationship": "Historical cartographic context",
+          "relevance": "The eastern Nebraska survey context before the 1865 agreement",
+          "period": "1857 and treaty-era comparison",
+          "reviewedAt": "2026-12-19",
+          "evidence": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/STATUTE-14/pdf/STATUTE-14-Pg671.pdf",
+              "label": "U.S. Statutes at Large · Treaty with the Winnebago Indians, March 8, 1865"
             }
           ]
         }

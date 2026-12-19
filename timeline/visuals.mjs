@@ -23,6 +23,19 @@ export function contextPicture(id){
  });
  if(p)return {image:include(art.get(p.id)),...(p.caption?{caption:p.caption}:{})};
 }
+const eventImages={
+ 'ne-genoa-school-1884':'ne-genoa-2010',
+ 'ne-genoa-school-1934':'ne-genoa-2010',
+ 'ne-picotte-hospital-1913':'ne-picotte-hospital-walthill',
+ 'ne-picotte-center-2025':'ne-picotte-hospital-walthill',
+ 'ne-fort-robinson-healing-trail-2021':'ne-fort-2011',
+ 'ne-scotts-bluff-national-monument-1919':'ne-scotts-bluff-mitchell-pass',
+ 'ne-chimney-rock-historic-site-1956':'ne-chimney-rock-trail-landscape'
+};
+export function eventPicture(id) {
+ const image=eventImages[id];
+ if(image)return {image:include(photos.find(p=>p.id===image))};
+}
 export const scenes={
  history:'idx-snake-and-clearwater-river-fisheries-p12-1917',
  comparison:'historical-nez-perce-wallowa-1873',compare:'regional-desmet-1851',routes:'d500-big-hole-1877-flight-usfs',

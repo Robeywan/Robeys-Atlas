@@ -133,7 +133,7 @@ export function generateTimeline(overrides,originals=new Map()){
   for(const e of events)if(!treaties[e.id]){
     const related=routes.filter(r=>r.events.includes(e.id));
     add(e.url,e.title,seq([e],{primary:e.id})+
-      (['nez-wallowa-order','nez-wallowa-revocation'].includes(e.id)?picture(db,{image:'historical-nez-perce-wallowa-1873'}):'')+
+      picture(db,e.visual||(['nez-wallowa-order','nez-wallowa-revocation'].includes(e.id)?{image:'historical-nez-perce-wallowa-1873'}:null))+
       related.map(r=>'<p>'+link(path('routes')+'#'+r.id,r.name)+'</p>').join('')+
       '<p>'+link(pagePath(home,pageFor(eventPosition.get(e.id)))+'#event-'+e.id,'See in continental chronology')+'</p>'+notes+evidence(db,e.sources),true,e);
   }

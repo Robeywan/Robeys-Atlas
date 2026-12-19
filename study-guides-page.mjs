@@ -228,6 +228,11 @@ function renderGuide(g, guides) {
   const next = guides[(guides.indexOf(g)+1)%guides.length];
   const extended = g.study || g.blocks.length;
   const refs = sources(g);
+  const regionalLinks = [
+    ['US-KS','Kansas'], ['US-NE','Nebraska']
+  ].filter(([id])=>g.regionIds?.includes(id)).map(([id,name])=>
+    '<p><a href="../../timeline/regions/'+id.toLowerCase()+'/">'+name+' Timeline</a> · '+
+    '<a href="../../regions/'+id.toLowerCase()+'/">'+name+' regional directory</a></p>').join('');
   const related = g.related.length ? '<section id="directory"><h2>Explore the Atlas directory</h2><ul>'+
     g.related.map(p=>'<li><a href="../../nations/'+p.slug+'/">'+esc(p.title)+'</a></li>').join('')+'</ul></section>' : '';
   const more = !extended ? '' : '<section id="extended-reading" class="guide-long"><h2>Longer study</h2>'+
@@ -246,8 +251,7 @@ function renderGuide(g, guides) {
       '" aria-label="Source '+(i+1)+', '+esc(r.source)+'">['+(i+1)+']</a></p>').join('')+'</section>'+
     picture(g.photo)+'</div><div class="guide-column">'+
     '<aside class="guide-question" aria-labelledby="question"><h2 id="question">Question to explore</h2><p>'+esc(g.question)+'</p></aside>'+
-    refs.lesson+related+((g.regionIds||[]).includes('US-KS') ?
-      '<p><a href="../../timeline/regions/us-ks/">Kansas Timeline</a> · <a href="../../regions/us-ks/">Kansas regional directory</a></p>' : '')+(g.study ? refs.more+more : more+'<section class="guide-bibliography">'+refs.more+'</section>')+'</div>'+
+    refs.lesson+related+regionalLinks+(g.study ? refs.more+more : more+'<section class="guide-bibliography">'+refs.more+'</section>')+'</div>'+
     '<nav class="guide-end" aria-label="More guides">'+back+'<a href="../'+next.route+'/">Next guide · '+esc(next.title)+' →</a></nav>'+
     '<a class="guide-top" href="#guide-top">↑ Top of guide</a></article></main>';
 }

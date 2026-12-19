@@ -41,7 +41,7 @@ for(const [key,{profiles}] of Object.entries(reviewedRelations)){
 }
 export function reserveLinks(nation){
  const matches=reservations.filter(f=>related[f.id]?.includes(nation));
- return matches.length?'<p>2024 Census reference '+(matches.length>1?'maps':'map')+' · '+matches.map(route).join(' · ')+'</p>':'';
+ return matches.length?'<p class="reservation-reference">2024 Census reference '+(matches.length>1?'maps':'map')+' · '+matches.map(route).join(' · ')+'</p>':'';
 }
 export const tribalMap='https://www.epa.gov/system/files/documents/2024-04/nez-perce-tribe-pcap.pdf#page=7';
 export const note='<p>The shaded outlines follow Charles Royce’s 1899 federal atlas. The '+link(tribalMap,'Nez Perce Tribe’s treaty map (PDF, p. 7)')+' shows a different northwestern course for 1855 and more detail along the Clearwater in 1863. Compare the '+link('https://cdil.lib.uidaho.edu/nimiipuu-l3/maps/','Nimíipuu maps')+' and the '+link(reservePath('2445R'),'separate 2024 Census map')+'.</p>';

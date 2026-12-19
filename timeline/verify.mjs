@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 import {join} from 'node:path';
-import {locations,pageSize,pagePath,path} from './render.mjs';
+import {esc,locations,pageSize,pagePath,path} from './render.mjs';
 import {generateTimeline} from './build.mjs';
 
 function geometry({type,coordinates:c}){
@@ -225,7 +225,32 @@ export function verifyTimeline({files,db,guideLinks},pages){
   for(const id of ['us-treaty-with-the-cherokee-1798-0051','us-agreement-with-the-absentee-shawnee-1890-22342','adh-3-shebandowan']){
     assert(events.find(e=>e.id===id).places.length,id);
   }
-  for(const e of events.filter(e=>e.contextPlaces))assert(!e.places.length,e.id);
+  for(const e of events.filter(e=>e.contextPlaces)){
+    assert(e.contextPlaces.length&&e.contextPlaces.every(id=>!e.places.includes(id)),e.id);
+    if(['Proclamation','Ratification record','Registration'].includes(e.type))assert(!e.places.length,e.id);
+  }
+  const nebraska=JSON.parse(readFileSync(new URL('nebraska-histories.json',import.meta.url)));
+  for(const record of nebraska.events){
+    const event=events.find(e=>e.id===record.id);
+    assert(event&&regions['US-NE'].events.includes(event.id),record.id);
+    assert.equal(event.date,record.date,event.id);
+    assert.deepEqual(locations(event),locations(record),event.id);
+    const html=files.get(event.url.slice(1)+'index.html');
+    for(const ref of record.sources)assert(html.includes(sources[ref].url),event.id);
+    if(event.visual){
+      const visual=db.illustrations[event.visual.image];
+      assert(visual?.alt&&visual.credit&&visual.rightsUrl,event.id);
+      for(const value of [visual.asset,visual.alt,visual.sourceUrl,visual.rightsUrl]){
+        assert(html.includes(esc(value)),event.id);
+      }
+    }
+  }
+  for(const [id,record] of Object.entries(nebraska.context)){
+    const event=events.find(e=>e.id===id);
+    assert(event&&regions['US-NE'].events.includes(id),id);
+    for(const place of record.contextPlaces)assert(event.contextPlaces.includes(place),id);
+    if(record.contextPlaces.length&&id.startsWith('us-treaty-with-the-'))assert.deepEqual(event.places,['washington-dc'],id);
+  }
   // The 1878 signature sheets alone do not supply these places. Check that
   // the other accounts are cited on the actual, readable historical records.
   for(const [id,date,key,source] of [

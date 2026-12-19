@@ -20,6 +20,9 @@ export function fixAccess(html, name) {
   if(/^regions\/[a-z0-9-]+\/index\.html$/.test(name)&&html.includes('class="region-chronology"')){
     html=html.replace(/styles\.css\?v=[\w-]+/,'styles.css?v=region-focus-1');
   }
+  if(html.includes('class="reservation-reference"')){
+    html=html.replace(/(<link rel="stylesheet" href="(?:\/|(?:\.\.\/)*)styles\.css)(?:\?v=[\w-]+)?"/,'$1?v=reservation-reference-1"');
+  }
   html=html.replace(/site-color-theme\.css\?v=[\w-]+/g,'site-color-theme.css?v=contrast-1');
   html=html.replace(/study-guide-reading\.css\?v=[\w-]+/g,'study-guide-reading.css?v=2')
     .replace(/treaties\.css\?v=[\w-]+/g,'treaties.css?v=5');

@@ -269,6 +269,19 @@ async function regionalTimeline({ page, loc, focused, contrastMode, check }) {
   await focused(selector + ':first-child')
 }
 
+async function reservationReference({ loc, focused, contrastMode, check, scan }) {
+  const selector = '.reservation-reference a[href="/timeline/reservations/2550r/"]'
+  const link = loc(selector)
+  const underlined = () => link.evaluate(el => getComputedStyle(el).textDecorationLine.includes('underline'))
+  check(await underlined(), 'Census map link needs a persistent visual cue')
+  await link.focus()
+  await focused(selector)
+  await scan('Census map link in a Directory profile', '.reservation-reference')
+  await contrastMode()
+  check(await underlined(), 'Census map link lost its underline in forced colors')
+  await focused(selector)
+}
+
 const browser = await chromium.launch({ headless: true, executablePath: process.env.ATLAS_BROWSER })
 try {
   for (const width of widths) {
@@ -283,8 +296,11 @@ try {
     await exercise(context, width, '/sources/', reading)
     await exercise(context, width, '/', directory)
     await exercise(context, width, '/regions/us-ks/', regionalTimeline)
+    await exercise(context, width, '/regions/us-ne/', regionalTimeline)
+    await exercise(context, width, '/nations/omaha-tribe-of-nebraska/', reservationReference)
     await exercise(context, width, '/treaties/us-treaty-with-the-kiowa-and-comanche-1867-0977/', readingReflow)
     await exercise(context, width, '/studies/kansas-medicine-lodge-three-agreements/', readingReflow)
+    await exercise(context, width, '/studies/nebraska-horse-creek-and-scotts-bluff/', readingReflow)
     await context.close()
   }
 } finally {
