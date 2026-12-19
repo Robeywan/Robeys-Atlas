@@ -11,8 +11,10 @@ import {compile} from './records.mjs';
 import {pageSize,pagePath,pageLabel,esc,link,read,scan,articles,evidence,entry,sortNames,path,example,comparison,connections} from './render.mjs';
 const get=f=>readFileSync(new URL(f,import.meta.url));
 const home='/timeline/',site='https://indigenousnorthamerica.org';
-const groups={treaties:'Treaties and agreements',nations:'Nations and communities',places:'Places and regions',reservations:'Reservation maps',events:'Events',routes:'Journeys and outcomes'};
-const profiles=new Map(JSON.parse(get('../dist/data/profiles.json')).map(p=>[p.slug,p.name]));
+const groups={regions:'Regions',treaties:'Treaties and agreements',nations:'Nations and communities',places:'Places and regions',reservations:'Reservation maps',events:'Events',routes:'Journeys and outcomes'};
+const profileRecords=JSON.parse(get('../dist/data/profiles.json'));
+const profiles=new Map(profileRecords.map(p=>[p.slug,p.name]));
+const regionalProfiles=new Map(profileRecords.map(p=>[p.slug,p.mapRegions||[]]));
 const placeProfiles={'nez-perce-wallowa-homeland':'wallowa-valley','lapwai-and-nez-perce-tribal-government':'lapwai','bear-paw-battlefield':'bear-paw','nez-perce-national-historic-trail-in-yellowstone':'yellowstone-park','nez-perce-treaty-councils-in-idaho':'lapwai'};
 const style=f=>'<link rel="stylesheet" href="/'+f+'">';
 const indexes=Object.entries(groups).map(([g,name])=>link(path(g),name)).join('')+link(home+'data/','Sources and data');
@@ -93,7 +95,10 @@ export function generateTimeline(overrides,originals=new Map()){
       const content=index?list(slice.map(e=>link(e.url,(e.date||'Undated')+' · '+e.title))):seq(slice,context,offset);
       const range=count===1?'':'<p class="tl-range">Events '+(offset+1)+'–'+(offset+slice.length)+' of '+rows.length+'</p>';
       const body='<div class="tl-chronology">'+(context.treaty&&number===1?'<h2>Chronology</h2>':'')+range+content+pager+'</div>';
-      if(number===1){
+      if(context.area){
+        const intro=number===1?before:context.nav+'<h2>Events in chronological order</h2>';
+        add(pagePath(url,number),title+(count>1?' · '+label:''),intro+body+(number===1?forward+after:''),false);
+      }else if(number===1){
         add(url,title,before+body+forward+after,!index,byId[context.primary]);
       }else{
         const back=index?link(url,'First page of events'):link(url+'?page='+number,'Open this page in the interactive timeline')+' · '+link(url+'#tl-notes','Sources and notes');
@@ -104,7 +109,7 @@ export function generateTimeline(overrides,originals=new Map()){
   const notes='<h2 id="tl-notes">Sources and notes</h2>';
   const notice=notes+'<p>Open each dated record for its evidence and related histories. A year or month without a day reflects the precision of the source. Records with overlapping dates may be simultaneous. Unresolved dates appear last and stay off the time axis.</p>';
   const scope='<p>'+summary.dated+' dated events from 1492 onward. These selections reflect the Atlas’s treaty holdings, especially the United States and Canada. They cover only part of the histories of Mexico, Central America and the Caribbean. Indigenous histories extend far beyond these records. A gap in the dates or map is a gap in coverage.</p>';
-  regionPages(add,files,db);
+  regionPages(add,files,db,paged);
   paged(home,'All North America',events,'<h2>Historical Timeline</h2><p>'+link('/timeline/regions/','Browse Timeline maps and events by region')+'</p>'+scope+notice);
   const list=rows=>'<ul class="tl-list">'+rows.map(v=>'<li>'+v+'</li>').join('')+'</ul>';
   for(const [group,labels] of Object.entries({treaties,nations,places})){
@@ -164,12 +169,17 @@ export function generateTimeline(overrides,originals=new Map()){
       if(nations[slug])targets.push(['nations',slug]);
       if(placeProfiles[slug])targets.push(['places',placeProfiles[slug]]);
     }
+    const regions=key==='nations/'+slug?regionalProfiles.get(slug):null;
+    const regional=regions?.length?'<details data-tl-regions><summary>Regional timelines ('+regions.length+')</summary><ul>'+
+      regions.map(r=>'<li>'+link(path('regions',r.id.toLowerCase()),r.id==='US-DC'?'District of Columbia':r.name)+'</li>').join('')+
+      '</ul><p>These histories provide regional context. A connection to a region does not imply participation in its events.</p></details>':'';
     if(key==='regions/'+slug){
       const refs=Object.entries(places).filter(([,p])=>p.code?.toLowerCase()===slug);
       for(const [id] of refs)targets.push(['places',id]);
     }
-    if(!targets.length)return html;
-    return html.replace('</h1>',()=>'</h1><p data-tl-link>'+targets.map(([g,id])=>link(path(g,id),'View timeline'+(targets.length===1?'':' · '+db[g][id].name))).join(' / ')+'</p>');
+    if(!targets.length&&!regional)return html;
+    const direct=targets.length?'<p data-tl-link>'+targets.map(([g,id])=>link(path(g,id),'View timeline'+(targets.length===1?'':' · '+db[g][id].name))).join(' / ')+'</p>':'';
+    return html.replace('</h1>',()=>'</h1>'+direct+regional);
   }
   return {db,files,connect,guideLinks};
 }

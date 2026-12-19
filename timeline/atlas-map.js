@@ -10,8 +10,9 @@ function project([lon,lat]){
 }
 const rings=g=>g.type==='Polygon'?g.coordinates:g.coordinates.flat();
 const bounds=points=>{
-  const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
-  return [Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];
+  let w=Infinity,s=Infinity,e=-Infinity,n=-Infinity;
+  for(const [x,y] of points){w=Math.min(w,x);s=Math.min(s,y);e=Math.max(e,x);n=Math.max(n,y)}
+  return [w,s,e,n];
 };
 export function atlasMap(regions,lakes,rivers){
   const all=regions.flatMap(f=>rings(f.geometry).flatMap(ring=>ring.map(project)));

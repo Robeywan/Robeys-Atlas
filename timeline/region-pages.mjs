@@ -7,7 +7,7 @@ const source=file=>JSON.parse(readFileSync(new URL('../data/'+file,import.meta.u
 export const areas=source('map-regions.geojson').features.map(f=>({
   ...f,properties:{...f.properties,name:f.id==='US-DC'?'District of Columbia':f.properties.name}
 })).sort((a,b)=>a.properties.group.localeCompare(b.properties.group)||a.properties.name.localeCompare(b.properties.name));
-export function regionPages(add,files,db){
+export function regionPages(add,files,db,paged){
   const refs=areas.map(f=>({id:f.id,name:f.properties.name}));
   const index=regionIndex(db,reservations,refs);
   const names=Object.fromEntries(reservations.map(f=>[f.id,f.properties.name]));
@@ -15,10 +15,32 @@ export function regionPages(add,files,db){
   files.set('timeline/reservation-names.json',JSON.stringify(names));
   const lakes=source('map-lakes.geojson'),info=source('map-lakes-provenance.json');
   files.set('timeline/geo/lakes.geojson',JSON.stringify({...lakes,source:info.sourceUrl,sha256:info.sourceSha256,attribution:'Made with Natural Earth.',reuse:'Public domain.',accuracy:'Generalized modern lake outlines for regional orientation.'}));
+  const byEvent=new Map(db.events.map(e=>[e.id,e]));
+  const byCode=new Map(reservations.map(f=>[f.id,f]));
+  const outlineSet=JSON.parse(readFileSync(new URL('geo/reservations.geojson',import.meta.url)));
+  // Use the same verified vertices at every scale. A phone need only load
+  // the geometry for the selected state or the single selected reservation.
+  const writeLayer=(key,features)=>files.set('timeline/geo/reservations-'+key+'.geojson',
+    JSON.stringify({...outlineSet,title:'2024 reservation components · '+key,features}));
+  for(const f of reservations)writeLayer(f.id,[f]);
+  for(const [id,r] of Object.entries(index)){
+    if(r.reservations.length)writeLayer(id,r.reservations.map(k=>byCode.get(k)));
+    const slug=id.toLowerCase(),url=path('regions',slug);
+    const nav='<nav aria-label="Explore '+esc(r.name)+'">'+
+      link('/timeline/?area='+id+'#tl-app','Interactive map')+' · '+
+      link('/regions/'+slug+'/',r.name+' directory')+' · '+
+      link('/timeline/regions/#'+id,'Places and maps')+'</nav>';
+    const reserve=r.reservations.length?'<details><summary>2024 reservation maps ('+r.reservations.length+')</summary><ul class="tl-list">'+
+      r.reservations.map(k=>'<li>'+link(reservePath(k),names[k])+'</li>').join('')+'</ul></details>':'';
+    const intro='<p>Modern boundaries help locate these records. Some decisions concern an agreement in this region and took place elsewhere. Open a title for sources and related histories.</p>';
+    const heading=r.events.length?'<h2>Events in chronological order</h2>':'<h2>Explore this region</h2><p>There are no dated or undated events linked to this region yet. The regional directory provides further reading.</p>';
+    paged(url,r.name+' history',r.events.map(k=>byEvent.get(k)),nav+intro+reserve+heading,'',{area:id,nav,regionalPlaces:new Set(r.places)});
+  }
   const jumps=refs.map(({name,id})=>link('#'+id,name)).join(' · ');
   const rows=refs.map(({id,name})=>{
     const r=index[id];
     return '<section id="'+id+'"><h2>'+esc(name)+'</h2><p>'+link('/timeline/?area='+id,'Explore '+name+' on the map')+' · '+
+      link(path('regions',id.toLowerCase()),name+' history · '+r.events.length+' events')+' · '+
       link('/regions/'+id.toLowerCase()+'/',name+' regional directory')+'</p>'+
       (r.reservations.length?'<h3>2024 reservation maps</h3><ul class="tl-list">'+r.reservations.map(k=>'<li>'+link(reservePath(k),names[k])+'</li>').join('')+'</ul>':'')+
       (r.places.length?'<h3>Places and chronologies</h3><ul class="tl-list">'+r.places.map(k=>'<li>'+link(path('places',k),db.places[k].name)+'</li>').join('')+'</ul>':'<p>No place chronology has been linked to this region yet.</p>')+

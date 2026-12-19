@@ -127,6 +127,7 @@ async function regional(page, id, initial) {
   const reader = page.locator('#tl-reader')
   assert((await reader.innerText()).includes(names.get(id)), 'Missing region name ' + id)
   const hrefs = await reader.locator('a[href]').evaluateAll(as => as.map(a => new URL(a.href).pathname))
+  assert(hrefs.includes('/timeline/regions/' + id.toLowerCase() + '/'), 'Missing regional chronology for ' + id)
   assert(hrefs.includes('/regions/' + id.toLowerCase() + '/'), 'Missing regional directory for ' + id)
   if (id === idaho) for (const href of links) assert(hrefs.includes(href), 'Missing Idaho link ' + href)
   if (id === bc) assert(!hrefs.some(p => /^\/timeline\/reservations\/[^/]+/.test(p)), 'U.S. outline shown for BC')
@@ -206,6 +207,7 @@ async function journey(width, javaScriptEnabled) {
         assert.equal(rows[0].title, names.get(id))
         const targets = new Set(rows[0].links)
         assert(targets.has('/timeline/?area=' + id), 'Missing interactive link for ' + id)
+        assert(targets.has('/timeline/regions/' + id.toLowerCase() + '/'), 'Missing regional chronology for ' + id)
         assert(targets.has('/regions/' + id.toLowerCase() + '/'), 'Missing directory link for ' + id)
         for (const k of regions[id].places) assert(targets.has('/timeline/places/' + k + '/'), id + ' place ' + k)
         for (const k of regions[id].reservations) {

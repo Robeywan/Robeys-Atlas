@@ -116,8 +116,44 @@ const references={
 };
 
 export function addLocations(events,places,sources){
+  // Preserve the published historical headings and the distinct roles of
+  // a venue, an affected area and a later effective date or proclamation.
   const byId=new Map(events.map(e=>[e.id,e]));
   Object.assign(sources,references);
+  const canada='Crown-Indigenous Relations and Northern Affairs Canada';
+  function context(id,key,name,region,code,description,ref,additional){
+    const e=byId.get(id);
+    assert(e.places.length===1&&!places[key],id);
+    const citation='location-'+key;
+    if(ref)sources[citation]=ref;
+    const refs=ref?[citation]:[];
+    places[key]={name,region,regionIds:[code],accuracy:description+' ',source:ref?citation:e.sources[0],additionalSources:ref?[e.sources[0]]:[]};
+    e.places.push(key);
+    e.placeNote=description;
+    e.sources.push(...refs);
+    e.reviewedAt='2026-12-19';
+    if(!additional)return;
+    const later=byId.get(id+'-'+additional);
+    assert(!later.places.length&&later.contextPlaces.includes(e.places[0]),id);
+    later.contextPlaces=[...later.contextPlaces,key];
+    later.sources=[...new Set([...later.sources,...refs])];
+    later.placeNote=additional==='effective-date'?'The community identifies where the agreement was signed. The effective date applies to the agreement, including its marine provisions.':'The land reference comes from the agreement. It does not locate this proclamation.';
+    later.reviewedAt='2026-12-19';
+  }
+  context('nunavik-inuit-2006','kuujjuaq-signing','Kuujjuaq','Québec','CA-QC',
+    'The signature clause names Kuujjuaq. The agreement concerns the Nunavik Marine Region. The mainland reference identifies the signing community only.',
+    {publisher:canada,title:'Nunavik Inuit Land Claims Agreement',url:'https://www.rcaanc-cirnac.gc.ca/eng/1320425236476/1551119558759',detail:'Signature clause, Kuujjuaq, December 1, 2006.'},'effective-date');
+  sources['nunavik-in-force']={publisher:canada,title:'Comprehensive land claims · status of negotiations',url:'https://www.rcaanc-cirnac.gc.ca/eng/1373385502190/1542727338550',detail:'Nunavik Inuit Land Claims Agreement, effective date of July 10, 2008.'};
+  const effective=byId.get('nunavik-inuit-2006-effective-date');
+  effective.sources.push('nunavik-in-force');
+  context('ca-eeyou-marine-region-2010','chisasibi-signing','Chisasibi','Québec','CA-QC',
+    'Chisasibi is the signing community identified in the joint announcement. The mainland reference cannot depict the offshore agreement area.',
+    {publisher:'Government of Canada',title:'Land Claims Agreement With the Crees of Eeyou Istchee',url:'https://www.canada.ca/en/news/archive/2010/07/land-claims-agreement-crees-eeyou-istchee-quebec-fulfilling-long-standing-promises.html',detail:'Signing announcement from Chisasibi, July 7, 2010.'},'effective-date');
+  context('us-treaty-with-the-creeks-1827-0284','creek-cession-georgia-1827','Muscogee cession in Georgia, 1827','Georgia','US-GA',
+    'The parties describe remaining Muscogee lands within the limits of Georgia. This reference identifies the land affected. The shared Creek Agency heading does not fix the signing site.',null,'proclamation');
+  context('us-treaty-with-the-creeks-and-seminole-1845-0550','little-river-1845','Little River in the Creek Nation','Oklahoma','US-OK',
+    'Article 5 concerns Seminole relocation to Little River in the western Creek Nation. Oklahoma is a modern reference for those lands. The 1845 agency name alone cannot locate the signing.',
+    {publisher:'Seminole Nation Museum',title:'Into the West',url:'https://seminolenationmuseum.org/into-the-west/',detail:'Seminole settlement in the Creek Nation in Indian Territory before the 1856 agreement.'},'proclamation');
   function link(id,key,note,extra=[],context=false){
     const e=byId.get(id),p=places[key];
     assert(e&&p&&(!e.places.length||e.places.join()==='region-california'),id);

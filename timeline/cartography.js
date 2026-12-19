@@ -69,8 +69,9 @@ function outlinePaths(geometry) {
   return geometry.coordinates;
 }
 function bboxOf(pts) {
-  const x = pts.map(d => d[0]), y = pts.map(d => d[1]);
-  return [Math.min(...x), Math.min(...y), Math.max(...x), Math.max(...y)];
+  let w=Infinity,s=Infinity,e=-Infinity,n=-Infinity;
+  for(const [x,y] of pts){w=Math.min(w,x);s=Math.min(s,y);e=Math.max(e,x);n=Math.max(n,y)}
+  return [w,s,e,n];
 }
 function inside([x,y], [left,bottom,right,top]) {
   return Number.isFinite(x) && Number.isFinite(y) &&
@@ -163,7 +164,7 @@ function makeFrame(container, options, state) {
     if(outlinesHere.length){
       components=svg(plane,'g',{class:'tc-components'});
       const ids=new Set(outlinesHere);
-      layer('reservations').then(features=>{
+      layer('reservations-'+area).then(features=>{
         if(!root.isConnected)return;
         const overlays=features.filter(f=>ids.has(f.id)).map(atlas.reservationShape);
         if(overlays.length!==ids.size)throw Error('Incomplete reservation set');
@@ -235,7 +236,7 @@ function makeFrame(container, options, state) {
   if(!frame&&(show('modern')||areas.length))resources.push(base+'modern.geojson');
   if(frame||options.switchView)resources.push(base+'detail.json',base+'towns.json',base+'water.geojson',base+'place-areas.geojson');
   if(wide){resources.push(base+'overview-rivers.geojson',base+'centers.geojson');get('overview-rivers');get('centers');}
-  if(reserve||components)resources.push(base+'reservations.geojson');
+  if(reserve||components)resources.push(base+'reservations-'+(reserve?reserve.id:area)+'.geojson');
   root.dataset.mapResources=resources.join(' ');
   if (regional) get('rivers');
   if (boundaries) {get('nez-perce');get('nez-perce-2024');}
@@ -318,7 +319,7 @@ function makeFrame(container, options, state) {
     link(note,'River coordinates',base+'rivers.geojson');
   } else if(frame){
     if(reserve){
-      node(note,'p','',reserve.properties.name+' · Generalized 2024 Census reservation component. This outline cannot determine land ownership, historical boundaries or jurisdiction.');
+      node(note,'p','',reserve.properties.name+' · 2024 Census reservation component. This outline cannot determine land ownership, historical boundaries or jurisdiction.');
       link(note,'Census outlines and methods',base+'reservations.geojson');
     }else node(note,'p','','The marker is a general reference. Zooming does not locate a historical event more precisely.');
     if(reference){

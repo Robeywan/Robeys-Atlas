@@ -94,6 +94,17 @@ export function verifyTimeline({files,db,guideLinks},pages){
   const linked=new Set();
   for(const [id,row] of Object.entries(regions)){
     assert(regionalText.includes('id="'+id+'"')&&regionalText.includes('href="/timeline/?area='+id+'"'),id);
+    const regionURL=path('regions',id.toLowerCase());
+    assert(regionalText.includes('href="'+regionURL+'"'),id);
+    const regional=files.get(regionURL.slice(1)+'index.html');
+    assert(regional.includes('href="/regions/'+id.toLowerCase()+'/"')&&regional.includes('href="/timeline/?area='+id+'#tl-app"'),id);
+    if(pages){
+      for(const file of ['index.html','regions/'+id.toLowerCase()+'/index.html']){
+        assert(readFileSync(join(pages,file),'utf8').includes('timeline/regions/'+id.toLowerCase()+'/'),id+' '+file);
+      }
+    }
+    if(row.reservations.length)assert.deepEqual(JSON.parse(files.get('timeline/geo/reservations-'+id+'.geojson')).features,
+      row.reservations.map(k=>outlines.find(f=>f.id===k)),id);
     const placesInRegion=new Set(row.places);
     known(places,row.places);
     assert.deepEqual(row.events,events.filter(e=>locations(e).some(key=>placesInRegion.has(key))).map(e=>e.id),id);
@@ -104,6 +115,28 @@ export function verifyTimeline({files,db,guideLinks},pages){
     }
   }
   assert.equal(linked.size,outlines.length);
+  const oregon=regions['US-OR'];
+  assert.equal(oregon.reservations.length,10);
+  const clatsop=events.find(e=>e.id==='us-treaty-with-the-clatsop-1851-22246');
+  assert.equal(clatsop.date,'1851-08-05');
+  assert(oregon.events.includes(clatsop.id)&&clatsop.nations.includes('clatsop')&&clatsop.sources.length>=3);
+  assert.equal(clatsop.places[0],'meeting-tansy-point-and-the-lower-columbia-oregon');
+  for(const key of oregon.reservations){
+    const doc=files.get('timeline/reservations/'+key.toLowerCase()+'/index.html');
+    assert(doc.includes('retains every vertex')&&doc.includes('Back to Oregon region'),key);
+    const target=doc.match(/Related histories<\/h2><p><a href="(\/timeline\/nations\/[^"]+)"/)?.[1];
+    assert(target&&files.get(target.slice(1)+'index.html').includes('/timeline/reservations/'+key.toLowerCase()+'/'),key);
+  }
+  for(const id of ['oregon-celilo-falls','oregon-joseph-return','oregon-grand-ronde-land','nez-critfc-founding'])assert(oregon.events.includes(id),id);
+  assert(regions['US-WA'].events.includes('nez-critfc-founding'));
+  for(const [id,region,other] of [['nunavik-inuit-2006','CA-QC','effective-date'],['ca-eeyou-marine-region-2010','CA-QC','effective-date'],['us-treaty-with-the-creeks-1827-0284','US-GA','proclamation'],['us-treaty-with-the-creeks-and-seminole-1845-0550','US-OK','proclamation']]){
+    const e=events.find(e=>e.id===id),later=events.find(e=>e.id===id+'-'+other);
+    assert.equal(e.places.length,2);
+    assert(regions[region].events.includes(id)&&regions[region].events.includes(later.id));
+    assert.deepEqual(later.contextPlaces,e.places);
+    assert(!later.places.length&&e.placeNote&&later.placeNote);
+  }
+  assert(!regions['US-GA'].events.includes('us-treaty-with-the-creeks-and-seminole-1845-0550'));
   const {frames}=JSON.parse(files.get('timeline/geo/detail.json'));
   const {towns}=JSON.parse(files.get('timeline/geo/towns.json'));
   const water=JSON.parse(files.get('timeline/geo/water.geojson')).features;
@@ -200,6 +233,7 @@ export function verifyTimeline({files,db,guideLinks},pages){
   assert.equal(new Set(outlines.map(f=>f.id)).size,outlines.length);
   for(const {id,properties:p,geometry:g} of outlines){
     const url=path('reservations',id.toLowerCase());
+    assert.deepEqual(JSON.parse(files.get('timeline/geo/reservations-'+id+'.geojson')).features,[outlines.find(f=>f.id===id)],id);
     const doc=files.get(url.slice(1)+'index.html');
     assert(/^\d{4}R$/.test(id)&&directory.includes('href="'+url+'"')&&p.states.length,id);
     assert(doc.includes('GEOID '+id)&&doc.includes('aria-labelledby="outline-title outline-description"'),id);
@@ -239,6 +273,7 @@ export function verifyTimeline({files,db,guideLinks},pages){
       if(n>1&&!index)for(const e of expected)assert(original.includes('href="'+pagePath(base,n)+'#event-'+e.id+'" id="event-'+e.id+'"'),e.id);
     }
   }
+  for(const [id,row] of Object.entries(regions))sequence(path('regions',id.toLowerCase()),events.filter(e=>row.events.includes(e.id)));
   sequence('/timeline/',events);
   sequence('/timeline/events/',events,true);
   for(const [kind,items] of Object.entries({nations,places,treaties})){

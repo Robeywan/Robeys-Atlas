@@ -1,3 +1,4 @@
+import {reservationLinks} from './oregon.mjs';
 import {readFileSync} from 'node:fs';
 import {esc,link,path} from './render.mjs';
 import {surroundings} from './local-context.mjs';
@@ -20,8 +21,7 @@ const related={
  '0605R':['cheyenne-river-sioux-tribe-of-the-cheyenne-river-reservation-south-dakota'],
  '0855R':['crow-creek-sioux-tribe-of-the-crow-creek-reservation-south-dakota'],
  '2030R':['lower-brule-sioux-tribe-of-the-lower-brule-reservation-south-dakota'],
- '4545R':['confederated-tribes-of-the-warm-springs-reservation-of-oregon'],
- '4405R':['confederated-tribes-of-the-umatilla-indian-reservation'],
+ ...reservationLinks,
  '0760R':['confederated-tribes-of-the-colville-reservation'],
  '3010R':['pyramid-lake-paiute-tribe-of-the-pyramid-lake-reservation-nevada']
 };
@@ -93,7 +93,7 @@ export function reservationPages(add,db,areas){
     '<nav class="tl-map-back" aria-label="Return to the region">'+states.map(backToState).join('')+'</nav>'+
     '<div id="tl-reservation-map" class="tl-map" data-geoid="'+f.id+'" hidden></div>'+
     '<div class="tl-map-pair">'+outline(f)+'</div>'+explanation+surroundings(f.id)+(connections?'<h2>Related histories</h2><p>'+connections+'</p>':'')+nez+
-    '<h2 id="tl-notes">Source and scale</h2><p>U.S. Census Bureau · '+category+' reservation category · GEOID '+f.id+'. Land '+area(land)+', water '+area(water)+'. The figures use the original 2024 TIGER/Line file. The outline is simplified for display.</p>'+
-    '<p>'+link(data.sources[0],'TIGER/Line 2024')+' · '+link(data.source,'Original boundaries (ZIP)')+' · '+link(geo,'Atlas outlines and methods (GeoJSON)')+' · '+link(data.sources[category==='Federal'?3:4],'Census names and identifiers')+'</p>',false);
+    '<h2 id="tl-notes">Source and scale</h2><p>U.S. Census Bureau · '+category+' reservation category · GEOID '+f.id+'. Land '+area(land)+', water '+area(water)+'. The figures use the original 2024 TIGER/Line file. '+'The geographic data retains every vertex of the Census reservation component. Rendering at screen scale can hide small features.'+'</p>'+
+    '<p>'+link('/timeline/geo/reservations-'+f.id+'.geojson',name+' (GeoJSON)')+' · '+link(data.sources[0],'TIGER/Line 2024')+' · '+link(data.source,'Original boundaries (ZIP)')+' · '+link(geo,'Atlas outlines and methods (GeoJSON)')+' · '+link(data.sources[category==='Federal'?3:4],'Census names and identifiers')+'</p>',false);
  }
 }

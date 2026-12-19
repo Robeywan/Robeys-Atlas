@@ -79,6 +79,7 @@ export async function loadRegions(get){
     const outlines=area.reservations.map(k=>'<li>'+link(path('reservations',k.toLowerCase()),reservations[k])+'</li>');
     return '<div class="tl-area"><h2>'+esc(area.name)+'</h2>'+
       '<p>'+(count?'<a href="#tl-result-title">'+count+' related '+(count===1?'event':'events')+'</a> · ':'')+
+      link(path('regions',id.toLowerCase()),'Read '+area.name+' history')+' · '+
       link('/regions/'+id.toLowerCase()+'/',area.name+' directory')+'</p>'+
       (count?'<p>Some events concern a treaty area. Later decisions may have taken place elsewhere.</p>':
         '<p>'+(area.events.length?'No events match these filters.':'No Timeline events have been linked here yet.')+'</p>')+

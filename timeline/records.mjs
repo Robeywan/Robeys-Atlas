@@ -1,3 +1,4 @@
+import * as oregon from './oregon.mjs';
 import {extraCouncils} from './extra-councils.mjs';
 import {addLocations} from './locations.mjs';
 import {adhesionPlaces} from './adhesion-places.mjs';
@@ -66,14 +67,14 @@ function dateOrder(a,b){
   return a.date<b.date?-1:a.date>b.date?1:0;
 }
 export function compile(overrides={}) {
-  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources};
-  const places=structuredClone({...history.places,...flight.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
+  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources,...oregon.sources};
+  const places=structuredClone({...history.places,...flight.places,...oregon.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
   for(const p of Object.values(places))if(Number.isFinite(p.lon)&&!p.date)Object.assign(p,{
     date:p.source==='census'?'2024':review,method:p.source==='census'?'Rounded Gazetteer reference point':'Atlas archipelago label point',
     attribution:sources[p.source].publisher,reuse:'Public domain'});
   const modern=load('data/map-regions.geojson');
   const markers=new Map(modern.features.map(f=>[f.id,f.properties]));
-  const special=structuredClone([...nez.events,...flight.events,...history.extra]);
+  const special=structuredClone([...nez.events,...flight.events,...history.extra,...oregon.events]);
   const main=new Map(special.map(e=>[e.id,e]));
   const addGuide=(slug,id)=>{(guideLinks[slug]??=[]).push(id)};
   // Keep distinct records sharing a date. Only verified duplicate transcriptions are aliases.
@@ -110,11 +111,15 @@ export function compile(overrides={}) {
     }
     if(main.has(id))continue;
     const place=history.specific[id]||history.regionalNames[g.region];
-    const where=place?[place]:placeReference(g.region,places);
+    const where=place?[place]:extraCouncils[id]?[]:placeReference(g.region,places);
     const dates=id.endsWith('-22904')?{date:null,dateNote:'Amendment date unverified'}:parseDate(g.date);
     const type=!dates.date?'Undated record':g.date.startsWith('Effective')?'Effective date':g.date.startsWith('Signed')?'Signing':g.documentType||'Agreement';
     const action={id,title:t.name,type,...dates,description:g.summary,places:where,actors:[g.parties],sources:ids.slice(0,Math.min(2,ids.length)),nations:Object.keys(links),treaties:{[id]:dates.date?'Treaty action — '+type+' as dated in the linked record.':t.note||'Tradition — The Onondaga Nation recounts this relationship. Its traditional dating is kept outside the dated sequence.'}};
     if(!dates.date)reviews.push([id,dates.dateNote]);
+    if(['22528','22529','22246'].includes(g.catalogueId?.split(' · ').at(-1))){
+      action.sources=ids;
+      action.reviewedAt='2026-12-19';
+    }
     if(id==='us-treaty-with-the-creeks-1854-0647'){
       action.treaties['us-treaty-with-the-creeks-1838-0524']='Amendment — The Washington supplement replaced Articles III and IV of the Fort Gibson treaty.';
     }
@@ -192,7 +197,7 @@ export function compile(overrides={}) {
     e.jurisdiction??=e.nations.includes('nez-perce-nimiipuu')?'Nimiipuu history · '+e.region:t?.jurisdiction||e.region;
     e.precision=({4:'year',7:'month',10:'day'})[e.date?.length]||'undated';
     e.status=e.date?'Source-linked':'Uncertain dating';
-    e.reviewedAt=review;
+    e.reviewedAt??=review;
     e.actors??=[];
     e.url='/timeline/'+(treaties[e.id]?'treaties/':'events/')+e.id+'/';
     for(const id of e.nations){
@@ -206,6 +211,13 @@ export function compile(overrides={}) {
     text:'Families followed fish, game and trade routes across the Columbia Plateau and east of the mountains. Councils advised leaders chosen for particular skills, including fishing and hunting. The Tribe describes the reservation as one part of a much wider homeland. Fishing places beyond it remain important under the treaties. Alongside its work for salmon and treaty rights, the Tribe supports learners of Nimipuutímt.',
     sources:['np-history','np-government']
   };
+  const commission=events.find(e=>e.id==='nez-critfc-founding');
+  commission.sources.push('or-zone');
+  commission.reviewedAt='2026-12-19';
+  commission.nations.push('columbia-river-intertribal-fish-commission');
+  for(const [id,date] of [['nunavik-inuit-2006','2006-12-01'],['nunavik-inuit-2006-effective-date','2008-07-10']]){
+    Object.assign(events.find(e=>e.id===id),{date,precision:'day'});
+  }
   events.sort(dateOrder);
   for(const [id,k] of Object.entries({...councilPlaces,...councilRegions})){
     const mainEvent=events.find(e=>e.id===id);
@@ -215,7 +227,7 @@ export function compile(overrides={}) {
   // These cases concern a jurisdiction or fishery, not a claimed meeting venue.
   const contexts={
     'nez-state-v-arthur':{name:'Idaho',region:'Idaho',regionIds:['US-ID'],source:'np-arthur',accuracy:'State v. Arthur concerned a treaty hunting right in Idaho. No hunting site is marked.'},
-    'nez-critfc-founding':{name:'Columbia River fisheries',region:'Columbia River basin',source:'np-fish',accuracy:'The river identifies the fishery discussed by the commission. Its founding meeting is not located here.'}
+    'nez-critfc-founding':{name:'Columbia River fisheries',region:'Columbia River basin',regionIds:['US-OR','US-WA'],source:'np-fish',accuracy:'The river identifies the fishery discussed by the commission. Its founding meeting is not located here.'}
   };
   events.find(e=>e.id==='simon-1985').places=['region-nova-scotia'];
   // A shared place can have several independent instruments and citations.
@@ -238,6 +250,13 @@ export function compile(overrides={}) {
     e.placeNote=accuracy;
   }
   addLocations(events,places,sources);
+  const fishery=places['context-columbia-river-fisheries-columbia-river-basin'];
+  fishery.additionalSources.push('or-zone');
+  fishery.accuracy=commission.placeNote+' The commission describes a treaty fishery on the Oregon and Washington border. ';
+  for(const record of oregon.events){
+    const p=places[record.places[0]];
+    p.additionalSources=uniq([...(p.additionalSources||[]),...record.sources]).filter(k=>k!==p.source);
+  }
   const areas=resolveRegions(places,modern);
   for(const id of Object.keys(places))if(!events.some(e=>e.places.includes(id)||e.contextPlaces?.includes(id)))delete places[id];
   for(const [id,p] of Object.entries(places)){

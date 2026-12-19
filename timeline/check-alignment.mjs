@@ -335,7 +335,7 @@ export async function checkAlignment(pages) {
   const reservations = geo('reservations.geojson')
   assert.equal(reservations.sha256, '75e7bc8ccc1799f4813492f180d641ae2f8e3c98c7c2c137dbd0aa0845ee70cb')
   assert.equal(createHash('sha256').update(JSON.stringify(reservations.features)).digest('hex'),
-    'b82d54656ce4e64e5397d10d725a9abe7156f476e8139bbd9a50127bd3bdf14c', 'Recheck Census edition')
+    '3242ab94795b906a6a8c56c08d9bfc7a76a655a88ff9535adeaaf770fdf23aae', 'Recheck Census edition')
   const catalog = new Map(reservations.features.map(f => [f.id, f]))
   const membership = json('region-index.json')
   const projection = readFileSync(new URL('./atlas-map.js', import.meta.url))

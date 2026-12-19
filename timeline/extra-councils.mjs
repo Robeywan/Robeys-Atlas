@@ -3,6 +3,11 @@
 // does not establish the extent of lands affected or the location of subsequent acts.
 // Historical regions without a reliable present-day assignment retain their text only.
 export const extraCouncils = {
+  'us-treaty-with-the-clatsop-1851-22246': {
+    name: 'Tansy Point and the lower Columbia', region: 'Oregon', regionIds: ['US-OR'],
+    source: 'us-treaty-with-the-clatsop-1851-22246:1',
+    accuracy: 'The August 5 text names Tansy Point near the Clatsop Plains. It records a proposal that did not receive ratification.'
+  },
   'us-agreement-between-the-seneca-and-troup-ogden-and-rogers-1826-22229': {
     name: "Buffalo Creek", region: "New York", regionIds: ["US-NY"],
     source: 'us-agreement-between-the-seneca-and-troup-ogden-and-rogers-1826-22229:1',

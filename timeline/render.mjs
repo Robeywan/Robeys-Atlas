@@ -43,7 +43,7 @@ export function entry(db,e,scope='',primary=false){
   return '<li id="event-'+e.id+'"><div class="tl-date">'+stamp(e)+'</div><div><'+tag+'>'+(primary?esc(e.title):link(e.url,e.title))+'</'+tag+'>'+
     (e.dateNote?'<p>'+esc(e.dateNote)+'</p>':'')+'<p>'+esc(e.description)+'</p>'+
     (e.placeNote?'<p>'+esc(e.placeNote)+'</p>':'')+
-    (scope.place&&e.contextPlaces?.includes(scope.place)?'<p class="tl-context">Related treaty action. Its location is unconfirmed.</p>':'')+
+    (scope.place&&e.contextPlaces?.includes(scope.place)||scope.regionalPlaces&&e.contextPlaces?.some(k=>scope.regionalPlaces.has(k))&&!e.places.some(k=>scope.regionalPlaces.has(k))?'<p class="tl-context">Related treaty action. Its location is unconfirmed.</p>':'')+
     (scope.treaty?'<p class="tl-context">'+esc(e.treaties[scope.treaty])+'</p>':role?'<p class="tl-context">'+esc(role)+'</p>':'')+
     (primary?relations(db,e,scope.treaty)+'<p>'+esc(e.type)+' · '+esc(e.jurisdiction)+' · '+esc(e.status)+' · Reviewed '+time(e.reviewedAt)+'</p>':'')+'</div></li>';
 }
