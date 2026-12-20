@@ -1,6 +1,8 @@
 // Validate the actual Pages folder, including embedded data, CSS and offline backups.
 import assert from 'node:assert/strict';
 import { treatyCatalog, checkTreatyListing } from './treaty-search.mjs';
+import { regionalReturns, regionalProfileCategories } from './region-return.mjs';
+import { verifyMapTabs } from './verify-map-tabs.mjs';
 import { generateTimeline } from '../timeline/build.mjs';
 import { checkAlignment } from '../timeline/check-alignment.mjs';
 import { verifyTimeline } from '../timeline/verify.mjs';
@@ -23,6 +25,11 @@ const moved = new Map(items.map(m => [m.name, m]));
 const urls = new Map(items.map(m => [m.url, m]));
 const seen = new Set(), files = new Set();
 const access = accessibilityChecks(pages);
+const home = readFileSync(join(original,'index.html'),'utf8');
+const addRegionalReturns = regionalReturns(home);
+const profileCategories = regionalProfileCategories(JSON.parse(readFileSync(join(original,'data/profiles.json'),'utf8')));
+const mapTabs = verifyMapTabs(home,readFileSync(join(pages,'index.html'),'utf8'));
+console.log({tabbedRegions:Object.keys(mapTabs).length,regionalResults:Object.values(mapTabs).reduce((sum,count)=>sum+count,0)});
 const previews=readPreviews();
 const originals=new Map(items.filter(m=>m.name===m.card).map(m=>[m.name,m]));
 assert.equal(info.scaledPreviews,originals.size);
@@ -65,12 +72,12 @@ function check(folder = '') {
     if (generated && info.local) continue;
     if (name.startsWith('timeline/')) {
       const content = timeline.files.get(name);
-      assert(content && readFileSync(file).equals(Buffer.from(name.endsWith('.html') ? enhance(content,name) : content)),name);
+      assert(content && readFileSync(file).equals(Buffer.from(name.endsWith('.html') ? addRegionalReturns(enhance(content,name),name) : content)),name);
       continue;
     }
     if (info.local) {
       const source = readFileSync(join(original, name));
-      const expected = name.endsWith('.html') ? Buffer.from(enhance(timeline.connect(refreshNavigation(source.toString('utf8'), name),name),name)) : source;
+      const expected = name.endsWith('.html') ? Buffer.from(addRegionalReturns(enhance(timeline.connect(refreshNavigation(source.toString('utf8'), name),name),name),name,profileCategories)) : source;
       assert(readFileSync(file).equals(expected), name);
       continue;
     }

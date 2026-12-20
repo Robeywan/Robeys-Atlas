@@ -1,6 +1,7 @@
 // Produce an isolated Pages artifact from the complete, recoverable dist/ tree.
 import assert from 'node:assert/strict';
 import { treatyCatalog } from './treaty-search.mjs';
+import { regionalReturns, regionalProfileCategories } from './region-return.mjs';
 import { generateTimeline } from '../timeline/build.mjs';
 import { refreshNavigation } from '../site-navigation.mjs';
 import { enhance, inventory, origin as site } from './public-access.mjs';
@@ -73,7 +74,8 @@ function rewrite(name, source) {
     assert(shellVersion.test(source), 'Missing service worker shell version');
     return source.replace(shellVersion, "$1-r2'");
   }
-  if (!source.includes('profile-visuals/')&&!source.includes('historical-maps/')&&!source.includes('indigenous-american-nations-16th-century-2024.jpg')) return source;
+  if (!source.includes('profile-visuals/')&&!source.includes('historical-maps/')&&!source.includes('assets/famous-people/')&&
+    !source.includes('indigenous-american-nations-16th-century-2024.jpg')) return source;
   const hits = new Set();
   const directPreviews = new Set();
   if(name==='data/historical-maps.json'){
@@ -129,6 +131,8 @@ function rewrite(name, source) {
 }
 
 const access = inventory();
+const addRegionalReturns = regionalReturns(text('index.html'));
+const profileCategories = regionalProfileCategories(JSON.parse(text('data/profiles.json')));
 const timeline = generateTimeline(undefined,new Map([...moved.values()].map(row=>[row.card,row])));
 function walk(folder = '') {
   for (const entry of readdirSync(join(input, folder), {withFileTypes: true})) {
@@ -155,7 +159,7 @@ function walk(folder = '') {
     if (name.endsWith('.html') || (!local && /\.(json|js|css|svg|webmanifest)$/.test(name))) {
       const source = text(name);
       const html = name.endsWith('.html');
-      const content = rewrite(name, html ? enhance(timeline.connect(refreshNavigation(source, name), name), name) : source);
+      const content = rewrite(name, html ? addRegionalReturns(enhance(timeline.connect(refreshNavigation(source, name), name), name), name, profileCategories) : source);
       if (html) access.collect(name, content);
       writeFileSync(out, content);
       after += Buffer.byteLength(content);
@@ -169,7 +173,7 @@ function walk(folder = '') {
 walk();
 for (const [name,raw] of timeline.files) {
   const html = name.endsWith('.html');
-  const content = html ? enhance(raw,name) : raw;
+  const content = html ? addRegionalReturns(enhance(raw,name),name) : raw;
   if (html) access.collect(name,content);
   mkdirSync(dirname(join(pages,name)),{recursive:true});
   writeFileSync(join(pages,name),content,{flag:'wx'});

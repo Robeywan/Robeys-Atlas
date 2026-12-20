@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { setTimeout as wait } from 'node:timers/promises';
 import assert from 'node:assert/strict';
+import {mediaName} from './r2-media.mjs';
 
 const rows = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 assert(Array.isArray(rows) && rows.length);
@@ -12,7 +13,7 @@ const failed = [];
 async function verify() {
   while (!stopped && cursor < rows.length) {
     const item = rows[cursor++];
-    assert(/^assets\/(?:(?:profile-visuals|historical-maps)\/[\w-][\w.-]*\.jpe?g|indigenous-american-nations-16th-century-2024\.jpg)$/.test(item.name));
+    assert(mediaName.test(item.name));
     assert(/^[a-f0-9]{64}$/.test(item.sha256));
     assert.equal(item.key, 'preview/' + item.sha256.slice(0,16) + '/assets/profile-visuals/' + item.name.split('/').pop());
     const url = new URL(item.url);

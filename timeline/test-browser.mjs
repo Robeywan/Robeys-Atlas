@@ -332,7 +332,8 @@ async function journey(browser, width, javaScriptEnabled) {
       await page.waitForURL(u => u.searchParams.get('place') === 'US-ID')
       await loc('#map-results-list').waitFor()
       assert.equal(await loc('#map-results-list > li').count(), 20)
-      assert.equal(await loc('[data-idaho-filter] option').count(), 6)
+      assert.equal(await loc('#map-results [role="tab"][aria-selected="true"]').innerText(), 'Tribes')
+      assert.equal(await loc('#map-results [role="tab"][data-map-tab="Treaties"]').count(), 1)
       assert(await map.isVisible())
     }
     await key(nav)

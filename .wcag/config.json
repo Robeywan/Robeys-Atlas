@@ -100,6 +100,13 @@
       "key": "Enter",
       "expect": "details[data-tl-regions][open] ul a",
       "name": "Open regional Timeline links"
+    },
+    {
+      "file": "index.html",
+      "selector": "#region-map [data-map-region=\"US-ND\"]",
+      "key": "Enter",
+      "expect": "#map-results [role=\"tab\"][aria-selected=\"true\"][data-map-tab=\"Tribes\"]",
+      "name": "Default regional Tribes tab"
     }
   ],
   "paths": [
@@ -1492,6 +1499,13 @@
     "timeline/events/nd-whitestone-hill-attack/index.html",
     "timeline/events/nd-killdeer-mountain-attack/index.html",
     "timeline/places/nd-whitestone-region/index.html",
-    "timeline/places/nd-killdeer-region/index.html"
+    "timeline/places/nd-killdeer-region/index.html",
+    "famous-people/pocahontas/index.html",
+    "famous-people/juan-gregorio-regino/index.html",
+    "famous-people/brandon-hobson/index.html",
+    "famous-people/geronimo/index.html",
+    "famous-people/black-hawk/index.html",
+    "famous-people/osceola/index.html",
+    "famous-people/jim-thorpe/index.html"
   ]
 }

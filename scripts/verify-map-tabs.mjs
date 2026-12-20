@@ -1,0 +1,39 @@
+import assert from 'node:assert/strict';
+
+const western = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA'.split(' ').map(state=>'US-'+state);
+const categories = new Set(['Tribes','Famous People','Treaties','Maps','Historic Sites','Guides','Museums','Other Entries']);
+
+// Compare the shipped templates with the original published relationships.
+// Each category is a finding aid and must account for every source row once.
+export function verifyMapTabs(home, published) {
+  const counts = new Map();
+  const templates = html => new Map([...html.matchAll(/<template id="map-template-([^"]+)">([^]*?)<\/template>/g)].map(([,id,body])=>[id,body]));
+  const shipped=templates(published);
+  for (const [id,source] of templates(home)) {
+    if (!source.includes('All collections (')) continue;
+    const rows=source.match(/<ul class="map-nations">([^]*?)<\/ul>/)?.[1];
+    const output=shipped.get(id)?.match(/<ul class="map-nations" data-map-collections>([^]*?)<\/ul>/)?.[1];
+    assert(rows&&output,id+' is missing its regional categories');
+    const before=[...rows.matchAll(/<li\b[^>]*>\s*<a href="([^"]+)"/g)].map(([,href])=>href);
+    const after=[...output.matchAll(/<li\b[^>]*data-map-collection="([^"]+)"[^>]*>\s*<a href="([^"]+)"/g)].map(([,category,href])=>{
+      assert(categories.has(category),id+' '+category);
+      if (href.startsWith('famous-people/')) assert.equal(category,'Famous People',href);
+      if (href.startsWith('studies/')) assert.equal(category,'Guides',href);
+      if (href.startsWith('historical-maps/')) assert.equal(category,'Maps',href);
+      return href;
+    });
+    assert.deepEqual(after,before,id+' lost or reordered a regional result');
+    counts.set(id,after.length);
+  }
+  for (const id of western) assert(counts.get(id)>0,id+' must have its collection tabs');
+  const northDakota=shipped.get('US-ND');
+  assert.match(northDakota,/data-map-collection="Museums"><a href="nations\/turtle-mountain-chippewa-heritage-center\/"/);
+  assert.match(northDakota,/data-map-collection="Tribes"><a href="nations\/mandan\/"/);
+  assert.match(northDakota,/data-map-collection="Historic Sites"><a href="nations\/knife-river-indian-villages-national-historic-site\/"/);
+  const idaho=shipped.get('US-ID');
+  assert.match(idaho,/data-map-collection="Museums"><a href="nations\/sacajawea-center-in-salmon\/"/);
+  assert.match(idaho,/data-map-collection="Historic Sites"><a href="nations\/lolo-trail-and-pass\/"/);
+  assert.match(shipped.get('US-WA'),/data-map-collection="Museums"><a href="nations\/duwamish-longhouse-and-cultural-center\/"/);
+  assert.match(shipped.get('US-CA'),/data-map-collection="Tribes"><a href="nations\/san-jose-de-la-zorra-kumiai\/"/);
+  return Object.fromEntries(counts);
+}

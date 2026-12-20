@@ -60,6 +60,7 @@ const sample = () => {
   assert.fail('Expected a new Directory photo with a same-path preview')
 }
 const photo = sample()
+const portrait = items.find(row => /^assets\/famous-people\/[a-z0-9-]+\.jpg$/.test(row.name))
 for (const row of [homeMap, historic, cherokee, photo.row]) {
   assert.equal(row.card, row.name)
   const size = statSync(join(dest, 'pages', row.card)).size
@@ -68,7 +69,15 @@ for (const row of [homeMap, historic, cherokee, photo.row]) {
 const manual = new Set()
 const totals = { local, served: 0, blocked: 0, zoom: 0, maps: 0, photos: 0, offline: 0, scans: 0 }
 const browser = await chromium.launch({ headless: true, executablePath: process.env.ATLAS_BROWSER })
-const settle = page => page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+const settle = page => page.evaluate(() => new Promise(resolve => {
+  // Chromium can suspend animation frames on an unfocused tab after an image
+  // popup closes. A repaint or a short timer can both complete this wait.
+  const timer = setTimeout(resolve, 250)
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    clearTimeout(timer)
+    resolve()
+  }))
+}))
 
 async function scan(page, scope) {
   await settle(page)
@@ -286,6 +295,24 @@ async function linkedMap(page) {
   await checkWidth(page)
 }
 
+async function portraitGuide(page) {
+  const slug = portrait.name.split('/').at(-1).replace(/\.jpg$/,'')
+  const figure = page.locator('figure.person-picture')
+  await openPage(page, '/famous-people/' + slug + '/')
+  const image = figure.getByRole('img')
+  await decoded(image, preview(portrait))
+  assert.equal(await image.getAttribute('width'), String(portrait.width))
+  assert.equal(await image.getAttribute('height'), String(portrait.height))
+  const link = figure.getByRole('link', {name: /Open the image of/})
+  assert.equal(await link.evaluate(el => el.href), portrait.url)
+  await link.focus()
+  assert(await link.evaluate(el => el === document.activeElement))
+  assert.equal(await link.getAttribute('data-atlas-preview'), '/' + portrait.card)
+  assert(await figure.getByRole('link', {name: 'Image record'}).isVisible())
+  assert(await figure.locator('figcaption a').last().isVisible())
+  await checkWidth(page)
+}
+
 async function exercise(width, js, blocked, offline = false) {
   const mobile = width === 320
   const context = await browser.newContext({ viewport: { width, height: mobile ? 844 : 960 },
@@ -357,6 +384,10 @@ async function exercise(width, js, blocked, offline = false) {
     } else {
       await profile(page, blocked, js)
       await linkedMap(page)
+      if (portrait) {
+        await portraitGuide(page)
+        if (js) await scan(page, 'figure.person-picture')
+      }
       await gallery(page, blocked, js)
       await landscape(page, blocked, js)
       if (!local) for (const row of [photo.row, homeMap]) assert(seen.has(row.name), 'Untested ' + row.name)

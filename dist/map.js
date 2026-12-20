@@ -9,7 +9,115 @@ if(document.readyState==='loading' && !document.body){
  document.head.append(pending);
  document.addEventListener('DOMContentLoaded',()=>pending.remove(),{once:true});
 }
-function mountMapPagination({container,list,items,label,inPanel,announce,focusTarget}){
+const entryHash = /^#map-result-[a-z0-9-]+$/;
+const regionId = /^[A-Z0-9]+(?:-[A-Z0-9]+)*$/;
+const mapCategories = ['Tribes','Famous People','Treaties','Maps','Historic Sites','Guides','Museums','Other Entries'];
+const collections = new Set([...mapCategories,'Directory','Historical Maps','Study Guides']);
+
+function directoryOrigin(url) {
+ if (!url || url.origin !== location.origin) return null;
+ if (url.pathname === '/' || url.pathname === '/index.html') {
+  const id = url.searchParams.get('place');
+  return id && regionId.test(id) && (url.hash === '#map' || entryHash.test(url.hash)) ? {id, map:true} : null;
+ }
+ const match = /^\/regions\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(?:index\.html)?$/.exec(url.pathname);
+ return match ? {id:match[1].toUpperCase(), map:false} : null;
+}
+
+function contextualBack() {
+ const current = new URL(location.href);
+ const nav = window.navigation;
+ const before = nav?.currentEntry && nav.entries()[nav.currentEntry.index - 1];
+ const referrer = document.referrer ? new URL(document.referrer) : null;
+ const prior = before?.url && new URL(before.url);
+ const previousOrigin = prior && directoryOrigin(prior);
+ const marked = current.searchParams.get('from-region');
+ const origin = previousOrigin || directoryOrigin(referrer);
+ const id = marked && regionId.test(marked) ? marked : origin?.id;
+ if (!id) return;
+ const surface = current.searchParams.get('from-directory');
+ const fromMap = surface === 'map' || (surface !== 'list' && origin?.map);
+ const canBack = previousOrigin?.id === id && previousOrigin.map === fromMap && Boolean(before?.key);
+ let view = null;
+ if (fromMap) {
+  const source = new URL('/', location.origin);
+  source.searchParams.set('place', id);
+  for (const name of ['collection', 'map-page']) {
+   const value = current.searchParams.get(name) || (origin?.id === id && prior?.searchParams.get(name));
+   if ((name === 'collection' && collections.has(value)) ||
+       (name === 'map-page' && /^\d{1,5}$/.test(value))) source.searchParams.set(name, value);
+  }
+  view = source;
+ }
+ const below = current.hash ? document.getElementById(current.hash.slice(1)) : null;
+ const box = (below?.querySelector(':scope > .region-back') || document.querySelector('main > .region-back'));
+ const item = box?.querySelector('a[data-return-region="'+id+'"]');
+ if (!item) return;
+ const fallback = new URL(item.href);
+ const show = view || fallback;
+ if (fallback.hash) show.hash = fallback.hash;
+ else if (fromMap) show.hash = item.dataset.returnResult || '#map';
+ if (!fromMap && collections.has(current.searchParams.get('collection'))) {
+  show.searchParams.set('collection', current.searchParams.get('collection'));
+ }
+ const label = item.dataset.returnName;
+ const arrow = document.createElement('span');
+ arrow.setAttribute('aria-hidden','true');
+ arrow.textContent = '←';
+ const link = document.createElement('a');
+ link.href = show.href;
+ link.className = 'region-back-link';
+ link.append(arrow, ' Back to the '+label+' regional directory');
+ box.prepend(link);
+ const alternatives = box.querySelector('ul');
+ if (alternatives) item.closest('li').hidden = true;
+ else item.remove();
+ if (canBack) link.addEventListener('click', event => {
+  const adjacent = nav.currentEntry && nav.entries()[nav.currentEntry.index - 1];
+  if (adjacent?.key !== before.key || event.defaultPrevented || event.button !== 0 ||
+      event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.back();
+ });
+}
+
+function assignResultIds(list) {
+ if (!list) return;
+ for (const link of list.querySelectorAll('a[data-map-result]')) link.id = link.dataset.mapResult;
+}
+
+function applyRegionContext(list, id, map, collection, page) {
+ if (!list) return;
+ for (const link of list.querySelectorAll('a[id^="map-result-"]')) {
+  const url = new URL(link.href);
+  url.searchParams.set('from-region', id);
+  url.searchParams.set('from-directory', map ? 'map' : 'list');
+  if (collection) url.searchParams.set('collection', collection);
+  if (page > 1) url.searchParams.set('map-page', String(page));
+  else url.searchParams.delete('map-page');
+  if (!collection) url.searchParams.delete('collection');
+  link.href = url.href;
+ }
+}
+
+function restoreResult(focusTarget, key) {
+ if (!entryHash.test(key)) return;
+ requestAnimationFrame(() => {
+  const entry = document.getElementById(key.slice(1));
+  if (!entry || !focusTarget.contains(entry) ||
+      (document.activeElement !== document.body && document.activeElement !== focusTarget)) return;
+  entry.focus({preventScroll:true});
+  entry.scrollIntoView({block:'nearest', inline:'nearest', behavior:'instant'});
+ });
+}
+
+function mountMapPagination({container,list,items,label,inPanel,announce,focusTarget,id,requestedPage=1,requestedCollection,returnKey}){
+ const tabbed = list?.hasAttribute('data-map-collections');
+ const filter=container.querySelector('label[hidden][class$="-filter"] select');
+ const all=items;
+ const entry = returnKey && all.find(item => (item.firstElementChild?.dataset.mapResult || item.firstElementChild?.id) === returnKey.slice(1));
+ let collection = '';
+ let empty;
  const state={page:1,previous:null,next:null,summary:null};
  function render(requested,{focus=false}={}){
   const pages=Math.max(1,Math.ceil(items.length/MAP_PAGE_SIZE));
@@ -17,12 +125,23 @@ function mountMapPagination({container,list,items,label,inPanel,announce,focusTa
   state.page=Math.max(1,Math.min(pages,candidate));
   const start=(state.page-1)*MAP_PAGE_SIZE,visible=items.slice(start,start+MAP_PAGE_SIZE);
   if(list){const fragment=document.createDocumentFragment();visible.forEach(item=>fragment.append(inPanel?item.cloneNode(true):item));list.replaceChildren(fragment);}
-  const text=items.length?'Showing '+(start+1)+'–'+(start+visible.length)+' of '+items.length+'. Page '+state.page+' of '+pages+'.':'No directory entries are listed for this region yet.';
+  const text=items.length?'Showing '+(start+1)+'–'+(start+visible.length)+' of '+items.length+'. Page '+state.page+' of '+pages+'.':
+   (tabbed ? 'No '+collection.toLowerCase()+' are listed for this region yet.' : 'No directory entries are listed for this region yet.');
   if(state.summary)state.summary.textContent=inPanel?(start+1)+'–'+(start+visible.length)+' of '+items.length:text;
-  if(inPanel)container.scrollTop=0;
+  if (empty) {
+   const noRecords=items.length===0;
+   empty.textContent=noRecords?text:'';
+   empty.hidden=!noRecords;
+  }
+  if (state.previous) state.previous.parentElement.hidden=pages===1;
+  if(inPanel&&!tabbed)container.scrollTop=0;
   if(state.previous)state.previous.disabled=state.page===1;
   if(state.next)state.next.disabled=state.page===pages;
-  if(announce)announce(text);
+  if(id){
+   assignResultIds(list);
+   applyRegionContext(list,id,inPanel,collection,state.page);
+  }
+  if(announce)announce(tabbed&&items.length?collection+'. '+text:text);
   if(focus)focusTarget.focus({preventScroll:true});
  }
  if(items.length>MAP_PAGE_SIZE){
@@ -36,16 +155,89 @@ function mountMapPagination({container,list,items,label,inPanel,announce,focusTa
   previous.addEventListener('click',()=>render(state.page-1,{focus:true}));
   next.addEventListener('click',()=>render(state.page+1,{focus:true}));
  }
- const filter=container.querySelector('[data-idaho-filter],[data-montana-filter],[data-wyoming-filter],[data-colorado-filter],[data-new-mexico-filter],[data-arizona-filter],[data-utah-filter],[data-nevada-filter],[data-california-filter],[data-oregon-filter],[data-washington-filter],[data-kansas-filter],[data-nebraska-filter],[data-south-dakota-filter],[data-north-dakota-filter]');
+ const inCollection = (item, group) => (item.dataset.collection || item.querySelector('.map-association strong')?.textContent) === group;
+ if (tabbed) {
+  const buckets = new Map(mapCategories.map(category => [category, []]));
+  for (const item of all) buckets.get(item.dataset.mapCollection).push(item);
+  const available = mapCategories.filter((category,index) => index<7 || buckets.get(category).length);
+  const tabs = document.createElement('div');
+  tabs.className = 'map-collection-tabs';
+  tabs.setAttribute('role','tablist');
+  tabs.setAttribute('aria-label',label+' collections');
+  const controls = new Map();
+  for (const category of available) {
+   const token = category.toLowerCase().replaceAll(' ','-');
+   const button = document.createElement('button');
+   button.type = 'button';
+   button.id = 'map-tab-'+token;
+   button.setAttribute('role','tab');
+   button.setAttribute('aria-controls','map-panel-'+token);
+   button.dataset.mapTab = category;
+   button.textContent = category;
+   button.addEventListener('click',()=>{ if(collection!==category)activate(category); });
+   tabs.append(button);
+   const section = document.createElement('section');
+   section.id = 'map-panel-'+token;
+   section.setAttribute('role','tabpanel');
+   section.setAttribute('aria-labelledby',button.id);
+   section.tabIndex = 0;
+   controls.set(category,{button,section});
+  }
+  const heading = container.querySelector('.map-result-heading');
+  heading.after(tabs,...[...controls.values()].map(({section})=>section));
+  empty = document.createElement('p');
+  empty.className = 'map-empty';
+  const pager = state.previous?.parentElement;
+  function activate(category, requested=1) {
+   collection=category;
+   items=buckets.get(category);
+   for (const [name,{button,section}] of controls) {
+    const selected=name===category;
+    button.setAttribute('aria-selected',String(selected));
+    button.tabIndex=selected?0:-1;
+    section.hidden=!selected;
+    if (selected) {
+     if (pager) section.append(pager);
+     section.append(empty,list);
+    }
+   }
+   applyRegionContext(heading,id,true,category,1);
+   render(requested);
+  }
+  tabs.addEventListener('keydown',event=>{
+   const tab=event.target.closest('[role="tab"]');
+   const index=available.indexOf(tab?.dataset.mapTab);
+   if (index<0) return;
+   const directions={ArrowLeft:-1,ArrowRight:1};
+   let next;
+   if (event.key==='Home') next=0;
+   else if (event.key==='End') next=available.length-1;
+   else if (Object.hasOwn(directions,event.key)) next=(index+directions[event.key]+available.length)%available.length;
+   else return;
+   event.preventDefault();
+   if(collection!==available[next])activate(available[next]);
+   controls.get(available[next]).button.focus();
+  });
+  const legacy = new Map([['Directory','Tribes'],['Historical Maps','Maps'],['Study Guides','Guides']]);
+  const requested = legacy.get(requestedCollection) || requestedCollection;
+  collection = entry?.dataset.mapCollection || (controls.has(requested) ? requested : 'Tribes');
+  activate(collection,entry ? Math.floor(buckets.get(collection).indexOf(entry)/MAP_PAGE_SIZE)+1 : requestedPage);
+  restoreResult(focusTarget,returnKey);
+  return;
+ }
  if(filter){
-  const all=items;
+  if([...filter.options].some(option=>option.value===requestedCollection)) filter.value=requestedCollection;
+  const applyFilter = () => { collection=filter.value; items=collection ? all.filter(item=>inCollection(item,collection)) : all; };
+  applyFilter();
+  if(entry&&!items.includes(entry)){ filter.value=''; applyFilter(); }
   filter.closest('label').hidden=false;
   filter.addEventListener('change',()=>{
-   items=filter.value?all.filter(item=>(item.dataset.collection||item.querySelector('.map-association strong').textContent)===filter.value):all;
+   applyFilter();
    render(1);
   });
  }
- render(1);return {render};
+ render(entry ? Math.floor(items.indexOf(entry)/MAP_PAGE_SIZE)+1 : requestedPage);
+ restoreResult(focusTarget,returnKey);
 }
 // The home map can be clicked while the browser is still parsing the directory.
 // Catch ordinary selections immediately, keeping the static links for no-script
@@ -70,13 +262,22 @@ function selectLink(event){
  if(!dragged)requestRegion(link.dataset.mapRegion||link.dataset.selectRegion,true);
 }
 function init(){
+contextualBack();
 document.querySelectorAll('.region-page').forEach((page,index)=>{
- const list=Array.from(page.children).find(node=>node.matches('.map-nations'));if(!list||list.children.length<=MAP_PAGE_SIZE)return;
+ const list=Array.from(page.children).find(node=>node.matches('.map-nations'));if(!list)return;
+ const id=page.dataset.directoryRegion;
+ if(list.children.length<=MAP_PAGE_SIZE&&!page.querySelector('label[hidden][class$="-filter"] select')){
+  if(id)applyRegionContext(list,id,false,'',1);
+  restoreResult(page,location.hash);
+  return;
+ }
  const items=Array.from(list.children),label=page.querySelector('h3')?.textContent||document.querySelector('h1')?.textContent||'Region';
  list.id='region-results-list-'+index;page.tabIndex=-1;
  const status=document.createElement('p');status.className='map-page-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');list.before(status);
  list.replaceChildren();
- mountMapPagination({container:page,list,items,label,inPanel:false,announce:text=>status.textContent=label+'. '+text,focusTarget:page});
+ const route=new URL(location.href);
+ mountMapPagination({container:page,list,items,label,inPanel:false,announce:text=>status.textContent=label+'. '+text,focusTarget:page,
+  id,requestedCollection:route.searchParams.get('collection'),returnKey:route.hash});
 });
 const section=document.querySelector('.atlas-map');if(!section)return;
 const svg=section.querySelector('svg'),select=section.querySelector('select'),results=section.querySelector('#map-results'),hover=section.querySelector('.map-hover'),canvas=section.querySelector('.map-canvas');
@@ -85,16 +286,25 @@ const minWidth=original[2]/6;
 let view=[...original],drag=null,touchGesture=null;
 const links=[...svg.querySelectorAll('[data-map-region]')];
 const islandHitArea=svg.querySelector('.map-island-hit-area');
-function choose(id,{focus=false}={}){
+function choose(id,{focus=false,restore=false}={}){
  const template=document.getElementById('map-template-'+id);if(!template)return;
  const sourceList=template.content.querySelector('.map-nations');if(sourceList&&sourceList.parentNode!==template.content)return;
  const items=sourceList?Array.from(sourceList.children):[],shell=document.createDocumentFragment();let list=null;
  for(const node of template.content.childNodes){if(node===sourceList){list=node.cloneNode(false);list.id='map-results-list';shell.append(list);}else shell.append(node.cloneNode(true));}
  results.replaceChildren(shell);select.value=id;
+ const heading=results.querySelector('.map-result-heading');
+ assignResultIds(heading);
+ applyRegionContext(heading,id,true,'',1);
  const label=results.querySelector('h3')?.textContent||select.selectedOptions[0]?.textContent||'Region';
- mountMapPagination({container:results,list,items,label,inPanel:true,announce:text=>document.getElementById('map-selection-status').textContent=label+' selected. '+text,focusTarget:results});
+ const url=new URL(location.href);
+ mountMapPagination({container:results,list,items,label,inPanel:true,announce:text=>document.getElementById('map-selection-status').textContent=label+' selected. '+text,
+  focusTarget:results,id,requestedPage:restore?url.searchParams.get('map-page'):1,
+  requestedCollection:restore?url.searchParams.get('collection'):null,returnKey:restore?url.hash:null});
  links.forEach(a=>{const chosen=a.dataset.mapRegion===id;a.classList.toggle('selected',chosen);if(chosen)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
- const url=new URL(location.href);url.searchParams.set('place',id);url.hash='map';history.replaceState(null,'',url);
+ url.searchParams.set('place',id);
+ if(!restore){ url.searchParams.delete('collection'); url.searchParams.delete('map-page'); url.hash='map'; }
+ if(!url.hash)url.hash='map';
+ history.replaceState(history.state,'',url);
  hover.hidden=true;
  if(focus){
   results.focus({preventScroll:true});
@@ -245,13 +455,36 @@ if(pending){
  pending=null;
 }else{
  const initial=new URLSearchParams(location.search).get('place');
- if(initial)choose(initial);
+ if(initial){
+  choose(initial,{restore:true});
+  const prior=history.state?.atlasDirectoryView;
+  if(Array.isArray(prior)&&prior.length===3&&prior.every(Number.isFinite)){
+   setView(prior[0],prior[1],clamp(prior[2],minWidth,original[2]));
+  }
+ }
 }
 document.addEventListener('keydown',event=>{if(event.key==='Escape')hover.hidden=true;});
 }
 
+function rememberResult(event) {
+ const entry=event.target.closest?.('#map-results a[id^="map-result-"]');
+ if(!entry||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ const atlasMap=document.getElementById('region-map');
+ if (!atlasMap) return;
+ const current=new URL(location.href), target=new URL(entry.href);
+ for(const field of ['collection','map-page']){
+  if(target.searchParams.has(field))current.searchParams.set(field,target.searchParams.get(field));
+  else current.searchParams.delete(field);
+ }
+ current.hash=entry.id;
+ const view=atlasMap.viewBox.baseVal;
+ const state={...history.state,atlasDirectoryView:[view.x,view.y,view.width]};
+ history.replaceState(state,'',current);
+}
+
 if(document.readyState==='loading'||document.querySelector('.atlas-map')){
  document.addEventListener('click',selectLink);
+ document.addEventListener('click',rememberResult);
  document.addEventListener('keydown',event=>{if(event.key===' ')selectLink(event);});
  document.addEventListener('change',event=>{
   if(event.target.id==='map-region-select'&&event.target.value)requestRegion(event.target.value,false);

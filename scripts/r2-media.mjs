@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
 
-export const mediaName = /^assets\/(?:(?:profile-visuals|historical-maps)\/[\w-][\w.-]*\.jpe?g|indigenous-american-nations-16th-century-2024\.jpg)$/;
+export const mediaName = /^assets\/(?:(?:profile-visuals|historical-maps|famous-people)\/[\w-][\w.-]*\.jpe?g|indigenous-american-nations-16th-century-2024\.jpg)$/;
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const valid = s => /^[a-f0-9]{64}$/.test(s);
 export function readPreviews() {
@@ -85,9 +85,15 @@ export function publishMedia(name,source,originals,hits){
       if(!row)return tag;
       const photo=row.name.startsWith('assets/profile-visuals/');
       const large=row.name==='assets/indigenous-american-nations-16th-century-2024.jpg';
-      if(image && !(detail&&photo || name==='index.html'&&large))return tag;
-      if(image && /\bwidth="(?:[1-9]?\d|1\d\d)"/.test(tag))return tag;
+      const portrait=row.name.startsWith('assets/famous-people/');
+      if(image && !(detail&&photo || name==='index.html'&&large || portrait))return tag;
+      if(image && !portrait && /\bwidth="(?:[1-9]?\d|1\d\d)"/.test(tag))return tag;
       const preview='/'+row.name;
+      // Portraits keep their original Pages URL as a readable local preview.
+      // The full-size action uses the same verified R2 route as historical maps.
+      if(image&&portrait){
+        return tag.replace(/ width="\d+" height="\d+"/,' width="'+row.width+'" height="'+row.height+'"');
+      }
       const updated=tag.replace(m[0],' '+attr+'="'+use(row)+'" data-atlas-preview="'+preview+'"');
       if(!image)return updated;
       annotated.add(row.url);
@@ -110,6 +116,19 @@ export function publishMedia(name,source,originals,hits){
     return out;
   }
   if(!name.endsWith('.json'))return source;
+  if(name==='famous-people/people.json'){
+    const catalogue=JSON.parse(source);
+    let changed=false;
+    for(const person of catalogue.people){
+      const portrait=person.image?.full;
+      const row=lookup(portrait?.path ?? '');
+      if(!row)continue;
+      portrait.original={url:use(row),width:portrait.width,height:portrait.height,sha256:row.sha256};
+      Object.assign(portrait,{width:row.width,height:row.height,sha256:row.preview});
+      changed=true;
+    }
+    return changed?JSON.stringify(catalogue,null,2)+'\n':source;
+  }
   // Keep provenance for archived originals distinct from the local display dimensions.
   if(!['data/profile-visual-assets.json','data/profile-visual-progress.json','data/indigenous-landscape-map.json',
     'data/historical-maps.json','data/directory-card-designs.json','treaties/guides.json'].includes(name))return source;
