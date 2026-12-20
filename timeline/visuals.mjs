@@ -39,8 +39,7 @@ const eventImages={
  'ne-scotts-bluff-national-monument-1919':'ne-scotts-bluff-mitchell-pass',
  'ne-chimney-rock-historic-site-1956':'ne-chimney-rock-trail-landscape'
 };
-export function eventPicture(id) {
- const image=eventImages[id];
+export function eventPicture(id,image=eventImages[id]) {
  if(image)return {image:include(photos.find(p=>p.id===image))};
 }
 export const scenes={

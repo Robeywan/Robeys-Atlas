@@ -18,6 +18,7 @@ export function accessibilityChecks(pages) {
     assert(/class="nav-tile nav-map[^>]*>[^]*?<\/a><a class="nav-tile nav-timeline/.test(html),name);
     const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
     assert.equal(ids.length,new Set(ids).size,'Duplicate HTML id on '+name);
+    assert((html.match(/<details data-tl-regions>/g)||[]).length<=1,'Duplicate regional Timeline links on '+name);
     if (['404.html','offline.html','contact/thanks/index.html'].includes(name)) return;
     const path = '/'+name.replace(/index\.html$/,'');
     const url = origin+path;

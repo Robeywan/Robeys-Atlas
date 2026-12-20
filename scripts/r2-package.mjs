@@ -50,6 +50,10 @@ for (const {card} of moved.values()) assert(!moved.has(card), card);
 if(!local)addOriginals(input,origin,verified,moved,pending);
 const originals=new Map([...moved].filter(([name,row])=>name===row.card));
 for(const row of moved.values())assert(!originals.has(row.card)||row.card===row.name,row.name);
+const historicalPreviews=new Map(JSON.parse(text('data/historical-maps.json')).maps.flatMap(map=>{
+  const row=moved.get(map.preview?.path);
+  return row&&row.card!==row.name?[[row.name,row]]:[];
+}));
 const fallback = readFileSync(join(here, 'r2-fallback.js'), 'utf8');
 const assetPattern = /(^|["';(])((?:https:\/\/indigenousnorthamerica\.org\/|(?:\.\.\/|\.\/|\/)*))((?:assets\/)?profile-visuals\/[\w.-]+\.jpe?g)(?=["'\\&)?#])/gi;
 const changed = {};
@@ -71,6 +75,21 @@ function rewrite(name, source) {
   }
   if (!source.includes('profile-visuals/')&&!source.includes('historical-maps/')&&!source.includes('indigenous-american-nations-16th-century-2024.jpg')) return source;
   const hits = new Set();
+  const directPreviews = new Set();
+  if(name==='data/historical-maps.json'){
+    const catalog=JSON.parse(source);
+    for(const map of catalog.maps){
+      const preview=map.preview;
+      const row=historicalPreviews.get(preview?.path);
+      if(!row)continue;
+      const meta=images.find(image=>image.asset===row.name).derivatives.cardAsset;
+      hits.add(row.name);
+      Object.assign(preview,{path:row.card,width:meta.width,height:meta.height,sha256:meta.sha256,
+        original:{url:row.url,width:preview.width,height:preview.height,sha256:row.sha256,changes:preview.changes},
+        changes:'Reduced, uncropped web preview. The original is linked separately.'});
+    }
+    source=JSON.stringify(catalog,null,2)+'\n';
+  }
   const html = name.endsWith('.html');
   const updated = source.replace(assetPattern, (whole, quote, base, relative, offset) => {
     const path = relative.startsWith('assets/') ? relative : 'assets/' + relative;
@@ -80,20 +99,37 @@ function rewrite(name, source) {
     if (name === 'assets/homepage-map-readability.css' || prev.endsWith('--profile-photo:url(&quot')) {
       return quote + base + (relative.startsWith('assets/') ? item.card : item.card.slice(7));
     }
+    // Keep HTML gallery previews on Pages while sending the full-size links to R2.
+    if (name === 'historical-maps/index.html' && quote === '"') {
+      if (prev.endsWith('src=')) return quote + base + item.card;
+      if (prev.endsWith('href=')) {
+        hits.add(path);
+        return quote + item.url + '" data-atlas-preview="/' + item.card;
+      }
+    }
     hits.add(path);
     if (html && prev.endsWith('src=') && quote === '"') {
       assert(source.includes('pwa-install.js'), name);
+      directPreviews.add('/' + item.card);
       return quote + item.url + '" data-atlas-preview="/' + item.card;
     }
     return quote + item.url;
   });
-  const result=publishMedia(name,updated,originals,hits);
+  // Full-size images have a readable local link even with scripts disabled.
+  // If the image is linked, put the preview link outside that anchor.
+  const accessible=directPreviews.size ? updated.replace(
+    /<img\b[^>]*?data-atlas-preview="(\/assets\/profile-visuals\/[\w.-]+\.jpe?g)"[^>]*>(?:\s*<\/(?:a|button)>)?/gi,
+    (tag, preview) => directPreviews.has(preview)
+      ? tag + '<noscript><a href="'+preview+'">View the local image preview</a></noscript>'
+      : tag
+  ) : updated;
+  const result=publishMedia(name,accessible,originals,hits);
   if (hits.size) changed[name] = [...hits];
   return result;
 }
 
 const access = inventory();
-const timeline = generateTimeline(undefined,originals);
+const timeline = generateTimeline(undefined,new Map([...moved.values()].map(row=>[row.card,row])));
 function walk(folder = '') {
   for (const entry of readdirSync(join(input, folder), {withFileTypes: true})) {
     const name = folder + entry.name;

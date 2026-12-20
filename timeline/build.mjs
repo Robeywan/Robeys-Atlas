@@ -172,7 +172,7 @@ export function generateTimeline(overrides,originals=new Map()){
     }
   }
   function connect(html,name){
-    if(html.includes('data-tl-link'))return html;
+    if(html.includes('data-tl-link')||html.includes('<details data-tl-regions>'))return html;
     const key=name.replace(/\/index.html$/,''), slug=key.split('/')[1];
     const targets=(guideLinks[key]||[]).map(id=>['treaties',id]);
     if(key==='nations/'+slug){

@@ -174,7 +174,7 @@ function guide(document, person) {
   const read = person.reading;
   const paragraphs = read.map((item,i) => '<p>' + esc(item.text) + ' <sup><a href="#source-' + (i+1) + '" aria-label="Source ' + (i+1) + '">[' + (i+1) + ']</a></sup></p>').join('');
   const references = read.map((item,i) => '<li id="source-' + (i+1) + '"><a href="' + esc(item.url) + '">' + esc(item.title) + '</a></li>').join('');
-  const regionalLink=[['US-NE','Nebraska'], ['US-SD','South Dakota']]
+  const regionalLink=[['US-NE','Nebraska'], ['US-SD','South Dakota'], ['US-ND','North Dakota']]
     .filter(([id])=>person.regionIds?.includes(id)).map(([id,name])=>{
       const path=id.toLowerCase()+'/';
       return '<p><a href="'+base+'regions/'+path+'">'+name+' regional Directory</a> · ' +

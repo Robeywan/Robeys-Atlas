@@ -26,7 +26,8 @@ const access = accessibilityChecks(pages);
 const previews=readPreviews();
 const originals=new Map(items.filter(m=>m.name===m.card).map(m=>[m.name,m]));
 assert.equal(info.scaledPreviews,originals.size);
-const timeline = generateTimeline(undefined,originals);
+const mediaByPreview = new Map([...moved.values()].map(row=>[row.card,row]));
+const timeline = generateTimeline(undefined,mediaByPreview);
 let bytes = 0, pictures = 0, refs = 0;
 assert.equal(moved.size, info.objects);
 assert.equal(urls.size, items.length);
@@ -99,7 +100,7 @@ function check(folder = '') {
       for (const [,src, attrs] of text.matchAll(/<img\b[^>]*?\bsrc="([^"]+)"([^>]*)>/gi)) {
         if (!src.startsWith(info.origin)) continue;
         assert(attrs.includes('data-atlas-preview="/' + urls.get(src).card + '"'), name);
-        if(originals.has(urls.get(src).name))assert(text.includes('<noscript><a href="/'+urls.get(src).card+'">'),name);
+        assert(text.includes('<noscript><a href="/'+urls.get(src).card+'">'),name+' missing no-script image preview');
         pictures++;
       }
     }
@@ -115,7 +116,7 @@ function check(folder = '') {
 check();
 assert.equal(readFileSync(join(pages,'treaties/search.json'),'utf8'),treatyCatalog(readFileSync(join(pages,'treaties/guides.json'),'utf8')));
 access.finish();
-verifyTimeline(timeline,pages);
+verifyTimeline(timeline,pages,mediaByPreview);
 await checkAlignment(pages);
 const cards = JSON.parse(readFileSync(join(pages, 'data/directory-card-designs.json'))).designs;
 for (const {image} of cards) if (image?.startsWith('assets/')) assert(files.has(image), image);

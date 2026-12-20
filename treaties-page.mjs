@@ -262,7 +262,7 @@ function guidePage(document, guide, bySlug) {
     ? '<dt>Document type</dt><dd>' + esc(guide.documentType) + '</dd><dt>Catalogue reference</dt><dd>' +
       esc(guide.catalogueId) + '</dd>' : '';
   const hasProfiles = Object.keys(guide.directoryProfiles).length > 0;
-  const regionalLink=[['US-NE','Nebraska'], ['US-SD','South Dakota']]
+  const regionalLink=[['US-NE','Nebraska'], ['US-SD','South Dakota'], ['US-ND','North Dakota']]
     .filter(([id])=>guide.regionIds?.includes(id)).map(([id,name])=>{
       const path=id.toLowerCase()+'/';
       return '<p><a href="'+base+'regions/'+path+'">'+name+' regional Directory</a> · ' +

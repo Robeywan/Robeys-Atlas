@@ -15,7 +15,7 @@ function date(d){
   const expanded=d+({4:'-01-01',7:'-01',10:''})[d.length];
   assert.equal(new Date(expanded+'T00:00:00Z').toISOString().slice(0,10),expanded);
 }
-export function verifyTimeline({files,db,guideLinks},pages){
+export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
   const {events,treaties,sources,nations,places,routes,summary}=db;
   const seen=new Set(),urls=new Set();
   const known=(group,ids)=>ids.forEach(id=>assert(Object.hasOwn(group,id),'Unknown ID '+id));
@@ -121,6 +121,8 @@ export function verifyTimeline({files,db,guideLinks},pages){
   assert.deepEqual(Object.keys(kansasRelations),regions['US-KS'].reservations);
   const sdMaps=JSON.parse(readFileSync(new URL('south-dakota-reservation-links.json',import.meta.url)));
   assert.deepEqual(Object.keys(sdMaps).sort(),[...regions['US-SD'].reservations].sort());
+  const ndMaps=JSON.parse(readFileSync(new URL('north-dakota-reservation-links.json',import.meta.url)));
+  assert.deepEqual(Object.keys(ndMaps).sort(),[...regions['US-ND'].reservations].sort());
   const reviewed=new Set(western.events.map(e=>e.id));
   assert.equal(reviewed.size,western.events.length);
   assert(reviewed.size>=130);
@@ -131,7 +133,7 @@ export function verifyTimeline({files,db,guideLinks},pages){
     assert(state.events.some(id=>reviewed.has(id)),code);
     for(const key of state.reservations)assert(related[key],key);
   }
-  for(const [key,{profiles,sources:refs}] of [...Object.entries(related),...Object.entries(kansasRelations),...Object.entries(sdMaps)]){
+  for(const [key,{profiles,sources:refs}] of [...Object.entries(related),...Object.entries(kansasRelations),...Object.entries(sdMaps),...Object.entries(ndMaps)]){
     const url='/timeline/reservations/'+key.toLowerCase()+'/';
     const doc=files.get(url.slice(1)+'index.html');
     assert(doc&&profiles.length&&refs.length,key);
@@ -268,6 +270,35 @@ export function verifyTimeline({files,db,guideLinks},pages){
       }
     }
   }
+  const nd=JSON.parse(readFileSync(new URL('north-dakota-histories.json',import.meta.url)));
+  const ndEvents=new Map(regions['US-ND'].events.map(id=>[id,events.find(e=>e.id===id)]));
+  for(const record of nd.events){
+    const event=ndEvents.get(record.id);
+    assert(event,record.id);
+    assert.equal(event.date,record.date,record.id);
+    assert.deepEqual(locations(event),locations(record),record.id);
+    const html=files.get(event.url.slice(1)+'index.html');
+    for(const id of record.sources)assert(html.includes(esc(sources[id].url)),record.id);
+    for(const [key,route,names] of [['people','famous-people',db.relatedPeople],['studies','studies',db.relatedStudies]]){
+      for(const slug of event[key]||[]){
+        assert(names[slug]&&html.includes('href="/'+route+'/'+slug+'/"'),slug);
+        if(pages)assert(readFileSync(join(pages,route,slug,'index.html'),'utf8').includes('href="'+event.url+'"'),event.id);
+      }
+    }
+  }
+  const spiritLakeTreaty='us-treaty-with-the-sioux-sisseton-and-wahpeton-bands-1867-0956';
+  const spiritLake=ndEvents.get(spiritLakeTreaty);
+  assert.deepEqual(spiritLake.places,['washington-dc']);
+  assert(spiritLake.contextPlaces.includes('nd-spirit-lake-context')&&spiritLake.contextPlaces.includes('sd-lake-traverse-reservation-context'));
+  assert.deepEqual([spiritLakeTreaty,'nd-1867-senate-amendments','nd-1867-assent','nd-1867-proclamation'].map(id=>ndEvents.get(id)?.date),
+    ['1867-02-19','1867-04-15','1867-04-22','1867-05-02']);
+  const turtleMountain=ndEvents.get('us-agreement-with-the-turtle-mountain-chippewa-1892-22359');
+  assert.equal(turtleMountain.date,'1892-10-22');
+  assert.equal(ndEvents.get('nd-turtle-1904-act')?.date,'1904-04-21');
+  assert.deepEqual(turtleMountain.places,['nd-turtle-mountain-context']);
+  const oldCrossing=ndEvents.get('us-treaty-with-the-chippewa-red-lake-and-pembina-bands-1863-0853');
+  assert.deepEqual(oldCrossing.places,['region-old-crossing-red-lake-river-minnesota']);
+  assert(oldCrossing.contextPlaces.includes('nd-red-river-treaty-context'));
   const fortSully='us-treaty-with-the-blackfeet-sioux-1865-0898';
   const sihasapa=events.filter(e=>e.id===fortSully||e.id.startsWith(fortSully+'-'));
   assert.equal(sihasapa.length,3);
@@ -365,7 +396,7 @@ export function verifyTimeline({files,db,guideLinks},pages){
       kind==='treaties'?Object.hasOwn(e.treaties,id):kind==='places'?locations(e).includes(id):e[kind].includes(id)));
   }
   const marker='Test revision '+summary.events;
-  const after=generateTimeline({'nez-amsaaxpa-purchase':{description:marker}}).files;
+  const after=generateTimeline({'nez-amsaaxpa-purchase':{description:marker}},mediaByPreview).files;
   for(const url of ['','treaties/nez-perce-1855/','treaties/nez-perce-1863/','places/wallowa-valley/','places/amsaaxpa/','nations/nez-perce-nimiipuu/','events/nez-amsaaxpa-purchase/']){
     const base='/timeline/'+url;
     let total=0;

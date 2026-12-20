@@ -3,10 +3,10 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 5100,
+    "selectedProfiles": 5102,
     "existingApache": 1,
-    "newProfileTreatments": 5099,
-    "newTreatmentsWithPhotographs": 5099,
+    "newProfileTreatments": 5101,
+    "newTreatmentsWithPhotographs": 5101,
     "decorativeTreatmentsAwaitingPhotographs": 0,
     "autoEnrolledThisBuild": []
   },
@@ -15267,7 +15267,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 5
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "american-indian-research-center-at-william-mary",
@@ -18939,7 +18939,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "anishinabe-of-wauzhushk-onigum",
@@ -23977,20 +23977,73 @@
               "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd417:g4170:g4170:ct003095/full/pct:25/0/default.jpg"
             }
           }
+        },
+        {
+          "title": "Manuscript map of the Missouri River, circa 1798",
+          "creator": "Nicolas de Finiels, from surveys by James Mackay and John Evans",
+          "caption": "This manuscript follows the Missouri from Saint Charles toward Mandan and Hidatsa villages. The Library of Congress identifies the survey sources and annotations. Its historical labels should be read with community histories.",
+          "alt": "Brown manuscript sheet with a longitude and latitude grid and the Missouri River drawn diagonally among tributaries and handwritten labels.",
+          "credit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "rightsLabel": "Public domain. Library of Congress Louisiana Purchase collection.",
+          "rightsUrl": "https://www.loc.gov/item/2002621122/",
+          "sourceUrl": "https://www.loc.gov/item/2002621122/",
+          "scope": "Inspected the full color Library of Congress sheet. No historical lines or labels were traced into Atlas geometry. Full sheet resized and recompressed.",
+          "id": "nd-finiels-missouri-1798",
+          "mediaType": "historical map",
+          "cardCredit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Library of Congress · Nicolas de Finiels manuscript map of the Missouri River, circa 1798",
+              "url": "https://www.loc.gov/item/2002621122/"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "Library of Congress · Sitting Rabbit’s Map of the Missouri River, 1906–1907",
+              "url": "https://www.loc.gov/exhibits/lewisandclark/lewis-landc.html#59C"
+            }
+          ],
+          "profileSlugs": [
+            "fort-mandan",
+            "arikara",
+            "mandan",
+            "fort-clark-state-historic-site-north-dakota"
+          ],
+          "asset": "assets/profile-visuals/nd-finiels-missouri-1798.jpg",
+          "cardAsset": "assets/profile-visuals/nd-finiels-missouri-1798-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1730,
+              "bytes": 681518,
+              "sha256": "041ecdfa105609b38f46731e4ce94978d67fa60119863c0a0729daf0a829c273",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 592,
+              "bytes": 76233,
+              "sha256": "de430406016c6c7a1bdcef0a4098105035d3616bd81291b707dbb3c4d30a6232",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 5,
-        "used": 5
+        "available": 6,
+        "used": 6
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:356;--profile-angle:-61deg;--profile-photo:url(\"../../assets/profile-visuals/ne-lakend-1996.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 13
+      "substantiveInspectedSources": 16
     },
     {
       "slug": "arizona-state-museum",
@@ -26277,7 +26330,8 @@
           ],
           "mediaType": "photograph",
           "profileSlugs": [
-            "assiniboine"
+            "assiniboine",
+            "plains-ojibwe"
           ],
           "reviewedAt": "2026-12-11",
           "rightsLabel": "Public domain, U.S. government work",
@@ -31269,20 +31323,73 @@
             "awatixa-village"
           ],
           "contextSources": []
+        },
+        {
+          "title": "Hidatsa Village, Earth-covered Lodges, on the Knife River",
+          "creator": "George Catlin",
+          "caption": "Catlin depicts an earthlodge village above the Knife River. Compare this nineteenth-century visitor’s painting with the MHA Nation’s account and the park’s description of distinct Hidatsa villages.",
+          "alt": "Oil painting of rounded earthlodges above the Knife River, with people on the bluff and along both banks.",
+          "credit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "rightsLabel": "Public domain. Smithsonian American Art Museum marks this item Free to use.",
+          "rightsUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "sourceUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "scope": "Inspected the complete museum image and item record. Full image resized and recompressed.",
+          "id": "nd-catlin-hidatsa-1832",
+          "mediaType": "historical painting",
+          "cardCredit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Smithsonian American Art Museum · Hidatsa Village, Earth-covered Lodges, on the Knife River, 1810 Miles above St. Louis",
+              "url": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "National Park Service · Knife River Indian Villages",
+              "url": "https://www.nps.gov/articles/kniferiver.htm"
+            }
+          ],
+          "profileSlugs": [
+            "knife-river-indian-villages-national-historic-site",
+            "awatixa-village",
+            "hidatsa",
+            "mha-nation-earth-lodge-village"
+          ],
+          "asset": "assets/profile-visuals/nd-catlin-hidatsa-1832.jpg",
+          "cardAsset": "assets/profile-visuals/nd-catlin-hidatsa-1832-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1594,
+              "bytes": 785998,
+              "sha256": "1894d9fa470eef35fde9ca10d4f3067a7848870aae57e73e4ce0115a637338b5",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 546,
+              "bytes": 56526,
+              "sha256": "dbd399e9c2d82ed5d14a4c5b6c75810dc01d0a1812cd702a6c880c389a143b26",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 3,
-        "used": 3
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:189;--profile-angle:-67deg;--profile-photo:url(\"../../assets/profile-visuals/nd-knife1-2001.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 7
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "awitgati-longhouse-and-cultural-centre",
@@ -58456,7 +58563,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -58467,7 +58574,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "canoe-lake-cree-nation",
@@ -83620,7 +83727,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "chippewa-cree-indians-of-the-rocky-boys-reservation-montana",
@@ -109401,7 +109508,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 16
+      "substantiveInspectedSources": 19
     },
     {
       "slug": "dakota-and-the-iowa-great-lakes",
@@ -115895,7 +116002,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -115906,7 +116013,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "douglas-indian-association",
@@ -124054,7 +124161,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -124065,7 +124172,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "electa-quinney-and-stockbridge-education",
@@ -136046,6 +136153,83 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "fort-clark-state-historic-site-north-dakota",
+      "name": "Fort Clark State Historic Site, North Dakota",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 17,
+      "angle": -58,
+      "composition": "ribbon",
+      "images": [
+        {
+          "title": "Manuscript map of the Missouri River, circa 1798",
+          "creator": "Nicolas de Finiels, from surveys by James Mackay and John Evans",
+          "caption": "This manuscript follows the Missouri from Saint Charles toward Mandan and Hidatsa villages. The Library of Congress identifies the survey sources and annotations. Its historical labels should be read with community histories.",
+          "alt": "Brown manuscript sheet with a longitude and latitude grid and the Missouri River drawn diagonally among tributaries and handwritten labels.",
+          "credit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "rightsLabel": "Public domain. Library of Congress Louisiana Purchase collection.",
+          "rightsUrl": "https://www.loc.gov/item/2002621122/",
+          "sourceUrl": "https://www.loc.gov/item/2002621122/",
+          "scope": "Inspected the full color Library of Congress sheet. No historical lines or labels were traced into Atlas geometry. Full sheet resized and recompressed.",
+          "id": "nd-finiels-missouri-1798",
+          "mediaType": "historical map",
+          "cardCredit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Library of Congress · Nicolas de Finiels manuscript map of the Missouri River, circa 1798",
+              "url": "https://www.loc.gov/item/2002621122/"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "Library of Congress · Sitting Rabbit’s Map of the Missouri River, 1906–1907",
+              "url": "https://www.loc.gov/exhibits/lewisandclark/lewis-landc.html#59C"
+            }
+          ],
+          "profileSlugs": [
+            "fort-mandan",
+            "arikara",
+            "mandan",
+            "fort-clark-state-historic-site-north-dakota"
+          ],
+          "asset": "assets/profile-visuals/nd-finiels-missouri-1798.jpg",
+          "cardAsset": "assets/profile-visuals/nd-finiels-missouri-1798-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1730,
+              "bytes": 681518,
+              "sha256": "041ecdfa105609b38f46731e4ce94978d67fa60119863c0a0729daf0a829c273",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 592,
+              "bytes": 76233,
+              "sha256": "de430406016c6c7a1bdcef0a4098105035d3616bd81291b707dbb3c4d30a6232",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:17;--profile-angle:-58deg;--profile-photo:url(\"../../assets/profile-visuals/nd-finiels-missouri-1798.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 2
+    },
+    {
       "slug": "fort-davis-national-historic-site",
       "name": "Fort Davis National Historic Site",
       "originalId": null,
@@ -137818,20 +138002,73 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_reconstruction_of_Fort_Mandan_in_winter.jpg/500px-The_reconstruction_of_Fort_Mandan_in_winter.jpg"
             }
           }
+        },
+        {
+          "title": "Manuscript map of the Missouri River, circa 1798",
+          "creator": "Nicolas de Finiels, from surveys by James Mackay and John Evans",
+          "caption": "This manuscript follows the Missouri from Saint Charles toward Mandan and Hidatsa villages. The Library of Congress identifies the survey sources and annotations. Its historical labels should be read with community histories.",
+          "alt": "Brown manuscript sheet with a longitude and latitude grid and the Missouri River drawn diagonally among tributaries and handwritten labels.",
+          "credit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "rightsLabel": "Public domain. Library of Congress Louisiana Purchase collection.",
+          "rightsUrl": "https://www.loc.gov/item/2002621122/",
+          "sourceUrl": "https://www.loc.gov/item/2002621122/",
+          "scope": "Inspected the full color Library of Congress sheet. No historical lines or labels were traced into Atlas geometry. Full sheet resized and recompressed.",
+          "id": "nd-finiels-missouri-1798",
+          "mediaType": "historical map",
+          "cardCredit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Library of Congress · Nicolas de Finiels manuscript map of the Missouri River, circa 1798",
+              "url": "https://www.loc.gov/item/2002621122/"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "Library of Congress · Sitting Rabbit’s Map of the Missouri River, 1906–1907",
+              "url": "https://www.loc.gov/exhibits/lewisandclark/lewis-landc.html#59C"
+            }
+          ],
+          "profileSlugs": [
+            "fort-mandan",
+            "arikara",
+            "mandan",
+            "fort-clark-state-historic-site-north-dakota"
+          ],
+          "asset": "assets/profile-visuals/nd-finiels-missouri-1798.jpg",
+          "cardAsset": "assets/profile-visuals/nd-finiels-missouri-1798-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1730,
+              "bytes": 681518,
+              "sha256": "041ecdfa105609b38f46731e4ce94978d67fa60119863c0a0729daf0a829c273",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 592,
+              "bytes": 76233,
+              "sha256": "de430406016c6c7a1bdcef0a4098105035d3616bd81291b707dbb3c4d30a6232",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:152;--profile-angle:24deg;--profile-photo:url(\"../../assets/profile-visuals/nd-pfort-2012.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "fort-maurepas-and-biloxi-bay",
@@ -141775,7 +142012,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -141786,7 +142023,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "fort-toulouse-fort-jackson-park",
@@ -146469,7 +146706,8 @@
           ],
           "mediaType": "photograph",
           "profileSlugs": [
-            "garrison-dam-and-the-fort-berthold-reservation"
+            "garrison-dam-and-the-fort-berthold-reservation",
+            "three-affiliated-tribes-of-the-fort-berthold-reservation-north-dakota"
           ],
           "reviewedAt": "2026-12-11",
           "rightsLabel": "CC BY 4.0",
@@ -146494,7 +146732,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -146505,7 +146743,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "gayogoho-no-learning-project",
@@ -157145,7 +157383,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "gruta-del-espiritu-santo",
@@ -164039,7 +164277,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -164050,7 +164288,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "hebron-labrador",
@@ -165354,20 +165592,73 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Knife_River_Village_Lodge_interior.jpg/500px-Knife_River_Village_Lodge_interior.jpg"
             }
           }
+        },
+        {
+          "title": "Hidatsa Village, Earth-covered Lodges, on the Knife River",
+          "creator": "George Catlin",
+          "caption": "Catlin depicts an earthlodge village above the Knife River. Compare this nineteenth-century visitor’s painting with the MHA Nation’s account and the park’s description of distinct Hidatsa villages.",
+          "alt": "Oil painting of rounded earthlodges above the Knife River, with people on the bluff and along both banks.",
+          "credit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "rightsLabel": "Public domain. Smithsonian American Art Museum marks this item Free to use.",
+          "rightsUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "sourceUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "scope": "Inspected the complete museum image and item record. Full image resized and recompressed.",
+          "id": "nd-catlin-hidatsa-1832",
+          "mediaType": "historical painting",
+          "cardCredit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Smithsonian American Art Museum · Hidatsa Village, Earth-covered Lodges, on the Knife River, 1810 Miles above St. Louis",
+              "url": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "National Park Service · Knife River Indian Villages",
+              "url": "https://www.nps.gov/articles/kniferiver.htm"
+            }
+          ],
+          "profileSlugs": [
+            "knife-river-indian-villages-national-historic-site",
+            "awatixa-village",
+            "hidatsa",
+            "mha-nation-earth-lodge-village"
+          ],
+          "asset": "assets/profile-visuals/nd-catlin-hidatsa-1832.jpg",
+          "cardAsset": "assets/profile-visuals/nd-catlin-hidatsa-1832-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1594,
+              "bytes": 785998,
+              "sha256": "1894d9fa470eef35fde9ca10d4f3067a7848870aae57e73e4ce0115a637338b5",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 546,
+              "bytes": 56526,
+              "sha256": "dbd399e9c2d82ed5d14a4c5b6c75810dc01d0a1812cd702a6c880c389a143b26",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:319;--profile-angle:9deg;--profile-photo:url(\"../../assets/profile-visuals/nd-lodge-2006.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "higdaa-gandlaay-hydaburg",
@@ -171506,7 +171797,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -171517,7 +171808,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "hughes-brook",
@@ -178789,7 +179080,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "indigenash",
@@ -179134,7 +179425,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -179145,7 +179436,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "indigenous-captivity-and-carolina-trade",
@@ -181583,7 +181874,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -181594,7 +181885,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "indigenous-students-association-university-of-chicago",
@@ -209166,20 +209457,73 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/KnifeRiverVillageND.jpg/500px-KnifeRiverVillageND.jpg"
             }
           }
+        },
+        {
+          "title": "Hidatsa Village, Earth-covered Lodges, on the Knife River",
+          "creator": "George Catlin",
+          "caption": "Catlin depicts an earthlodge village above the Knife River. Compare this nineteenth-century visitor’s painting with the MHA Nation’s account and the park’s description of distinct Hidatsa villages.",
+          "alt": "Oil painting of rounded earthlodges above the Knife River, with people on the bluff and along both banks.",
+          "credit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "rightsLabel": "Public domain. Smithsonian American Art Museum marks this item Free to use.",
+          "rightsUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "sourceUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "scope": "Inspected the complete museum image and item record. Full image resized and recompressed.",
+          "id": "nd-catlin-hidatsa-1832",
+          "mediaType": "historical painting",
+          "cardCredit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Smithsonian American Art Museum · Hidatsa Village, Earth-covered Lodges, on the Knife River, 1810 Miles above St. Louis",
+              "url": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "National Park Service · Knife River Indian Villages",
+              "url": "https://www.nps.gov/articles/kniferiver.htm"
+            }
+          ],
+          "profileSlugs": [
+            "knife-river-indian-villages-national-historic-site",
+            "awatixa-village",
+            "hidatsa",
+            "mha-nation-earth-lodge-village"
+          ],
+          "asset": "assets/profile-visuals/nd-catlin-hidatsa-1832.jpg",
+          "cardAsset": "assets/profile-visuals/nd-catlin-hidatsa-1832-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1594,
+              "bytes": 785998,
+              "sha256": "1894d9fa470eef35fde9ca10d4f3067a7848870aae57e73e4ce0115a637338b5",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 546,
+              "bytes": 56526,
+              "sha256": "dbd399e9c2d82ed5d14a4c5b6c75810dc01d0a1812cd702a6c880c389a143b26",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:314;--profile-angle:-66deg;--profile-photo:url(\"../../assets/profile-visuals/nd-knife-2010.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "knik",
@@ -219891,7 +220235,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 4
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "lakota-funds",
@@ -225228,7 +225572,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -225239,7 +225583,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "lillooet-statimc",
@@ -227004,7 +227348,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "little-traverse-bay-bands-of-odawa-indians",
@@ -237408,20 +237752,73 @@
           },
           "asset": "assets/profile-visuals/p100-mandan-catlin-four-bears-scene.jpg",
           "cardAsset": "assets/profile-visuals/p100-mandan-catlin-four-bears-scene-card.jpg"
+        },
+        {
+          "title": "Manuscript map of the Missouri River, circa 1798",
+          "creator": "Nicolas de Finiels, from surveys by James Mackay and John Evans",
+          "caption": "This manuscript follows the Missouri from Saint Charles toward Mandan and Hidatsa villages. The Library of Congress identifies the survey sources and annotations. Its historical labels should be read with community histories.",
+          "alt": "Brown manuscript sheet with a longitude and latitude grid and the Missouri River drawn diagonally among tributaries and handwritten labels.",
+          "credit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "rightsLabel": "Public domain. Library of Congress Louisiana Purchase collection.",
+          "rightsUrl": "https://www.loc.gov/item/2002621122/",
+          "sourceUrl": "https://www.loc.gov/item/2002621122/",
+          "scope": "Inspected the full color Library of Congress sheet. No historical lines or labels were traced into Atlas geometry. Full sheet resized and recompressed.",
+          "id": "nd-finiels-missouri-1798",
+          "mediaType": "historical map",
+          "cardCredit": "Nicolas de Finiels, from surveys by James Mackay and John Evans · Library of Congress, Geography and Map Division · G4127.M5 1798 .F5",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Library of Congress · Nicolas de Finiels manuscript map of the Missouri River, circa 1798",
+              "url": "https://www.loc.gov/item/2002621122/"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "Library of Congress · Sitting Rabbit’s Map of the Missouri River, 1906–1907",
+              "url": "https://www.loc.gov/exhibits/lewisandclark/lewis-landc.html#59C"
+            }
+          ],
+          "profileSlugs": [
+            "fort-mandan",
+            "arikara",
+            "mandan",
+            "fort-clark-state-historic-site-north-dakota"
+          ],
+          "asset": "assets/profile-visuals/nd-finiels-missouri-1798.jpg",
+          "cardAsset": "assets/profile-visuals/nd-finiels-missouri-1798-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1730,
+              "bytes": 681518,
+              "sha256": "041ecdfa105609b38f46731e4ce94978d67fa60119863c0a0729daf0a829c273",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 592,
+              "bytes": 76233,
+              "sha256": "de430406016c6c7a1bdcef0a4098105035d3616bd81291b707dbb3c4d30a6232",
+              "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 3,
-        "used": 3
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:354;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/sd-fortpierre-2022.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 5
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "maniilaq-association",
@@ -248944,6 +249341,49 @@
       "composition": "fold",
       "images": [
         {
+          "id": "nd-pembina-2017",
+          "title": "Pembina, North Dakota",
+          "creator": "Tony Webster",
+          "date": "2017-07-31",
+          "alt": "A green water tower marked Pembina rises against a blue sky.",
+          "scope": "The water tower identifies the city near the international border that is home to Pembina State Museum. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "Tony Webster · CC BY-SA 2.0",
+          "cardCredit": "Tony Webster · CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_of_Pembina,_North_Dakota_-_Water_Tower_(25069375918).jpg",
+          "contextSources": [
+            {
+              "url": "https://history.nd.gov/historicsites/pembina/index.html",
+              "title": "Pembina State Museum"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "pembina-state-museum",
+            "metis"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY-SA 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "asset": "assets/profile-visuals/nd-pembina-2017.jpg",
+          "cardAsset": "assets/profile-visuals/nd-pembina-2017-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 651,
+              "bytes": 52740,
+              "sha256": "6d02e6820d26921c1461bb1661541a6a87b3c4817e91e0a98aa5456eb059955f",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/City_of_Pembina%2C_North_Dakota_-_Water_Tower_%2825069375918%29.jpg/960px-City_of_Pembina%2C_North_Dakota_-_Water_Tower_%2825069375918%29.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 339,
+              "bytes": 17555,
+              "sha256": "4523fe640e73dcdb0a688465a827a303a3dbd1bf695c2d54ad621fa23aae0623",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/City_of_Pembina%2C_North_Dakota_-_Water_Tower_%2825069375918%29.jpg/500px-City_of_Pembina%2C_North_Dakota_-_Water_Tower_%2825069375918%29.jpg"
+            }
+          }
+        },
+        {
           "id": "metis-red-river-provisional-government-c1870",
           "title": "Louis Riel and members of the Métis provisional government, circa 1870",
           "creator": "Attributed to Joseph Langevin",
@@ -249040,15 +249480,15 @@
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 3,
+        "used": 3
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:217;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/metis-red-river-provisional-government-c1870.jpg\")",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:217;--profile-angle:-23deg;--profile-photo:url(\"../../assets/profile-visuals/nd-pembina-2017.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 5
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "metis-nation-british-columbia",
@@ -251576,7 +252016,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -251587,7 +252027,84 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
+    },
+    {
+      "slug": "mha-nation-earth-lodge-village",
+      "name": "MHA Nation Earth Lodge Village",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 359,
+      "angle": -46,
+      "composition": "arc",
+      "images": [
+        {
+          "title": "Hidatsa Village, Earth-covered Lodges, on the Knife River",
+          "creator": "George Catlin",
+          "caption": "Catlin depicts an earthlodge village above the Knife River. Compare this nineteenth-century visitor’s painting with the MHA Nation’s account and the park’s description of distinct Hidatsa villages.",
+          "alt": "Oil painting of rounded earthlodges above the Knife River, with people on the bluff and along both banks.",
+          "credit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "rightsLabel": "Public domain. Smithsonian American Art Museum marks this item Free to use.",
+          "rightsUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "sourceUrl": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105",
+          "scope": "Inspected the complete museum image and item record. Full image resized and recompressed.",
+          "id": "nd-catlin-hidatsa-1832",
+          "mediaType": "historical painting",
+          "cardCredit": "George Catlin · Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr. · 1985.66.383",
+          "reviewedAt": "2026-12-19",
+          "contextSources": [
+            {
+              "title": "Smithsonian American Art Museum · Hidatsa Village, Earth-covered Lodges, on the Knife River, 1810 Miles above St. Louis",
+              "url": "https://americanart.si.edu/artwork/hidatsa-village-earth-covered-lodges-knife-river-1810-miles-above-st-louis-4105"
+            },
+            {
+              "title": "MHA Nation · History",
+              "url": "https://www.mhanation.com/history/"
+            },
+            {
+              "title": "National Park Service · Knife River Indian Villages",
+              "url": "https://www.nps.gov/articles/kniferiver.htm"
+            }
+          ],
+          "profileSlugs": [
+            "knife-river-indian-villages-national-historic-site",
+            "awatixa-village",
+            "hidatsa",
+            "mha-nation-earth-lodge-village"
+          ],
+          "asset": "assets/profile-visuals/nd-catlin-hidatsa-1832.jpg",
+          "cardAsset": "assets/profile-visuals/nd-catlin-hidatsa-1832-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 2120,
+              "height": 1594,
+              "bytes": 785998,
+              "sha256": "1894d9fa470eef35fde9ca10d4f3067a7848870aae57e73e4ce0115a637338b5",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            },
+            "cardAsset": {
+              "width": 726,
+              "height": 546,
+              "bytes": 56526,
+              "sha256": "dbd399e9c2d82ed5d14a4c5b6c75810dc01d0a1812cd702a6c880c389a143b26",
+              "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1985.66.383_1&max=2600"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:359;--profile-angle:-46deg;--profile-photo:url(\"../../assets/profile-visuals/nd-catlin-hidatsa-1832.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Not assessed",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "mialoquo",
@@ -290801,7 +291318,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -290812,7 +291329,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "natives-at-penn",
@@ -305001,7 +305518,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -305012,7 +305529,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "north-dakota-native-tourism-alliance",
@@ -305075,7 +305592,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -305086,7 +305603,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "north-east-metis-association",
@@ -309301,7 +309818,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -309312,7 +309829,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "nueva-cadiz-cubagua",
@@ -315250,7 +315767,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 25
+      "substantiveInspectedSources": 29
     },
     {
       "slug": "ojibwe-peoples-dictionary",
@@ -317885,7 +318402,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -317896,7 +318413,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "onchiota-adirondack-land-return",
@@ -334815,7 +335332,8 @@
           ],
           "mediaType": "photograph",
           "profileSlugs": [
-            "pembina-state-museum"
+            "pembina-state-museum",
+            "metis"
           ],
           "reviewedAt": "2026-12-11",
           "rightsLabel": "CC BY-SA 2.0",
@@ -334840,7 +335358,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -334851,7 +335369,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "penateka",
@@ -342789,20 +343307,67 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Fort_Pelly_trading_post.jpg/500px-Fort_Pelly_trading_post.jpg"
             }
           }
+        },
+        {
+          "id": "nd-union2-1992",
+          "title": "Fort Union Trading Post in June 1992",
+          "creator": "U.S. Geological Survey",
+          "date": "1992-06",
+          "alt": "A two-story white building with red roofs and a flag flying above the wooden walls at Fort Union.",
+          "scope": "Assiniboine people invited traders to build Fort Union on their land. This view shows the reconstructed post on the upper Missouri. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "U.S. Geological Survey · Public domain, U.S. government work",
+          "cardCredit": "U.S. Geological Survey · Public domain, U.S. government work",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Union.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/fous/learn/historyculture/assiniboine.htm",
+              "title": "The Assiniboine"
+            },
+            {
+              "url": "https://www.nps.gov/places/fort-union-trading-post-national-historic-site.htm",
+              "title": "Fort Union Trading Post National Historic Site"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "assiniboine",
+            "plains-ojibwe"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "Public domain, U.S. government work",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "asset": "assets/profile-visuals/nd-union2-1992.jpg",
+          "cardAsset": "assets/profile-visuals/nd-union2-1992-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 554,
+              "bytes": 74963,
+              "sha256": "368bcc6a1064293bcadff1e6d0d54907920b277727304982263613a41a42021b",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Fort_Union.jpg/960px-Fort_Union.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 288,
+              "bytes": 33394,
+              "sha256": "6ff6259c3b7513ec8a7dacfb8712323b67daaa2b165b8957aaa76fafe036d194",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Fort_Union.jpg/500px-Fort_Union.jpg"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:253;--profile-angle:76deg;--profile-photo:url(\"../../assets/profile-visuals/sas-plains-ojibwe-p81-1887.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "platinum-traditional-village",
@@ -362680,7 +363245,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 1
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "red-lake-nation-college",
@@ -380193,7 +380758,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 4
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "santee-river-and-the-coastal-plain",
@@ -395399,7 +395964,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 1
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "sister-islands-cultural-stewardship",
@@ -395680,7 +396245,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "sitting-bull-college-library",
@@ -395739,7 +396304,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -395750,7 +396315,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "sitting-bull-cultural-center",
@@ -395776,7 +396341,8 @@
           "cardAsset": "assets/profile-visuals/nd-yates-2023-card.jpg",
           "mediaType": "photograph",
           "profileSlugs": [
-            "sitting-bull-cultural-center"
+            "sitting-bull-cultural-center",
+            "standing-rock-sioux-tribe"
           ],
           "contextSources": [
             {
@@ -395809,7 +396375,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -395820,7 +396386,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "siupam",
@@ -404030,7 +404596,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -404041,7 +404607,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "spirit-lake-tribal-historic-preservation-office",
@@ -404246,7 +404812,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 2
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "spiro-mounds-archaeological-center",
@@ -408072,6 +408638,53 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "nd-yates-2023",
+          "title": "Fort Yates on Standing Rock",
+          "alt": "Buildings and roads on a peninsula at Fort Yates, with open water to the east.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2023",
+          "scope": "Sitting Bull College is based at Fort Yates. The photograph shows the community where the college operates its cultural center. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4610059_ne_14_060_20230719).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/nd-yates-2023.jpg",
+          "cardAsset": "assets/profile-visuals/nd-yates-2023-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "sitting-bull-cultural-center",
+            "standing-rock-sioux-tribe"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.sittingbull.edu/about/community/visitor-center/",
+              "title": "Cultural Center"
+            },
+            {
+              "url": "https://www.sittingbull.edu/contact-us/",
+              "title": "Contact Us"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2023 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2023 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 161469,
+              "sha256": "f703513ac394a553b2974450d2abbb053ba280d6d4c4fc969391f9f9f4942b9a",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11206139,5791537,-11198039,5796937&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 27707,
+              "sha256": "8002bc051770c1bf6af732d5d1f36a3e6b1fb605f3fe2e5b57ff63b7800b0a35",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11206139,5791537,-11198039,5796937&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        },
+        {
           "id": "standing-rock-administrative-building-2014",
           "title": "Standing Rock administrative building in Fort Yates",
           "alt": "The administrative building at Standing Rock, with red roof accents and a stone wall along the street.",
@@ -408209,15 +408822,15 @@
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 3,
-        "used": 3
+        "available": 4,
+        "used": 4
       },
-      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:37;--profile-angle:44deg;--profile-photo:url(\"../../assets/profile-visuals/standing-rock-administrative-building-2014.jpg\")",
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:37;--profile-angle:44deg;--profile-photo:url(\"../../assets/profile-visuals/nd-yates-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "star-blanket-cree-nation",
@@ -426816,7 +427429,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -426827,7 +427440,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "thessalon-first-nation",
@@ -427183,6 +427796,53 @@
       "composition": "ribbon",
       "images": [
         {
+          "id": "nd-dam2-2026",
+          "title": "Garrison Dam and Lake Sakakawea from the air",
+          "creator": "4300streetcar",
+          "date": "2026-05-08",
+          "alt": "A long straight dam crosses the lower end of the reservoir, seen through gaps in the clouds.",
+          "scope": "The reservoir flooded Missouri River bottomlands at Fort Berthold. This photograph shows the modern dam and part of the lake. The Atlas uses Wikimedia Commons display copies. The card crops the photograph to fit.",
+          "credit": "4300streetcar · CC BY 4.0",
+          "cardCredit": "4300streetcar · CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garrison_Dam_and_Lake_Sakakawea_from_passing_flight_May_2026.jpg",
+          "contextSources": [
+            {
+              "url": "https://www.nps.gov/knri/learn/historyculture/the-river.htm",
+              "title": "The River"
+            },
+            {
+              "url": "https://www.ndstudies.gov/curriculum/high-school/mandan-hidatsa-sahnish/issues-mha",
+              "title": "Issues of the Mandan, Hidatsa and Sahnish"
+            }
+          ],
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "garrison-dam-and-the-fort-berthold-reservation",
+            "three-affiliated-tribes-of-the-fort-berthold-reservation-north-dakota"
+          ],
+          "reviewedAt": "2026-12-11",
+          "rightsLabel": "CC BY 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "asset": "assets/profile-visuals/nd-dam2-2026.jpg",
+          "cardAsset": "assets/profile-visuals/nd-dam2-2026-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 640,
+              "bytes": 96822,
+              "sha256": "3686f7c70b9a173b60203cb4b37be4b7b8d15d303f819ad16a3efd29bfbf90a7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Garrison_Dam_and_Lake_Sakakawea_from_passing_flight_May_2026.jpg/960px-Garrison_Dam_and_Lake_Sakakawea_from_passing_flight_May_2026.jpg"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 333,
+              "bytes": 40142,
+              "sha256": "5495f4893f8feeaac544c6c7ddb5602debbf1eaf1a49ec7ed1d17ca6615733b6",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Garrison_Dam_and_Lake_Sakakawea_from_passing_flight_May_2026.jpg/500px-Garrison_Dam_and_Lake_Sakakawea_from_passing_flight_May_2026.jpg"
+            }
+          }
+        },
+        {
           "id": "ne-fortberthold-1994",
           "title": "The former Four Bears Bridge at Fort Berthold",
           "creator": "Naawada2016",
@@ -427278,15 +427938,15 @@
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 3,
+        "used": 3
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:12;--profile-angle:21deg;--profile-photo:url(\"../../assets/profile-visuals/ne-fortberthold-1994.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:12;--profile-angle:21deg;--profile-photo:url(\"../../assets/profile-visuals/nd-dam2-2026.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "three-rock-cove",
@@ -437690,7 +438350,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -437701,7 +438361,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "triangle-native-american-society",
@@ -437820,7 +438480,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -437831,7 +438491,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "tribe-at-illinois-state-university",
@@ -443763,6 +444423,53 @@
       "composition": "fold",
       "images": [
         {
+          "id": "nd-turtleair-2023",
+          "title": "Turtle Mountain country around Belcourt",
+          "alt": "A broad pattern of small lakes and woodlands gives way to open farmland around Belcourt.",
+          "creator": "USDA National Agriculture Imagery Program via USGS The National Map",
+          "date": "2023",
+          "scope": "The heritage center is in Belcourt. This image shows the wider landscape of the Turtle Mountain community. The aerial view provides geographic context. The date is from the center image in the USGS catalog (m_4809911_nw_14_060_20230709).",
+          "sourceUrl": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "rightsLabel": "Public domain, USDA aerial photography",
+          "rightsUrl": "https://www.fpacbc.usda.gov/geospatial-services/customer-services",
+          "asset": "assets/profile-visuals/nd-turtleair-2023.jpg",
+          "cardAsset": "assets/profile-visuals/nd-turtleair-2023-card.jpg",
+          "mediaType": "photograph",
+          "profileSlugs": [
+            "turtle-mountain-chippewa-heritage-center",
+            "turtle-mountain-band-of-chippewa-indians-of-north-dakota"
+          ],
+          "contextSources": [
+            {
+              "url": "https://www.arts.nd.gov/events/art-culture-social-turtle-mtn-heritage-center-belcourt",
+              "title": "Art & Culture Social at Turtle Mountain Heritage Center in Belcourt"
+            },
+            {
+              "url": "https://heartoftheturtlegallery.com/",
+              "title": "Heart of the Turtle Gallery"
+            }
+          ],
+          "reviewedAt": "2026-12-11",
+          "credit": "USDA NAIP via USGS · 2023 · Public domain",
+          "cardCredit": "USDA NAIP via USGS · 2023 · Public domain",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 244264,
+              "sha256": "b601bde58e0c8283a8a239a0ed72c384d35e235e825a6e8c760606992f225479",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11117570,6238778,-11089370,6257578&bboxSR=3857&imageSR=3857&size=1200,800&format=jpg&bandIds=0,1,2&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 320,
+              "bytes": 46535,
+              "sha256": "9a94bbb93e7068781a4449d7ae53f64a47ff73c92e35880fdcf81b01267d5aa4",
+              "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-11117570,6238778,-11089370,6257578&bboxSR=3857&imageSR=3857&size=480,320&format=jpg&bandIds=0,1,2&f=image"
+            }
+          }
+        },
+        {
           "id": "sd-belcourt-2023",
           "title": "Belcourt, North Dakota",
           "alt": "Roads run between patches of woodland and small lakes around the town of Belcourt.",
@@ -443812,15 +444519,15 @@
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:147;--profile-angle:-7deg;--profile-photo:url(\"../../assets/profile-visuals/sd-belcourt-2023.jpg\")",
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:147;--profile-angle:-7deg;--profile-photo:url(\"../../assets/profile-visuals/nd-turtleair-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 1
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "turtle-mountain-chippewa-heritage-center",
@@ -443846,7 +444553,8 @@
           "cardAsset": "assets/profile-visuals/nd-turtleair-2023-card.jpg",
           "mediaType": "photograph",
           "profileSlugs": [
-            "turtle-mountain-chippewa-heritage-center"
+            "turtle-mountain-chippewa-heritage-center",
+            "turtle-mountain-band-of-chippewa-indians-of-north-dakota"
           ],
           "contextSources": [
             {
@@ -443879,7 +444587,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -443890,7 +444598,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "turtle-mountain-college",
@@ -443949,7 +444657,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -443960,7 +444668,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "tuscarora",
@@ -449427,7 +450135,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -449438,7 +450146,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "united-tribes-of-north-carolina",
@@ -449561,7 +450269,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -449572,7 +450280,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "universidad-autonoma-comunal-de-oaxaca",

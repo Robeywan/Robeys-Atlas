@@ -229,7 +229,7 @@ function renderGuide(g, guides) {
   const extended = g.study || g.blocks.length;
   const refs = sources(g);
   const regionalLinks = [
-    ['US-KS','Kansas'], ['US-NE','Nebraska'], ['US-SD','South Dakota']
+    ['US-KS','Kansas'], ['US-NE','Nebraska'], ['US-SD','South Dakota'], ['US-ND','North Dakota']
   ].filter(([id])=>g.regionIds?.includes(id)).map(([id,name])=>
     '<p><a href="../../timeline/regions/'+id.toLowerCase()+'/">'+name+' Timeline</a> · '+
     '<a href="../../regions/'+id.toLowerCase()+'/">'+name+' regional directory</a></p>').join('');
