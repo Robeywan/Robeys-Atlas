@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-const western = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA'.split(' ').map(state=>'US-'+state);
+const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK'.split(' ').map(state=>'US-'+state);
 const categories = new Set(['Tribes','Famous People','Treaties','Maps','Historic Sites','Guides','Museums','Other Entries']);
 
 // Compare the shipped templates with the original published relationships.
@@ -25,7 +25,7 @@ export function verifyMapTabs(home, published) {
     assert.deepEqual(after,before,id+' lost or reordered a regional result');
     counts.set(id,after.length);
   }
-  for (const id of western) assert(counts.get(id)>0,id+' must have its collection tabs');
+  for (const id of reviewed) assert(counts.get(id)>0,id+' must have its collection tabs');
   const northDakota=shipped.get('US-ND');
   assert.match(northDakota,/data-map-collection="Museums"><a href="nations\/turtle-mountain-chippewa-heritage-center\/"/);
   assert.match(northDakota,/data-map-collection="Tribes"><a href="nations\/mandan\/"/);
@@ -35,5 +35,9 @@ export function verifyMapTabs(home, published) {
   assert.match(idaho,/data-map-collection="Historic Sites"><a href="nations\/lolo-trail-and-pass\/"/);
   assert.match(shipped.get('US-WA'),/data-map-collection="Museums"><a href="nations\/duwamish-longhouse-and-cultural-center\/"/);
   assert.match(shipped.get('US-CA'),/data-map-collection="Tribes"><a href="nations\/san-jose-de-la-zorra-kumiai\/"/);
+  const oklahoma=shipped.get('US-OK');
+  assert.match(oklahoma,/data-map-collection="Museums"><a href="nations\/adawe-cultural-center-and-museum\/"/);
+  assert.match(oklahoma,/data-map-collection="Historic Sites"><a href="nations\/white-eagle-park\/"/);
+  assert.match(oklahoma,/data-map-collection="Tribes"><a href="nations\/kialegee-tribal-town\/"/);
   return Object.fromEntries(counts);
 }

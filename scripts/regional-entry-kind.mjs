@@ -3,13 +3,15 @@
 const peoples = /^(?:people|peoples|related peoples|wider grouping \/ peoples|distinct indigenous people|indigenous people|apache people|shoshone people|historical (?:indigenous |native |miami-speaking )?people|historical language \/ regional peoples|constituent people|village and people|confederacy|language-linked grouping)\b/i;
 const nations = /^(?:(?:named |federally recognized |state-recognized |contemporary |named contemporary |collective )?tribal (?:government|nation|community|band|town)|first nation|pueblo nation|shoshone tribal nation|(?:autonomous )?constituent band|historical comanche band|navajo nation chapter|chapter of the navajo nation|washoe tribal community)\b/i;
 const communities = /^(?:community$|local community|contemporary community|native community and service area|indigenous community and public cultural resource|named community within a tribal nation|historic Métis community|historical (?:indigenous|dakota|hasinai(?:-caddo)?|pueblo) community|named tribal community)\b/i;
-const communityProfiles = new Set(['chippewa','atsuge','black-river-band-ojibwe','jumano','thlopthlocco-tribal-town','kialegee-tribal-town']);
+const communityProfiles = new Set([
+  'cadohadacho','eufaula','taovaya','tawakoni','waco','chippewa','atsuge','black-river-band-ojibwe','jumano','thlopthlocco-tribal-town','kialegee-tribal-town']);
 const museum = /\b(?:museum|museums)\b/i;
 const museumSubject = /\b(?:collection|collections)\b/i;
 const site = /\b(?:archaeological (?:site|center|landscape)|historic(?:al)? (?:site|place|landscape|trail|home|village|mission|park|landmark)|preserve|state park|national (?:park|monument|historical park|historic site|wildlife refuge|battlefield)|world heritage site|boarding school history|ceremonial landscape)\b/i;
 // For records with a broad editorial type, the profile and its cited visitor
 // materials establish whether the location operates a public museum or exhibits.
 const museumCenters = new Set([
+  'chickasaw-cultural-center','creek-nation-council-house','yellowstone-tribal-heritage-center',
   'bears-ears-education-center','daybreak-star-indian-cultural-center','duwamish-longhouse-and-cultural-center',
   'eastern-shoshone-tribal-cultural-center','hibulb-cultural-center-and-natural-history-preserve',
   'huhugam-heritage-center','indian-pueblo-cultural-center','makah-cultural-and-research-center',
@@ -19,6 +21,7 @@ const museumCenters = new Set([
   'turtle-mountain-chippewa-heritage-center','wanapum-heritage-center','white-river-visitor-center','ysleta-del-sur-pueblo-cultural-center'
 ]);
 const exceptionalSites = new Set([
+  'cherokee-female-seminary','chickasaw-national-recreation-area',
   'bear-butte','delaware-town','etzanoa','grand-village-of-the-kickapoo','heart-of-the-monster-and-nimiipuu-public-history',
   'huff-indian-village','lolo-trail-and-pass','menoken-indian-village','mha-nation-earth-lodge-village','nimiipuu-camas-prairie-and-tolo-lake',
   'pueblo-bonito','ute-mountain-tribal-park','uxbenka-and-santa-cruz','weippe-prairie-and-nimiipuu-camas','white-bird-and-the-flight-of-1877'

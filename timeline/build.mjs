@@ -12,9 +12,6 @@ import {pageSize,pagePath,pageLabel,esc,link,read,scan,articles,evidence,entry,s
 const get=f=>readFileSync(new URL(f,import.meta.url));
 const home='/timeline/',site='https://indigenousnorthamerica.org';
 const groups={regions:'Regions',treaties:'Treaties and agreements',nations:'Nations and communities',places:'Places and regions',reservations:'Reservation maps',events:'Events',routes:'Journeys and outcomes'};
-const profileRecords=JSON.parse(get('../dist/data/profiles.json'));
-const profiles=new Map(profileRecords.map(p=>[p.slug,p.name]));
-const regionalProfiles=new Map(profileRecords.map(p=>[p.slug,p.mapRegions||[]]));
 const placeProfiles={'nez-perce-wallowa-homeland':'wallowa-valley','lapwai-and-nez-perce-tribal-government':'lapwai','bear-paw-battlefield':'bear-paw','nez-perce-national-historic-trail-in-yellowstone':'yellowstone-park','nez-perce-treaty-councils-in-idaho':'lapwai'};
 const style=f=>'<link rel="stylesheet" href="/'+f+'">';
 const indexes=Object.entries(groups).map(([g,name])=>link(path(g),name)).join('')+link(home+'data/','Sources and data');
@@ -62,6 +59,9 @@ function exportData(files,db){
   for(const file of ['cartography.js','cartography.css','timeline.css','reservations.js','client.js','detail.js','reserve-map.js','atlas-map.js','region-browser.js','render.mjs'])files.set('timeline/'+file.replace('.mjs','.js'),get(file));
 }
 export function generateTimeline(overrides,originals=new Map()){
+  const profileRecords=JSON.parse(get('../dist/data/profiles.json'));
+  const profiles=new Map(profileRecords.map(p=>[p.slug,p.name]));
+  const regionalProfiles=new Map(profileRecords.map(p=>[p.slug,p.mapRegions||[]]));
   const {db,guideLinks}=compile(overrides);
   // Gallery thumbnails remain local. Preserve a direct, verified full image link
   // in both the static record and the interactive event reader.

@@ -30,7 +30,7 @@ export function fixAccess(html, name) {
   if(html.includes('<details data-tl-regions>')){
     html=html.replace(/(<link rel="stylesheet" href="(?:\/|(?:\.\.\/)*)styles\.css)(?:\?v=[\w-]+)?"/,'$1?v=regional-timeline-targets-1"');
   }
-  html=html.replace(/site-color-theme\.css\?v=[\w-]+/g,'site-color-theme.css?v=contrast-1');
+  html=html.replace(/site-color-theme\.css\?v=[\w-]+/g,'site-color-theme.css?v=contrast-2');
   html=html.replace(/study-guide-reading\.css\?v=[\w-]+/g,'study-guide-reading.css?v=2')
     .replace(/treaties\.css\?v=[\w-]+/g,'treaties.css?v=5');
   return html.replace(/(<script\b[^>]*\bsrc="(?:\.\.\/|\.\/|\/)*app\.js\?v=)[\w-]+"/,

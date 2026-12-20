@@ -54,8 +54,36 @@ body:not(.custom-profile-page):not(.apache-collage-page)>main.wrap,body>main>.wr
 .historic-card,.profile-map-card{border:1px solid #b19464;border-top:5px solid #4f7d6d;border-radius:5px;background:#f9eccf;box-shadow:0 6px 16px #24544c10;overflow:hidden}.historic-card:nth-of-type(3n+2){border-top-color:#a96948;background:#f4e4ce}.historic-card:nth-of-type(3n){border-top-color:#7a608c;background:#ece3ec}.historic-media,.profile-map-image{background:#e5d5af;border-bottom-color:#bc9e66}.historic-link-cover{background:linear-gradient(135deg,#254f59,#78526b);color:#fff0d2}.historic-link-cover .eyebrow,.historic-link-cover h3,.historic-link-cover p{color:#fff0d2}
 .historic-card h2,.historic-card h3,.profile-map-card h3{color:#255950}.historic-card details,.profile-map-card details{background:#fff1d1;border:1px solid #ceb782;padding:12px 15px;border-radius:3px}.map-profile-chip{background:#dbe9dc;border-color:#9fb59b;color:#2c5b4b;border-radius:3px}.map-profile-chip:hover{background:#eed19b}.historic-about{background:#e2ecdf;padding:22px;border:1px solid #aebb9c;border-top:4px solid #587e61;border-radius:4px}.historic-map-controls button{background:#f0d39d;color:#315346;border-color:#bd9654;border-radius:4px}.historic-map-controls button:disabled{background:#e9dfbe;color:#645d42}.historic-map-figure{border-color:#b18a4d;border-radius:4px;overflow:hidden}.historic-map-figure figcaption,.historic-map-noscript{background:#f4e1b9;color:#45533b}.historic-background-view span{background:#245258;color:#fff4dc}
 /* Footer and shared focus treatment complete the color system. */
-body>footer.site-footer.wrap,body.custom-profile-page>footer.site-footer.wrap,.apache-collage-page>footer.site-footer.wrap{position:relative;background:radial-gradient(ellipse at 100% 0,#81566a77,transparent 65%),linear-gradient(110deg,#163e47,#285951);color:#f1dfb9;border:1px solid #b9945c;border-top:5px solid #d4ae70;padding-top:37px!important}
-.site-footer::before{content:"";position:absolute;inset:0 0 auto;height:22px;background:url('header-stepped-pattern.svg') repeat-x center top;opacity:.4;pointer-events:none}.site-footer .footer-brand{color:#fff3d7}.site-footer .footer-note{color:#e4d6b7;border-color:#b4a26e66}.site-footer a{color:#f7d18b}.site-footer .footer-top>div>span{color:#e6cf9f}
+body > footer.site-footer.wrap,
+body.custom-profile-page > footer.site-footer.wrap,
+.apache-collage-page > footer.site-footer.wrap {
+  position: relative;
+  background:
+    url('header-stepped-pattern.svg') repeat-x center top / auto 22px,
+    radial-gradient(ellipse at 100% 0, #81566a77, transparent 65%),
+    linear-gradient(110deg, #163e47, #285951) #193f43;
+  color: #f1dfb9;
+  border: 1px solid #b9945c;
+  border-top: 5px solid #d4ae70;
+  padding-top: 37px !important;
+}
+.site-footer .footer-brand{color:#fff3d7}.site-footer a{color:#f7d18b}.site-footer .footer-top>div>span{color:#e6cf9f}
+.site-footer .footer-note {
+  color: #e4d6b7;
+  background-color: #193f43;
+  border-color: #b4a26e66;
+  border-radius: 3px;
+  padding: .8rem 1rem;
+  font-size: .75rem;
+  line-height: 1.55;
+}
+@media (forced-colors: active) {
+  .site-footer .footer-note {
+    color: CanvasText;
+    background-color: Canvas;
+    border-color: CanvasText;
+  }
+}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a84d2f;outline-offset:4px}.masthead-wrap a:focus-visible,.site-footer a:focus-visible{outline-color:#ffdfa0}
 input[type=checkbox]{accent-color:#24675f}.toast{background:#24565b;border:1px solid #e1b970;color:#fff2d8}
 @media(max-width:700px){.page-hero{padding:34px 22px 25px;margin:20px 0 26px}.map-heading{padding:22px}.directory-heading{padding:18px}.stat{padding:14px;width:calc(50% - 14px);flex:auto}.profile-hero:not(.apache-basket-hero){padding:25px 21px}.profile-section,.source-card{padding:21px 18px}.filters{padding:15px}.map-sidebar{border-left:0;border-top:1px solid #bd9d67}.prose details:not(.lead-group){padding:15px}.region-index>section{padding:17px}.historic-about{padding:18px}}

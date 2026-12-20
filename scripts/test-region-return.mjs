@@ -225,6 +225,24 @@ try {
     await tabPage.selectOption('#map-region-select','US-SD');
     assert.equal(await tabPage.getByRole('tablist',{name:'South Dakota collections'}).locator('[aria-selected="true"]').innerText(),'Tribes');
     report.push({width,check:'Selecting a new state opens its own Tribes tab'});
+
+    await open(tabPage,'/?place=US-OK#map');
+    const oklahomaTabs = tabPage.getByRole('tablist',{name:'Oklahoma collections'});
+    assert.equal(await oklahomaTabs.locator('[aria-selected="true"]').innerText(),'Tribes');
+    const oklahomaMuseums = oklahomaTabs.getByRole('tab',{name:'Museums',exact:true});
+    if (width === 320) await oklahomaMuseums.tap();
+    else await press(tabPage,oklahomaMuseums);
+    const museumPanel = tabPage.getByRole('tabpanel',{name:'Museums'});
+    assert.equal(await museumPanel.locator('.map-nations > li').count(),20);
+    assert(await museumPanel.getByRole('button',{name:'Next',exact:true}).isEnabled());
+    const adawe = museumPanel.locator('#map-result-nations-adawe-cultural-center-and-museum');
+    await press(tabPage,adawe,'**/nations/adawe-cultural-center-and-museum/?*');
+    const oklahomaReturn = tabPage.getByRole('link',{name:'Back to the Oklahoma regional directory',exact:true}).first();
+    await inspect(tabPage,oklahomaReturn);
+    await press(tabPage,oklahomaReturn,url=>url.pathname==='/'&&url.hash==='#map-result-nations-adawe-cultural-center-and-museum');
+    assert.equal(await oklahomaMuseums.getAttribute('aria-selected'),'true');
+    await tabPage.waitForFunction(()=>document.activeElement?.id==='map-result-nations-adawe-cultural-center-and-museum');
+    report.push({width,check:'Oklahoma Museums, 20 per page and exact return to the Adawe Cultural Center'});
     await tabContext.close();
   }
 } finally {

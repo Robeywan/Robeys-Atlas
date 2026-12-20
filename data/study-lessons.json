@@ -23,6 +23,17 @@
       "rightsLabel": "Copernicus Sentinel data licence",
       "rightsUrl": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
       "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_10UDV_20250810_0_L2A"
+    },
+    {
+      "id": "historical-ok-indian-territory-census-1890",
+      "asset": "assets/historical-maps/historical-ok-indian-territory-census-1890.jpg",
+      "creator": "United States Bureau of the Census. Library of Congress, Geography and Map Division, digital ID g4020.ct011159.",
+      "title": "Map of Indian Territory and Oklahoma, 1890",
+      "alt": "An 1890 map shades areas labeled Cherokee, Choctaw, Chickasaw, Creek, Seminole, Osage and other nations. Rivers and railroads cross the map, with a railroad table below.",
+      "sourceUrl": "https://www.loc.gov/item/2012586269/",
+      "rightsLabel": "Public domain",
+      "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "scope": "United States census geography from 1890. The colored areas match the map’s date and federal administrative categories."
     }
   ],
   "guides": [
@@ -24924,6 +24935,50 @@
         }
       ],
       "checked": "2026-12-19"
+    },
+    {
+      "key": "OK_INDIAN_TERRITORY_CENSUS_MAP_1890",
+      "slug": "ok-reading-the-1890-indian-territory-map",
+      "title": "Reading the 1890 census map of Indian Territory and Oklahoma",
+      "heading": "Read the map beside nation histories",
+      "summary": "Use an 1890 federal census map and public sources from several nations to study the political and geographic context of Indian Territory.",
+      "photoId": "historical-ok-indian-territory-census-1890",
+      "caption": "The census sheet labels nations, districts, rivers and railroad routes in 1890. A red line separates the area labeled Oklahoma from other areas, including the Cherokee Outlet. The title, legend and tables identify the federal agency and its purposes.",
+      "question": "Choose one place or boundary on the map. What can this 1890 record tell you, and what additional source would help you answer a question about that place today?",
+      "directory": [
+        "osage-nation",
+        "cherokee-nation",
+        "the-choctaw-nation-of-oklahoma",
+        "chickasaw-nation",
+        "muscogee-nation",
+        "the-seminole-nation-of-oklahoma"
+      ],
+      "regionIds": [
+        "US-OK"
+      ],
+      "reading": [
+        {
+          "text": "Read the title, legend and dates. The map includes railroads and federal land totals. Find the Arkansas, Canadian and Red rivers, then identify the nations and districts named next to them.",
+          "source": "Library of Congress · Map of Indian Territory and Oklahoma",
+          "url": "https://www.loc.gov/item/2012586269/"
+        },
+        {
+          "text": "Compare the Osage label with the Osage Nation’s account of relocation and the Act of June 5, 1872. Write down which part of the history comes from the map and which part comes from the Nation’s account.",
+          "source": "Osage Nation · The Osage Nation Reservation",
+          "url": "https://www.osagenation-nsn.gov/node/10632"
+        },
+        {
+          "text": "Read the Cherokee Nation’s account of rebuilding a government in Indian Territory. Find the Cherokee Nation on the map, then use the Cherokee Cultural Pathway to identify public sites that explain the government’s work in Tahlequah.",
+          "source": "Cherokee Nation Businesses · Rebuilding A Republic",
+          "url": "https://visitcherokeenation.com/culture/rebuilding/"
+        },
+        {
+          "text": "Read the Muscogee Nation Council House history. Compare its account of the institutions in Okmulgee with the census sheet’s district labels. Record the dates of each source before making a comparison.",
+          "source": "Muscogee (Creek) Nation · History of the Creek Nation Council House",
+          "url": "https://www.creekcouncilhouse.net/history"
+        }
+      ],
+      "checked": "2026-12-20"
     }
   ],
   "warnings": {

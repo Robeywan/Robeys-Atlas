@@ -24,6 +24,16 @@ export function contextPicture(id){
  if(p)return {image:include(art.get(p.id)),...(p.caption?{caption:p.caption}:{})};
 }
 const eventImages={
+ 'ok-choctaw-nation-builds-capitol':'c10-choctaw-photo',
+ 'ok-potawatomi-heritage-center-opens':'ok-citizen-potawatomi-shawnee-heritage-center-naip',
+ 'ok-keetoowah-museum-begins':'ok-p26x1-2010',
+ 'ok-choctaw-cultural-center-opens':'ok-review-choctaw-cultural-center-aerial',
+ 'ok-shawnee-cultural-center-reopens':'ok-miami-eight-tribes-trail-naip',
+ 'ok-cantonment-gibson-founded':'ok-review-fort-gibson-barracks-1934',
+ 'ok-sequoyah-builds-cabin':'ok-review-sequoyah-cabin-shelter',
+ 'ok-cherokee-national-history-museum-opens':'ok-review-cherokee-capitol-exterior',
+ 'ok-white-eagle-park-national-register':'ok-review-white-eagle-park-sign',
+ 'ok-wichita-tribal-history-center-opens':'ks-lodge-1885',
  'sd-black-elk-wilderness-stewardship-2026':'sd-cheyenne-river-2026-signing',
  'sd-crazy-horse-museum-first-exhibit-1965':'sd-crazy-horse-welcome',
  'sd-wind-cave-federal-park-1903':'sd-wind-cave-bison',

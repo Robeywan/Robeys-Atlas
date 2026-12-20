@@ -18,13 +18,13 @@ const kansas=load('timeline/kansas-histories.json');
 const nebraska=load('timeline/nebraska-histories.json');
 const southDakota=load('timeline/south-dakota-histories.json');
 const northDakota=load('timeline/north-dakota-histories.json');
+const oklahoma=load('timeline/oklahoma-histories.json');
 const regionalCorrections=[...Object.entries(nebraska.context),...Object.entries(southDakota.context),...Object.entries(northDakota.context)];
 const relatedPeople=Object.fromEntries(load('data/famous-people.json').map(p=>[p.slug,p.name]));
 const relatedStudies=Object.fromEntries(load('data/study-lessons.json').guides.filter(g=>g.slug).map(g=>[g.slug,g.title]));
 const guides=load('data/treaty-guides.json'), references=load('data/treaty-profile-links.json');
 // Treaty records retain their permanent guide paths. They are not nations.
 const treatyRecords=new Set(guides.flatMap(g=>g.records));
-const profiles=new Map(load('dist/data/profiles.json').filter(p=>!treatyRecords.has(p.slug)).map(p=>[p.slug,p.name]));
 const visuals=load('data/treaty-visuals.json');
 const scans=new Map(visuals.images.filter(x=>x.kind==='Treaty scan'&&x.asset?.startsWith('assets/treaty-visuals/')).map(x=>[x.id,x]));
 const series='peace-and-friendship-1760-61', rideau='ca-upper-canada-27';
@@ -92,14 +92,15 @@ function dateOrder(a,b){
   return a.date<b.date?-1:a.date>b.date?1:0;
 }
 export function compile(overrides={}) {
-  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources,...oregon.sources,...west.sources,...kansas.sources,...nebraska.sources,...southDakota.sources,...northDakota.sources};
-  const places=structuredClone({...history.places,...flight.places,...oregon.places,...west.places,...kansas.places,...nebraska.places,...southDakota.places,...northDakota.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
+  const profiles=new Map(load('dist/data/profiles.json').filter(p=>!treatyRecords.has(p.slug)).map(p=>[p.slug,p.name]));
+  const sources={...history.sources,...nez.sources,...flight.sources,...adhesions.sources,...oregon.sources,...west.sources,...kansas.sources,...nebraska.sources,...southDakota.sources,...northDakota.sources,...oklahoma.sources};
+  const places=structuredClone({...history.places,...flight.places,...oregon.places,...west.places,...kansas.places,...nebraska.places,...southDakota.places,...northDakota.places,...oklahoma.places}), treaties={},nations={},events=[],guideLinks={},reviews=[];
   for(const p of Object.values(places))if(Number.isFinite(p.lon)&&!p.date)Object.assign(p,{
     date:p.source==='census'?'2024':review,method:p.source==='census'?'Rounded Gazetteer reference point':'Atlas archipelago label point',
     attribution:sources[p.source].publisher,reuse:'Public domain'});
   const modern=load('data/map-regions.geojson');
   const markers=new Map(modern.features.map(f=>[f.id,f.properties]));
-  const special=structuredClone([...nez.events,...flight.events,...history.extra,...oregon.events,...west.events,...kansas.events,...nebraska.events,...southDakota.events,...northDakota.events]);
+  const special=structuredClone([...nez.events,...flight.events,...history.extra,...oregon.events,...west.events,...kansas.events,...nebraska.events,...southDakota.events,...northDakota.events,...oklahoma.events]);
   const main=new Map(special.map(e=>[e.id,e]));
   const addGuide=(slug,id)=>{(guideLinks[slug]??=[]).push(id)};
   // Keep distinct records sharing a date. Only verified duplicate transcriptions are aliases.
@@ -297,7 +298,7 @@ export function compile(overrides={}) {
   const fishery=places['context-columbia-river-fisheries-columbia-river-basin'];
   fishery.additionalSources.push('or-zone');
   fishery.accuracy=commission.placeNote+' The commission describes a treaty fishery on the Oregon and Washington border. ';
-  const evidencedPlaces=[...oregon.events,...west.events,...kansas.events,...nebraska.events,...southDakota.events,...northDakota.events,
+  const evidencedPlaces=[...oregon.events,...west.events,...kansas.events,...nebraska.events,...southDakota.events,...northDakota.events,...oklahoma.events,
     ...events.filter(e=>regionalCorrections.some(([id])=>id===e.id))];
   for(const record of evidencedPlaces){
     for(const id of new Set([...record.places,...(record.contextPlaces||[])])){
