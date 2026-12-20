@@ -207,8 +207,8 @@ const studyGuides = createStudyCollection({
   catalogue:leadCatalog.documents, photos:studyData('profile-visual-assets').images, profiles, slug
 });
 function relatedStudyGuides(p) {
-  if (!p.mapRegions?.some(r=>r.id==='US-CA'||r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK')) return '';
-  const matches=p.mapRegions.some(r=>r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK') ? studyGuides.filter(g=>g.directory?.includes(p.slug)) : californiaStudies(p.slug,studyGuides);
+  if (!p.mapRegions?.some(r=>r.id==='US-CA'||r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK'||r.id==='US-TX')) return '';
+  const matches=p.mapRegions.some(r=>r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK'||r.id==='US-TX') ? studyGuides.filter(g=>g.directory?.includes(p.slug)) : californiaStudies(p.slug,studyGuides);
   if(!matches.length)return '';
   const links=matches.map(g=>'<li><a href="../../studies/'+e(g.route)+'/">'+e(g.title)+'</a></li>').join('');
   return '<section class="related-studies" id="related-studies"><h2>Related study guides</h2><ul>'+links+'</ul></section>';
@@ -256,7 +256,12 @@ function queuedOutlinePage(p){
  const references=identificationReferences(p);const regionalSources=regionMap.profileSources(p);const related=[...p.relatedOriginalIds.map(n=>byId.get(Number(n))),...(p.relatedProfileSlugs||[]).map(s=>bySlug.get(s))].filter(x=>x&&x.slug!==p.slug).filter((x,i,a)=>a.findIndex(y=>y.slug===x.slug)===i);return document(p.name,p.overview,`<main id="main" class="wrap"><div class="breadcrumb"><a href="../../index.html#directory">The Directory</a><span>/</span><span>${e(p.name)}</span></div>${hasCreditedImages?profileVisuals.banner(p):''}<section class="profile-hero"><div><div class="eyebrow">${e(p.kind)}</div><h1>${e(p.name)}</h1><p class="overview">${e(p.overview)}</p>${treaties?treatyGuideAction:''}${people?famousPeopleAction:''}<div class="profile-actions"><button data-bookmark="${p.slug}" data-name="${e(p.name)}" data-text-button aria-pressed="false">Save to reading list</button><button data-print>Print / save PDF</button>${references?'<a href="#identification-references">Identification references ↓</a>':''}${regionalSources?'<a href="#regional-sources">Map sources ↓</a>':''}</div></div><dl class="profile-facts"><div class="fact"><dt>Directory status</dt><dd>Queued for research</dd></div><div class="fact"><dt>Listed region</dt><dd>${e(p.region)}</dd></div><div class="fact"><dt>Name check recorded</dt><dd>${e(dateLabel(p.identityVerifiedAt))}</dd></div>${p.mapRegions?.length?`<div class="fact"><dt>Explore by modern region</dt><dd>${p.mapRegions.map(r=>`<a href="../../index.html?place=${e(r.id)}#map">${e(r.name)}</a>`).join(' · ')}</dd></div>`:''}</dl></section><article class="prose"><section class="coverage-note"><h2>A name to begin with</h2><p>This is a name-only directory outline. ${hasCreditedImages?'Detailed history and reading sources are queued.':'Detailed history, reading sources and community-specific imagery are queued.'} An identification check makes this name findable; it does not count as substantive research, an adequacy assessment or community endorsement.</p></section>${p.relationshipNote?`<section><h2>Names &amp; relationships</h2><p>${e(p.relationshipNote)}</p></section>`:''}${related.length?`<section class="related" id="related"><h2>Related directory entries</h2><div class="related-links">${related.map(x=>`<a href="../${x.slug}/">${e(x.name)}</a>`).join('')}</div><p>A related entry may use a broader name. Read its naming notes before treating names or communities as equivalent.</p></section>`:''}${profileTreatySection(treaties)}${profilePeopleSection(people)}${relatedStudyGuides(p)}${references}${researchLinksSection(p)}${regionalSources}<p>Modern regional labels are navigation aids, not homeland or jurisdictional boundaries. ${hasCreditedImages?'History remains a research gap in this Atlas.':'A missing history or image is a research gap in this Atlas.'}</p><p><a href="../../index.html#directory">Return to the directory</a> · <a href="../../about/#names">How individual community entries grow</a></p>${hasCreditedImages?profileVisuals.credits(p):''}</article></main>`,'../../');}
 
 function profileSections(p){
- return p.sections.map((section,i)=>`<section class="profile-section" id="section-${i+1}"><span class="section-num">${String(i+1).padStart(2,'0')}</span><h2>${e(section.title)}</h2>${section.text.split(/\n\s*\n/).map(text=>`<p>${e(text)}</p>`).join('')}${cite(p,section.sourceIds)}${profileVisuals.sectionFigures(section,'../../',e)}</section>`).join('');
+ return p.sections.map((section,i)=>{
+  const priorAnchor=section.previousAnchor;
+  if(priorAnchor!==undefined&&!/^[a-z][a-z0-9-]*$/u.test(priorAnchor))throw Error('Invalid previous section anchor for '+p.name);
+  const anchor=priorAnchor?`<span id="${priorAnchor}" aria-hidden="true"></span>`:'';
+  return `<section class="profile-section" id="section-${i+1}">${anchor}<span class="section-num">${String(i+1).padStart(2,'0')}</span><h2>${e(section.title)}</h2>${section.text.split(/\n\s*\n/).map(text=>`<p>${e(text)}</p>`).join('')}${cite(p,section.sourceIds)}${profileVisuals.sectionFigures(section,'../../',e)}</section>`;
+ }).join('');
 }
 function sourceContextOutlinePage(p){
  let page=queuedOutlinePage(p);
@@ -275,7 +280,7 @@ function sourceContextOutlinePage(p){
   ? `<div class="fact"><dt>Source review</dt><dd>${e(dateLabel(p.profileContentReviewedAt))}</dd></div>`
   : "<div class=\"fact\"><dt>Directory status</dt><dd>Selected reading; research in progress</dd></div>");
  if(hasReviewedSections){
-  const regionalReading=(p.mapRegions||[]).filter(r=>['US-NE','US-SD','US-ND','US-OK'].includes(r.id)).map(r=>
+  const regionalReading=(p.mapRegions||[]).filter(r=>['US-NE','US-SD','US-ND','US-OK','US-TX'].includes(r.id)).map(r=>
     `<p><a href="../../regions/${e(r.key)}/">${e(r.name)} regional Directory</a></p>`).join('');
   replaceOnce(`<p class="overview">${e(p.overview)}</p>`,`<p class="overview">${e(p.overview)}</p>${cite(p,p.overviewSourceIds||p.sections[0].sourceIds)}${regionalReading}`);
   replaceOnce(`<p>Modern regional labels are navigation aids, not homeland or jurisdictional boundaries. A missing history or image is a research gap in this Atlas.</p>`,"");

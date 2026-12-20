@@ -21,6 +21,14 @@ const oklahomaMapReading='<h3>Oklahoma reservation and geography sources</h3>'+
   '<p>The Atlas outlines above use the 2024 Census reservation components. The sources below explain other geographic records and references used by the nations.</p>'+
   '<ul class="tl-list">'+oklahomaGeography.map(([title,url,scope])=>'<li>'+link(url,title)+' · '+esc(scope)+'</li>').join('')+'</ul>';
 
+const texasMapReading='<h3>Texas maps and their sources</h3>'+
+  '<p>The three reservation maps show the 2024 Census Bureau reservation components. Each map provides its source, an outline, and a local map with zoom. Use the treaty chronologies to read about earlier land negotiations.</p>'+
+  '<ul class="tl-list"><li>'+link('/timeline/geo/reservations-US-TX.geojson','Texas reservation outlines (GeoJSON)')+'</li>'+
+  '<li>'+link('/historical-maps/#historical-texas-austin-manuscript-ca-1822','Read the circa 1822 manuscript map of Texas')+'</li>'+
+  '<li>'+link('https://www.alabama-coushatta.com/about-us/chief-history/','Alabama-Coushatta Tribe of Texas history')+'</li>'+
+  '<li>'+link('https://kickapootexas.org/','Kickapoo Traditional Tribe of Texas')+'</li>'+
+  '<li>'+link('https://www.ysletadelsurpueblo.org/about-us','Ysleta del Sur Pueblo history')+'</li></ul>';
+
 export function regionPages(add,files,db,paged){
   const refs=areas.map(f=>({id:f.id,name:f.properties.name}));
   const index=regionIndex(db,reservations,refs);
@@ -31,6 +39,7 @@ export function regionPages(add,files,db,paged){
   files.set('timeline/geo/lakes.geojson',JSON.stringify({...lakes,source:info.sourceUrl,sha256:info.sourceSha256,attribution:'Made with Natural Earth.',reuse:'Public domain.',accuracy:'Generalized modern lake outlines for regional orientation.'}));
   const byEvent=new Map(db.events.map(e=>[e.id,e]));
   const byCode=new Map(reservations.map(f=>[f.id,f]));
+  const mapReading=id=>id==='US-OK'?oklahomaMapReading:id==='US-TX'?texasMapReading:'';
   const outlineSet=JSON.parse(readFileSync(new URL('geo/reservations.geojson',import.meta.url)));
   // Use the same verified vertices at every scale. A phone need only load
   // the geometry for the selected state or the single selected reservation.
@@ -49,7 +58,7 @@ export function regionPages(add,files,db,paged){
     const intro='<p>Modern boundaries help locate these records. Some decisions concern an agreement in this region and took place elsewhere. Open a title for sources and related histories.</p>';
     const heading=r.events.length?'<h2>Events in chronological order</h2>':'<h2>Explore this region</h2><p>There are no dated or undated events linked to this region yet. The regional directory provides further reading.</p>';
     paged(url,r.name+' history',r.events.map(k=>byEvent.get(k)),nav+intro+reserve+heading,
-      id==='US-OK'?oklahomaMapReading:'',{area:id,nav,regionalPlaces:new Set(r.places)});
+      mapReading(id),{area:id,nav,regionalPlaces:new Set(r.places)});
   }
   const jumps=refs.map(({name,id})=>link('#'+id,name)).join(' · ');
   const rows=refs.map(({id,name})=>{
@@ -58,7 +67,7 @@ export function regionPages(add,files,db,paged){
       link(path('regions',id.toLowerCase()),name+' history · '+r.events.length+' events')+' · '+
       link('/regions/'+id.toLowerCase()+'/',name+' regional directory')+'</p>'+
       (r.reservations.length?'<h3>2024 reservation maps</h3><ul class="tl-list">'+r.reservations.map(k=>'<li>'+link(reservePath(k),names[k])+'</li>').join('')+'</ul>':'')+
-      (id==='US-OK'?oklahomaMapReading:'')+
+      mapReading(id)+
       (r.places.length?'<h3>Places and chronologies</h3><ul class="tl-list">'+r.places.map(k=>'<li>'+link(path('places',k),db.places[k].name)+'</li>').join('')+'</ul>':'<p>No place chronology has been linked to this region yet.</p>')+
       '<p>'+link('#region-list','All regions')+'</p></section>';
   });

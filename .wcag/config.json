@@ -135,6 +135,20 @@
       "key": "Enter",
       "expect": "#tl-reservation-map .tc-layers .tc-sheet",
       "name": "Osage reservation map layers"
+    },
+    {
+      "file": "regions/us-tx/index.html",
+      "selector": "select[data-texas-filter]",
+      "key": "ArrowDown",
+      "expect": ".map-nations li:not([hidden]) a",
+      "name": "Texas Directory filter"
+    },
+    {
+      "file": "index.html",
+      "selector": "#region-map [data-map-region=\"US-TX\"]",
+      "key": "Enter",
+      "expect": "[role=\"tablist\"][aria-label=\"Texas collections\"] [aria-selected=\"true\"]",
+      "name": "Texas collections on the interactive map"
     }
   ],
   "paths": [
@@ -1687,6 +1701,42 @@
     "timeline/places/ok-potawatomi-heritage-center-context/index.html",
     "timeline/places/ok-comanche-language-context/index.html",
     "timeline/places/ok-choctaw-cultural-center-context/index.html",
-    "timeline/places/ok-shawnee-cultural-center-context/index.html"
+    "timeline/places/ok-shawnee-cultural-center-context/index.html",
+    "regions/us-tx/index.html",
+    "timeline/regions/us-tx/page/2/index.html",
+    "timeline/regions/us-tx/page/3/index.html",
+    "timeline/regions/us-tx/page/4/index.html",
+    "timeline/events/tx-karankawa-corpus-christi-marker-unveiled/index.html",
+    "timeline/events/tx-texas-american-indian-heritage-day-law/index.html",
+    "nations/karankawa/index.html",
+    "nations/akokisa/index.html",
+    "nations/coahuiltecan/index.html",
+    "nations/hasinai/index.html",
+    "nations/kickapoo-traditional-tribe-of-texas/index.html",
+    "nations/coco/index.html",
+    "timeline/events/tx-san-jose-mission-writ/index.html",
+    "treaties/birds-fort-1843/index.html",
+    "treaties/tehuacana-creek-1844/index.html",
+    "timeline/treaties/birds-fort-1843/index.html",
+    "timeline/treaties/tehuacana-creek-1844/index.html",
+    "treaties/bowles-village-1836/index.html",
+    "treaties/live-oak-point-1838/index.html",
+    "timeline/treaties/bowles-village-1836/index.html",
+    "timeline/treaties/live-oak-point-1838/index.html",
+    "treaties/karankawa-spanish-peace-1789/index.html",
+    "treaties/karankawa-la-bahia-1824/index.html",
+    "treaties/karankawa-mexican-texas-1827/index.html",
+    "timeline/treaties/karankawa-spanish-peace-1789/index.html",
+    "timeline/treaties/karankawa-la-bahia-1824/index.html",
+    "timeline/treaties/karankawa-mexican-texas-1827/index.html",
+    "timeline/events/tx-akokisa-marker-text-approved/index.html",
+    "nations/socorro-mission/index.html",
+    "nations/cacaxtle/index.html",
+    "nations/texas-native-health/index.html",
+    "nations/museum-of-the-big-bend/index.html",
+    "nations/museum-of-the-coastal-bend/index.html",
+    "nations/san-antonio-world-heritage-center/index.html",
+    "nations/old-guardhouse-museum/index.html",
+    "studies/texas-and-the-tigua-community-at-ysleta-del-sur/index.html"
   ]
 }

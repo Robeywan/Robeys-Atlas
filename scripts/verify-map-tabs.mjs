@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK'.split(' ').map(state=>'US-'+state);
+const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK TX'.split(' ').map(state=>'US-'+state);
 const categories = new Set(['Tribes','Famous People','Treaties','Maps','Historic Sites','Guides','Museums','Other Entries']);
 
 // Compare the shipped templates with the original published relationships.
@@ -39,5 +39,9 @@ export function verifyMapTabs(home, published) {
   assert.match(oklahoma,/data-map-collection="Museums"><a href="nations\/adawe-cultural-center-and-museum\/"/);
   assert.match(oklahoma,/data-map-collection="Historic Sites"><a href="nations\/white-eagle-park\/"/);
   assert.match(oklahoma,/data-map-collection="Tribes"><a href="nations\/kialegee-tribal-town\/"/);
+  const tx=shipped.get('US-TX');
+  assert.match(tx,/data-map-collection="Museums"><a href="nations\/museum-of-the-big-bend\/"/);
+  assert.match(tx,/data-map-collection="Historic Sites"><a href="nations\/amistad-national-recreation-area\/"/);
+  assert.match(tx,/data-map-collection="Tribes"><a href="nations\/hasinai\/"/);
   return Object.fromEntries(counts);
 }

@@ -387,6 +387,21 @@ async function journey(width, javaScriptEnabled) {
     await page.locator('.tc-reserve-boundary[data-geoid="0965R"]').waitFor()
     assert.equal(await page.locator('.tl-map-back a').count(), 2)
     await returnToMap(page, 'US-NV')
+    await clear.press('Enter')
+    await unselected()
+    const texas = 'US-TX'
+    const txInitial = await box(texas)
+    await select.selectOption(texas)
+    await open.press('Enter')
+    await regional(page, texas, txInitial)
+    await results(page, texas)
+    await scan(page)
+    for (const id of regions[texas].reservations) {
+      await page.locator('#tl-reader a[href="/timeline/reservations/' + id.toLowerCase() + '/"]').press('Enter')
+      await page.locator('.tc-reserve-boundary[data-geoid="' + id + '"]').waitFor()
+      await returnToMap(page, texas, mobile)
+      await regional(page, texas, txInitial)
+    }
     await page.goto(url('reservations/2445r/'))
     await page.locator('.tc-reserve-boundary[data-geoid="2445R"]').waitFor()
     await returnToMap(page, idaho)

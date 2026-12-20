@@ -50,7 +50,7 @@ const eventImages={
  'ne-chimney-rock-historic-site-1956':'ne-chimney-rock-trail-landscape'
 };
 export function eventPicture(id,image=eventImages[id]) {
- if(image)return {image:include(photos.find(p=>p.id===image))};
+ if(image)return {image:include(art.get(image)||photos.find(p=>p.id===image))};
 }
 export const scenes={
  history:'idx-snake-and-clearwater-river-fisheries-p12-1917',

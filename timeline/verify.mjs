@@ -231,7 +231,10 @@ export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
   }
   for(const e of events.filter(e=>e.contextPlaces)){
     assert(e.contextPlaces.length&&e.contextPlaces.every(id=>!e.places.includes(id)),e.id);
-    if(['Proclamation','Ratification record','Registration'].includes(e.type))assert(!e.places.length,e.id);
+    if(['Proclamation','Ratification record','Registration'].includes(e.type)) {
+      const texasProclamation=['birds-fort-1843-proclamation','tehuacana-creek-1844-proclamation'].includes(e.id);
+      assert.deepEqual(e.places,texasProclamation?['tx-town-of-washington-republic-capital']:[],e.id);
+    }
   }
   const nebraska=JSON.parse(readFileSync(new URL('nebraska-histories.json',import.meta.url)));
   for(const record of nebraska.events){
@@ -269,6 +272,17 @@ export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
         if(pages)assert(readFileSync(join(pages,route,slug,'index.html'),'utf8').includes('href="'+event.url+'"'),event.id);
       }
     }
+  }
+  const tx=JSON.parse(readFileSync(new URL('texas-histories.json',import.meta.url)));
+  assert.deepEqual(regions['US-TX'].reservations,['0050R','1775R','4755R']);
+  for(const record of tx.events){
+    const event=events.find(e=>e.id===record.id);
+    assert(event&&regions['US-TX'].events.includes(event.id),record.id);
+    assert.equal(event.date,record.date,record.id);
+    assert.deepEqual(locations(event),locations(record),record.id);
+    const html=files.get(event.url.slice(1)+'index.html');
+    for(const source of record.sources)assert(html.includes(esc(sources[source].url)),record.id);
+    if(record.image)assert(event.visual&&db.illustrations[event.visual.image]?.alt,record.id);
   }
   const nd=JSON.parse(readFileSync(new URL('north-dakota-histories.json',import.meta.url)));
   const ndEvents=new Map(regions['US-ND'].events.map(id=>[id,events.find(e=>e.id===id)]));
