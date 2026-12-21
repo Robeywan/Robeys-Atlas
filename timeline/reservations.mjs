@@ -109,12 +109,15 @@ export function reservationPages(add,db,areas){
   ]).join(' · ');
   const references=reviewedRelations[f.id]?.sources.map((url,i)=>link(url,'Source '+(i+1)+' · '+new URL(url).hostname.replace(/^www\./,''))).join(' · ');
   const nez=f.id==='2445R'?'<p>'+link('/timeline/treaties/nez-perce-1863/?mode=compare','Compare the 1855 and 1863 treaty outlines')+' · '+link(path('places','nez-perce-reservation'),'Reservation chronology')+'</p>'+note.replace(' and the '+link(reservePath('2445R'),'separate 2024 Census map'),''):'';
+  const annette=f.id==='0110R'?'<p>'+
+    link(path('places','ak-annette-islands-context'),'Annette Islands chronology')+
+    ' · Compare the 1891 act and the 1916 proclamation with this modern reference.</p>':'';
   const area=n=>n.toLocaleString('en-US')+' m²';
   add(reservePath(f.id),name+' · 2024 map','<p>'+link(base,'Browse all reservation maps')+' · '+esc(states.join(' · '))+'</p>'+
     '<nav class="tl-map-back" aria-label="Return to the region">'+states.map(backToState).join('')+'</nav>'+
     '<div id="tl-reservation-map" class="tl-map" data-geoid="'+f.id+'" hidden></div>'+
     '<div class="tl-map-pair">'+outline(f)+'</div>'+explanation+surroundings(f.id)+(connections?'<h2>Related histories</h2><p>'+connections+'</p>'+
-      (references?'<p>These profiles provide community context. The links do not define the extent of a nation’s lands.</p><p>'+references+'</p>':''):'')+nez+
+      (references?'<p>These profiles provide community context. The links do not define the extent of a nation’s lands.</p><p>'+references+'</p>':''):'')+nez+annette+
     '<h2 id="tl-notes">Source and scale</h2><p>U.S. Census Bureau · '+category+' reservation category · GEOID '+f.id+'. Land '+area(land)+', water '+area(water)+'. The figures use the original 2024 TIGER/Line file. '+'The geographic data retains every vertex of the Census reservation component. Rendering at screen scale can hide small features.'+'</p>'+
     '<p>'+link('/timeline/geo/reservations-'+f.id+'.geojson',name+' (GeoJSON)')+' · '+link(data.sources[0],'TIGER/Line 2024')+' · '+link(data.source,'Original boundaries (ZIP)')+' · '+link(geo,'Atlas outlines and methods (GeoJSON)')+' · '+link(data.sources[category==='Federal'?3:4],'Census names and identifiers')+'</p>',false);
  }

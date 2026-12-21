@@ -280,7 +280,7 @@ function sourceContextOutlinePage(p){
   ? `<div class="fact"><dt>Source review</dt><dd>${e(dateLabel(p.profileContentReviewedAt))}</dd></div>`
   : "<div class=\"fact\"><dt>Directory status</dt><dd>Selected reading; research in progress</dd></div>");
  if(hasReviewedSections){
-  const regionalReading=(p.mapRegions||[]).filter(r=>['US-NE','US-SD','US-ND','US-OK','US-TX','US-MN'].includes(r.id)).map(r=>
+  const regionalReading=(p.mapRegions||[]).filter(r=>['US-NE','US-SD','US-ND','US-OK','US-TX','US-MN','US-AK'].includes(r.id)).map(r=>
     `<p><a href="../../regions/${e(r.key)}/">${e(r.name)} regional Directory</a></p>`).join('');
   replaceOnce(`<p class="overview">${e(p.overview)}</p>`,`<p class="overview">${e(p.overview)}</p>${cite(p,p.overviewSourceIds||p.sections[0].sourceIds)}${regionalReading}`);
   replaceOnce(`<p>Modern regional labels are navigation aids, not homeland or jurisdictional boundaries. A missing history or image is a research gap in this Atlas.</p>`,"");

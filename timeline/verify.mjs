@@ -315,6 +315,36 @@ export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
     for(const source of record.sources)assert(html.includes(esc(sources[source].url)),record.id);
     if(record.image)assert(event.visual&&db.illustrations[event.visual.image]?.alt,record.id);
   }
+  const ak=JSON.parse(readFileSync(new URL('alaska-histories.json',import.meta.url)));
+  const alaska=regions['US-AK'];
+  assert.deepEqual(alaska.reservations,['0110R']);
+  assert(alaska.events.length>pageSize);
+  const reservation=files.get('timeline/reservations/0110r/index.html');
+  assert(reservation.includes('href="/timeline/places/ak-annette-islands-context/"'));
+  assert.deepEqual(JSON.parse(files.get('timeline/geo/reservations-US-AK.geojson')).features.map(feature=>feature.id),alaska.reservations);
+  for(const record of ak.events){
+    const event=events.find(e=>e.id===record.id);
+    assert(event&&alaska.events.includes(event.id),record.id);
+    assert.equal(event.date,record.date,record.id);
+    assert.deepEqual(locations(event),locations(record),record.id);
+    const html=files.get(event.url.slice(1)+'index.html');
+    for(const id of record.sources)assert(html.includes(esc(sources[id].url)),record.id);
+    if(record.image)assert(event.visual&&db.illustrations[event.visual.image]?.alt,record.id);
+  }
+  for(const [eventId,regionIds] of [
+    ['ak-metlakatla-annette-founding',['CA-BC']],
+    ['ca-us-porcupine-caribou-agreement-1987',['CA-YT','CA-NT']]
+  ]){
+    for(const regionId of regionIds)assert(regions[regionId].events.includes(eventId),eventId+' '+regionId);
+  }
+  for(const id of ['us-russia-treaty-of-cession-1867','ca-us-porcupine-caribou-agreement-1987']) {
+    assert(treaties[id]?.guides.includes(id),id);
+    assert(treaties[id].links&&Object.values(treaties[id].links).every(link=>link==='Related historical context'),id);
+  }
+  for(const [record,link] of [
+    ['famous-people/elizabeth-peratrovich/index.html','/timeline/events/alaska-antidiscrimination-act/'],
+    ['studies/alaska-through-the-villages-of-kodiak/index.html','/timeline/events/ak-alutiiq-museum-opening/']
+  ]) if(pages)assert(readFileSync(join(pages,record),'utf8').includes('href="'+link+'"'),record);
   const nd=JSON.parse(readFileSync(new URL('north-dakota-histories.json',import.meta.url)));
   const ndEvents=new Map(regions['US-ND'].events.map(id=>[id,events.find(e=>e.id===id)]));
   for(const record of nd.events){

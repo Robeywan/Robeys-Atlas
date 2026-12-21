@@ -37,6 +37,13 @@ const minnesotaMapReading='<h3>Minnesota maps and their sources</h3>'+
   '<li>'+link('https://www.1854treatyauthority.org/images/1854trifold.2022.pdf#page=1','1854 Treaty Authority’s ceded-area map (PDF)')+'</li>'+
   '<li>'+link('https://dcyf.mn.gov/directory-minnesota-counties-and-tribal-nations','Minnesota’s links to the eleven tribal governments')+'</li></ul>';
 
+const alaskaMapReading='<h3>Alaska maps and their sources</h3>'+
+  '<p>The Annette Island Reserve map uses the U.S. Census Bureau’s 2024 outline. Compare it with the dates in the public Acts and the Metlakatla Indian Community’s history.</p>'+
+  '<ul class="tl-list"><li>'+link('/timeline/geo/reservations-US-AK.geojson','Annette Island Reserve outline (GeoJSON)')+'</li>'+
+  '<li>'+link('/timeline/places/ak-annette-islands-context/','Annette Islands chronology, including the 1891 act and 1916 proclamation')+'</li>'+
+  '<li>'+link('https://www.metlakatla.com/','Metlakatla Indian Community history and government')+'</li>'+
+  '<li>'+link('/historical-maps/#historical-knik-anchorage-b8-1965','Historical map of Knik and Upper Cook Inlet')+'</li></ul>';
+
 export function regionPages(add,files,db,paged){
   const refs=areas.map(f=>({id:f.id,name:f.properties.name}));
   const index=regionIndex(db,reservations,refs);
@@ -47,7 +54,7 @@ export function regionPages(add,files,db,paged){
   files.set('timeline/geo/lakes.geojson',JSON.stringify({...lakes,source:info.sourceUrl,sha256:info.sourceSha256,attribution:'Made with Natural Earth.',reuse:'Public domain.',accuracy:'Generalized modern lake outlines for regional orientation.'}));
   const byEvent=new Map(db.events.map(e=>[e.id,e]));
   const byCode=new Map(reservations.map(f=>[f.id,f]));
-  const mapReading=id=>id==='US-OK'?oklahomaMapReading:id==='US-TX'?texasMapReading:id==='US-MN'?minnesotaMapReading:'';
+  const mapReading=id=>id==='US-OK'?oklahomaMapReading:id==='US-TX'?texasMapReading:id==='US-MN'?minnesotaMapReading:id==='US-AK'?alaskaMapReading:'';
   const outlineSet=JSON.parse(readFileSync(new URL('geo/reservations.geojson',import.meta.url)));
   // Use the same verified vertices at every scale. A phone need only load
   // the geometry for the selected state or the single selected reservation.

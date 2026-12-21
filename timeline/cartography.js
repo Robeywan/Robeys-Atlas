@@ -539,8 +539,8 @@ function makeFrame(container, options, state) {
       if (points.some(p=>p.active)) entry('selected','Selected place');
     }
     if (reserve && show('reservation')) {
-      entry('reserve','2024 reservation');
-      node(legend,'small','','Census · Generalized');
+      entry('reserve','Reservation outline');
+      node(legend,'small','','2024 Census');
     }
     if(!frame && show('modern')) entry('modern',drawnRoutes.length?'Today’s borders':'Present-day borders');
     legend.hidden=!legend.childNodes.length;

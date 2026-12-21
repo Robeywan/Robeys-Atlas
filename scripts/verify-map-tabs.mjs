@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK TX MN'.split(' ').map(state=>'US-'+state);
+const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK TX MN AK'.split(' ').map(state=>'US-'+state);
 const categories = new Set(['Tribes','Famous People','Treaties','Maps','Historic Sites','Guides','Museums','Other Entries']);
 
 // Compare the shipped templates with the original published relationships.
@@ -57,5 +57,20 @@ export function verifyMapTabs(home, published) {
   for (const [id,template] of shipped) if (id !== 'US-MN') {
     assert(!template.includes('historical-maps/#historic-mn-royce-minnesota-'),id+' links to a Minnesota-only map sheet');
   }
+  const alaska=shipped.get('US-AK');
+  for (const [category,href] of [
+    ['Tribes','nations/knik-tribe/'],
+    ['Tribes','nations/metlakatla-indian-community-annette-island-reserve/'],
+    ['Famous People','famous-people/elizabeth-peratrovich/'],
+    ['Treaties','treaties/us-russia-treaty-of-cession-1867/'],
+    ['Treaties','treaties/ca-us-porcupine-caribou-agreement-1987/'],
+    ['Maps','historical-maps/#historical-knik-anchorage-b8-1965'],
+    ['Historic Sites','nations/sitka-national-historical-park/'],
+    ['Guides','studies/alaska-through-the-villages-of-kodiak/'],
+    ['Museums','nations/alaska-native-heritage-center/'],
+    ['Other Entries','nations/tanana-chiefs-conference/']
+  ]) assert(alaska.includes('data-map-collection="'+category+'"><a href="'+href+'"'),category+' '+href);
+  assert(!alaska.includes('famous-people/kenojuak-ashevak/'),'Nunavut residence alone does not associate a person with Alaska');
+  assert(!alaska.includes('treaties/nunavut-1993/'),'The Nunavut Agreement concerns Canada');
   return Object.fromEntries(counts);
 }

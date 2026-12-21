@@ -32,7 +32,8 @@ for (const [id, f] of catalog) {
 }
 const sample = ['2445R', '1955R', '3100R', '2175R', '2430R', '1590R', '1770R', '2980R', '3285R',
   '2550R', '2810R', '3565R', '4625R', '2595R', '0050R', '1775R', '4755R',
-  '0335R', '1125R', '1355R', '1940R', '2055R', '2270R', '2985R', '3680R', '4445R', '4595R']
+  '0335R', '1125R', '1355R', '1940R', '2055R', '2270R', '2985R', '3680R', '4445R', '4595R',
+  '0110R']
 const axe = readFileSync(process.env.ATLAS_AXE || '.wcag/node_modules/axe-core/axe.min.js')
 assert.equal(createHash('sha256').update(axe).digest('hex'),
   '29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c', 'Expected axe-core 4.14.1')
@@ -218,6 +219,9 @@ async function interactive(page, feature, detailed, mobile) {
   const layer = frames[feature.id]
   assert.deepEqual(dimensions, [layer.width, layer.height], 'Relief dimensions for ' + feature.id)
   const start = await frame(page, feature, true)
+  if (feature.id === '0110R') {
+    assert.match(await root.locator('.tc-legend').innerText(), /Reservation outline\s+2024 Census/)
+  }
   assert(await root.evaluate(el => Boolean(el.compareDocumentPosition(
     document.querySelector('.tl-outline')) & Node.DOCUMENT_POSITION_FOLLOWING)), 'Static map follows interactive map')
   await stage.focus()
@@ -376,7 +380,7 @@ async function journey(ids, width, javaScriptEnabled, full = false) {
 try {
   for (const width of [1280, 320]) {
     await journey(sample, width, true, true)
-    await journey(['2445R', '3100R', '1590R', '3285R'], width, false)
+    await journey(['2445R', '3100R', '1590R', '3285R', '0110R'], width, false)
   }
   if (all) {
     const more = [...catalog.keys()].filter(id => !sample.includes(id))
