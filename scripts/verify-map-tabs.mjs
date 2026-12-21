@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK TX'.split(' ').map(state=>'US-'+state);
+const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK TX MN'.split(' ').map(state=>'US-'+state);
 const categories = new Set(['Tribes','Famous People','Treaties','Maps','Historic Sites','Guides','Museums','Other Entries']);
 
 // Compare the shipped templates with the original published relationships.
@@ -43,5 +43,19 @@ export function verifyMapTabs(home, published) {
   assert.match(tx,/data-map-collection="Museums"><a href="nations\/museum-of-the-big-bend\/"/);
   assert.match(tx,/data-map-collection="Historic Sites"><a href="nations\/amistad-national-recreation-area\/"/);
   assert.match(tx,/data-map-collection="Tribes"><a href="nations\/hasinai\/"/);
+  const mn=shipped.get('US-MN');
+  for (const [category,href] of [
+    ['Tribes','nations/leech-lake-band-of-ojibwe/'],
+    ['Famous People','famous-people/heid-e-erdrich/'],
+    ['Treaties','treaties/1854-treaty-of-la-pointe/'],
+    ['Maps','historical-maps/#historic-mn-royce-minnesota-1-1899'],
+    ['Historic Sites','nations/jeffers-petroglyphs/'],
+    ['Guides','studies/seven-ojibwe-nations-in-minnesota/'],
+    ['Museums','nations/hocokata-ti/'],
+    ['Other Entries','treaties/records/1854-treaty-authority/']
+  ]) assert(mn.includes('data-map-collection="'+category+'"><a href="'+href+'"'),category+' '+href);
+  for (const [id,template] of shipped) if (id !== 'US-MN') {
+    assert(!template.includes('historical-maps/#historic-mn-royce-minnesota-'),id+' links to a Minnesota-only map sheet');
+  }
   return Object.fromEntries(counts);
 }

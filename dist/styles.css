@@ -248,6 +248,15 @@ main > .region-back { margin-inline:auto; width:min(calc(100% - 2rem), 72rem); }
 .region-back a { display:inline-flex; align-items:center; gap:.35rem; box-sizing:border-box; max-width:100%; min-height:2.75rem; padding:.45rem .7rem; border:1px solid #527160; border-radius:.35rem; background:#f4f0df; color:#183e33; font:inherit; font-weight:650; overflow-wrap:anywhere; text-decoration:underline; text-underline-offset:.18em; }
 .region-back a:hover { background:#e0eadc; color:#183e33; }
 .region-back a:focus-visible { outline:3px solid #174a36; outline-offset:3px; box-shadow:0 0 0 3px #fff; }
+.region-page .map-result-note {
+  background:#fff9ea;
+  color:#29443a;
+  border:1px solid #ad9779;
+  border-radius:.3rem;
+  font-size:.9rem;
+  line-height:1.55;
+  padding:.6rem .8rem;
+}
 .map-collection-tabs { display:flex; flex-wrap:wrap; gap:.45rem; margin:.75rem 0 0; padding:.35rem .3rem .6rem; border-bottom:1px solid #8a7860; }
 .map-collection-tabs button { padding:.5rem .65rem; min-height:2.75rem; max-width:100%; border:1px solid #527160; border-radius:.3rem; background:#f4f0df; color:#183e33; font:650 .9rem/1.3 system-ui,sans-serif; overflow-wrap:anywhere; text-align:left; cursor:pointer; }
 .map-collection-tabs button:hover { background:#e0eadc; }

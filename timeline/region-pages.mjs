@@ -29,6 +29,14 @@ const texasMapReading='<h3>Texas maps and their sources</h3>'+
   '<li>'+link('https://kickapootexas.org/','Kickapoo Traditional Tribe of Texas')+'</li>'+
   '<li>'+link('https://www.ysletadelsurpueblo.org/about-us','Ysleta del Sur Pueblo history')+'</li></ul>';
 
+const minnesotaMapReading='<h3>Minnesota maps and their sources</h3>'+
+  '<p>The eleven interactive maps use the Census Bureau’s 2024 reservation components. Follow each map to the connected tribal history and its source. Compare historical treaty accounts and maps separately for the period they describe.</p>'+
+  '<ul class="tl-list"><li>'+link('/timeline/geo/reservations-US-MN.geojson','Minnesota reservation outlines (GeoJSON)')+'</li>'+
+  '<li>'+link('/historical-maps/#historic-mn-royce-minnesota-1-1899','Royce’s Minnesota sheet 1 (1899)')+'</li>'+
+  '<li>'+link('/historical-maps/#historic-mn-royce-minnesota-2-1899','Royce’s Minnesota sheet 2 (1899)')+'</li>'+
+  '<li>'+link('https://www.1854treatyauthority.org/images/1854trifold.2022.pdf#page=1','1854 Treaty Authority’s ceded-area map (PDF)')+'</li>'+
+  '<li>'+link('https://dcyf.mn.gov/directory-minnesota-counties-and-tribal-nations','Minnesota’s links to the eleven tribal governments')+'</li></ul>';
+
 export function regionPages(add,files,db,paged){
   const refs=areas.map(f=>({id:f.id,name:f.properties.name}));
   const index=regionIndex(db,reservations,refs);
@@ -39,7 +47,7 @@ export function regionPages(add,files,db,paged){
   files.set('timeline/geo/lakes.geojson',JSON.stringify({...lakes,source:info.sourceUrl,sha256:info.sourceSha256,attribution:'Made with Natural Earth.',reuse:'Public domain.',accuracy:'Generalized modern lake outlines for regional orientation.'}));
   const byEvent=new Map(db.events.map(e=>[e.id,e]));
   const byCode=new Map(reservations.map(f=>[f.id,f]));
-  const mapReading=id=>id==='US-OK'?oklahomaMapReading:id==='US-TX'?texasMapReading:'';
+  const mapReading=id=>id==='US-OK'?oklahomaMapReading:id==='US-TX'?texasMapReading:id==='US-MN'?minnesotaMapReading:'';
   const outlineSet=JSON.parse(readFileSync(new URL('geo/reservations.geojson',import.meta.url)));
   // Use the same verified vertices at every scale. A phone need only load
   // the geometry for the selected state or the single selected reservation.

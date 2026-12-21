@@ -36,6 +36,9 @@ export function regionalCollection({region, cwd, famousPeople, treatyCollection,
   const originalIds = new Map(region.items.filter(a=>a.profile.originalId).map(a=>[a.profile.originalId,a.profile.slug]));
   const readings = new Map(mapReadings);
   for (const m of catalogue) {
+    // A nation can have connections in many regions. A locally scoped sheet
+    // belongs to the region it depicts even if its companion profiles travel.
+    if (m.regionalDirectoryIds && !m.regionalDirectoryIds.includes(regionId)) continue;
     const related = via(m.profileLinks.map(l => l.profileSlug || originalIds.get(l.originalId)));
     if (related.length && !readings.has(m.id)) readings.set(m.id,connection(related));
   }

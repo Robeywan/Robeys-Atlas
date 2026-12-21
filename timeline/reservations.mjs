@@ -13,8 +13,9 @@ const western=JSON.parse(readFileSync(new URL('western-reservation-links.json',i
 const kansas=JSON.parse(readFileSync(new URL('kansas-reservation-links.json',import.meta.url)));
 const southDakota=JSON.parse(readFileSync(new URL('south-dakota-reservation-links.json',import.meta.url)));
 const northDakota=JSON.parse(readFileSync(new URL('north-dakota-reservation-links.json',import.meta.url)));
+const minnesota=JSON.parse(readFileSync(new URL('minnesota-reservation-links.json',import.meta.url)));
 const reviewedRelations={...western};
-for(const [id,relation] of [...Object.entries(kansas),...Object.entries(southDakota),...Object.entries(northDakota)]){
+for(const [id,relation] of [...Object.entries(kansas),...Object.entries(southDakota),...Object.entries(northDakota),...Object.entries(minnesota)]){
  const prior=reviewedRelations[id];
  reviewedRelations[id]={
   profiles:[...new Set([...(prior?.profiles||[]),...relation.profiles])],

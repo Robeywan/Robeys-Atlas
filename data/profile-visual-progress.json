@@ -527,7 +527,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -538,7 +538,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "a-shiwi-a-wan-museum-and-heritage-center",
@@ -14373,7 +14373,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 5
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "american-indian-council",
@@ -14574,7 +14574,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 7
+      "substantiveInspectedSources": 10
     },
     {
       "slug": "american-indian-education-program-chicago-public-schools",
@@ -18835,7 +18835,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 19
+      "substantiveInspectedSources": 22
     },
     {
       "slug": "anishinaabe-circle",
@@ -37500,7 +37500,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 10
+      "substantiveInspectedSources": 12
     },
     {
       "slug": "bear-butte",
@@ -45900,7 +45900,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 6
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "black-duck-brook",
@@ -48296,6 +48296,58 @@
       "composition": "orbit",
       "images": [
         {
+          "id": "mnx-nett-lake-and-bois-forte-manoomin-a15-undated",
+          "title": "Nett Lake country",
+          "alt": "Aerial photograph of Nett Lake and surrounding forests and wetlands",
+          "creator": "U.S. Geological Survey, The National Map",
+          "date": "Undated",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+          "contextSources": [
+            {
+              "url": "https://boisforte.com/product/nett-lake-wild-rice/",
+              "title": "Nett Lake Wild Rice"
+            },
+            {
+              "url": "https://boisforte.com/about/history/",
+              "title": "History"
+            },
+            {
+              "url": "https://www.1854treatyauthority.org/about/who-we-are",
+              "title": "Who We Are"
+            }
+          ],
+          "credit": "U.S. Geological Survey, The National Map · Public domain",
+          "cardCredit": "U.S. Geological Survey, The National Map · Public domain",
+          "mediaType": "aerial photograph",
+          "scope": "Nett Lake is an important landscape in the Bois Forte Band’s own account of its history and manoomin. Public-domain imagery exported at web resolution.",
+          "reproduction": "Public-domain imagery exported at web resolution.",
+          "profileSlugs": [
+            "nett-lake-and-bois-forte-manoomin",
+            "bois-forte-band-of-chippewa"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+          "asset": "assets/profile-visuals/mnx-nett-lake-and-bois-forte-manoomin-a15-undated.jpg",
+          "cardAsset": "assets/profile-visuals/mnx-nett-lake-and-bois-forte-manoomin-a15-undated-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 660,
+              "bytes": 197631,
+              "sha256": "589b17f24f056dda784915bd3bafe201591a7f3104b40ffd7eb31d75a66dbe84",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-93.347%2C47.955%2C-92.917%2C48.235&bboxSR=4326&imageSR=3857&size=960%2C660&format=jpg&f=image"
+            },
+            "cardAsset": {
+              "width": 480,
+              "height": 330,
+              "bytes": 50450,
+              "sha256": "ebdbd641b576a6d9c504c1cb384973fdb0aa0bb1072da994fc3097667efdb2a9",
+              "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-93.347%2C47.955%2C-92.917%2C48.235&bboxSR=4326&imageSR=3857&size=480%2C330&format=jpg&f=image"
+            }
+          }
+        },
+        {
           "title": "Bois Forte Heritage Center and Cultural Museum (Legend House), 2017",
           "creator": "McGhiever",
           "date": "2017-07-27",
@@ -48351,16 +48403,16 @@
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:73;--profile-angle:54deg;--profile-photo:url(\"../../assets/profile-visuals/bois-forte-heritage-museum.jpg\")",
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:73;--profile-angle:54deg;--profile-photo:url(\"../../assets/profile-visuals/mnx-nett-lake-and-bois-forte-manoomin-a15-undated.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 12
+      "substantiveInspectedSources": 15
     },
     {
       "slug": "bois-forte-heritage-center-and-cultural-museum",
@@ -83888,7 +83940,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 6
+      "substantiveInspectedSources": 10
     },
     {
       "slug": "chippewa-cree-indians-of-the-rocky-boys-reservation-montana",
@@ -109871,7 +109923,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 19
+      "substantiveInspectedSources": 23
     },
     {
       "slug": "dakota-and-the-iowa-great-lakes",
@@ -110077,7 +110129,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 1
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "dakota-ojibway-tribal-council",
@@ -110406,7 +110458,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 2
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "dakota-wicohan",
@@ -110460,7 +110512,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -110471,7 +110523,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "dallas-indian-united-methodist-church",
@@ -133477,7 +133529,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -133488,7 +133540,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "fond-du-lac-band-of-lake-superior-chippewa",
@@ -133565,7 +133617,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 2
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "fond-du-lac-denesuline-nation",
@@ -133700,7 +133752,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -133711,7 +133763,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "fones-cliffs-and-the-rappahannock-return",
@@ -153485,7 +153537,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 2
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "grand-portage-national-monument-and-ojibwe-stewardship",
@@ -153549,7 +153601,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -153560,7 +153612,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "grand-river-bands-of-ottawa-indians",
@@ -155612,7 +155664,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -155623,7 +155675,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "great-lakes-intertribal-council",
@@ -167441,7 +167493,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "hochunk-at-long-prairie-and-blue-earth",
@@ -167505,7 +167557,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -167516,7 +167568,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "hochunk-homelands-and-wisconsin-rivers",
@@ -167641,7 +167693,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 2
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "hochunk-removal-and-the-neutral-ground",
@@ -167755,7 +167807,8 @@
           "scope": "A photograph in the public exhibition at the Community’s Hoċokata Ṫi cultural center. Resized for the web.",
           "reproduction": "Resized for the web.",
           "profileSlugs": [
-            "hocokata-ti"
+            "hocokata-ti",
+            "shakopee-mdewakanton-sioux-community"
           ],
           "reviewedAt": "2026-12-14",
           "rightsLabel": "CC0",
@@ -167780,7 +167833,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -167791,7 +167844,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "hog-creek-and-shawnee-removal",
@@ -180767,7 +180820,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -180778,7 +180831,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "indigenous-graduate-student-collective-northwestern-university",
@@ -185748,7 +185801,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 8
+      "substantiveInspectedSources": 9
     },
     {
       "slug": "iowa-state-university-american-indian-studies-program",
@@ -190101,7 +190154,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -190112,7 +190165,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "jefferson-patterson-park-and-the-patuxent",
@@ -197857,7 +197910,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -197868,7 +197921,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "kappa-historical-quapaw-village",
@@ -222971,7 +223024,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 1
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "leech-lake-land-return-and-stewardship",
@@ -223036,7 +223089,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -223047,7 +223100,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "leech-lake-tribal-college",
@@ -223101,7 +223154,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -223112,7 +223165,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "lemhi-river-and-agaidika-homeland",
@@ -227127,7 +227180,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -227138,7 +227191,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "little-grand-rapids-first-nation",
@@ -231921,7 +231974,7 @@
           "reproductionNote": "Unchanged complete browser preview; CSS cropping/overlays only, with disclosure. CC BY-SA3.0 applies to photograph and derivatives; no endorsement asserted."
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -231932,7 +231985,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "lower-sioux-indian-community",
@@ -232055,7 +232108,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 5
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "lower-tanana",
@@ -239649,7 +239702,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -239660,7 +239713,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "manso",
@@ -247226,7 +247279,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -247237,7 +247290,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "menoken-indian-village",
@@ -256443,7 +256496,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 9
     },
     {
       "slug": "mille-lacs-indian-museum-and-trading-post",
@@ -256507,7 +256560,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -256518,7 +256571,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "millertown",
@@ -257367,7 +257420,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -257378,7 +257431,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "minnesota-chippewa-tribe",
@@ -257443,7 +257496,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -257454,7 +257507,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "minnesota-indian-womens-resource-center",
@@ -296225,7 +296278,8 @@
           "scope": "Nett Lake is an important landscape in the Bois Forte Band’s own account of its history and manoomin. Public-domain imagery exported at web resolution.",
           "reproduction": "Public-domain imagery exported at web resolution.",
           "profileSlugs": [
-            "nett-lake-and-bois-forte-manoomin"
+            "nett-lake-and-bois-forte-manoomin",
+            "bois-forte-band-of-chippewa"
           ],
           "reviewedAt": "2026-12-14",
           "rightsLabel": "Public domain",
@@ -296250,7 +296304,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -296261,7 +296315,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "nettukkusqk-singers",
@@ -316684,7 +316738,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 29
+      "substantiveInspectedSources": 33
     },
     {
       "slug": "ojibwe-peoples-dictionary",
@@ -316748,7 +316802,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -316759,7 +316813,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "ojibwe-treaties-at-la-pointe",
@@ -316898,7 +316952,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -316909,7 +316963,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "ojibwe-treaty-rights-in-wisconsin",
@@ -325534,7 +325588,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -325545,7 +325599,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "owia-saint-vincent",
@@ -339456,7 +339510,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -339467,7 +339521,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 2
     },
     {
       "slug": "pharr-mounds",
@@ -342608,7 +342662,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -342619,7 +342673,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "piqqusilirivvik-inuit-cultural-learning-facility",
@@ -351711,7 +351765,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "prehistoric-museum-at-usu-eastern",
@@ -364371,7 +364425,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 6
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "red-lake-nation-college",
@@ -364435,7 +364489,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -364446,7 +364500,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "red-mesa-chapter",
@@ -379844,7 +379898,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -379855,7 +379909,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "sanford-museum-and-planetarium",
@@ -381949,7 +382003,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 6
+      "substantiveInspectedSources": 9
     },
     {
       "slug": "santee-river-and-the-coastal-plain",
@@ -389986,6 +390040,58 @@
       "composition": "wash",
       "images": [
         {
+          "id": "mnx-hocokata-ti-f16-2024",
+          "title": "Public exhibit at Hoċokata Ṫi",
+          "alt": "A public exhibit at the Shakopee Mdewakanton Sioux Community’s cultural center",
+          "creator": "Myotus",
+          "date": "2024",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho%C4%8Bokata_Ti_exhibit.jpg",
+          "contextSources": [
+            {
+              "url": "https://hocokatati.org/exhibits-collections/mdewakanton-dwellers-of-the-spirit-lake/",
+              "title": "Mdewakanton: Dwellers of the Spirit Lake"
+            },
+            {
+              "url": "https://hocokatati.org/faqs/",
+              "title": "Frequently Asked Questions"
+            },
+            {
+              "url": "https://shakopeedakota.org/culture-history/",
+              "title": "Culture and History"
+            }
+          ],
+          "credit": "Myotus · CC0",
+          "cardCredit": "Myotus · CC0",
+          "mediaType": "photograph",
+          "scope": "A photograph in the public exhibition at the Community’s Hoċokata Ṫi cultural center. Resized for the web.",
+          "reproduction": "Resized for the web.",
+          "profileSlugs": [
+            "hocokata-ti",
+            "shakopee-mdewakanton-sioux-community"
+          ],
+          "reviewedAt": "2026-12-14",
+          "rightsLabel": "CC0",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "asset": "assets/profile-visuals/mnx-hocokata-ti-f16-2024.jpg",
+          "cardAsset": "assets/profile-visuals/mnx-hocokata-ti-f16-2024-card.jpg",
+          "derivatives": {
+            "asset": {
+              "width": 960,
+              "height": 951,
+              "bytes": 181710,
+              "sha256": "429854eef29be2ac59331cfbaab77432c5c3aedd610299a4cf7144c4864399d7",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ho%C4%8Bokata_Ti_exhibit.jpg/960px-Ho%C4%8Bokata_Ti_exhibit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "cardAsset": {
+              "width": 500,
+              "height": 495,
+              "bytes": 59886,
+              "sha256": "fd1dcd5433aa3f4458833b8101e6a428bd39738e2b95e99a2c85c7b066dace39",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ho%C4%8Bokata_Ti_exhibit.jpg/500px-Ho%C4%8Bokata_Ti_exhibit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            }
+          }
+        },
+        {
           "id": "shakopee-mystic-lake-naithani-2010",
           "profileSlugs": [
             "shakopee-mdewakanton-sioux-community"
@@ -390033,15 +390139,15 @@
       "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
-      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:28;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/shakopee-mystic-lake-naithani-2010.jpg\")",
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:28;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/mnx-hocokata-ti-f16-2024.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 2
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "shakori",
@@ -406159,7 +406265,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 6
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "spiro-mounds-archaeological-center",
@@ -438050,7 +438156,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -438061,7 +438167,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "treaty-4-gathering",
@@ -453216,7 +453322,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 2
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "upper-skagit-indian-tribe",
@@ -463186,7 +463292,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "wahpeton-dakota-nation",
@@ -463950,7 +464056,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -463961,7 +464067,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "wakatomika",
@@ -473087,7 +473193,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 4
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "white-earth-tribal-and-community-college",
@@ -473151,7 +473257,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 1,
@@ -473162,7 +473268,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "white-marl-taino-midden-and-museum",
@@ -477190,7 +477296,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 0
+      "substantiveInspectedSources": 1
     },
     {
       "slug": "winnemucca-indian-colony",

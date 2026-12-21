@@ -402,6 +402,21 @@ async function journey(width, javaScriptEnabled) {
       await returnToMap(page, texas, mobile)
       await regional(page, texas, txInitial)
     }
+    await clear.press('Enter')
+    await unselected()
+    const minnesota = 'US-MN'
+    const mnInitial = await box(minnesota)
+    await select.selectOption(minnesota)
+    await open.press('Enter')
+    await regional(page, minnesota, mnInitial)
+    await results(page, minnesota)
+    await scan(page)
+    for (const id of ['1940R', '3100R', '3680R']) {
+      await page.locator('#tl-reader a[href="/timeline/reservations/' + id.toLowerCase() + '/"]').press('Enter')
+      await page.locator('.tc-reserve-boundary[data-geoid="' + id + '"]').waitFor()
+      await returnToMap(page, minnesota, mobile)
+      await regional(page, minnesota, mnInitial)
+    }
     await page.goto(url('reservations/2445r/'))
     await page.locator('.tc-reserve-boundary[data-geoid="2445R"]').waitFor()
     await returnToMap(page, idaho)

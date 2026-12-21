@@ -123,6 +123,11 @@ export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
   assert.deepEqual(Object.keys(sdMaps).sort(),[...regions['US-SD'].reservations].sort());
   const ndMaps=JSON.parse(readFileSync(new URL('north-dakota-reservation-links.json',import.meta.url)));
   assert.deepEqual(Object.keys(ndMaps).sort(),[...regions['US-ND'].reservations].sort());
+  const mnMaps=JSON.parse(readFileSync(new URL('minnesota-reservation-links.json',import.meta.url)));
+  const mnRegion=regions['US-MN'];
+  assert.equal(mnRegion.reservations.length,11);
+  assert.deepEqual(Object.keys(mnMaps).sort(),[...mnRegion.reservations].sort());
+  assert.deepEqual(JSON.parse(files.get('timeline/geo/reservations-US-MN.geojson')).features.map(f=>f.id),mnRegion.reservations);
   const reviewed=new Set(western.events.map(e=>e.id));
   assert.equal(reviewed.size,western.events.length);
   assert(reviewed.size>=130);
@@ -133,7 +138,7 @@ export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
     assert(state.events.some(id=>reviewed.has(id)),code);
     for(const key of state.reservations)assert(related[key],key);
   }
-  for(const [key,{profiles,sources:refs}] of [...Object.entries(related),...Object.entries(kansasRelations),...Object.entries(sdMaps),...Object.entries(ndMaps)]){
+  for(const [key,{profiles,sources:refs}] of [...Object.entries(related),...Object.entries(kansasRelations),...Object.entries(sdMaps),...Object.entries(ndMaps),...Object.entries(mnMaps)]){
     const url='/timeline/reservations/'+key.toLowerCase()+'/';
     const doc=files.get(url.slice(1)+'index.html');
     assert(doc&&profiles.length&&refs.length,key);
@@ -259,11 +264,13 @@ export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
     if(record.contextPlaces.length&&id.startsWith('us-treaty-with-the-'))assert.deepEqual(event.places,['washington-dc'],id);
   }
   const sd=JSON.parse(readFileSync(new URL('south-dakota-histories.json',import.meta.url)));
+  const mn=JSON.parse(readFileSync(new URL('minnesota-histories.json',import.meta.url)));
   for(const record of sd.events){
     const event=events.find(e=>e.id===record.id);
     assert(event&&regions['US-SD'].events.includes(event.id),record.id);
     assert.equal(event.date,record.date,event.id);
-    assert.deepEqual(locations(event),locations(record),event.id);
+    const linkedPlaces=[...new Set([...locations(record),...(mn.context[record.id]?.contextPlaces||[])])];
+    assert.deepEqual(locations(event),linkedPlaces,event.id);
     const html=files.get(event.url.slice(1)+'index.html');
     for(const id of record.sources)assert(html.includes(esc(sources[id].url)),event.id);
     for(const [key,route,names] of [['people','famous-people',db.relatedPeople], ['studies','studies',db.relatedStudies]]){
@@ -274,6 +281,30 @@ export function verifyTimeline({files,db,guideLinks},pages,mediaByPreview){
     }
   }
   const tx=JSON.parse(readFileSync(new URL('texas-histories.json',import.meta.url)));
+  for(const record of mn.events){
+    const event=events.find(e=>e.id===record.id);
+    assert(event&&mnRegion.events.includes(event.id),record.id);
+    assert.equal(event.date,record.date,record.id);
+    assert.deepEqual(locations(event),locations(record),record.id);
+    const html=files.get(event.url.slice(1)+'index.html');
+    for(const id of record.sources)assert(html.includes(esc(sources[id].url)),record.id);
+    if(record.image)assert(event.visual&&db.illustrations[event.visual.image]?.alt,record.id);
+    for(const [key,route,names] of [['people','famous-people',db.relatedPeople],['studies','studies',db.relatedStudies]]){
+      for(const slug of event[key]||[]){
+        assert(names[slug]&&html.includes('href="/'+route+'/'+slug+'/"'),slug);
+        if(pages)assert(readFileSync(join(pages,route,slug,'index.html'),'utf8').includes('href="'+event.url+'"'),event.id);
+      }
+    }
+  }
+  for(const [id,correction] of Object.entries(mn.context)){
+    const event=events.find(e=>e.id===id);
+    assert(mnRegion.events.includes(id),id);
+    for(const place of correction.contextPlaces)assert(event.contextPlaces.includes(place),id+' '+place);
+  }
+  const laPointe=events.find(e=>e.id==='1854-treaty-of-la-pointe');
+  assert.deepEqual(laPointe.places,['mn-la-pointe-signing-wisconsin']);
+  assert(regions['US-WI'].events.includes(laPointe.id));
+  assert.deepEqual(events.find(e=>e.id==='us-treaty-with-the-chippewa-1855-0685').places,['washington-dc']);
   assert.deepEqual(regions['US-TX'].reservations,['0050R','1775R','4755R']);
   for(const record of tx.events){
     const event=events.find(e=>e.id===record.id);

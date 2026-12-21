@@ -115,7 +115,11 @@ try {
     for (const [collection, region, name, keyPrefix] of [
       ['Treaties','US-ID','Idaho','treaties-'], ['Guides','US-ID','Idaho','studies-'],
       ['Historic Sites','US-ND','North Dakota','nations-'], ['Museums','US-ND','North Dakota','nations-'],
-      ['Other Entries','US-ND','North Dakota','nations-']
+      ['Other Entries','US-ND','North Dakota','nations-'],
+      ['Tribes','US-MN','Minnesota','nations-'], ['Famous People','US-MN','Minnesota','famous-people-'],
+      ['Treaties','US-MN','Minnesota','treaties-'], ['Maps','US-MN','Minnesota','historical-maps-at-'],
+      ['Historic Sites','US-MN','Minnesota','nations-'], ['Guides','US-MN','Minnesota','studies-'],
+      ['Museums','US-MN','Minnesota','nations-'], ['Other Entries','US-MN','Minnesota','treaties-records-']
     ]) {
       await open(page,'/?place='+region+'#map');
       await press(page,tab(collection));
