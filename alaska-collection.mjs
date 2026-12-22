@@ -8,7 +8,11 @@ const agreements=new Map([
   ['gwichin-1992','Comparative Gwich’in history. The land claim and its Yukon appendix govern named Canadian areas.'],
   ['numbered-treaty-11','Comparative Gwich’in history. The 1921 councils were in what is now the Northwest Territories.'],
   ['ca-haida-rising-tide-2024','Comparative Haida history. The agreement concerns Haida Gwaii in British Columbia.'],
-  ['ca-haida-big-tide-2024','Comparative Haida history. The agreement concerns Haida Gwaii in British Columbia.']
+  ['ca-haida-big-tide-2024','Comparative Haida history. The agreement concerns Haida Gwaii in British Columbia.'],
+  ["inuvialuit-inupiat-polar-bear-agreement-1988","Indigenous-led agreement on shared polar bear conservation and customary use in the Southern Beaufort Sea."],
+  ["ca-us-migratory-birds-protocol-1995","The 1995 protocol and later Alaska Native participation in migratory bird co-management."],
+  ["ca-us-yukon-river-salmon-agreement-2002","Cross-border salmon conservation, harvest sharing and technical work along the Yukon River."],
+  ["ak-gravel-to-gravel-memorandum-2024","October 2024 Alaska Native and federal partnership for salmon restoration and community stewardship."]
 ]);
 
 const people=new Map([
@@ -45,7 +49,17 @@ const people=new Map([
   ['susan-jones','Cup’ig family ties to Nunivak Island and study of community beadwork'],
   ['susie-silook','Siberian Yupik carver who grew up in Gambell'],
   ['teri-rofkar','Tlingit weaver and National Heritage Fellow in Sitka'],
-  ['willie-hensley','Iñupiaq land-claims advocate from northwestern Alaska']
+  ['willie-hensley','Iñupiaq land-claims advocate from northwestern Alaska'],
+  ["kangrilnguq-paul-john","Traditional chief and Yup’ik educator from Toksook Bay."],
+  ["arevgaq-theresa-john","Yup’ik scholar and educator raised in Toksook Bay."],
+  ["arnaqulluk-jolene-john","Nunakauyarmiut citizen and public official from Toksook Bay."],
+  ["tillie-paul-tamaree","Tlingit educator and voting-rights advocate associated with Wrangell and Sitka."],
+  ["william-lewis-paul-sr","Tlingit attorney, territorial legislator and land-claims advocate."],
+  ["charlie-jones-chief-shakes","Tlingit leader and voting-rights figure from Wrangell."],
+  ["walter-soboleff","Tlingit teacher, broadcaster and minister in Juneau."],
+  ["simon-paneak","Nunamiut teacher, hunter and craftsman remembered at Anaktuvuk Pass."],
+  ["donald-honea-sr","Founding chief of the Ruby Native Council and former First Traditional Chief of Tanana Chiefs Conference."],
+  ["upayaq-gary-beaver","Yup’ik dance leader and teacher raised in Kasigluk."]
 ]);
 const studies=new Map([
   ['alaska-through-the-villages-of-kodiak','A study guide to Kodiak villages, local history and sources.'],
@@ -62,6 +76,10 @@ export function alaskaCollection(input) {
     otherPeople:people,
     otherReadings:studies,
     mapReadings:[],
-    profileMaps:[]
+    profileMaps:[
+  ["point-hope-tikigaq","ak-point-hope-locator","Modern locator map · Point Hope","The present community of Point Hope is near the western end of the Tigara Peninsula. The Chukchi Sea lies to the north and south, and Marryat Inlet lies east of the town."],
+  ["wainwright-ulguniq","ak-wainwright-locator","Modern locator map · Wainwright","Wainwright stands on the coastal side of the peninsula. Wainwright Inlet extends inland toward the southeast."],
+  ["naknek","ak-lower-naknek-locator","Modern locator map · The Lower Naknek River","Naknek stands on the northern side of the lower river and South Naknek lies across it. The Naknek River flows west into Kvichak Bay, the northeastern arm of Bristol Bay."]
+    ]
   });
 }

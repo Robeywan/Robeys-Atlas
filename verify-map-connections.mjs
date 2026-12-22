@@ -107,13 +107,16 @@ if (process.argv.includes('--fixtures-only')) {
       const cards=read('dist/data/directory-card-designs.json').designs;
       for (const profile of rows) {
         const card=cards.find(c=>c.slug===profile.slug);
-        assert(profile.sources.length && card?.image && card.credit && card.source && card.rightsUrl,'Sources and credited card for '+profile.slug);
+        assert(profile.sources.length && card,'Sourced Directory card for '+profile.slug);
+        if(card.image)assert(card.credit&&card.source&&card.rightsUrl,'Directory image credit for '+profile.slug);
         for (const [html,base] of [[template,''],[page,'../../']]) {
           const route=['US-ID','US-WY','US-KS','US-NE','US-SD','US-ND','US-OK','US-TX','US-MN','US-AK'].includes(region.id) && records.has(profile.slug)?'treaties/records/':'nations/';
           const link='<a href="'+base+route+profile.slug+'/" class="map-card-link">';
           const start=html.indexOf(link);
           const item=html.slice(start,html.indexOf('</li>',start));
-          assert(start>=0 && item.includes('src="'+base+encode(card.image)+'"'),'Matching map image for '+profile.slug);
+          assert(start>=0,'Map card for '+profile.slug);
+          if(card.image)assert(item.includes('src="'+base+encode(card.image)+'"'),'Matching map image for '+profile.slug);
+          else assert(!item.includes('<img'),'Text card without an associated image for '+profile.slug);
           assert(item.includes('<small>'+profile.sources.length+' source') && item.includes('class="map-evidence"'),'Map source count and evidence for '+profile.slug);
         }
       }

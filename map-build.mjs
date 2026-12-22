@@ -37,7 +37,7 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     }
   }
   const {associations,gapBySlug}=resolveMapConnections({profiles,regions,index,gaps});
-  // Only opt in regions with a complete set of sourced, illustrated cards.
+  // Curated regions show source counts and credit each available picture.
   const directoryNames = (index.directoryRegionIds || []).map(id => {
     const region = byId.get(id);
     if (!region) throw Error("Unknown directory region " + id);
@@ -94,11 +94,14 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     if (!region.showCards) return `<a href="${href}"><span>${name}</span>${arrow}</a>`;
     const card = directoryDesigns.bySlug.get(profile.slug);
     const count = profile.sources.length;
-    if (!count || !card?.image || !card.credit || !card.source || !card.rightsUrl) {
-      throw Error('Missing directory photo, credit or sources for ' + profile.name);
+    if (!count) throw Error('Missing sources for ' + profile.name);
+    if (card?.image && (!card.credit || !card.source || !card.rightsUrl)) {
+      throw Error('Missing directory image credit for ' + profile.name);
     }
-    const caption = count + (count === 1 ? ' source' : ' sources') + ' · Photo credits in profile';
-    return `<a href="${href}" class="map-card-link"><img loading="lazy" decoding="async" width="64" height="54" src="${base}${e(card.image)}" alt=""><span>${name}<small>${caption}</small></span>${arrow}</a>`;
+    const sourceCount = count + (count === 1 ? ' source' : ' sources');
+    const caption = sourceCount + (card?.image ? ' · Image credits in profile' : '');
+    const image = card?.image ? `<img loading="lazy" decoding="async" width="64" height="54" src="${base}${e(card.image)}" alt="">` : '';
+    return `<a href="${href}" class="map-card-link">${image}<span>${name}<small>${caption}</small></span>${arrow}</a>`;
   }
   function directoryLink(region,base) {
     return `<a class="map-directory-link" href="${base}index.html?region=${encodeURIComponent(region.name)}#directory">View ${e(region.name)} directory cards →</a>`;

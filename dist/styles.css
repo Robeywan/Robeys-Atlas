@@ -190,6 +190,7 @@ p:has(> a[download][href$="data/owner-map-links.json"]) { display:none !importan
 /* Sourced regional listings use the same images as their directory cards. */
 .region-chronology{margin-top:.65rem}.region-chronology .map-directory-link{font-size:1rem;min-height:2rem;padding:.35rem .15rem}.region-chronology .map-directory-link,.map-result-heading .map-directory-link{display:inline-block;margin:.35rem 0 .65rem;font-weight:700}
 .map-nations>li>a.map-card-link{display:grid;grid-template-columns:clamp(46px,12vw,64px) minmax(0,1fr) auto;gap:10px;align-items:start;overflow-wrap:anywhere}
+.map-nations>li>a.map-card-link:has(>span:first-child){grid-template-columns:minmax(0,1fr) auto}
 .map-card-link img{width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;border-radius:4px;border:1px solid #a3af94}
 .map-card-link small{display:block;margin-top:.3rem;font:500 .8rem/1.35 system-ui,sans-serif;color:#465c50}
 @media(max-width:420px){.atlas-home-page .map-nations>li>a.map-card-link,.region-page .map-nations>li>a.map-card-link{font-size:1.18rem;gap:8px}}
