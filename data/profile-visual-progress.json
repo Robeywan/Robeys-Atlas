@@ -3,12 +3,27 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 5137,
+    "selectedProfiles": 5151,
     "existingApache": 1,
-    "newProfileTreatments": 5136,
-    "newTreatmentsWithPhotographs": 5131,
-    "decorativeTreatmentsAwaitingPhotographs": 5,
-    "autoEnrolledThisBuild": []
+    "newProfileTreatments": 5150,
+    "newTreatmentsWithPhotographs": 5139,
+    "decorativeTreatmentsAwaitingPhotographs": 11,
+    "autoEnrolledThisBuild": [
+      "ahtna-incorporated",
+      "bristol-bay-museum",
+      "diamond-nn-cannery",
+      "holy-cross-mission-boarding-school",
+      "kbeq-cultural-heritage-interpretive-site",
+      "kodiak-history-museum",
+      "kuskokwim-river-intertribal-fish-commission",
+      "morris-thompson-cultural-and-visitors-center",
+      "russianamerican-company-magazin",
+      "samuel-k-fox-museum",
+      "sheldon-jackson-museum",
+      "totem-bight-state-historical-park",
+      "totem-heritage-center",
+      "walter-soboleff-building"
+    ]
   },
   "treatments": [
     {
@@ -6329,6 +6344,29 @@
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
       "substantiveInspectedSources": 28
+    },
+    {
+      "slug": "ahtna-incorporated",
+      "name": "Ahtna, Incorporated",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 130,
+      "angle": -59,
+      "composition": "ribbon",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:130;--profile-angle:-59deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "ahupuaa-and-hawaiian-land-divisions",
@@ -51324,6 +51362,68 @@
       "substantiveInspectedSources": 5
     },
     {
+      "slug": "bristol-bay-museum",
+      "name": "Bristol Bay Museum",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 216,
+      "angle": 72,
+      "composition": "arc",
+      "images": [
+        {
+          "id": "ak-naknek-fishery-1906",
+          "title": "Fishing boats on the Naknek River in 1906",
+          "alt": "Boats and a floating cabin cross the Naknek River, with open boats along the muddy shore in the foreground.",
+          "creator": "John N. Cobb",
+          "credit": "John N. Cobb · University of Washington Libraries Special Collections · COBB 153",
+          "date": "August 1906",
+          "scope": "Cobb recorded the return of scows and other fishing boats at the end of the canning season. The archive identifies the Naknek River fishery and the Alaska Packers Association. The Atlas resized the public source image for the web.",
+          "caption": "Cobb recorded the return of scows and other fishing boats at the end of the canning season. The archive identifies the Naknek River fishery and the Alaska Packers Association.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boats_at_the_Alaska_Packers_Association_cannery,_Naknek,_Alaska,_August_1906_(COBB_153).jpeg",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "naknek-native-village",
+            "naknek",
+            "bristol-bay-museum"
+          ],
+          "asset": "assets/profile-visuals/ak-naknek-fishery-1906.jpg",
+          "cardAsset": "assets/profile-visuals/ak-naknek-fishery-1906-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · John N. Cobb · University of Washington Libraries Special Collections · COBB 153",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 768,
+              "height": 606,
+              "bytes": 71559,
+              "sha256": "bd07f633b99583c25cb384099b132174cb70b6ca7f90bd48c79865793c1c8c2a"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 606,
+              "bytes": 61781,
+              "sha256": "f35c211caf55b19210289056b3100dc3eebac75308ebc5772a17f9845bbb38d9"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:216;--profile-angle:72deg;--profile-photo:url(\"../../assets/profile-visuals/ak-naknek-fishery-1906.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
+    },
+    {
       "slug": "bristol-bay-native-association",
       "name": "Bristol Bay Native Association",
       "originalId": null,
@@ -88980,20 +89080,93 @@
               "sha256": "beb3d9f0c29de65d2f69312eb52bbe5b893678a3d9c3641e96f0b97e515763c2"
             }
           }
+        },
+        {
+          "id": "ak-circle-d1-1955",
+          "title": "Circle D-1, Alaska (1955)",
+          "alt": "A historical USGS map shows the braided Yukon River along the east side of the Circle D-1 sheet, with lakes and wetlands farther west.",
+          "creator": "U.S. Geological Survey",
+          "credit": "U.S. Geological Survey · Public domain · reduced from the full sheet",
+          "date": "1955",
+          "scope": "The Circle D-1 quadrangle depicts the channels, wetlands and hills of this part of the Yukon Flats in the 1950s. It provides geographic context for the Circle community. Its contours and water labels describe the physical landscape. Full archived sheet reproduced as a compact JPEG. The publisher’s scan preserves the marginal information.",
+          "caption": "The Circle D-1 quadrangle depicts the channels, wetlands and hills of this part of the Yukon Flats in the 1950s. It provides geographic context for the Circle community. Its contours and water labels describe the physical landscape.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AK_Circle_D-1_355044_1955_63360_geo_%28PDF%29.pdf",
+          "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/AK_Circle_D-1_355044_1955_63360_geo_%28PDF%29.pdf",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+          "profileSlugs": [
+            "circle-native-community"
+          ],
+          "asset": "assets/profile-visuals/ak-circle-d1-1955.jpg",
+          "cardAsset": "assets/profile-visuals/ak-circle-d1-1955-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · U.S. Geological Survey · Public domain · reduced from the full sheet",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1250,
+              "height": 1443,
+              "bytes": 469354,
+              "sha256": "c7b6c7a47a81a4b86a7c46ae1ac83c69f1713ca81d43346b788718c8b4fb4352"
+            },
+            "cardAsset": {
+              "width": 719,
+              "height": 830,
+              "bytes": 128093,
+              "sha256": "b95629be0563af985813d2e5a0bd97841b2b2ed33c45ee272ff041038d73feed"
+            }
+          }
+        },
+        {
+          "id": "ak-circle-panorama-1899",
+          "title": "Main Street, Circle City",
+          "alt": "A wide photograph looks from the Yukon River toward log buildings lining the bank at Circle. A plank ramp leads down toward a boat on the right.",
+          "creator": "Pillsbury & Cleveland",
+          "credit": "Pillsbury & Cleveland · Library of Congress · PAN 6a00375",
+          "date": "September 22, 1899",
+          "scope": "The photograph shows Circle’s commercial waterfront in 1899, after the town grew as a supply point for Yukon River traffic. The archival label identifies Circle City and the U.S. Coast and Geodetic Survey’s photographic collection. The Atlas resized the public source image for the web.",
+          "caption": "The photograph shows Circle’s commercial waterfront in 1899, after the town grew as a supply point for Yukon River traffic. The archival label identifies Circle City and the U.S. Coast and Geodetic Survey’s photographic collection.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_Circle,_Alaska,_1899.jpg",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "circle-native-community"
+          ],
+          "asset": "assets/profile-visuals/ak-circle-panorama-1899.jpg",
+          "cardAsset": "assets/profile-visuals/ak-circle-panorama-1899-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Pillsbury & Cleveland · Library of Congress · PAN 6a00375",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 2200,
+              "height": 634,
+              "bytes": 239420,
+              "sha256": "97d380b223ca92401e2e533c13cfcb29bb2229d2080294eab83373324391a14a"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 239,
+              "bytes": 29404,
+              "sha256": "62204d749012ab224e3566c7d1223bc0879ac55b202e2f30118b92ef66b3d9c7"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:347;--profile-angle:13deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-circle-satellite-2026.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "citico",
@@ -89989,7 +90162,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -89999,8 +90172,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "clatskanie",
@@ -113555,7 +113728,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -113565,8 +113738,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "denduu-gwichin-tribal-council",
@@ -115457,6 +115630,29 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "diamond-nn-cannery",
+      "name": "Diamond NN Cannery",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 313,
+      "angle": -1,
+      "composition": "ribbon",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:313;--profile-angle:-1deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "dickson-mounds-and-repatriation",
@@ -122252,7 +122448,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -122262,8 +122458,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "egegik-village-council",
@@ -126867,7 +127063,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -126877,8 +127073,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "en-bas-saline",
@@ -130711,7 +130907,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -130721,8 +130917,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "fancy-saint-vincent",
@@ -168870,6 +169066,67 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "holy-cross-mission-boarding-school",
+      "name": "Holy Cross Mission Boarding School",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 227,
+      "angle": 8,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "ak-holy-cross-mission-school-1914",
+          "title": "Holy Cross Mission school and garden in 1914",
+          "alt": "Rows of leafy crops extend toward the two-story mission school, where several people stand by the entrance.",
+          "creator": "Asahel Curtis Photo Company",
+          "credit": "Asahel Curtis Photo Company · University of Washington Libraries Special Collections · CURTIS 855",
+          "date": "1914",
+          "scope": "The 1914 photograph records the school building and garden at the Holy Cross Mission. The community plan describes the boarding school’s closure in 1956. The Atlas resized the public source image for the web.",
+          "caption": "The 1914 photograph records the school building and garden at the Holy Cross Mission. The community plan describes the boarding school’s closure in 1956.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_school_building_and_garden_at_Holy_Cross,_Alaska_(CURTIS_855).jpeg",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "holy-cross-tribe",
+            "holy-cross-mission-boarding-school"
+          ],
+          "asset": "assets/profile-visuals/ak-holy-cross-mission-school-1914.jpg",
+          "cardAsset": "assets/profile-visuals/ak-holy-cross-mission-school-1914-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Asahel Curtis Photo Company · University of Washington Libraries Special Collections · CURTIS 855",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 768,
+              "height": 616,
+              "bytes": 125533,
+              "sha256": "1837640cbf4881afb3de287ad3e7576c491a48eb8732c2f2e994133eba65aa8d"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 616,
+              "bytes": 109088,
+              "sha256": "8b3896125892aff791346db297e429436e4b6800fb97e61598b86a0f198b99f3"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:227;--profile-angle:8deg;--profile-photo:url(\"../../assets/profile-visuals/ak-holy-cross-mission-school-1914.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
+    },
+    {
       "slug": "holy-cross-tribe",
       "name": "Holy Cross Tribe",
       "originalId": null,
@@ -168924,20 +169181,57 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/View_of_Holy_Cross%2C_ca_1912_%28THWAITES_325%29.jpeg/500px-View_of_Holy_Cross%2C_ca_1912_%28THWAITES_325%29.jpeg"
             }
           }
+        },
+        {
+          "id": "ak-holy-cross-mission-school-1914",
+          "title": "Holy Cross Mission school and garden in 1914",
+          "alt": "Rows of leafy crops extend toward the two-story mission school, where several people stand by the entrance.",
+          "creator": "Asahel Curtis Photo Company",
+          "credit": "Asahel Curtis Photo Company · University of Washington Libraries Special Collections · CURTIS 855",
+          "date": "1914",
+          "scope": "The 1914 photograph records the school building and garden at the Holy Cross Mission. The community plan describes the boarding school’s closure in 1956. The Atlas resized the public source image for the web.",
+          "caption": "The 1914 photograph records the school building and garden at the Holy Cross Mission. The community plan describes the boarding school’s closure in 1956.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mission_school_building_and_garden_at_Holy_Cross,_Alaska_(CURTIS_855).jpeg",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "holy-cross-tribe",
+            "holy-cross-mission-boarding-school"
+          ],
+          "asset": "assets/profile-visuals/ak-holy-cross-mission-school-1914.jpg",
+          "cardAsset": "assets/profile-visuals/ak-holy-cross-mission-school-1914-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Asahel Curtis Photo Company · University of Washington Libraries Special Collections · CURTIS 855",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 768,
+              "height": 616,
+              "bytes": 125533,
+              "sha256": "1837640cbf4881afb3de287ad3e7576c491a48eb8732c2f2e994133eba65aa8d"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 616,
+              "bytes": 109088,
+              "sha256": "8b3896125892aff791346db297e429436e4b6800fb97e61598b86a0f198b99f3"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:23;--profile-angle:52deg;--profile-photo:url(\"../../assets/profile-visuals/ak-holy-cross-tribe-p97-0000.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "homalco-first-nation",
@@ -172893,7 +173187,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -172903,8 +173197,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "huhugam-heritage-center",
@@ -175193,7 +175487,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -175203,8 +175497,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "igiugig-village-council",
@@ -176123,7 +176417,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -176133,8 +176427,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "ilimanaq",
@@ -185175,7 +185469,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -185185,8 +185479,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "inupiat-heritage-center",
@@ -201787,6 +202081,29 @@
       "substantiveInspectedSources": 1
     },
     {
+      "slug": "kbeq-cultural-heritage-interpretive-site",
+      "name": "K’beq’ Cultural Heritage Interpretive Site",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 85,
+      "angle": -35,
+      "composition": "ribbon",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:85;--profile-angle:-35deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
+    },
+    {
       "slug": "kebaowek",
       "name": "Kebaowek",
       "originalId": null,
@@ -206482,7 +206799,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -206492,8 +206809,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "king-island",
@@ -211490,6 +211807,67 @@
       "substantiveInspectedSources": 2
     },
     {
+      "slug": "kodiak-history-museum",
+      "name": "Kodiak History Museum",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 32,
+      "angle": -61,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "ak-kodiak-history-museum-exterior",
+          "title": "The former Kodiak Magazin",
+          "alt": "A white wooden building with a steep roof, green trim and a sign for the former Baranov Museum.",
+          "creator": "National Park Service",
+          "credit": "National Park Service",
+          "date": "Date unspecified",
+          "scope": "The National Park Service photograph shows the former company storehouse when it displayed the Baranov Museum sign. The Atlas resized the public source image for the web.",
+          "caption": "The National Park Service photograph shows the former company storehouse when it displayed the Baranov Museum sign.",
+          "sourceUrl": "https://www.nps.gov/places/russian-american-magazin.htm",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "profileSlugs": [
+            "kodiak-history-museum",
+            "russianamerican-company-magazin"
+          ],
+          "asset": "assets/profile-visuals/ak-kodiak-history-museum-exterior.jpg",
+          "cardAsset": "assets/profile-visuals/ak-kodiak-history-museum-exterior-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · National Park Service",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 638,
+              "height": 400,
+              "bytes": 76336,
+              "sha256": "506a1a74047f4fcc938586acbbe94eb851e9721909413ac215fa7b156c7616d8"
+            },
+            "cardAsset": {
+              "width": 638,
+              "height": 400,
+              "bytes": 62714,
+              "sha256": "4780145ff6e943e390989670dd161436a545d618a03bb297c8b0eb89d3b694aa"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:32;--profile-angle:-61deg;--profile-photo:url(\"../../assets/profile-visuals/ak-kodiak-history-museum-exterior.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
+    },
+    {
       "slug": "koi-nation-of-northern-california",
       "name": "Koi Nation of Northern California",
       "originalId": null,
@@ -215639,6 +216017,29 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "kuskokwim-river-intertribal-fish-commission",
+      "name": "Kuskokwim River Inter-Tribal Fish Commission",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 85,
+      "angle": -20,
+      "composition": "orbit",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:85;--profile-angle:-20deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "kuskusky-settlements",
@@ -226179,7 +226580,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -226189,8 +226590,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "levelock-village-council",
@@ -268196,6 +268597,66 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "morris-thompson-cultural-and-visitors-center",
+      "name": "Morris Thompson Cultural and Visitors Center",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 235,
+      "angle": -16,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "ak-morris-thompson-center-2011",
+          "title": "The Morris Thompson Center and Gould Cabin",
+          "alt": "The glass-fronted cultural center and a small log cabin stand across the street in Fairbanks.",
+          "creator": "RadioKAOS",
+          "credit": "RadioKAOS · CC BY-SA 3.0 · resized",
+          "date": "May 23, 2011",
+          "scope": "The 2011 photograph shows the Fairbanks cultural center with the Gould Cabin beside it. The Atlas resized the public source image for the web.",
+          "caption": "The 2011 photograph shows the Fairbanks cultural center with the Gould Cabin beside it.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morris_Thompson_Center_Fairbanks_Alaska.jpg",
+          "rightsLabel": "CC BY-SA 3.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "profileSlugs": [
+            "morris-thompson-cultural-and-visitors-center"
+          ],
+          "asset": "assets/profile-visuals/ak-morris-thompson-center-2011.jpg",
+          "cardAsset": "assets/profile-visuals/ak-morris-thompson-center-2011-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · RadioKAOS · CC BY-SA 3.0 · resized",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1680,
+              "height": 950,
+              "bytes": 242469,
+              "sha256": "883993a3bdbcc075f9329e2959407964b8df0b995848f480b51cc0c3f5bc0364"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 469,
+              "bytes": 49567,
+              "sha256": "8f19d109dbdda98037f32f331b25b0e5baae66b077d801d259829caee92da07c"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:235;--profile-angle:-16deg;--profile-photo:url(\"../../assets/profile-visuals/ak-morris-thompson-center-2011.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
+    },
+    {
       "slug": "morton-village",
       "name": "Morton Village",
       "originalId": null,
@@ -277319,13 +277780,51 @@
               "sha256": "395c99e0cf4b6a39ff59a1cd6aefe5a91a3fd9367c93ce4612d49391231023e7"
             }
           }
+        },
+        {
+          "id": "ak-naknek-fishery-1906",
+          "title": "Fishing boats on the Naknek River in 1906",
+          "alt": "Boats and a floating cabin cross the Naknek River, with open boats along the muddy shore in the foreground.",
+          "creator": "John N. Cobb",
+          "credit": "John N. Cobb · University of Washington Libraries Special Collections · COBB 153",
+          "date": "August 1906",
+          "scope": "Cobb recorded the return of scows and other fishing boats at the end of the canning season. The archive identifies the Naknek River fishery and the Alaska Packers Association. The Atlas resized the public source image for the web.",
+          "caption": "Cobb recorded the return of scows and other fishing boats at the end of the canning season. The archive identifies the Naknek River fishery and the Alaska Packers Association.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boats_at_the_Alaska_Packers_Association_cannery,_Naknek,_Alaska,_August_1906_(COBB_153).jpeg",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "naknek-native-village",
+            "naknek",
+            "bristol-bay-museum"
+          ],
+          "asset": "assets/profile-visuals/ak-naknek-fishery-1906.jpg",
+          "cardAsset": "assets/profile-visuals/ak-naknek-fishery-1906-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · John N. Cobb · University of Washington Libraries Special Collections · COBB 153",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 768,
+              "height": 606,
+              "bytes": 71559,
+              "sha256": "bd07f633b99583c25cb384099b132174cb70b6ca7f90bd48c79865793c1c8c2a"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 606,
+              "bytes": 61781,
+              "sha256": "f35c211caf55b19210289056b3100dc3eebac75308ebc5772a17f9845bbb38d9"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:313;--profile-angle:-21deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-naknek-satellite-2025.jpg\")",
       "preserveExistingApache": false,
@@ -277390,20 +277889,58 @@
               "sha256": "b6d6e8c9a375599bd97c2af080723335076f4a4f98a667a61f651f0f0ce5c3e2"
             }
           }
+        },
+        {
+          "id": "ak-naknek-fishery-1906",
+          "title": "Fishing boats on the Naknek River in 1906",
+          "alt": "Boats and a floating cabin cross the Naknek River, with open boats along the muddy shore in the foreground.",
+          "creator": "John N. Cobb",
+          "credit": "John N. Cobb · University of Washington Libraries Special Collections · COBB 153",
+          "date": "August 1906",
+          "scope": "Cobb recorded the return of scows and other fishing boats at the end of the canning season. The archive identifies the Naknek River fishery and the Alaska Packers Association. The Atlas resized the public source image for the web.",
+          "caption": "Cobb recorded the return of scows and other fishing boats at the end of the canning season. The archive identifies the Naknek River fishery and the Alaska Packers Association.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boats_at_the_Alaska_Packers_Association_cannery,_Naknek,_Alaska,_August_1906_(COBB_153).jpeg",
+          "rightsLabel": "Public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "naknek-native-village",
+            "naknek",
+            "bristol-bay-museum"
+          ],
+          "asset": "assets/profile-visuals/ak-naknek-fishery-1906.jpg",
+          "cardAsset": "assets/profile-visuals/ak-naknek-fishery-1906-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · John N. Cobb · University of Washington Libraries Special Collections · COBB 153",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 768,
+              "height": 606,
+              "bytes": 71559,
+              "sha256": "bd07f633b99583c25cb384099b132174cb70b6ca7f90bd48c79865793c1c8c2a"
+            },
+            "cardAsset": {
+              "width": 768,
+              "height": 606,
+              "bytes": 61781,
+              "sha256": "f35c211caf55b19210289056b3100dc3eebac75308ebc5772a17f9845bbb38d9"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:154;--profile-angle:-26deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-naknek-satellite-2025.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "naknek-village-council",
@@ -287300,7 +287837,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -287310,8 +287847,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "native-village-of-buckland",
@@ -287437,7 +287974,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -287447,8 +287984,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "native-village-of-chenega",
@@ -288582,7 +289119,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -288592,8 +289129,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "native-village-of-gakona",
@@ -291559,7 +292096,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -291569,8 +292106,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "native-village-of-port-graham",
@@ -291700,7 +292237,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -291710,8 +292247,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "native-village-of-port-lions",
@@ -291981,20 +292518,56 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Savoonga%2C_Alaska.jpg/500px-Savoonga%2C_Alaska.jpg"
             }
           }
+        },
+        {
+          "id": "ak-savoonga-coast-2013",
+          "title": "Savoonga from the coast",
+          "alt": "Rows of houses and small boats sit behind the rocky coast at Savoonga, with green tundra inland.",
+          "creator": "ShoreZone",
+          "credit": "ShoreZone",
+          "date": "July 21, 2013",
+          "scope": "ShoreZone’s aerial photograph shows the northern shore of St. Lawrence Island where the village stands. The Atlas resized the public source image for the web.",
+          "caption": "ShoreZone’s aerial photograph shows the northern shore of St. Lawrence Island where the village stands.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savoonga,_Alaska.jpg",
+          "rightsLabel": "CC BY 2.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "profileSlugs": [
+            "native-village-of-savoonga"
+          ],
+          "asset": "assets/profile-visuals/ak-savoonga-coast-2013.jpg",
+          "cardAsset": "assets/profile-visuals/ak-savoonga-coast-2013-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · ShoreZone",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1200,
+              "height": 800,
+              "bytes": 248792,
+              "sha256": "ff9c7595dd8264686546ebae7157fbd2a2985a68688d1a6b8b75e0ef54eca1b7"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 553,
+              "bytes": 80603,
+              "sha256": "9bf3f458b6e00f07d2fb6c19d8559e79e03e24f8e4f4cb4a5ac99951350a0a29"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:180;--profile-angle:52deg;--profile-photo:url(\"../../assets/profile-visuals/ak-native-village-of-savoonga-p40-2013.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "native-village-of-scammon-bay",
@@ -292470,7 +293043,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -292480,8 +293053,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "native-village-of-tanacross",
@@ -292540,7 +293113,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -292550,8 +293123,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "native-village-of-tanana",
@@ -292838,7 +293411,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -292848,8 +293421,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "native-village-of-tetlin",
@@ -292982,7 +293555,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -292992,8 +293565,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "native-village-of-tununak",
@@ -293052,7 +293625,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -293062,8 +293635,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "native-village-of-tyonek",
@@ -293515,7 +294088,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -293525,8 +294098,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "native-inc",
@@ -299517,7 +300090,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -299527,8 +300100,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "new-york-indian-council",
@@ -303294,7 +303867,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -303304,8 +303877,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "nikolski",
@@ -306654,13 +307227,88 @@
               "sha256": "383eb731e3ba76060dbcab02bd49bd325a912b309945dbf8f927ddc42198883b"
             }
           }
+        },
+        {
+          "id": "ak-noorvik-census-arrival-2010",
+          "title": "The Census Bureau arrives in Noorvik",
+          "alt": "A dog team pulls a wooden sled with a rider and driver along a snowy trail in Noorvik.",
+          "creator": "U.S. Census Bureau",
+          "credit": "U.S. Census Bureau",
+          "date": "January 25, 2010",
+          "scope": "The Census Bureau’s photograph shows Director Robert Groves riding to the public start of the 2010 Census in Noorvik. The Atlas resized the public source image for the web.",
+          "caption": "The Census Bureau’s photograph shows Director Robert Groves riding to the public start of the 2010 Census in Noorvik.",
+          "sourceUrl": "https://www.census.gov/about/history/stories/monthly/2024/january-2024.html",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www2.census.gov/foia/ds_policies/ds027.pdf#page=9",
+          "profileSlugs": [
+            "noorvik-native-community",
+            "noorvik"
+          ],
+          "asset": "assets/profile-visuals/ak-noorvik-census-arrival-2010.jpg",
+          "cardAsset": "assets/profile-visuals/ak-noorvik-census-arrival-2010-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · U.S. Census Bureau",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 600,
+              "height": 400,
+              "bytes": 70015,
+              "sha256": "917643bf3584105adc74be6cb7d5ec55a5331b2883d42ee13d7a200802e6bf35"
+            },
+            "cardAsset": {
+              "width": 600,
+              "height": 400,
+              "bytes": 46236,
+              "sha256": "46d6fbbb2921c3f98470a664fc3f9ffa6222b124ff4fc30844918250fe0e4e4a"
+            }
+          }
+        },
+        {
+          "id": "ak-noorvik-census-map-2010",
+          "title": "Noorvik Census block map (2010)",
+          "alt": "A census map shows numbered blocks in Noorvik beside the Nazuruk Channel. It labels the Kobuk River to the east and the airstrip southeast of the main streets.",
+          "creator": "U.S. Census Bureau Geography Division",
+          "credit": "U.S. Census Bureau Geography Division · JPEG from the original PDF",
+          "date": "2010 Census, map created May 5, 2011",
+          "scope": "The full sheet shows the 2010 statistical area and its numbered blocks. The settlement sits between Nazuruk Channel and a bend of the Kobuk River. The Census Bureau used this outline for statistics. Tribal jurisdiction and land ownership are outside the map's purpose. Full sheet converted to JPEG. The original PDF contains the statistical legend, mapped place names and extent.",
+          "caption": "The full sheet shows the 2010 statistical area and its numbered blocks. The settlement sits between Nazuruk Channel and a bend of the Kobuk River. The Census Bureau used this outline for statistics. Tribal jurisdiction and land ownership are outside the map's purpose.",
+          "sourceUrl": "https://www2.census.gov/geo/maps/dc10map/GUBlock/st99_aiannh/anvsa/anvsa7110_noorvik/DC10BLK_ANVSA7110_001.pdf",
+          "sourceImageUrl": "https://www2.census.gov/geo/maps/dc10map/GUBlock/st99_aiannh/anvsa/anvsa7110_noorvik/DC10BLK_ANVSA7110_001.pdf",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www2.census.gov/foia/ds_policies/ds027.pdf#page=9",
+          "profileSlugs": [
+            "noorvik-native-community",
+            "noorvik"
+          ],
+          "asset": "assets/profile-visuals/ak-noorvik-census-map-2010.jpg",
+          "cardAsset": "assets/profile-visuals/ak-noorvik-census-map-2010-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · U.S. Census Bureau Geography Division · JPEG from the original PDF",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 2200,
+              "height": 1954,
+              "bytes": 659089,
+              "sha256": "14fa6b83449d2944b6c794234f9dd2412a9463d7771deffe7cb53db4a2d3b687"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 737,
+              "bytes": 65157,
+              "sha256": "c5ec92e3d789bb62b61534911836c1ed47c01bcededf7aafcb1e71d840e1160b"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:223;--profile-angle:17deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-noorvik-satellite-2025.jpg\")",
       "preserveExistingApache": false,
@@ -306724,20 +307372,95 @@
               "sha256": "383eb731e3ba76060dbcab02bd49bd325a912b309945dbf8f927ddc42198883b"
             }
           }
+        },
+        {
+          "id": "ak-noorvik-census-arrival-2010",
+          "title": "The Census Bureau arrives in Noorvik",
+          "alt": "A dog team pulls a wooden sled with a rider and driver along a snowy trail in Noorvik.",
+          "creator": "U.S. Census Bureau",
+          "credit": "U.S. Census Bureau",
+          "date": "January 25, 2010",
+          "scope": "The Census Bureau’s photograph shows Director Robert Groves riding to the public start of the 2010 Census in Noorvik. The Atlas resized the public source image for the web.",
+          "caption": "The Census Bureau’s photograph shows Director Robert Groves riding to the public start of the 2010 Census in Noorvik.",
+          "sourceUrl": "https://www.census.gov/about/history/stories/monthly/2024/january-2024.html",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www2.census.gov/foia/ds_policies/ds027.pdf#page=9",
+          "profileSlugs": [
+            "noorvik-native-community",
+            "noorvik"
+          ],
+          "asset": "assets/profile-visuals/ak-noorvik-census-arrival-2010.jpg",
+          "cardAsset": "assets/profile-visuals/ak-noorvik-census-arrival-2010-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · U.S. Census Bureau",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 600,
+              "height": 400,
+              "bytes": 70015,
+              "sha256": "917643bf3584105adc74be6cb7d5ec55a5331b2883d42ee13d7a200802e6bf35"
+            },
+            "cardAsset": {
+              "width": 600,
+              "height": 400,
+              "bytes": 46236,
+              "sha256": "46d6fbbb2921c3f98470a664fc3f9ffa6222b124ff4fc30844918250fe0e4e4a"
+            }
+          }
+        },
+        {
+          "id": "ak-noorvik-census-map-2010",
+          "title": "Noorvik Census block map (2010)",
+          "alt": "A census map shows numbered blocks in Noorvik beside the Nazuruk Channel. It labels the Kobuk River to the east and the airstrip southeast of the main streets.",
+          "creator": "U.S. Census Bureau Geography Division",
+          "credit": "U.S. Census Bureau Geography Division · JPEG from the original PDF",
+          "date": "2010 Census, map created May 5, 2011",
+          "scope": "The full sheet shows the 2010 statistical area and its numbered blocks. The settlement sits between Nazuruk Channel and a bend of the Kobuk River. The Census Bureau used this outline for statistics. Tribal jurisdiction and land ownership are outside the map's purpose. Full sheet converted to JPEG. The original PDF contains the statistical legend, mapped place names and extent.",
+          "caption": "The full sheet shows the 2010 statistical area and its numbered blocks. The settlement sits between Nazuruk Channel and a bend of the Kobuk River. The Census Bureau used this outline for statistics. Tribal jurisdiction and land ownership are outside the map's purpose.",
+          "sourceUrl": "https://www2.census.gov/geo/maps/dc10map/GUBlock/st99_aiannh/anvsa/anvsa7110_noorvik/DC10BLK_ANVSA7110_001.pdf",
+          "sourceImageUrl": "https://www2.census.gov/geo/maps/dc10map/GUBlock/st99_aiannh/anvsa/anvsa7110_noorvik/DC10BLK_ANVSA7110_001.pdf",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www2.census.gov/foia/ds_policies/ds027.pdf#page=9",
+          "profileSlugs": [
+            "noorvik-native-community",
+            "noorvik"
+          ],
+          "asset": "assets/profile-visuals/ak-noorvik-census-map-2010.jpg",
+          "cardAsset": "assets/profile-visuals/ak-noorvik-census-map-2010-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · U.S. Census Bureau Geography Division · JPEG from the original PDF",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 2200,
+              "height": 1954,
+              "bytes": 659089,
+              "sha256": "14fa6b83449d2944b6c794234f9dd2412a9463d7771deffe7cb53db4a2d3b687"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 737,
+              "bytes": 65157,
+              "sha256": "c5ec92e3d789bb62b61534911836c1ed47c01bcededf7aafcb1e71d840e1160b"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:313;--profile-angle:-66deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-noorvik-satellite-2025.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "nopal-mesquite-sacred-pathways",
@@ -310699,7 +311422,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -310709,8 +311432,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "northwest-angle-33-first-nation",
@@ -323631,7 +324354,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -323641,8 +324364,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 7
     },
     {
       "slug": "organized-village-of-saxman",
@@ -345304,7 +346027,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -345314,8 +346037,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "pitquhirnikkut-ilihautiniq-kitikmeot-heritage-society",
@@ -350923,7 +351646,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -350933,8 +351656,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "portsmouth-earthworks-and-the-ohio-river",
@@ -358507,7 +359230,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 2,
@@ -358517,8 +359240,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "qayqayt-first-nation",
@@ -371494,6 +372217,67 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "russianamerican-company-magazin",
+      "name": "Russian-American Company Magazin",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 280,
+      "angle": -40,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "ak-kodiak-history-museum-exterior",
+          "title": "The former Kodiak Magazin",
+          "alt": "A white wooden building with a steep roof, green trim and a sign for the former Baranov Museum.",
+          "creator": "National Park Service",
+          "credit": "National Park Service",
+          "date": "Date unspecified",
+          "scope": "The National Park Service photograph shows the former company storehouse when it displayed the Baranov Museum sign. The Atlas resized the public source image for the web.",
+          "caption": "The National Park Service photograph shows the former company storehouse when it displayed the Baranov Museum sign.",
+          "sourceUrl": "https://www.nps.gov/places/russian-american-magazin.htm",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "profileSlugs": [
+            "kodiak-history-museum",
+            "russianamerican-company-magazin"
+          ],
+          "asset": "assets/profile-visuals/ak-kodiak-history-museum-exterior.jpg",
+          "cardAsset": "assets/profile-visuals/ak-kodiak-history-museum-exterior-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · National Park Service",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 638,
+              "height": 400,
+              "bytes": 76336,
+              "sha256": "506a1a74047f4fcc938586acbbe94eb851e9721909413ac215fa7b156c7616d8"
+            },
+            "cardAsset": {
+              "width": 638,
+              "height": 400,
+              "bytes": 62714,
+              "sha256": "4780145ff6e943e390989670dd161436a545d618a03bb297c8b0eb89d3b694aa"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:280;--profile-angle:-40deg;--profile-photo:url(\"../../assets/profile-visuals/ak-kodiak-history-museum-exterior.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
+    },
+    {
       "slug": "rutgers-and-lenape-repatriation-records",
       "name": "Rutgers and Lenape Repatriation Records",
       "originalId": null,
@@ -377195,6 +377979,29 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "samuel-k-fox-museum",
+      "name": "Samuel K. Fox Museum",
+      "originalId": null,
+      "paper": "#edf2e8",
+      "accent": "#355b43",
+      "hue": 89,
+      "angle": -19,
+      "composition": "orbit",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:89;--profile-angle:-19deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "san-andres-archaeological-park",
@@ -391653,20 +392460,56 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_Shageluk_from_the_Innoko_River%2C_ca_1912_%28THWAITES_337%29.jpeg/500px-View_of_Shageluk_from_the_Innoko_River%2C_ca_1912_%28THWAITES_337%29.jpeg"
             }
           }
+        },
+        {
+          "id": "ak-innoko-lowlands-flooding-2022",
+          "title": "Innoko Lowlands in flood, June 2022",
+          "alt": "In the June satellite image the brown Yukon River winds along the left, with widespread dark floodwater among the wetlands to its east.",
+          "creator": "Joshua Stevens, NASA Earth Observatory",
+          "credit": "Joshua Stevens, NASA Earth Observatory, using USGS Landsat data",
+          "date": "June 4, 2022",
+          "scope": "The June 4 Landsat image shows snowmelt flooding in the Innoko Lowlands. NASA’s source compares it with May 19 and records Shageluk resident Joyanne Hamilton’s observations. The Atlas resized the public source image for the web.",
+          "caption": "The June 4 Landsat image shows snowmelt flooding in the Innoko Lowlands. NASA’s source compares it with May 19 and records Shageluk resident Joyanne Hamilton’s observations.",
+          "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/living-with-floods-in-the-innoko-lowlands-149996/",
+          "rightsLabel": "NASA Earth Observatory reuse policy",
+          "rightsUrl": "https://science.nasa.gov/earth/faq/",
+          "profileSlugs": [
+            "shageluk-native-village"
+          ],
+          "asset": "assets/profile-visuals/ak-innoko-lowlands-flooding-2022.jpg",
+          "cardAsset": "assets/profile-visuals/ak-innoko-lowlands-flooding-2022-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Joshua Stevens, NASA Earth Observatory, using USGS Landsat data",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1800,
+              "height": 1800,
+              "bytes": 825396,
+              "sha256": "63f1899a4c795d6553088454dfcfeca080c4afef127cad6a54f31bab379df57b"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 830,
+              "bytes": 170415,
+              "sha256": "837f8816df6a6754f730fcb1fcac4922ae45bbf2dab2bdfcf2ce329331a106d8"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:292;--profile-angle:-9deg;--profile-photo:url(\"../../assets/profile-visuals/ak-shageluk-native-village-p2-0000.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "shako-wi-cultural-center",
@@ -393698,6 +394541,66 @@
       "researchComplete": false,
       "initialAdequacy": "Still unfinished",
       "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "sheldon-jackson-museum",
+      "name": "Sheldon Jackson Museum",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 155,
+      "angle": 64,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "ak-sheldon-jackson-museum-2000",
+          "title": "The Sheldon Jackson Museum in 2000",
+          "alt": "The octagonal museum with a cupola, a lawn and a flag in a black-and-white photograph.",
+          "creator": "Jet Lowe",
+          "credit": "Jet Lowe · Historic American Buildings Survey, Library of Congress",
+          "date": "August 2000",
+          "scope": "Jet Lowe photographed the Sheldon Jackson Museum’s north elevation in August 2000. The Atlas resized the public source image for the web.",
+          "caption": "Jet Lowe photographed the Sheldon Jackson Museum’s north elevation in August 2000.",
+          "sourceUrl": "https://www.loc.gov/resource/hhh.ak0504.photos/?sp=1",
+          "rightsLabel": "HABS, no known restrictions",
+          "rightsUrl": "https://www.loc.gov/rr/print/res/114_habs.html",
+          "profileSlugs": [
+            "sheldon-jackson-museum"
+          ],
+          "asset": "assets/profile-visuals/ak-sheldon-jackson-museum-2000.jpg",
+          "cardAsset": "assets/profile-visuals/ak-sheldon-jackson-museum-2000-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Jet Lowe · Historic American Buildings Survey, Library of Congress",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1024,
+              "height": 746,
+              "bytes": 129792,
+              "sha256": "22b72ab9551537660f593b0157a323f6cdaa43cc52afa0812afca5c597903683"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 605,
+              "bytes": 69808,
+              "sha256": "8900fb670c4806ece9ebc86fea5aff13fb2a44aecba68abd22eb8e4864a9e8cb"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:155;--profile-angle:64deg;--profile-photo:url(\"../../assets/profile-visuals/ak-sheldon-jackson-museum-2000.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "shenandoah-valley-indigenous-travel",
@@ -419809,7 +420712,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -419819,8 +420722,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "taku-river-tlingit-first-nation",
@@ -438872,6 +439775,89 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "totem-bight-state-historical-park",
+      "name": "Totem Bight State Historical Park",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 51,
+      "angle": 6,
+      "composition": "orbit",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:51;--profile-angle:6deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
+    },
+    {
+      "slug": "totem-heritage-center",
+      "name": "Totem Heritage Center",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 14,
+      "angle": 26,
+      "composition": "fold",
+      "images": [
+        {
+          "id": "ak-totem-heritage-center-2023",
+          "title": "Totem Heritage Center in Ketchikan",
+          "alt": "Trees and tall shrubs frame the wood-sided Totem Heritage Center building in Ketchikan.",
+          "creator": "Joe Mabel",
+          "credit": "Joe Mabel · CC BY-SA 4.0 · resized",
+          "date": "August 18, 2023",
+          "scope": "The 2023 exterior photograph shows the museum in its present Ketchikan setting. The Atlas resized the public source image for the web.",
+          "caption": "The 2023 exterior photograph shows the museum in its present Ketchikan setting.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketchikan,_AK_-_Totem_Heritage_Center_01.jpg",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "profileSlugs": [
+            "totem-heritage-center"
+          ],
+          "asset": "assets/profile-visuals/ak-totem-heritage-center-2023.jpg",
+          "cardAsset": "assets/profile-visuals/ak-totem-heritage-center-2023-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Joe Mabel · CC BY-SA 4.0 · resized",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1680,
+              "height": 1120,
+              "bytes": 579621,
+              "sha256": "09a3347fda68c9bfcb9c1a74e3ac7228585c036ce5d222596286882d6bf5599b"
+            },
+            "cardAsset": {
+              "width": 830,
+              "height": 553,
+              "bytes": 114474,
+              "sha256": "a44ac1199145a50b621c2b3622872140a98da874dbdc0799cd49ca9fda4c0729"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:14;--profile-angle:26deg;--profile-photo:url(\"../../assets/profile-visuals/ak-totem-heritage-center-2023.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
+    },
+    {
       "slug": "totogalpa-and-mozonte",
       "name": "Totogalpa and Mozonte",
       "originalId": null,
@@ -449926,7 +450912,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -449936,8 +450922,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "twin-rivers-hatchery",
@@ -451994,7 +452980,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -452004,8 +452990,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "umpqua",
@@ -462166,7 +463152,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -462176,8 +463162,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "village-of-anaktuvuk-pass",
@@ -462306,7 +463292,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -462316,8 +463302,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "village-of-atmautluak",
@@ -462582,7 +463568,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -462592,8 +463578,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "village-of-kalskag",
@@ -462651,7 +463637,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -462661,8 +463647,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "village-of-kotlik",
@@ -462720,7 +463706,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -462730,8 +463716,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "village-of-lower-kalskag",
@@ -462789,7 +463775,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -462799,8 +463785,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "village-of-ohogamiut",
@@ -462927,7 +463913,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -462937,8 +463923,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "village-of-sleetmute",
@@ -463238,7 +464224,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Reviewed image-only treatment; substantive research assessment remains pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -463248,8 +464234,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "village-of-venetie",
@@ -467506,6 +468492,66 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "walter-soboleff-building",
+      "name": "Walter Soboleff Building",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 298,
+      "angle": 12,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "ak-walter-soboleff-building-construction",
+          "title": "The Walter Soboleff Building under construction",
+          "alt": "Steel decking at the Walter Soboleff Building construction site with downtown Juneau and snowy mountains behind it.",
+          "creator": "Gillfoto",
+          "credit": "Gillfoto · CC BY-SA 4.0 · resized",
+          "date": "December 7, 2013",
+          "scope": "The photograph shows the building under construction in December 2013. The center opened in May 2015. The Atlas resized the public source image for the web.",
+          "caption": "The photograph shows the building under construction in December 2013. The center opened in May 2015.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metal_frame_structure_Walter_Soboleff_Building_764.jpg",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "profileSlugs": [
+            "walter-soboleff-building"
+          ],
+          "asset": "assets/profile-visuals/ak-walter-soboleff-building-construction.jpg",
+          "cardAsset": "assets/profile-visuals/ak-walter-soboleff-building-construction-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Gillfoto · CC BY-SA 4.0 · resized",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 800,
+              "height": 1067,
+              "bytes": 207090,
+              "sha256": "a7eb1369c20a8419a75bb7d3d88d6b8ce1da0703eb2730bd5958c3be6b87b2d4"
+            },
+            "cardAsset": {
+              "width": 622,
+              "height": 830,
+              "bytes": 91953,
+              "sha256": "fa2045e419527f0545e75975bceba8a9780712d4f49291a7fdc49f4284c52fba"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:298;--profile-angle:12deg;--profile-photo:url(\"../../assets/profile-visuals/ak-walter-soboleff-building-construction.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "wamesit",

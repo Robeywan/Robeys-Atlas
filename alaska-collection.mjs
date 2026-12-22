@@ -1,6 +1,10 @@
 import {regionalCollection} from './regional-collection.mjs';
 
 const agreements=new Map([
+  ["ak-kuskokwim-fish-commission-memorandum-2016","A 2016 fisheries partnership concerning federal waters of Alaska’s Kuskokwim River."],
+  ["ak-tanana-chiefs-interior-self-governance-funding-agreement-2024","A self-governance funding agreement concerning Tribal and federal programs in Alaska."],
+  ["ak-ahtna-blm-public-easements-agreement-2024","Regional public access easement administration described by Ahtna and the Bureau of Land Management."],
+  ["ak-tribal-child-welfare-compact-2017","Public signing at the 2017 Alaska Federation of Natives convention in Anchorage. Participating services span communities across Alaska."],
   ['gb-russia-northwest-coast-convention-1825','British–Russian convention on imperial claims and navigation along the Northwest Coast.'],
   ['us-russia-treaty-of-cession-1867','Bilateral treaty covering lands Russia claimed in Alaska. Indigenous nations were absent from the negotiations.'],
   ['us-gb-alaska-boundary-convention-1903','United States–Great Britain agreement setting up a tribunal for the Alaska boundary.'],
@@ -16,6 +20,25 @@ const agreements=new Map([
 ]);
 
 const people=new Map([
+  ["olga-michael-of-kwethluk","Yup’ik midwife and community caregiver from Kwethluk."],
+  ["james-charles-tuntutuliak","Tuntutuliak Elder and Kuskokwim salmon steward."],
+  ["mike-williams-sr-akiak","Akiak tribal leader and first chair of the Kuskokwim River Inter-Tribal Fish Commission."],
+  ["chief-walter-northway","Upper Tanana chief who helped establish a community school at Northway."],
+  ["annie-alowa","Savoonga community health aide and environmental justice advocate."],
+  ["vi-waghiyi","Savoonga citizen and leader in Indigenous community-based environmental research."],
+  ["roy-tansy-sr","Cantwell Elder and Ahtna heritage advisor."],
+  ["clarence-lee-alexander","Gwich’in leader and Yukon River watershed advocate from Fort Yukon."],
+  ["lenora-lynn-hootch","Emmonak tribal citizen and leader in community safety services."],
+  ["alexanna-salmon","Igiugig Tribal leader working on language, energy and community stewardship."],
+  ["morris-thompson","Koyukon Athabascan public and Alaska Native corporate leader from Tanana."],
+  ["betty-esai-petruska","Upper Kuskokwim language teacher and author of educational materials in Nikolai."],
+  ["janice-criswell","Juneau weaver and an early Alaska Native arts residency demonstrator in Sitka."],
+  ["irene-solomon-arnold","Tanacross Athabascan language educator and co-compiler of the Tanacross Learners’ Dictionary."],
+  ["samuel-k-fox","Yup’ik carver and teacher in Dillingham whose work the local museum preserves."],
+  ["hannah-maillelle","Deg Xinag and Holikachuk educator whose biography and recordings are available from the University of Alaska Southeast."],
+  ["crow-village-sam-phillips","Crow Village Sam, a Middle Kuskokwim resident and historical source whose family resettled Chuathbaluk in 1954."],
+  ["belle-deacon","Deg Hit’an basketmaker, storyteller and 1992 National Heritage Fellow from Anvik and Grayling."],
+  ["mary-peltola","Yup’ik fisheries leader from the Kuskokwim region and Alaska’s first Indigenous member of Congress."],
   ['abigail-echo-hawk','Upper Ahtna and Mentasta Village family ties'],
   ['ada-blackjack','Iñupiaq seamstress who lived in Nome and returned there after the Wrangel Island expedition'],
   ['adeline-garcia','Grew up in Hydaburg and Craig before her public service in Washington'],

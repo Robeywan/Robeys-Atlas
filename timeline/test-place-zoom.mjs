@@ -30,12 +30,15 @@ for (const { id, geometry, properties } of features) {
   assert([w, s, e, n].every(Number.isFinite) && w < lon && lon < e && s < lat && lat < n, 'Bounds for ' + id)
   for (const i of frame.towns) assert(towns[i], 'Town index for ' + id)
 }
-const sample = ['walla-walla', 'lapwai', 'quapaw', 'bahamas', 'tolo-lake', 'temecula', 'chico']
+// Dillingham is linked as context in its first record, rather than as the venue.
+// On narrow screens, Tuntutuliak and Northway need a clear target near the zoom controls.
+const alaskaCases = ['ak-reviewed-dillingham', 'ak-reviewed-tuntutuliak', 'ak-reviewed-northway']
+const sample = ['walla-walla', 'lapwai', 'quapaw', 'bahamas', 'tolo-lake', 'temecula', 'chico', ...alaskaCases]
 const cases = process.argv.includes('--all') ? ids : sample
 const { chromium } = await import(process.env.ATLAS_PLAYWRIGHT
   ? pathToFileURL(process.env.ATLAS_PLAYWRIGHT).href : 'playwright')
 const browser = await chromium.launch({ headless: true, executablePath: process.env.ATLAS_BROWSER })
-const totals = { points: ids.length, pages: 0, frames: 0, pins: 0, townDots: 0, maxErrorPx: 0 }
+const totals = { points: ids.length, pages: 0, frames: 0, pins: 0, leaders: 0, townDots: 0, maxErrorPx: 0 }
 const image = '.tc-graphic > image.tc-relief'
 const src = frame => '/timeline/geo/' + frame.file
 
@@ -54,6 +57,7 @@ async function measure(root, id, frame) {
       return [x + w / 2, y + h / 2]
     }
     const controls = [...el.querySelectorAll('.tc-scale,.tc-zoom,.tc-view,.tc-compass,.tc-legend,.tc-credits summary,.tc-layers summary')]
+    const targetable = e => document.elementFromPoint(...center(e)) === e
     const pins = [...el.querySelectorAll('button.tc-pin[data-place]:not([hidden])')].map(pin => {
       const [x, y] = center(pin)
       const overlap = controls.filter(c => {
@@ -62,13 +66,27 @@ async function measure(root, id, frame) {
         const above = c.matches('.tc-scale') ? parseFloat(getComputedStyle(c).fontSize) * 1.15 : 0
         return w && h && x > l - 5 && x < l + w + 5 && y > t - above - 5 && y < t + h + 5
       }).map(c => c.getAttribute('class') || c.parentElement.className)
+      const leader = el.querySelector('[data-place-anchor="' + pin.dataset.place + '"]')
+      let anchor
+      if (leader) {
+        const dot = leader.querySelector('circle')
+        const line = leader.querySelector('line')
+        const screen = line.getScreenCTM()
+        const endpoint = (x, y) => {
+          const point = new DOMPoint(line[x].baseVal.value, line[y].baseVal.value).matrixTransform(screen)
+          return [point.x, point.y]
+        }
+        anchor = { point: center(dot), start: endpoint('x1', 'y1'), end: endpoint('x2', 'y2'),
+          visible: getComputedStyle(dot).visibility === 'visible' && dot.getBoundingClientRect().width > 0 }
+      }
       return { id: pin.dataset.place, x, y, overlap, current: pin.getAttribute('aria-current'),
-        label: pin.getAttribute('aria-label'), target: document.elementFromPoint(x, y) === pin }
+        label: pin.getAttribute('aria-label'), target: targetable(pin), anchor }
     })
     return {
       path: relief.getAttribute('href'), rect: rect(relief), size: [img.naturalWidth, img.naturalHeight],
       aspect: relief.getAttribute('preserveAspectRatio'), visible: getComputedStyle(relief).visibility,
       map: rect(el), label: el.getAttribute('aria-label'), pins,
+      controlsReachable: [...el.querySelectorAll('.tc-zoom button:not(:disabled),button.tc-view')].every(targetable),
       dots: [...el.querySelectorAll('circle.tc-town-dot')].map(dot => [...center(dot), dot.previousElementSibling?.textContent]),
       status: el.querySelector('.tc-status')?.textContent, overflow: document.documentElement.scrollWidth - innerWidth
     }
@@ -92,13 +110,24 @@ async function measure(root, id, frame) {
   const selected = data.pins.filter(p => p.current === 'location')
   assert.deepEqual(selected.map(p => p.id), [id], 'Expected selected location')
   assert(selected[0].target, id + ' selected marker is covered')
+  assert(data.controlsReachable, id + ' a zoom or map switch control is covered')
   if (frame !== continent) assert(data.label.includes(places[id].name), 'Missing place in map name')
   for (const pin of data.pins) {
     const place = places[pin.id]
     assert(pin.label.includes(place.name))
     assert(pin.x >= left - 1 && pin.y >= top - 1 && pin.x <= left + width + 1 && pin.y <= top + height + 1)
-    if (frame !== continent) assert.deepEqual(pin.overlap, [], id + ' marker ' + pin.id + ' overlaps ' + pin.overlap)
-    check(error(pin.x, pin.y, place.lon, place.lat), pin.id)
+    if (frame !== continent || pin.current === 'location') {
+      assert.deepEqual(pin.overlap, [], id + ' marker ' + pin.id + ' overlaps ' + pin.overlap)
+    }
+    const center = [pin.x, pin.y]
+    const anchor = pin.anchor?.point || center
+    check(error(...anchor, place.lon, place.lat), pin.id)
+    if (pin.anchor) {
+      assert(pin.anchor.visible, id + ' marker has no visible map anchor')
+      check(Math.hypot(anchor[0] - pin.anchor.start[0], anchor[1] - pin.anchor.start[1]), pin.id + ' leader start')
+      check(Math.hypot(center[0] - pin.anchor.end[0], center[1] - pin.anchor.end[1]), pin.id + ' leader end')
+      totals.leaders++
+    }
     totals.pins++
   }
   for (const [a, b, label] of data.dots) {
@@ -175,6 +204,7 @@ async function journey(width) {
 try {
   await Promise.all([1280, 320].map(journey))
   assert.equal(totals.pages, 2 * (cases.length + 1))
+  assert(totals.leaders > 0, 'Expected coverage for a marker with a nearby map control')
   totals.maxErrorPx = Number(totals.maxErrorPx.toFixed(4))
   console.log('Place maps', totals)
 } finally {

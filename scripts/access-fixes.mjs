@@ -11,6 +11,13 @@ export function fixAccess(html, name) {
       '<div id="map-results" tabindex="0" role="region" aria-label=');
     html = html.replace('aria-label="Catawba map background: open its historical map record"',
       'aria-label="Explore the map’s history ↗ (Catawba map)"');
+    // The static Directory exposes every profile at once. Its decorative
+    // card backgrounds would otherwise all download before the page loads.
+    if (!html.includes('id="directory-static-cards"')) {
+      html = html.replace('</head>', '<noscript><style id="directory-static-cards">' +
+        '#nation-results .directory-card-art.has-photo{background-image:none!important}' +
+        '</style></noscript></head>');
+    }
   }
   if (name === 'index.html' || name === 'sources/index.html') {
     // Both inputs already have descriptive names. Keep the label clickable

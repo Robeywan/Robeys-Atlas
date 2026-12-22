@@ -188,13 +188,16 @@ function start(db,regionalMaps){
     // The regional page keeps its shading. The agreement can focus the town.
     const points=e?.places.filter(id=>Number.isFinite(places[id].lon))||[];
     const usePoint=points.length===1&&(!state.place||state.place===points[0]);
-    const areas=[...new Set(usePoint?[]:locs.flatMap(id=>places[id].regionIds||[]))].map(id=>{
+    // A place the reader chose can have a map even if an event links it only as context.
+    const useSelectedPlace=view==='continent'&&(m==='place'||scope==='place')&&Number.isFinite(places[state.place]?.lon);
+    const areas=[...new Set(usePoint||useSelectedPlace?[]:locs.flatMap(id=>places[id].regionIds||[]))].map(id=>{
       const p=places[locs.find(k=>places[k].regionIds?.includes(id))];
       return {id,name:p.regionNames[p.regionIds.indexOf(id)]};
     });
     const keys=new Set([...(areas.length?[]:rows.flatMap(x=>x.places)),...routeSet.flatMap(r=>r.places)]);
     if(regional&&outlines!=='none')for(const id of ['lapwai','wallowa-valley','walla-walla'])keys.add(id);
     if(!e?.places.length&&e?.contextPlaces&&!routeSet.length)keys.clear();
+    if(useSelectedPlace)keys.add(state.place);
     const marked=Object.fromEntries([...keys].filter(k=>Number.isFinite(places[k].lon)).map(k=>[k,places[k]]));
     const single=usePoint&&(state.treaty||state.nation||scope==='event'||m==='place'||m==='treaty'||m==='nation'||region);
     const focus=state.place||(single?points[0]:null);

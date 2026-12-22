@@ -27,6 +27,27 @@ try {
       await page.waitForURL(target,{waitUntil:'domcontentloaded'});
       await page.waitForLoadState('load');
     };
+    await open('/');
+    await page.waitForLoadState('load', {timeout:60000});
+    const directory = page.locator('#nation-results');
+    const links = directory.locator('.nation-link');
+    assert(await links.count() > 25, 'Permanent Directory profile links are in the homepage HTML');
+    const picture = directory.locator('li:not([hidden]) .directory-card-art.has-photo').first();
+    const background = await picture.evaluate(node => getComputedStyle(node).backgroundImage);
+    if (javaScriptEnabled) {
+      assert.match(background, /^url\(/, 'Visible Directory cards retain their photos');
+      const visible = directory.locator('li:not([hidden])');
+      assert.equal(await visible.count(), 25);
+      await page.locator('#load-more').focus();
+      await page.keyboard.press('Enter');
+      assert.equal(await visible.count(), 50);
+      assert.equal(await visible.nth(25).locator('a:focus').count(), 1);
+    } else {
+      assert.equal(background, 'none', 'The static Directory skips decorative thumbnail downloads');
+      assert(await links.last().isVisible(), 'The full static Directory remains visible');
+      await follow('#nation-results .nation-link');
+      assert.equal(await page.locator('main h1').count(), 1);
+    }
     await open('/atlas-index/');
     await page.keyboard.press('Tab');
     assert.equal(await page.locator(':focus').getAttribute('href'),'#main');

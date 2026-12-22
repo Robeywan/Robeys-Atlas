@@ -104,7 +104,7 @@ function makeFrame(container, options, state) {
   const regional = view === 'regional';
   const compare = regional && outlines === 'compare';
   const boundaries = regional && ['1855','1863','both','compare'].includes(outlines);
-  const {frame,reserve,nearby=[],water=[],reference}=options;
+  const {frame,reserve,nearby=[],water=[],reference,switchView}=options;
   const {atlas,area}=options;
   const chosen=atlas?.regions.find(r=>r.id===area);
   const wide=options.orientation&&!frame&&!regional&&!atlas;
@@ -191,11 +191,12 @@ function makeFrame(container, options, state) {
     }
   }
   const drawing = svg(s,'g',{});
+  const leaders = switchView ? svg(s,'g',{'pointer-events':'none'}) : drawing;
   const layers = detail(root,'layers','Layers');
   const taps = node(root,'div','zoom');
-  if(options.switchView){
+  if(switchView){
     const text=frame?'North America':'Local map';
-    button(root,text,text,options.switchView,'view');
+    button(root,text,text,switchView,'view');
   }
   compass(root);
   const legend = node(root,'div','legend');
@@ -234,7 +235,7 @@ function makeFrame(container, options, state) {
   if(regional)resources.push(base+'rivers.geojson');
   if(boundaries)resources.push(base+'nez-perce.geojson',base+'nez-perce-2024.geojson');
   if(!frame&&(show('modern')||areas.length))resources.push(base+'modern.geojson');
-  if(frame||options.switchView)resources.push(base+'detail.json',base+'towns.json',base+'water.geojson',base+'place-areas.geojson');
+  if(frame||switchView)resources.push(base+'detail.json',base+'towns.json',base+'water.geojson',base+'place-areas.geojson');
   if(wide){resources.push(base+'overview-rivers.geojson',base+'centers.geojson');get('overview-rivers');get('centers');}
   if(reserve||components)resources.push(base+'reservations-'+(reserve?reserve.id:area)+'.geojson');
   root.dataset.mapResources=resources.join(' ');
@@ -350,6 +351,7 @@ function makeFrame(container, options, state) {
   }
   if(areas.length)node(note,'p','','Modern orientation only · '+areas.map(a=>a.name).join(', ')+'. Highlighting is approximate and can extend well beyond the place named in the record.');
   if(!atlas)node(note,'p','',(frame?'':'Optional borders show present-day references from Natural Earth. ')+'Distances are approximate near the center of the map.');
+  if(switchView)node(note,'p','','If a control crowds a place marker, a line connects the button to the mapped point. The Layers menu also lists the places.');
   if(!frame&&!atlas)link(note,'Present-day borders',base+'modern.geojson');
   if (drawnRoutes.length) {
     node(note,'p','','Dashed lines join documented stops in sequence. They do not trace exact paths.');
@@ -602,6 +604,7 @@ function makeFrame(container, options, state) {
     // With letterboxing, clip all overlays to the raster's extent.
     drawing.setAttribute('clip-path','inset('+Math.max(0,mapY)+'px '+Math.max(0,width-mapX-sx*(east-west))+'px '+Math.max(0,height-mapY-sy*(north-south))+'px '+Math.max(0,mapX)+'px) view-box');
     drawing.replaceChildren();
+    if(leaders!==drawing)leaders.replaceChildren();
     const mode=compare?state.side:outlines;
     const split=state.split*width/100;
     const dual=compare && mode==='compare';
@@ -695,7 +698,7 @@ function makeFrame(container, options, state) {
     const visible=[];
     const controls=blocked.slice();
 
-    // Keep a clear target on small Census outlines. Only the button moves.
+    // Keep markers clear of nearby controls and small Census outlines. Only the button moves.
     // The dot at the end of the leader stays on the original projected point.
     const clear=controls.slice();
     if(show('components'))for(const {path,bounds:[w,s,e,n]} of componentPaths){
@@ -715,7 +718,7 @@ function makeFrame(container, options, state) {
           const angle=i*Math.PI/8;
           const a=x+radius*Math.cos(angle),b=y+radius*Math.sin(angle);
           if(!free(a,b))continue;
-          const group=svg(drawing,'g',{class:'tc-leader','pointer-events':'none','data-place-anchor':p.id});
+          const group=svg(leaders,'g',{class:'tc-leader','pointer-events':'none','data-place-anchor':p.id});
           svg(group,'line',{x1:x,y1:y,x2:a,y2:b});
           svg(group,'circle',{cx:x,cy:y,r:1.7});
           return [a,b];
@@ -726,7 +729,8 @@ function makeFrame(container, options, state) {
     for (const p of points) {
       let [x,y]=project(p.xy);
       const pin=placeButton(p);
-      if(components&&show('components')&&show('markers')&&inside([x,y],[0,0,width,height])){
+      const keepTargetClear = (components&&show('components')) || (switchView&&p.active);
+      if(keepTargetClear&&show('markers')&&inside([x,y],[0,0,width,height])){
         [x,y]=position(x,y,p);
         clear.push([x-17,y-17,x+17,y+17]);
       }
