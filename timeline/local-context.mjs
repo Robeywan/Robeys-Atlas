@@ -25,8 +25,10 @@ export function surroundings(id){
     '<p>The dashed area on the interactive map is the '+link('https://tigerweb.geo.census.gov/tigerwebmain/Files/acs24/tigerweb_acs24_otsa_2024_bas24_us.html','2024 Quapaw Oklahoma Tribal Statistical Area')+'. It cannot establish the boundaries of the reservation in 1878. Compare '+link('https://www.quapawnation.com/DocumentCenter/View/9847/Long-Range-Transportation-Plan#page=22','map 1-4 in the Quapaw Nation transportation plan (PDF)')+'.</p>':
     '<p>'+link('/timeline/reservations/'+overlay.id.toLowerCase()+'/',overlay.properties.name+' · 2024 Census outline')+'</p>';
   return context+'<details class="tl-near"><summary>Map references and local geography</summary><p>'+
-    (frame.coast?'Natural Earth · Generalized northern and central Bahamas coastline.':'Modern relief. Map services and data available from U.S. Geological Survey, National Geospatial Program.')+
+    (frame.terrain?'Modern relief · '+link(frame.terrain.url,frame.terrain.label)+'. Coastlines are generalized.':frame.coast?'Natural Earth · Generalized northern and central Bahamas coastline.':'Modern relief. Map services and data available from U.S. Geological Survey, National Geospatial Program.')+
     ' '+data('detail.json','Map frames and methods')+'</p>'+
-    (labels.length?'<p>'+data('towns.json','Census place references')+' · Some nearby towns lie beyond the frame. '+esc(labels.join(' · '))+'</p>':'')+
+    (frame.terrain?.lakeWater?'<p>'+link(frame.terrain.lakeWater.source.url,frame.terrain.lakeWater.source.title)+
+      ' · Selected lakes and bays. '+esc(frame.terrain.lakeWater.features.map(lake=>lake.name).join(' · '))+'</p>':'')+
+    (labels.length?'<p>'+data('towns.json',frame.gnisTowns?'Census and USGS place references':'Census place references')+(frame.gnisTowns?' · '+link(frame.gnisTowns,'USGS populated places'):'')+' · Some nearby towns lie beyond the frame. '+esc(labels.join(' · '))+'</p>':'')+
     (channels.length?'<p>'+data('water.geojson','Selected USGS waterways')+' · Generalized for regional scale only. '+esc(channels.join(' · '))+'</p>':'')+'</details>';
 }

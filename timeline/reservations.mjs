@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import {esc,link,path} from './render.mjs';
 import {surroundings} from './local-context.mjs';
 const data=JSON.parse(readFileSync(new URL('geo/reservations.geojson',import.meta.url)));
+const continent=JSON.parse(readFileSync(new URL('geo/continent.json',import.meta.url)));
 export const reservations=data.features;
 const base=path('reservations');
 export const reservePath=id=>path('reservations',id.toLowerCase());
@@ -77,8 +78,9 @@ function outline(f){
  const holes=rings.length-polys.length;
  const info=extent+(holes?' with '+holes+' interior '+(holes===1?'opening':'openings'):'')+'. North is up. The map spans about '+((right-left)*cos*111.32).toLocaleString('en-US',{maximumSignificantDigits:3})+' km east to west across the outline.';
  const title=esc(name)+', '+esc(states.join(' and '))+' · 2024 Census outline';
- const x=100*(lon+170)/122,y=100*(77-lat)/72;
- const location='<div class="tl-locator"><img src="/timeline/geo/continent.webp" width="2128" height="1472" alt=""><span style="left:'+x.toFixed(3)+'%;top:'+y.toFixed(3)+'%"></span></div>';
+ const [west,south,east,north]=continent.bbox;
+ const x=100*(lon-west)/(east-west),y=100*(north-lat)/(north-south);
+ const location='<div class="tl-locator"><img src="/timeline/geo/'+continent.file+'" width="'+continent.width+'" height="'+continent.height+'" alt=""><span style="left:'+x.toFixed(3)+'%;top:'+y.toFixed(3)+'%"></span></div>';
  return '<figure class="tl-outline"><svg role="img" aria-labelledby="outline-title outline-description" viewBox="0 0 800 510">'+
   '<title id="outline-title">'+title+'</title><desc id="outline-description">'+info+'</desc>'+
   '<path d="'+d+'" fill="#267266" fill-rule="evenodd" stroke="#083e38" stroke-width="1.7" stroke-linejoin="round"/>'+

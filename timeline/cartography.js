@@ -1,7 +1,7 @@
 // Browser-only map for Timeline. Project all layers through the same geographic frame.
 const base = '/timeline/geo/';
 const local = [-119, 44.4, -114.4, 47.2];
-const overview = [-170, 5, -48, 77];
+const overview = [-180, 5, -48, 77];
 const cached = new Map();
 const viewers = new WeakMap();
 const streamBounds = new WeakMap();
@@ -329,11 +329,20 @@ function makeFrame(container, options, state) {
       if(statistical)link(note,'Quapaw Nation transportation plan · map 1-4 (PDF)','https://www.quapawnation.com/DocumentCenter/View/9847/Long-Range-Transportation-Plan#page=22');
       else link(note,'Full reservation map','/timeline/reservations/'+reference.id.toLowerCase()+'/');
     }
-    node(note,'p','',frame.coast?'Modern coastlines generalized by Natural Earth.':'Modern shaded relief. Map services and data available from U.S. Geological Survey, National Geospatial Program. Blank areas may lack elevation coverage.');
+    if(frame.terrain){
+      node(note,'p','','Modern relief and generalized coastlines.');
+      link(note,frame.terrain.label,frame.terrain.url);
+      const lakeWater=frame.terrain.lakeWater;
+      if(lakeWater){
+        node(note,'p','','Selected modern lakes and bays. '+lakeWater.features.map(lake=>lake.name).join(' · '));
+        link(note,lakeWater.source.title,lakeWater.source.url);
+      }
+    }else node(note,'p','',frame.coast?'Modern coastlines generalized by Natural Earth.':'Modern shaded relief. Map services and data available from U.S. Geological Survey, National Geospatial Program. Blank areas may lack elevation coverage.');
     link(note,'Local map sources and frames',base+'detail.json');
     if(nearby.length){
-      node(note,'p','','Selected modern Census places for orientation. Some lie beyond the map edge. '+nearby.map(t=>t[2]+', '+t[3]).join(' · '));
-      link(note,'Census place references',base+'towns.json');
+      node(note,'p','',(frame.gnisTowns?'Selected modern Census and USGS places for orientation.':'Selected modern Census places for orientation.')+' Some lie beyond the map edge. '+nearby.map(t=>t[2]+', '+t[3]).join(' · '));
+      link(note,frame.gnisTowns?'Census and USGS place references':'Census place references',base+'towns.json');
+      if(frame.gnisTowns)link(note,'USGS populated places',frame.gnisTowns);
     }
     if(water.length){
       node(note,'p','','Selected USGS waterways are generalized. They disappear at close zoom. '+[...new Set(water.map(f=>f.properties.name))].join(' · '));

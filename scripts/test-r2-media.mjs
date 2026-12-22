@@ -61,6 +61,9 @@ const sample = () => {
 }
 const photo = sample()
 const portrait = items.find(row => /^assets\/famous-people\/[a-z0-9-]+\.jpg$/.test(row.name))
+const portraitFile = portrait && Object.entries(changed).find(([file, assets]) =>
+  /^famous-people\/[a-z0-9-]+\/index\.html$/.test(file) && assets.includes(portrait.name))?.[0]
+if (portrait) assert(portraitFile, 'Missing profile for portrait ' + portrait.name)
 for (const row of [homeMap, historic, cherokee, photo.row]) {
   assert.equal(row.card, row.name)
   const size = statSync(join(dest, 'pages', row.card)).size
@@ -296,9 +299,8 @@ async function linkedMap(page) {
 }
 
 async function portraitGuide(page) {
-  const slug = portrait.name.split('/').at(-1).replace(/\.jpg$/,'')
   const figure = page.locator('figure.person-picture')
-  await openPage(page, '/famous-people/' + slug + '/')
+  await openPage(page, '/' + portraitFile.replace(/index\.html$/, ''))
   const image = figure.getByRole('img')
   await decoded(image, preview(portrait))
   assert.equal(await image.getAttribute('width'), String(portrait.width))
