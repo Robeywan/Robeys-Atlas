@@ -3,20 +3,19 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 5259,
+    "selectedProfiles": 5266,
     "existingApache": 1,
-    "newProfileTreatments": 5258,
-    "newTreatmentsWithPhotographs": 5212,
-    "decorativeTreatmentsAwaitingPhotographs": 46,
+    "newProfileTreatments": 5265,
+    "newTreatmentsWithPhotographs": 5214,
+    "decorativeTreatmentsAwaitingPhotographs": 51,
     "autoEnrolledThisBuild": [
-      "arctic-slope-regional-corporation",
-      "atxam-corporation",
-      "city-of-anaktuvuk-pass",
-      "nunamiut-corporation",
-      "saints-peter-and-paul-church-st-paul-island",
-      "st-nicholas-church-atka",
-      "tanadgusix-corporation",
-      "unangan-heritage-museum"
+      "big-delta-state-historical-park",
+      "dot-lake-village",
+      "dot-lake-village-cultural-archives",
+      "dot-lake-village-native-corporation",
+      "healy-lake-village-cultural-archive",
+      "mendas-chaag-native-corporation",
+      "sullivan-roadhouse-historical-museum"
     ]
   },
   "treatments": [
@@ -44097,6 +44096,66 @@
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
       "substantiveInspectedSources": 8
+    },
+    {
+      "slug": "big-delta-state-historical-park",
+      "name": "Big Delta State Historical Park",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 152,
+      "angle": 29,
+      "composition": "ribbon",
+      "images": [
+        {
+          "id": "ak-rikas-landing-roadhouse-2009",
+          "title": "Rika’s Roadhouse at the Big Delta crossing",
+          "alt": "A long timber roadhouse with white trim, dormer windows and flower boxes is seen from the river side.",
+          "creator": "Lar",
+          "credit": "Lar · Wikimedia Commons · CC BY-SA 4.0",
+          "date": "July 24, 2009",
+          "scope": "Photographer Lar shows the public roadhouse on the side that faces the Tanana River. The oldest part of the present structure dates to 1913. Resized with the original framing. The Atlas resized the public source image for the web.",
+          "caption": "Photographer Lar shows the public roadhouse on the side that faces the Tanana River. The oldest part of the present structure dates to 1913. Resized with the original framing.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rika%27s_Landing_Roadhouse_-_front_-_DSCN0514.JPG",
+          "rightsLabel": "CC BY-SA 4.0",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "profileSlugs": [
+            "big-delta-state-historical-park"
+          ],
+          "asset": "assets/profile-visuals/ak-rikas-landing-roadhouse-2009.jpg",
+          "cardAsset": "assets/profile-visuals/ak-rikas-landing-roadhouse-2009-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Lar · Wikimedia Commons · CC BY-SA 4.0",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1440,
+              "height": 1080,
+              "bytes": 393461,
+              "sha256": "6fb47050bc61d5a69002961e5426ff4a74dc898e303bc232d463f50576a4d3fd"
+            },
+            "cardAsset": {
+              "width": 540,
+              "height": 405,
+              "bytes": 45523,
+              "sha256": "7fa6259a82484aa8a60fa7e5892c9985f06efc859f77fc9fee3f112a9cda6c6f"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:152;--profile-angle:29deg;--profile-photo:url(\"../../assets/profile-visuals/ak-rikas-landing-roadhouse-2009.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "big-hole-national-battlefield",
@@ -119324,7 +119383,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Published developed profile",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
         "available": 3,
@@ -119334,8 +119393,31 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 6
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 13
+    },
+    {
+      "slug": "dot-lake-village",
+      "name": "Dot Lake Village",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 61,
+      "angle": -43,
+      "composition": "ribbon",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:61;--profile-angle:-43deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 11
     },
     {
       "slug": "dot-lake-village-council",
@@ -119390,7 +119472,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Published developed profile",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -119400,8 +119482,54 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 2
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 9
+    },
+    {
+      "slug": "dot-lake-village-cultural-archives",
+      "name": "Dot Lake Village Cultural Archives",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 38,
+      "angle": 14,
+      "composition": "sweep",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:38;--profile-angle:14deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
+    },
+    {
+      "slug": "dot-lake-village-native-corporation",
+      "name": "Dot Lake Village Native Corporation",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 152,
+      "angle": -6,
+      "composition": "fold",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:152;--profile-angle:-6deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "double-ditch-indian-village",
@@ -167913,7 +168041,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 13
     },
     {
       "slug": "healy-lake-village-council",
@@ -167976,7 +168104,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Published developed profile",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -167986,8 +168114,31 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 5
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 12
+    },
+    {
+      "slug": "healy-lake-village-cultural-archive",
+      "name": "Healy Lake Village Cultural Archive",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 7,
+      "angle": 60,
+      "composition": "ribbon",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:7;--profile-angle:60deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "heard-museum",
@@ -253622,6 +253773,29 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "mendas-chaag-native-corporation",
+      "name": "Mendas Cha-ag Native Corporation",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 301,
+      "angle": -13,
+      "composition": "wash",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:301;--profile-angle:-13deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "mendota-mdewakanton-dakota-tribal-community",
@@ -425664,6 +425838,66 @@
       "substantiveInspectedSources": 5
     },
     {
+      "slug": "sullivan-roadhouse-historical-museum",
+      "name": "Sullivan Roadhouse Historical Museum",
+      "originalId": null,
+      "paper": "#f7f0e3",
+      "accent": "#684c2f",
+      "hue": 272,
+      "angle": -56,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "ak-sullivan-roadhouse-habs-1982",
+          "title": "The north front of the Sullivan Roadhouse in 1982",
+          "alt": "A long, low log building is partly obscured by tall plants, with trees behind it in a black-and-white survey photograph.",
+          "creator": "Jet Lowe · Historic American Buildings Survey",
+          "credit": "Jet Lowe · Historic American Buildings Survey AK-11-A-4 · Library of Congress · U.S. public domain",
+          "date": "July 1982",
+          "scope": "The 1982 survey documents the building before it became the museum at its present location. The original caption identifies the north front. The photograph retains the survey frame and number. The Atlas resized the public source image for the web.",
+          "caption": "The 1982 survey documents the building before it became the museum at its present location. The original caption identifies the north front. The photograph retains the survey frame and number.",
+          "sourceUrl": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ak/ak0000/ak0040/data/ak0040cap.pdf",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "sullivan-roadhouse-historical-museum"
+          ],
+          "asset": "assets/profile-visuals/ak-sullivan-roadhouse-habs-1982.jpg",
+          "cardAsset": "assets/profile-visuals/ak-sullivan-roadhouse-habs-1982-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Jet Lowe · Historic American Buildings Survey AK-11-A-4 · Library of Congress · U.S. public domain",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1024,
+              "height": 816,
+              "bytes": 261100,
+              "sha256": "f8da34e20a1dabb2c6ff38faef03da20565d6ba6efe6643267aa9a79a99a9a62"
+            },
+            "cardAsset": {
+              "width": 540,
+              "height": 430,
+              "bytes": 61642,
+              "sha256": "a8e3dcbfed98beca252d9723c43047fa06979f60daa3ef36b683945da7169fc0"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:272;--profile-angle:-56deg;--profile-photo:url(\"../../assets/profile-visuals/ak-sullivan-roadhouse-habs-1982.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
+    },
+    {
       "slug": "sulujam",
       "name": "Sulujam",
       "originalId": null,
@@ -432350,7 +432584,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 10
     },
     {
       "slug": "tanadgusix-corporation",
