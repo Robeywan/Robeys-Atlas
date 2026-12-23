@@ -3,6 +3,9 @@
   "redirect": false,
   "atlasPackage": true,
   "probes": [
+    {"file":"android-privacy/index.html","selector":".skip","key":"Enter","expect":"#main:focus","name":"Android privacy skip link"},
+    {"file":"android-privacy/index.html","selector":"a[href='#contact']","key":"Enter","expect":"#contact:focus","name":"Android privacy contact link"},
+    {"file":"android-privacy/index.html","selector":"footer a[href='#main']","key":"Enter","expect":"#main:focus","name":"Android privacy return link"},
     {
       "file": "timeline/index.html",
       "selector": ".tc-atlas .tc-layers summary",
@@ -201,6 +204,7 @@
     }
   ],
   "paths": [
+    "android-privacy/index.html",
     "timeline/index.html",
     "timeline/page/2/index.html",
     "timeline/page/108/index.html",
