@@ -45,6 +45,29 @@ async function scan(page) {
   assert.deepEqual(rules, [], page.url());
 }
 
+async function checkAlaskaGuides(page, {scanWithAxe = true} = {}) {
+  const heading = page.getByRole('heading',{name:'Alaska Study Guides', level:2});
+  assert.equal(new URL(page.url()).hash,'#regional-study-guides');
+  await heading.waitFor({state:'visible'});
+  await page.locator('#regional-study-guides:focus').waitFor();
+  const section = page.getByRole('region',{name:'Alaska Study Guides'});
+  const guide = section.getByRole('link',{
+    name:'Alaska through the villages of Kodiak',exact:true
+  });
+  if (scanWithAxe) await scan(page);
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Regional guides reflow');
+  await guide.press('Enter');
+  await page.waitForURL('**/studies/alaska-through-the-villages-of-kodiak/',{waitUntil:'load'});
+  const back = page.getByRole('link',{name:'Alaska Study Guides',exact:true});
+  if (scanWithAxe) await scan(page);
+  await back.press('Enter');
+  await page.waitForURL('**/regions/us-ak/#regional-study-guides',{waitUntil:'load'});
+  await page.locator('#regional-study-guides:focus').waitFor();
+  await page.keyboard.press('Tab');
+  assert(await section.getByRole('link').first().evaluate(el => el === document.activeElement),
+    'Tab from the returning heading should reach the first guide');
+}
+
 try {
   for (const width of [1280,320]) {
     const context = await browser.newContext({viewport:{width,height:850},hasTouch:width===320,
@@ -182,10 +205,26 @@ try {
     await press(page,listBack,'**/regions/us-id/');
     assert.equal(await listFilter.inputValue(),'Directory');
     report.push({width,check:'Static regional directory with scripts enabled'});
+
+    await open(page,'/?place=US-AK#map');
+    await selectedTab('Tribes');
+    const alaskaGuides = results.getByRole('link',{name:'Alaska Study Guides',exact:true});
+    assert.equal(await alaskaGuides.evaluate(el => getComputedStyle(el).textDecorationLine),'underline');
+    await inspect(page,alaskaGuides);
+    if (width === 320) {
+      await alaskaGuides.tap();
+      await page.waitForURL('**/regions/us-ak/#regional-study-guides');
+    } else {
+      await press(page,alaskaGuides,'**/regions/us-ak/#regional-study-guides');
+    }
+    await checkAlaskaGuides(page);
+    report.push({width,check:'Alaska map shortcut, regional guide list and reciprocal link'});
+
     assert.deepEqual(errors,[]);
     await context.close();
 
-    const text = await browser.newContext({viewport:{width,height:850},javaScriptEnabled:false,serviceWorkers:'block'});
+    const text = await browser.newContext({viewport:{width,height:850},javaScriptEnabled:false,
+      reducedMotion:'reduce',serviceWorkers:'block'});
     await text.route('**/*', route => new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort());
     const viewText = await text.newPage();
     await open(viewText, '/regions/us-id/');
@@ -195,7 +234,32 @@ try {
     await press(viewText,textBack,'**/regions/us-id/#map-result-nations-bannock');
     assert(await viewText.locator('#map-result-nations-bannock').isVisible());
     report.push({width,check:'No-script return from Bannock directly to the source row'});
+    await open(viewText,'/regions/us-ak/');
+    await press(viewText,viewText.getByRole('link',{name:'Alaska Study Guides',exact:true}),'**/regions/us-ak/#regional-study-guides');
+    await checkAlaskaGuides(viewText, {scanWithAxe:false});
+    report.push({width,check:'Alaska regional guide list and reciprocal link without scripts'});
     await text.close();
+
+    const staticAudit = await browser.newContext({viewport:{width,height:850},serviceWorkers:'block'});
+    try {
+      await staticAudit.route('**/*', async route => {
+        const url = new URL(route.request().url());
+        if (url.origin !== base.origin) return route.abort();
+        if (!route.request().isNavigationRequest()) return route.continue();
+        // Keep axe's timers available while blocking the application's scripts.
+        const response = await route.fetch();
+        const headers = {...response.headers(),'content-security-policy':"script-src 'none'"};
+        await route.fulfill({response,headers});
+      });
+      const staticPage = await staticAudit.newPage();
+      await open(staticPage,'/regions/us-ak/');
+      assert(await staticPage.locator('select[data-alaska-filter]').evaluate(select=>select.parentElement.hidden));
+      await press(staticPage,staticPage.getByRole('link',{name:'Alaska Study Guides',exact:true}),'**/regions/us-ak/#regional-study-guides');
+      await checkAlaskaGuides(staticPage);
+      report.push({width,check:'Alaska guide list and reading accessibility with site scripts blocked'});
+    } finally {
+      await staticAudit.close();
+    }
 
     const tabContext = await browser.newContext({viewport:{width,height:850},hasTouch:width===320,
       isMobile:width===320,reducedMotion:'reduce',serviceWorkers:'block'});

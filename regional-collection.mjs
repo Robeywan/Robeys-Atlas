@@ -55,7 +55,7 @@ export function regionalCollection({region, cwd, famousPeople, treatyCollection,
   }
 
   for (const guide of studyGuides) {
-    const slug = guide.slug || guide.key?.toLowerCase().replaceAll('_','-');
+    const slug = guide.route;
     const related = via(guide.directory || []);
     if (!related.length && !otherReadings.has(slug) && !guide.regionIds?.includes(regionId)) continue;
     if (!slug) throw Error('Missing '+name+' study route for '+guide.title);
@@ -83,5 +83,5 @@ export function regionalCollection({region, cwd, famousPeople, treatyCollection,
       <ul class="map-nations">${rows.flat().join('')}</ul>
       ${expand}<p class="map-result-note">Some connections follow a nation’s Directory profile. A person may have lived elsewhere or a treaty may have been signed outside ${name}. Modern state lines do not define Indigenous homelands.</p>`;
   }
-  return {count,render};
+  return {count,render,studies};
 }

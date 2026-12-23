@@ -190,7 +190,8 @@ export function californiaCollection(input) {
     const council = councils.get(g.slug.split('-').at(-1));
     if (council) otherTreaties.set(g.slug, 'Unratified · ' + council);
   }
-  return regionalCollection({...input, studyGuides:input.studyGuides.filter(relevantStudy)}, {
+  return regionalCollection({...input, studyGuides:input.studyGuides.filter(guide =>
+    guide.regionIds?.includes(input.region.id) || relevantStudy(guide))}, {
     mapReadings, otherReadings, otherPeople, otherTreaties, profileMaps, priority
   });
 }

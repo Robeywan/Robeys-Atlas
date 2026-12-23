@@ -233,11 +233,13 @@ async function journey(width, javaScriptEnabled) {
         assert(await page.locator('.page-hero h1').evaluate(el =>
           el.scrollWidth <= el.clientWidth + 1 && el.getBoundingClientRect().right <= innerWidth + 1
         ), 'Clipped region name on ' + id)
-        const links = page.getByRole('navigation', { name: 'Regional history' }).getByRole('link')
-        assert.equal(await links.count(), 2)
-        assert(await links.first().isVisible() && await links.last().isVisible())
-        await links.first().focus()
-        assert(await links.first().evaluate(el => document.activeElement === el))
+        const navigation = page.getByRole('navigation', { name: /^(Regional history|Regional research)$/ })
+        const chronology = navigation.locator(`a[href$="/timeline/regions/${id}/"]`)
+        const map = navigation.getByRole('link', { name: 'Timeline map', exact: true })
+        assert(await chronology.isVisible() && await map.isVisible())
+        assert.equal(new URL(await map.getAttribute('href'), page.url()).searchParams.get('area'), id.toUpperCase())
+        await chronology.focus()
+        assert(await chronology.evaluate(el => document.activeElement === el))
         await checkWidth(page)
         await page.keyboard.press('Enter')
         await page.waitForURL(url('regions/' + id + '/'))

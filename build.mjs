@@ -157,7 +157,14 @@ const languageMapPage=`<main id="main" class="wrap historical-library"><section 
 const languageMapPromo=`<section class="language-map-feature temple-language-feature" id="language-map-reference" aria-labelledby="language-feature-title"><div class="language-feature-copy"><h2 id="language-feature-title">Explore the Smithsonian language map</h2><p>Look closely at North America’s language families. Open the Smithsonian-hosted PDF and zoom into the details.</p><a class="language-feature-button" href="language-map/">Open the language map <span aria-hidden="true">↗</span></a><p class="language-feature-note">Approximate language-family areas at different first-contact periods. This is not a single map of nations in 1500, and coverage of Mexico and Central America is limited.</p></div><p class="temple-photo-credit">El Osario, Chichén Itzá · Photo: Álvaro de la Paz Franco<br><a href="https://commons.wikimedia.org/wiki/File:Chich%C3%A9n_Itz%C3%A1_-_Osario_02.jpg" target="_blank" rel="noopener noreferrer">Photo source</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a> · <a href="data/language-map-feature-photo.json">Display notes</a></p></section>`;
 const indigenousLandscapeMap=`<section id="historic-landscape" class="historic-landscape" aria-label="Indigenous American nations, c.16th century — historical reconstruction"><figure class="historic-map-figure"><div class="historic-map-viewport" data-historical-map-viewer tabindex="0" role="region" aria-label="Zoomable map image. Scroll or use plus and minus keys to zoom, arrow keys to pan, and zero to reset."><img src="assets/indigenous-american-nations-16th-century-2024.jpg" width="8900" height="5600" alt="Peter Klumpenhower’s c. 16th-century reconstruction showing many Indigenous nations across North America, with regional inset maps and a name index. Areas are approximate and do not show fixed, comprehensive borders." loading="lazy" decoding="async" draggable="false"></div><noscript><p class="historic-map-noscript">Use the full-resolution image link below to zoom when JavaScript is unavailable.</p></noscript><figcaption><strong>Map:</strong> Peter Klumpenhower (Diné), <em>Indigenous American Nations, c.16th Century</em>, second edition (2024). The creator dedicates the map and its geometry to the public domain; the Atlas provides this courtesy credit and does not imply the creator’s endorsement. <a href="assets/indigenous-american-nations-16th-century-2024.jpg" target="_blank" rel="noopener noreferrer">Open the full-resolution image ↗</a> · <a href="https://indigamerica.blogspot.com/2024/07/indigenous-american-nations-c16th.html" target="_blank" rel="noopener noreferrer">Creator’s edition notes</a> · <a href="https://indigamerica.blogspot.com/p/downloads.html" target="_blank" rel="noopener noreferrer">Original download and reuse terms</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a>.</figcaption></figure></section>`;
 const studyLessons = JSON.parse(fs.readFileSync(path.join(cwd,'data/study-lessons.json'),'utf8'));
-const regionMap=buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGuides:studyLessons.guides,famousPeople,treatyCollection});
+const ownerStudies=JSON.parse(fs.readFileSync(path.join(cwd,'data/owner-studies.json'),'utf8').replace(/^\uFEFF/,''));
+const studyData = name => JSON.parse(fs.readFileSync(path.join(cwd,'data',name+'.json'),'utf8'));
+const studyGuides = createStudyCollection({
+  lessons:studyLessons, readings:studyData('study-readings'), originals:ownerStudies,
+  special:['haudenosaunee-study','thanksgiving-study'].map(studyData),
+  catalogue:leadCatalog.documents, photos:studyData('profile-visual-assets').images, profiles, slug
+});
+const regionMap=buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGuides,famousPeople,treatyCollection});
 const generalDirectoryNames=regions.filter(name=>!regionMap.directoryNames.includes(name));
 const mapFilters=regionMap.directoryNames.map(name=>`<option data-map-directory value="${e(name)}">${e(name)}</option>`).join("");
 const historicalMaps=buildHistoricalMaps({cwd,profiles,e,document,write});
@@ -199,16 +206,9 @@ function sourceCard(s,{index=0,profile=false,base=''}={}){
 }
 
 
-const ownerStudies=JSON.parse(fs.readFileSync(path.join(cwd,'data/owner-studies.json'),'utf8').replace(/^\uFEFF/,''));
-const studyData = name => JSON.parse(fs.readFileSync(path.join(cwd,'data',name+'.json'),'utf8'));
-const studyGuides = createStudyCollection({
-  lessons:studyLessons, readings:studyData('study-readings'), originals:ownerStudies,
-  special:['haudenosaunee-study','thanksgiving-study'].map(studyData),
-  catalogue:leadCatalog.documents, photos:studyData('profile-visual-assets').images, profiles, slug
-});
 function relatedStudyGuides(p) {
-  if (!p.mapRegions?.some(r=>r.id==='US-CA'||r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK'||r.id==='US-TX')) return '';
-  const matches=p.mapRegions.some(r=>r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK'||r.id==='US-TX') ? studyGuides.filter(g=>g.directory?.includes(p.slug)) : californiaStudies(p.slug,studyGuides);
+  if (!p.mapRegions?.some(r=>r.id==='US-CA'||r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK'||r.id==='US-TX'||r.id==='US-AK')) return '';
+  const matches=p.mapRegions.some(r=>r.id==='US-OR'||r.id==='US-WA'||r.id==='US-KS'||r.id==='US-NE'||r.id==='US-SD'||r.id==='US-ND'||r.id==='US-OK'||r.id==='US-TX'||r.id==='US-AK') ? studyGuides.filter(g=>g.directory?.includes(p.slug)) : californiaStudies(p.slug,studyGuides);
   if(!matches.length)return '';
   const links=matches.map(g=>'<li><a href="../../studies/'+e(g.route)+'/">'+e(g.title)+'</a></li>').join('');
   return '<section class="related-studies" id="related-studies"><h2>Related study guides</h2><ul>'+links+'</ul></section>';
@@ -304,8 +304,10 @@ write('contact/thanks/index.html',document('Thanks for writing','Confirmation fo
 write('index.html',document('Indigenous nations & peoples','Explore Indigenous nations and peoples of North America through cited profiles, naming notes, and annotated sources.',home));
 write('study-guides/index.html',leadPage);write('reading-leads/index.html',leadPage);write('data/owner-reading-leads.json',JSON.stringify(leadCatalog,null,2));
 buildReadingRoom({dist,sources:allSources,sourceCard,options,types,write,document});
-for (const guide of studyGuides) write('studies/'+guide.route+'/index.html', studyDocument(document,studyGuides,guide));
-write('study-guides/guides.json', studyIndexJSON(studyGuides));
+for (const guide of studyGuides) {
+  write('studies/'+guide.route+'/index.html', studyDocument(document,studyGuides,guide,regionMap.guideRegionsByRoute.get(guide.route)));
+}
+write('study-guides/guides.json', studyIndexJSON(studyGuides,regionMap.guideRegionsByRoute));
 write('about/index.html',about);write('language-map/index.html',document('North American language map','A zoomable Smithsonian PDF map of Native North American languages and language families, with a clear explanation of its approximate and non-synchronous first-contact scope.',languageMapPage,'../','directory'));
 buildTreaties({collection:treatyCollection,document,write,profilePage});
 buildFamousPeople({collection:famousPeople,document,write});

@@ -1,13 +1,15 @@
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {join} from 'node:path';
 
 const reviewed = 'KS NE ND SD MT ID WY CO NM AZ UT NV CA OR WA OK TX MN AK'.split(' ').map(state=>'US-'+state);
 const categories = new Set(['Tribes','Famous People','Treaties','Maps','Historic Sites','Guides','Museums','Other Entries']);
+const templates = html => new Map([...html.matchAll(/<template id="map-template-([^"]+)">([^]*?)<\/template>/g)].map(([,id,body])=>[id,body]));
 
 // Compare the shipped templates with the original published relationships.
 // Each category is a finding aid and must account for every source row once.
 export function verifyMapTabs(home, published) {
   const counts = new Map();
-  const templates = html => new Map([...html.matchAll(/<template id="map-template-([^"]+)">([^]*?)<\/template>/g)].map(([,id,body])=>[id,body]));
   const shipped=templates(published);
   for (const [id,source] of templates(home)) {
     if (!source.includes('All collections (')) continue;
@@ -73,4 +75,51 @@ export function verifyMapTabs(home, published) {
   assert(!alaska.includes('famous-people/kenojuak-ashevak/'),'Nunavut residence alone does not associate a person with Alaska');
   assert(!alaska.includes('treaties/nunavut-1993/'),'The Nunavut Agreement concerns Canada');
   return Object.fromEntries(counts);
+}
+
+export function verifyRegionalStudyGuides(pages, home) {
+  const read = file => readFileSync(join(pages,file),'utf8');
+  const base = 'https://indigenousnorthamerica.org/';
+  const catalogue = JSON.parse(read('study-guides/guides.json')).guides;
+  const byRoute = new Map(catalogue.map(row=>[new URL(row.url).pathname,row]));
+  const expected = new Map();
+  for (const guide of catalogue) {
+    for (const {id,url} of guide.regionalStudyGuideLists) {
+      if (!expected.has(id)) expected.set(id, new Set());
+      const path = new URL(guide.url).pathname;
+      assert(!expected.get(id).has(path), 'Repeated guide association for '+id+' '+path);
+      assert.equal(url,base+'regions/'+id.toLowerCase()+'/#regional-study-guides');
+      expected.get(id).add(path);
+    }
+  }
+  const snippets=templates(home);
+  for (const [id,template] of snippets) {
+    const region = 'regions/'+id.toLowerCase()+'/';
+    const href = region+'#regional-study-guides';
+    const page = read(region+'index.html');
+    const listing = page.match(/<section class="prose" aria-labelledby="regional-study-guides">([^]*?)<\/section>/)?.[1];
+    const paths = [...(listing||'').matchAll(/<a href="\.\.\/\.\.\/(studies\/[a-z0-9-]+\/)"/g)].map(([,path])=>'/'+path);
+    const links = expected.get(id) || new Set();
+    assert.equal(Boolean(listing),Boolean(links.size), 'Regional guide list for '+id);
+    assert.equal(template.includes('href="'+href+'"'),Boolean(links.size), 'Map guide shortcut for '+id);
+    assert.equal(page.includes('<a class="map-directory-link" href="#regional-study-guides"'),Boolean(links.size), 'Directory guide shortcut for '+id);
+    assert.equal(paths.length,links.size, 'Regional guide count for '+id);
+    assert.deepEqual(new Set(paths),links, 'Published regional guides for '+id);
+    if (template.includes('All collections (')) {
+      const rows = [...template.matchAll(/data-map-collection="Guides"><a href="(studies\/[a-z0-9-]+\/)"/g)].map(([,path])=>'/'+path);
+      assert.deepEqual(rows,paths,'Map and directory guide order agree for '+id);
+    }
+    for (const path of paths) {
+      const guide=byRoute.get(path);
+      const guidePage=read(path.slice(1)+'index.html');
+      assert(guide&&guidePage.includes('href="../../'+href+'"'), 'Missing regional backlink for '+path+' '+id);
+      assert(guidePage.includes('<link rel="canonical" href="'+guide.url+'">'), 'Incorrect guide canonical '+path);
+    }
+  }
+  for (const id of expected.keys()) assert(snippets.has(id),'Study guide region has no map entry: '+id);
+  const alaska=expected.get('US-AK');
+  for (const path of ['/studies/adak-unangax-deep-dive/','/studies/alaska-through-the-villages-of-kodiak/']) {
+    assert(alaska.has(path),path+' belongs in Alaska Study Guides');
+  }
+  return {guideRegions:expected.size,regionalGuideLinks:[...expected.values()].reduce((count,links)=>count+links.size,0)};
 }

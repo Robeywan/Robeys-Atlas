@@ -186,6 +186,13 @@
       "name": "Filter the Alaska Directory"
     },
     {
+      "file": "regions/us-ak/index.html",
+      "selector": ".region-chronology a[href='#regional-study-guides']",
+      "key": "Enter",
+      "expect": "#regional-study-guides:focus",
+      "name": "Jump to Alaska Study Guides"
+    },
+    {
       "file": "timeline/reservations/0110r/index.html",
       "selector": "#tl-reservation-map .tc-layers summary",
       "key": "Enter",
@@ -2020,6 +2027,7 @@
     "timeline/places/ak-boundary-southeast-context/index.html",
     "famous-people/elizabeth-peratrovich/index.html",
     "studies/alaska-through-the-villages-of-kodiak/index.html",
+    "studies/adak-unangax-deep-dive/index.html",
     "nations/kokhanok/index.html",
     "nations/kokhanok-village-council/index.html",
     "nations/koliganek/index.html",

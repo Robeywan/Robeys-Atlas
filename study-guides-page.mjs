@@ -62,17 +62,19 @@ function structuredLesson(g) {
   };
 }
 
-export function studyIndexJSON(guides) {
+export function studyIndexJSON(guides, guideRegions) {
   return JSON.stringify({
     collection:absolute('study-guides/'), language:'en', scope:'Opening lessons and their sources. Each image has its own credit and reuse terms.',
-    guides:guides.map(({title,heading,url,summary,reading,question,photo:p,checked})=>({
+    guides:guides.map(({title,heading,url,summary,reading,question,photo:p,checked,route})=>({
       title,url,heading,summary,reading,question,lessonReviewed:checked,
+      regionalStudyGuideLists:(guideRegions.get(route)||[]).map(({id,name,key})=>
+        ({id,name,url:absolute('regions/'+key+'/#regional-study-guides')})),
       image:{title:p.title,alt:p.alt,caption:p.caption,url:absolute(p.asset),credit:p.creator,source:p.source,rights:p.rightsLabel,rightsUrl:p.rights}
     }))
   },null,2)+'\n';
 }
 
-export function studyDocument(document, guides, guide) {
+export function studyDocument(document, guides, guide, guideRegions=[]) {
   const index = !guide;
   const base = index ? '../' : '../../';
   const url = index ? absolute('study-guides/') : guide.url;
@@ -89,7 +91,7 @@ export function studyDocument(document, guides, guide) {
     '<script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>';
   const title = index ? 'Study guides' : guide.title;
   const description = index ? 'Explore illustrated readings on Indigenous histories, homelands and living communities. Follow the evidence through named sources and questions.' : guide.summary;
-  return document(title,description,index ? renderStudyGuidesPage(guides) : renderGuide(guide,guides),base,'study-guides')
+  return document(title,description,index ? renderStudyGuidesPage(guides) : renderGuide(guide,guides,guideRegions),base,'study-guides')
     .replaceAll('https://indigenous-nations-reading-atlas.calmlamp34.chatgpt.site/',site)
     .replace('</head>', () => head+'</head>');
 }
@@ -223,16 +225,18 @@ function longReading(g) {
   return (contents.length?'<nav class="guide-toc" aria-label="Longer study contents"><h3>In this study</h3><ul>'+contents.join('')+'</ul></nav>':'')+body;
 }
 
-function renderGuide(g, guides) {
+function renderGuide(g, guides, guideRegions) {
   const back = '<a href="../../study-guides/#'+esc(g.key)+'">← All study guides</a>';
   const next = guides[(guides.indexOf(g)+1)%guides.length];
   const extended = g.study || g.blocks.length;
   const refs = sources(g);
-  const regionalLinks = [
-    ['US-KS','Kansas'], ['US-NE','Nebraska'], ['US-SD','South Dakota'], ['US-ND','North Dakota']
-  ].filter(([id])=>g.regionIds?.includes(id)).map(([id,name])=>
-    '<p><a href="../../timeline/regions/'+id.toLowerCase()+'/">'+name+' Timeline</a> · '+
-    '<a href="../../regions/'+id.toLowerCase()+'/">'+name+' regional directory</a></p>').join('');
+  const regionalItems = guideRegions.map(({key,name})=>
+    '<li><a href="../../regions/'+esc(key)+'/#regional-study-guides">'+esc(name)+' Study Guides</a> · '+
+    '<a href="../../regions/'+esc(key)+'/">'+esc(name)+' regional directory</a> · '+
+    '<a href="../../timeline/regions/'+esc(key)+'/">'+esc(name)+' Timeline</a></li>').join('');
+  const regionalLinks = regionalItems?
+    '<section aria-labelledby="guide-regional-title"><h2 id="guide-regional-title">Regional Study Guide Lists</h2><ul>'+
+    regionalItems+'</ul></section>':'';
   const related = g.related.length ? '<section id="directory"><h2>Explore the Atlas directory</h2><ul>'+
     g.related.map(p=>'<li><a href="../../nations/'+p.slug+'/">'+esc(p.title)+'</a></li>').join('')+'</ul></section>' : '';
   const more = !extended ? '' : '<section id="extended-reading" class="guide-long"><h2>Longer study</h2>'+
