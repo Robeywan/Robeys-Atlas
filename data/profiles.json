@@ -239125,7 +239125,9 @@
       "eskimo-walrus-commission",
       "nome-eskimo-community",
       "bering-land-bridge-heritage-center",
-      "alaska-film-archives"
+      "alaska-film-archives",
+      "teller",
+      "kawerak-eskimo-heritage-program"
     ],
     "initialAdequacy": {
       "status": "Adequate initial introduction",
@@ -244954,7 +244956,9 @@
       "king-island-native-community",
       "kawerak-inc",
       "inupiat",
-      "teller-mission-orphanage"
+      "teller-mission-orphanage",
+      "teller",
+      "bering-straits-native-corporation"
     ],
     "initialAdequacy": {
       "status": "Adequate initial introduction",
@@ -246571,7 +246575,7 @@
     "compiledAt": "2026-12-12",
     "kind": "Tribal government or community",
     "region": "Alaska",
-    "overview": "The Native Village of Council is an Iñupiaq tribal government associated with the Niukluk and Fish river area. Its public history follows Native families before, during and after the gold rush and describes the continued community at Akauchak or Kaułiq.",
+    "overview": "The Native Village of Council is an Iñupiaq Tribal government with roots in the Niukluk and Fish river country. The Tribe’s public account names Akauchak and Kaułiq and describes families maintaining homes and seasonal use as settlers arrived, as mining declined and through a new period of federal recognition.",
     "relationshipNote": "The Council place profile follows the physical settlement. This profile follows the Native Village of Council, whose citizens live in and beyond the borough today.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
@@ -246609,6 +246613,31 @@
           "ak-native-village-of-council-2-20261212",
           "ak-native-village-of-council-1-20261212"
         ]
+      },
+      {
+        "title": "A river community and its names",
+        "text": "The Tribe names Iġałuiŋmiut, Ayasaaġiaġmiut and Iġniqtaġmiut among the people who lived in the region. Its account describes relationships among settlements and season-by-season use of the Fish and Niukluk river countries. Read the named groups in the community’s account as part of the region’s history.",
+        "sourceIds": [
+          "ak-native-village-of-council-2-20261212",
+          "ak-community-native-village-of-council-7"
+        ]
+      },
+      {
+        "title": "Mining changed the settlement",
+        "text": "The Tribe dates the discovery that sparked the local mining boom to 1897. Miners began moving away to Nome around 1900. Its account also cites severe epidemic losses, economic changes and the Second World War in subsequent departures. Some Tribal families kept year-round homes in the area through the 1980s. These family histories continue beyond the rise and fall of Council City’s mining population.",
+        "sourceIds": [
+          "ak-native-village-of-council-2-20261212",
+          "ak-community-native-village-of-council-6"
+        ]
+      },
+      {
+        "title": "Federal recognition and governance today",
+        "text": "The Tribe records that its descendants gained federal recognition in the 1990s with support from neighboring Tribes and Kawerak. The current Bureau of Indian Affairs list independently names the Native Village of Council. Members live in multiple communities and continue ties to the river country. Kawerak identifies services it provides from its regional offices and through local Tribal representatives.",
+        "sourceIds": [
+          "ak-native-village-of-council-2-20261212",
+          "ak-community-native-village-of-council-5",
+          "ak-community-native-village-of-council-8"
+        ]
       }
     ],
     "sources": [
@@ -246639,10 +246668,10 @@
           "Tribal government or community"
         ],
         "annotation": "Follow this local or regional source for another perspective on Council.",
-        "contentReviewScope": "Public community history names Akauchak and Kaułiq, describes Iñupiaq connections in the river region and discusses the 1990s recognition history.",
+        "contentReviewScope": "Public community history names Akauchak and Kaułiq, describes Iñupiaq connections in the river region and discusses the 1990s recognition history. The Tribe’s public history names Fish River and Niukluk River communities, describes continuity after the mining boom and gives 1990s recognition in decade precision.",
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-21",
-        "countsTowardMinimum": false
+        "indigenousLed": true
       },
       {
         "id": "ak-native-village-of-council-3-20261212",
@@ -246675,6 +246704,69 @@
         "accessed": "2026-12-12",
         "contentReviewedAt": "2026-12-12",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "ak-community-native-village-of-council-5",
+        "title": "2026 list of federally recognized Tribal entities",
+        "url": "https://www.federalregister.gov/documents/2026/01/30/2026-01899/indian-entities-recognized-by-and-eligible-to-receive-services-from-the-united-states-bureau-of",
+        "publisher": "Bureau of Indian Affairs",
+        "type": "Government",
+        "topics": [
+          "Tribal government or community",
+          "Alaska"
+        ],
+        "annotation": "A dated federal listing for the Native Village of Council, Native Village of Teller and Village of Solomon.",
+        "contentReviewScope": "A dated federal listing for the Native Village of Council, Native Village of Teller and Village of Solomon.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-native-village-of-council-6",
+        "title": "Bering Strait regional governments and institutions",
+        "url": "https://kawerak.org/our-region/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Tribal government or community",
+          "Alaska"
+        ],
+        "annotation": "Distinguishes Tribal governments, municipalities, village and regional corporations and the Tribal consortium. Explains the consortium’s federal compacting role.",
+        "contentReviewScope": "Distinguishes Tribal governments, municipalities, village and regional corporations and the Tribal consortium. Explains the consortium’s federal compacting role.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-native-village-of-council-7",
+        "title": "Tribal Research Protocols, Guidelines, Expectations and Best Practices",
+        "url": "https://kawerak.org/natural-resources/research/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Tribal government or community",
+          "Alaska"
+        ],
+        "annotation": "The publisher links the regional framework written with Tribes, covering permission, knowledge ownership, review and community benefit.",
+        "contentReviewScope": "The publisher links the regional framework written with Tribes, covering permission, knowledge ownership, review and community benefit.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-native-village-of-council-8",
+        "title": "Tribal Affairs and local governance support",
+        "url": "https://kawerak.org/community-services/tribal-affairs/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Tribal government or community",
+          "Alaska"
+        ],
+        "annotation": "Describes direct work with village councils and identifies the communities served by this department.",
+        "contentReviewScope": "Describes direct work with village councils and identifies the communities served by this department.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -246696,16 +246788,21 @@
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "council",
-      "kawerak-inc"
+      "kawerak-inc",
+      "nome",
+      "nome-eskimo-community",
+      "village-of-solomon",
+      "native-village-of-teller"
     ],
     "initialAdequacy": {
-      "status": "Still unfinished",
+      "status": "Adequate initial introduction",
       "reviewedAt": "2026-12-21",
-      "rationale": "The cited sections introduce selected public history and institutions. Community-directed review and additional sources can extend this profile."
+      "rationale": "The cited public sources support the historical and contemporary context described here."
     },
     "overviewSourceIds": [
       "ak-native-village-of-council-2-20261212",
-      "ak-native-village-of-council-1-20261212"
+      "ak-community-native-village-of-council-5",
+      "ak-community-native-village-of-council-6"
     ],
     "readingPrompt": "Compare the account of Council from Kawerak with the state history. Which names and events does each source emphasize?",
     "profileContentReviewedAt": "2026-12-21"
@@ -267382,7 +267479,8 @@
     "relatedProfileSlugs": [
       "marys-igloo",
       "native-village-of-teller",
-      "kawerak-inc"
+      "kawerak-inc",
+      "teller"
     ],
     "initialAdequacy": {
       "status": "Adequate initial introduction",
@@ -276654,6 +276752,26 @@
         "imageIds": [
           "ak-reindeer-seattle-stereograph-1898"
         ]
+      },
+      {
+        "title": "Photograph · The reindeer herd at Teller Station",
+        "text": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+        "sourceIds": [
+          "ak-community-native-village-of-teller-14"
+        ],
+        "imageIds": [
+          "ak-teller-reindeer-station-herd-1894"
+        ]
+      },
+      {
+        "title": "Map · Map of Teller Reindeer Station and vicinity",
+        "text": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "sourceIds": [
+          "ak-community-native-village-of-teller-15"
+        ],
+        "imageIds": [
+          "ak-teller-reindeer-station-map-1894"
+        ]
       }
     ],
     "sources": [
@@ -276861,6 +276979,38 @@
         "accessed": "2026-12-21",
         "contentReviewedAt": "2026-12-21",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "ak-community-native-village-of-teller-14",
+        "title": "The reindeer herd at Teller Station",
+        "url": "https://commons.wikimedia.org/wiki/File:Teller_Reindeer_Station_herd.png",
+        "publisher": "U.S. Bureau of Education",
+        "type": "Academic / reference",
+        "topics": [
+          "Tribal government or community",
+          "Alaska"
+        ],
+        "annotation": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+        "contentReviewScope": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "ak-community-native-village-of-teller-15",
+        "title": "Map of Teller Reindeer Station and vicinity",
+        "url": "https://old-digitalcollections.nypl.org/items/819f8ec0-ed99-0135-e7fb-43716cc5b37d",
+        "publisher": "The New York Public Library",
+        "type": "Academic / reference",
+        "topics": [
+          "Tribal government or community",
+          "Alaska"
+        ],
+        "annotation": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "contentReviewScope": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21",
+        "countsTowardMinimum": false
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -276886,7 +277036,10 @@
       "native-village-of-marys-igloo",
       "kawerak-inc",
       "inupiat",
-      "teller-mission-orphanage"
+      "teller-mission-orphanage",
+      "native-village-of-council",
+      "kawerak-eskimo-heritage-program",
+      "bering-straits-native-corporation"
     ],
     "initialAdequacy": {
       "status": "Adequate initial introduction",
@@ -278081,7 +278234,8 @@
       "unalakleet",
       "inupiat",
       "kawerak-inc",
-      "st-michael"
+      "st-michael",
+      "bering-straits-native-corporation"
     ],
     "initialAdequacy": {
       "status": "Adequate initial introduction",
@@ -280672,7 +280826,9 @@
       "katirvik-cultural-center",
       "eskimo-walrus-commission",
       "king-island-native-community",
-      "bering-land-bridge-heritage-center"
+      "bering-land-bridge-heritage-center",
+      "native-village-of-council",
+      "kawerak-eskimo-heritage-program"
     ],
     "initialAdequacy": {
       "status": "Adequate initial introduction",
@@ -357525,7 +357681,7 @@
     "compiledAt": "2026-12-12",
     "kind": "Regional Alaska Native organization",
     "region": "Alaska",
-    "overview": "Kawerak is a Bering Strait nonprofit tribal consortium that developed from Native land-claims organizing. The organization works with twenty tribal communities in the region.",
+    "overview": "Kawerak is a nonprofit consortium governed by Tribal representatives and elders in the Bering Strait region. It grew out of the Bering Straits Native Association, which formed in 1967 to advocate for Alaska Native land claims. Kawerak incorporated under Alaska law in 1973 and acts on behalf of its member Tribes in regional programs.",
     "relationshipNote": "Read this organization’s history alongside the individual communities in Bering Strait.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
@@ -357543,10 +357699,10 @@
           "Regional Alaska Native organization"
         ],
         "annotation": "From land claims to regional services in the organization’s own account.",
-        "contentReviewScope": "From land claims to regional services in the organization’s own account.",
+        "contentReviewScope": "From land claims to regional services in the organization’s own account. The organization describes its 1967 predecessor, 1973 incorporation, Tribal membership, services and board representation.",
         "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewedAt": "2026-12-21",
+        "indigenousLed": true
       },
       {
         "id": "ak-kawerak-inc-2-20261212",
@@ -357575,10 +357731,10 @@
           "Regional Alaska Native organization"
         ],
         "annotation": "Explore the communities and organizations of the region.",
-        "contentReviewScope": "Explore the communities and organizations of the region.",
+        "contentReviewScope": "Explore the communities and organizations of the region. Distinguishes Tribal governments, municipalities, village and regional corporations and the Tribal consortium. Explains the consortium’s federal compacting role.",
         "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewedAt": "2026-12-21",
+        "indigenousLed": true
       },
       {
         "id": "ak-continuing-kawerak-inc-1",
@@ -357595,6 +357751,148 @@
         "annotation": "Records the elders’ proposal and the establishment of the Nome center in 2016.",
         "contentReviewedAt": "2026-12-21",
         "contentReviewScope": "Records the elders’ proposal and the establishment of the Nome center in 2016."
+      },
+      {
+        "id": "ak-community-kawerak-inc-5",
+        "title": "Serving the Bering Straits",
+        "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/serving-bering-straits-kawerak-nonprofit-corporation",
+        "publisher": "Loretta Bullard · Cultural Survival",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "First-person account of Kawerak’s incorporation, services, regional setting and goals for village-directed work.",
+        "contentReviewScope": "First-person account of Kawerak’s incorporation, services, regional setting and goals for village-directed work.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-6",
+        "title": "Participating self-governance Tribes and consortia · 2024",
+        "url": "https://www.bia.gov/sites/default/files/media_document/self_governance_tribes_by_region_as_of_07.24.24.pdf#page=1",
+        "publisher": "Bureau of Indian Affairs",
+        "type": "Government",
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "Gives 1992 as the initial year of Kawerak’s participation and lists the number of participating Tribal governments.",
+        "contentReviewScope": "Gives 1992 as the initial year of Kawerak’s participation and lists the number of participating Tribal governments.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-7",
+        "title": "Fifty years of the Alaska Native Claims Settlement Act",
+        "url": "https://beringstraits.com/ancsa-50/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "Records the June 23, 1972 state incorporation and the history of the regional corporation’s Point Spencer selection.",
+        "contentReviewScope": "Records the June 23, 1972 state incorporation and the history of the regional corporation’s Point Spencer selection.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-8",
+        "title": "BIA and IHS reorganization hearings · Loretta Bullard’s testimony",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_IN2_11-2e45cbdcdb6b2e75fc75c5d0c36030c0/html/GOVPUB-Y4_IN2_11-2e45cbdcdb6b2e75fc75c5d0c36030c0.htm",
+        "publisher": "Senate Committee on Indian Affairs",
+        "type": "Government",
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "Bullard identifies her role at Kawerak and explains Tribal oversight, regional services and federal self-governance.",
+        "contentReviewScope": "Bullard identifies her role at Kawerak and explains Tribal oversight, regional services and federal self-governance.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-9",
+        "title": "Tribal Affairs and local governance support",
+        "url": "https://kawerak.org/community-services/tribal-affairs/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "Describes direct work with village councils and identifies the communities served by this department.",
+        "contentReviewScope": "Describes direct work with village councils and identifies the communities served by this department.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-10",
+        "title": "About the regional Native corporation",
+        "url": "https://beringstraits.com/about/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "Describes the separate 1972 regional corporation organized under ANCSA, its main office and land arrangements.",
+        "contentReviewScope": "Describes the separate 1972 regional corporation organized under ANCSA, its main office and land arrangements.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-11",
+        "title": "Eskimo Heritage Program",
+        "url": "https://kawerak.org/cultural-development/eskimo-heritage-program/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "Explains why the program began in 1981, its elder-led oversight, the scope of the archive and the process for requesting access.",
+        "contentReviewScope": "Explains why the program began in 1981, its elder-led oversight, the scope of the archive and the process for requesting access.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-12",
+        "title": "Tribal Research Protocols, Guidelines, Expectations and Best Practices",
+        "url": "https://kawerak.org/natural-resources/research/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "The publisher links the regional framework written with Tribes, covering permission, knowledge ownership, review and community benefit.",
+        "contentReviewScope": "The publisher links the regional framework written with Tribes, covering permission, knowledge ownership, review and community benefit.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-inc-13",
+        "title": "Kawerak newsletter · language documentation and oral history",
+        "url": "https://kawerak.org/wp-content/uploads/2018/02/Issue4.pdf#page=4",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Regional Alaska Native organization",
+          "Alaska"
+        ],
+        "annotation": "Names William Kaputak, interviewer Margaret Seeganna and the 1981 recording in the Inalik dialect.",
+        "contentReviewScope": "Names William Kaputak, interviewer Margaret Seeganna and the 1981 recording in the Inalik dialect.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
       }
     ],
     "sections": [
@@ -357622,6 +357920,42 @@
         ],
         "imageIds": [
           "alaska-kawerak-katirvik-roche-2019"
+        ]
+      },
+      {
+        "title": "Organizing across the Bering Strait region",
+        "text": "Representatives came together in the Bering Straits Native Association in 1967. Kawerak traces its early organizing to collective land-claims advocacy and to a federal grant supporting its early work. After the 1971 land claims law, the association organized a nonprofit under state law. Loretta Bullard’s account dates its incorporation to February 20, 1973.",
+        "sourceIds": [
+          "ak-kawerak-inc-1-20261212",
+          "ak-community-kawerak-inc-5",
+          "ak-community-kawerak-inc-7"
+        ]
+      },
+      {
+        "title": "Tribal leadership and federal self-governance",
+        "text": "Kawerak’s governing board brings together representatives of the region’s Tribal councils, elder representatives and leadership from the regional health organization. The federal self-governance roster dates Kawerak’s initial participation to 1992. Bullard’s congressional testimony describes how the participating Tribal governments directed the consortium’s work.",
+        "sourceIds": [
+          "ak-kawerak-inc-1-20261212",
+          "ak-community-kawerak-inc-6",
+          "ak-community-kawerak-inc-8"
+        ]
+      },
+      {
+        "title": "Three institutions with different responsibilities",
+        "text": "Kawerak’s regional guide explains the responsibilities of Tribal governments, city governments, village corporations and regional organizations. The ANCSA regional corporation manages corporate land interests and shareholder programs. Kawerak organizes services authorized by Tribal governments, including assistance with public administration, education and transportation.",
+        "sourceIds": [
+          "ak-kawerak-inc-3-20261212",
+          "ak-community-kawerak-inc-9",
+          "ak-community-kawerak-inc-10"
+        ]
+      },
+      {
+        "title": "Community authority over cultural records",
+        "text": "The Eskimo Heritage Program began in 1981 and records community histories and language work. A regional research protocol explains responsibilities to the participating Tribes, including permission, review and how findings are shared. The program’s collection descriptions and access guidance help readers find the appropriate community or archive.",
+        "sourceIds": [
+          "ak-community-kawerak-inc-11",
+          "ak-community-kawerak-inc-12",
+          "ak-community-kawerak-inc-13"
         ]
       }
     ],
@@ -357667,15 +358001,23 @@
       "native-village-of-shishmaref",
       "st-michael",
       "native-village-of-saint-michael",
-      "stebbins-community-association"
+      "stebbins-community-association",
+      "nome-eskimo-community",
+      "kawerak-eskimo-heritage-program",
+      "bering-straits-native-corporation",
+      "native-village-of-council",
+      "teller"
     ],
     "initialAdequacy": {
-      "status": "Still unfinished",
+      "status": "Adequate initial introduction",
       "reviewedAt": "2026-12-21",
-      "rationale": "The cited sections introduce selected public history and institutions. Community-directed review and additional sources can extend this profile."
+      "rationale": "The cited public sources support the historical and contemporary context described here."
     },
     "overviewSourceIds": [
-      "ak-kawerak-inc-1-20261212"
+      "ak-kawerak-inc-1-20261212",
+      "ak-kawerak-inc-3-20261212",
+      "ak-community-kawerak-inc-5",
+      "ak-community-kawerak-inc-6"
     ],
     "readingPrompt": "What changed between the work of the Bering Straits Native Association and Kawerak’s incorporation in 1973?",
     "profileContentReviewedAt": "2026-12-21"
@@ -374046,6 +374388,22 @@
         "contentReviewedAt": "2026-12-17",
         "accessed": "2026-12-17",
         "countsTowardMinimum": true
+      },
+      {
+        "id": "ak-community-brevig-mission-10",
+        "title": "Map of Teller Reindeer Station and vicinity",
+        "url": "https://old-digitalcollections.nypl.org/items/819f8ec0-ed99-0135-e7fb-43716cc5b37d",
+        "publisher": "The New York Public Library",
+        "type": "Academic / reference",
+        "topics": [
+          "Iñupiat community and Tribal government",
+          "Sitaisaq, Port Clarence, Seward Peninsula, western Alaska"
+        ],
+        "annotation": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "contentReviewScope": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21",
+        "countsTowardMinimum": false
       }
     ],
     "sections": [
@@ -374082,6 +374440,16 @@
           "directory-review-476-elders",
           "ak-brevig-mission-4-20261212",
           "directory-review-476-watch"
+        ]
+      },
+      {
+        "title": "Map · Map of Teller Reindeer Station and vicinity",
+        "text": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "sourceIds": [
+          "ak-community-brevig-mission-10"
+        ],
+        "imageIds": [
+          "ak-teller-reindeer-station-map-1894"
         ]
       }
     ],
@@ -374558,7 +374926,9 @@
     "relatedProfileSlugs": [
       "native-village-of-diomede",
       "kawerak-inc",
-      "wales"
+      "wales",
+      "teller",
+      "kawerak-eskimo-heritage-program"
     ],
     "initialAdequacy": {
       "status": "Adequate initial introduction",
@@ -376218,7 +376588,8 @@
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "native-village-of-marys-igloo",
-      "native-village-of-teller"
+      "native-village-of-teller",
+      "teller"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -376546,7 +376917,11 @@
       "carrie-m-mclain-memorial-museum",
       "king-island",
       "bering-land-bridge-heritage-center",
-      "alaska-film-archives"
+      "alaska-film-archives",
+      "kawerak-inc",
+      "native-village-of-council",
+      "kawerak-eskimo-heritage-program",
+      "bering-straits-native-corporation"
     ],
     "initialAdequacy": {
       "status": "Not assessed",
@@ -378216,7 +378591,7 @@
     "compiledAt": "2026-12-12",
     "kind": "Alaska Native community or place",
     "region": "Alaska",
-    "overview": "Teller lies between Port Clarence and Grantley Harbor. Kawerak describes a community where families have roots in other Seward Peninsula and Bering Strait settlements, including Mary’s Igloo.",
+    "overview": "Teller is an Iñupiaq community on a spit between Grantley Harbor and Port Clarence on the Seward Peninsula. The regional history connects families in the modern town to Mary’s Igloo, King Island, Diomede and Wales. Nearby names identify the historic Teller Reindeer Station and the former Teller Mission across the harbor, now Brevig Mission.",
     "relationshipNote": "The local history describes Teller. The place name alone does not establish citizenship or the extent of Tribal lands.",
     "researchStatus": "source-guide",
     "entryStage": "source-context",
@@ -378234,10 +378609,10 @@
           "Alaska Native community or place"
         ],
         "annotation": "Find the regional context for Teller in the listing maintained by Kawerak.",
-        "contentReviewScope": "Find the regional context for Teller in the listing maintained by Kawerak.",
+        "contentReviewScope": "Find the regional context for Teller in the listing maintained by Kawerak. Distinguishes Tribal governments, municipalities, village and regional corporations and the Tribal consortium. Explains the consortium’s federal compacting role.",
         "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewedAt": "2026-12-21",
+        "indigenousLed": true
       },
       {
         "id": "ak-teller-2-20261212",
@@ -378250,10 +378625,10 @@
           "Alaska Native community or place"
         ],
         "annotation": "Follow this local or regional source for another perspective on Teller.",
-        "contentReviewScope": "Follow this local or regional source for another perspective on Teller.",
+        "contentReviewScope": "Follow this local or regional source for another perspective on Teller. Distinguishes the modern town from Teller Reindeer Station and Teller Mission and describes travel, family ties, village institutions and subsistence.",
         "accessed": "2026-12-12",
-        "contentReviewedAt": "2026-12-12",
-        "countsTowardMinimum": false
+        "contentReviewedAt": "2026-12-21",
+        "indigenousLed": true
       },
       {
         "id": "ak-teller-3-20261212",
@@ -378318,6 +378693,160 @@
         "accessed": "2026-12-21",
         "contentReviewedAt": "2026-12-21",
         "countsTowardMinimum": false
+      },
+      {
+        "id": "ak-community-teller-7",
+        "title": "Teller Local Economic Development Plan, 2013–2018",
+        "url": "https://kawerak.org/wp-content/uploads/2018/02/teller.pdf",
+        "publisher": "Teller planning committee · Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "The public community plan describes its Tribal, municipal and corporate institutions, travel barriers and projects in the period of the plan.",
+        "contentReviewScope": "The public community plan describes its Tribal, municipal and corporate institutions, travel barriers and projects in the period of the plan.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-8",
+        "title": "Brevig Mission",
+        "url": "https://kawerak.org/our-region/brevig-mission/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "Gives the history of the settlement across Port Clarence, its school and mission, the reindeer program and the losses of 1918.",
+        "contentReviewScope": "Gives the history of the settlement across Port Clarence, its school and mission, the reindeer program and the losses of 1918.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-9",
+        "title": "Teller community profile",
+        "url": "https://akenergygateway.alaska.edu/explore/communities/teller/general",
+        "publisher": "University of Alaska Fairbanks · Alaska Energy Data Gateway",
+        "type": "Academic / reference",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "A separate public reference identifies Teller’s transportation and geographic setting beside Port Clarence.",
+        "contentReviewScope": "A separate public reference identifies Teller’s transportation and geographic setting beside Port Clarence.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-10",
+        "title": "Report on the introduction of domesticated reindeer into Alaska",
+        "url": "https://www.govinfo.gov/content/pkg/SERIALSET-03160_00_00-070-0070-0000/pdf/SERIALSET-03160_00_00-070-0070-0000.pdf#page=33",
+        "publisher": "Sheldon Jackson · Department of the Interior",
+        "type": "Government",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "An 1894 federal publication with a plate captioned Teller Reindeer Station, Port Clarence, Alaska, 1893, and the agent’s account of the station’s purpose. Read alongside Tribal histories.",
+        "contentReviewScope": "An 1894 federal publication with a plate captioned Teller Reindeer Station, Port Clarence, Alaska, 1893, and the agent’s account of the station’s purpose. Read alongside Tribal histories.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-11",
+        "title": "Teller Reindeer Station loan agreement · September 5, 1894",
+        "url": "https://www.govinfo.gov/content/pkg/SERIALSET-03280_00_00-026-0092-0000/pdf/SERIALSET-03280_00_00-026-0092-0000.pdf#page=133",
+        "publisher": "U.S. Bureau of Education · Government Publishing Office",
+        "type": "Government",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "Printed page 84 of the report reproduces the herd loan terms and lists An te si look, the other participants, Sheldon Jackson and a witness.",
+        "contentReviewScope": "Printed page 84 of the report reproduces the herd loan terms and lists An te si look, the other participants, Sheldon Jackson and a witness.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-12",
+        "title": "Federal correspondence on An te si look and the Teller herd",
+        "url": "https://www.govinfo.gov/content/pkg/SERIALSET-03280_00_00-026-0092-0000/pdf/SERIALSET-03280_00_00-026-0092-0000.pdf#page=99",
+        "publisher": "U.S. Bureau of Education · Government Publishing Office",
+        "type": "Government",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "Identifies An te si look as a herder, lists deer owed as pay and describes establishing a separate herd. The same volume records his work building a cart.",
+        "contentReviewScope": "Identifies An te si look as a herder, lists deer owed as pay and describes establishing a separate herd. The same volume records his work building a cart.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-13",
+        "title": "2026 list of federally recognized Tribal entities",
+        "url": "https://www.federalregister.gov/documents/2026/01/30/2026-01899/indian-entities-recognized-by-and-eligible-to-receive-services-from-the-united-states-bureau-of",
+        "publisher": "Bureau of Indian Affairs",
+        "type": "Government",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "A dated federal listing for the Native Village of Council, Native Village of Teller and Village of Solomon.",
+        "contentReviewScope": "A dated federal listing for the Native Village of Council, Native Village of Teller and Village of Solomon.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-14",
+        "title": "Teller, GNIS feature 1410730",
+        "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1410730",
+        "publisher": "U.S. Geological Survey",
+        "type": "Government",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "A federal name and modern place reference for Teller.",
+        "contentReviewScope": "A federal name and modern place reference for Teller.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-teller-15",
+        "title": "The reindeer herd at Teller Station",
+        "url": "https://commons.wikimedia.org/wiki/File:Teller_Reindeer_Station_herd.png",
+        "publisher": "U.S. Bureau of Education",
+        "type": "Academic / reference",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+        "contentReviewScope": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21",
+        "countsTowardMinimum": false
+      },
+      {
+        "id": "ak-community-teller-16",
+        "title": "Map of Teller Reindeer Station and vicinity",
+        "url": "https://old-digitalcollections.nypl.org/items/819f8ec0-ed99-0135-e7fb-43716cc5b37d",
+        "publisher": "The New York Public Library",
+        "type": "Academic / reference",
+        "topics": [
+          "Alaska Native community or place",
+          "Alaska"
+        ],
+        "annotation": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "contentReviewScope": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21",
+        "countsTowardMinimum": false
       }
     ],
     "sections": [
@@ -378349,6 +378878,66 @@
         "imageIds": [
           "ak-teller-topo-1950"
         ]
+      },
+      {
+        "title": "The village, mission and reindeer station",
+        "text": "Kawerak’s public history places the federal Teller Reindeer Station near Port Clarence from 1892 to 1900. The old mission across the harbor began in 1900 and took the name Brevig Mission in 1903. The regional account dates the establishment of the present Teller settlement to the local mining boom around 1900, while families’ use of the area extends much further back.",
+        "sourceIds": [
+          "ak-teller-2-20261212",
+          "ak-community-teller-8",
+          "ak-community-teller-10"
+        ]
+      },
+      {
+        "title": "Herding, trade and travel",
+        "text": "Harbor passages and links to inland families shaped Teller’s role as a place to trade. Reindeer herding grew alongside older systems of food gathering. Kawerak’s account describes fishing, the use of marine resources and reindeer, and family ties across the region. In 1894 a federal agent signed a livestock loan with the herder whose name the document records as An te si look. The loan terms and the station pictures preserve different parts of the history.",
+        "sourceIds": [
+          "ak-teller-2-20261212",
+          "ak-community-teller-7",
+          "ak-community-teller-10",
+          "ak-community-teller-11",
+          "ak-community-teller-12"
+        ]
+      },
+      {
+        "title": "Who does what in Teller",
+        "text": "The 2013–2018 community plan describes the Native Village of Teller, the City of Teller, the local Native corporation and neighbors’ separate Tribal government for Mary’s Igloo. Those institutions represent distinct groups of citizens, residents or shareholders. The City dates to 1963 in the published regional history.",
+        "sourceIds": [
+          "ak-community-teller-7",
+          "ak-teller-2-20261212",
+          "ak-teller-1-20261212",
+          "ak-community-teller-13"
+        ]
+      },
+      {
+        "title": "A changing coast",
+        "text": "The modern public place reference locates the town between the harbor and bay. Teller’s community plan explains how the site and available transport affect local travel and projects. Historical station and mission names should be read with the date of the map or account that uses them.",
+        "sourceIds": [
+          "ak-community-teller-9",
+          "ak-community-teller-14",
+          "ak-community-teller-7",
+          "ak-community-teller-8"
+        ]
+      },
+      {
+        "title": "Photograph · The reindeer herd at Teller Station",
+        "text": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+        "sourceIds": [
+          "ak-community-teller-15"
+        ],
+        "imageIds": [
+          "ak-teller-reindeer-station-herd-1894"
+        ]
+      },
+      {
+        "title": "Map · Map of Teller Reindeer Station and vicinity",
+        "text": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+        "sourceIds": [
+          "ak-community-teller-16"
+        ],
+        "imageIds": [
+          "ak-teller-reindeer-station-map-1894"
+        ]
       }
     ],
     "identityVerifiedAt": "2026-12-12",
@@ -378370,16 +378959,24 @@
     "relatedProfileSlugs": [
       "native-village-of-teller",
       "brevig-mission",
-      "kawerak-inc"
+      "kawerak-inc",
+      "marys-igloo",
+      "native-village-of-marys-igloo",
+      "native-village-of-brevig-mission",
+      "diomede",
+      "king-island-native-community",
+      "bering-straits-native-corporation"
     ],
     "initialAdequacy": {
-      "status": "Still unfinished",
+      "status": "Adequate initial introduction",
       "reviewedAt": "2026-12-21",
-      "rationale": "The cited sections introduce selected public history and institutions. Community-directed review and additional sources can extend this profile."
+      "rationale": "The cited public sources support the historical and contemporary context described here."
     },
     "overviewSourceIds": [
       "ak-teller-2-20261212",
-      "ak-teller-3-20261212"
+      "ak-community-teller-7",
+      "ak-community-teller-8",
+      "ak-community-teller-9"
     ],
     "readingPrompt": "Compare the image of Teller with the 2004 map. What can you see in the photograph that the map leaves out?",
     "profileContentReviewedAt": "2026-12-21"
@@ -747174,7 +747771,8 @@
     "relatedOriginalIds": [],
     "relatedProfileSlugs": [
       "solomon",
-      "kawerak-inc"
+      "kawerak-inc",
+      "native-village-of-council"
     ],
     "initialAdequacy": {
       "status": "Still unfinished",
@@ -1009836,6 +1010434,375 @@
       "ak-community-sullivan-roadhouse-historical-museum-4"
     ],
     "relationshipNote": "The sources document this entry’s association with Delta Junction. The related Directory profiles offer further community and historical context.",
+    "profileContentReviewedAt": "2026-12-21",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-21",
+      "rationale": "The cited public sources support the historical and contemporary context described here."
+    }
+  },
+  {
+    "name": "Kawerak Eskimo Heritage Program",
+    "kind": "Indigenous cultural archive",
+    "region": "Alaska",
+    "originalId": null,
+    "added": true,
+    "compiledAt": "2026-12-21",
+    "identityVerifiedAt": "2026-12-21",
+    "entryStage": "source-context",
+    "researchStatus": "source-guide",
+    "coverageLevel": "developed-profile",
+    "researchComplete": false,
+    "searchTerms": [],
+    "relatedOriginalIds": [],
+    "relatedProfileSlugs": [
+      "kawerak-inc",
+      "nome",
+      "nome-eskimo-community",
+      "king-island-native-community",
+      "diomede",
+      "native-village-of-teller"
+    ],
+    "sources": [
+      {
+        "id": "ak-community-kawerak-eskimo-heritage-program-1",
+        "title": "Eskimo Heritage Program",
+        "url": "https://kawerak.org/cultural-development/eskimo-heritage-program/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Indigenous cultural archive",
+          "Alaska"
+        ],
+        "annotation": "Explains why the program began in 1981, its elder-led oversight, the scope of the archive and the process for requesting access.",
+        "contentReviewScope": "Explains why the program began in 1981, its elder-led oversight, the scope of the archive and the process for requesting access.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-eskimo-heritage-program-2",
+        "title": "Kawerak newsletter · language documentation and oral history",
+        "url": "https://kawerak.org/wp-content/uploads/2018/02/Issue4.pdf#page=4",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Indigenous cultural archive",
+          "Alaska"
+        ],
+        "annotation": "Names William Kaputak, interviewer Margaret Seeganna and the 1981 recording in the Inalik dialect.",
+        "contentReviewScope": "Names William Kaputak, interviewer Margaret Seeganna and the 1981 recording in the Inalik dialect.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-eskimo-heritage-program-3",
+        "title": "Chinook radio program · heritage documentation",
+        "url": "https://oharchives.library.uaf.edu/85/85-196_t01.pdf",
+        "publisher": "University of Alaska Fairbanks Oral History Archives",
+        "type": "Museum / archive",
+        "topics": [
+          "Indigenous cultural archive",
+          "Alaska"
+        ],
+        "annotation": "The finding aid describes an early 1980s program with Kawerak fieldworkers and discusses local interviews and the value of village-specific education.",
+        "contentReviewScope": "The finding aid describes an early 1980s program with Kawerak fieldworkers and discusses local interviews and the value of village-specific education.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-eskimo-heritage-program-4",
+        "title": "November 1990 Agluktuk · Margaret Seeganna’s Elder of the Year recognition",
+        "url": "https://beringstraits.com/wp-content/uploads/2026/01/1990-Agluktuk-November.pdf#page=2",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Indigenous cultural archive",
+          "Alaska"
+        ],
+        "annotation": "The page identifies Margaret Seeganna’s links to Big Diomede, King Island and Nome and documents her work in recording, translating and teaching. A labelled photograph accompanies the account.",
+        "contentReviewScope": "The page identifies Margaret Seeganna’s links to Big Diomede, King Island and Nome and documents her work in recording, translating and teaching. A labelled photograph accompanies the account.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-kawerak-eskimo-heritage-program-5",
+        "title": "Tribal Research Protocols, Guidelines, Expectations and Best Practices",
+        "url": "https://kawerak.org/natural-resources/research/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Indigenous cultural archive",
+          "Alaska"
+        ],
+        "annotation": "The publisher links the regional framework written with Tribes, covering permission, knowledge ownership, review and community benefit.",
+        "contentReviewScope": "The publisher links the regional framework written with Tribes, covering permission, knowledge ownership, review and community benefit.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Recording village histories",
+        "text": "Regional fieldworkers recorded local speakers and identified the communities and dialects involved. Kawerak describes recordings of skin sewing, boat building, food preparation and travel alongside oral histories. In 1981, Margaret Seeganna interviewed William Kaputak of Little Diomede in the Inalik dialect.",
+        "sourceIds": [
+          "ak-community-kawerak-eskimo-heritage-program-1",
+          "ak-community-kawerak-eskimo-heritage-program-2",
+          "ak-community-kawerak-eskimo-heritage-program-4"
+        ]
+      },
+      {
+        "title": "Elder oversight and archival access",
+        "text": "The Kawerak Elders Advisory Committee and the organization’s board oversee the program. The archive lists ways to request access and assistance. Regional protocols describe why communities should guide research, attribution and decisions about sharing materials.",
+        "sourceIds": [
+          "ak-community-kawerak-eskimo-heritage-program-1",
+          "ak-community-kawerak-eskimo-heritage-program-5"
+        ]
+      }
+    ],
+    "identificationEvidence": [
+      {
+        "url": "https://kawerak.org/cultural-development/eskimo-heritage-program/",
+        "title": "Eskimo Heritage Program",
+        "publisher": "Kawerak, Inc.",
+        "scope": "Explains why the program began in 1981, its elder-led oversight, the scope of the archive and the process for requesting access. This Directory entry is associated with Nome, Alaska.",
+        "reviewedAt": "2026-12-21",
+        "identityOnly": true,
+        "countsTowardMinimum": false
+      }
+    ],
+    "overview": "Kawerak’s Eskimo Heritage Program is an elder-guided regional archive and educational program established in 1981. It catalogues spoken histories, songs, photographs and other kinds of records from the Bering Strait region.",
+    "overviewSourceIds": [
+      "ak-community-kawerak-eskimo-heritage-program-1",
+      "ak-community-kawerak-eskimo-heritage-program-2",
+      "ak-community-kawerak-eskimo-heritage-program-3"
+    ],
+    "relationshipNote": "The sources document this entry’s association with Nome. The related Directory profiles offer further community and historical context.",
+    "profileContentReviewedAt": "2026-12-21",
+    "initialAdequacy": {
+      "status": "Adequate initial introduction",
+      "reviewedAt": "2026-12-21",
+      "rationale": "The cited public sources support the historical and contemporary context described here."
+    }
+  },
+  {
+    "name": "Bering Straits Native Corporation",
+    "kind": "Alaska Native regional corporation",
+    "region": "Alaska",
+    "originalId": null,
+    "added": true,
+    "compiledAt": "2026-12-21",
+    "identityVerifiedAt": "2026-12-21",
+    "entryStage": "source-context",
+    "researchStatus": "source-guide",
+    "coverageLevel": "developed-profile",
+    "researchComplete": false,
+    "searchTerms": [],
+    "relatedOriginalIds": [],
+    "relatedProfileSlugs": [
+      "kawerak-inc",
+      "nome",
+      "teller",
+      "native-village-of-teller",
+      "native-village-of-brevig-mission",
+      "native-village-of-unalakleet"
+    ],
+    "sources": [
+      {
+        "id": "ak-community-bering-straits-native-corporation-1",
+        "title": "About the regional Native corporation",
+        "url": "https://beringstraits.com/about/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "Describes the separate 1972 regional corporation organized under ANCSA, its main office and land arrangements.",
+        "contentReviewScope": "Describes the separate 1972 regional corporation organized under ANCSA, its main office and land arrangements.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-2",
+        "title": "Fifty years of the Alaska Native Claims Settlement Act",
+        "url": "https://beringstraits.com/ancsa-50/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "Records the June 23, 1972 state incorporation and the history of the regional corporation’s Point Spencer selection.",
+        "contentReviewScope": "Records the June 23, 1972 state incorporation and the history of the regional corporation’s Point Spencer selection.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-3",
+        "title": "Bering Straits Native Corporation and ANCSA timeline",
+        "url": "https://beringstraits.com/ancsa-50-timeline/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "The corporation traces its organization, Gail Schubert’s public work and the Point Spencer land conveyance.",
+        "contentReviewScope": "The corporation traces its organization, Gail Schubert’s public work and the Point Spencer land conveyance.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-4",
+        "title": "Bering Strait regional governments and institutions",
+        "url": "https://kawerak.org/our-region/",
+        "publisher": "Kawerak, Inc.",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "Distinguishes Tribal governments, municipalities, village and regional corporations and the Tribal consortium. Explains the consortium’s federal compacting role.",
+        "contentReviewScope": "Distinguishes Tribal governments, municipalities, village and regional corporations and the Tribal consortium. Explains the consortium’s federal compacting role.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-5",
+        "title": "Port Clarence · land conveyances and regional history",
+        "url": "https://beringstraits.com/port-clarence/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "Records the corporation’s 1976 land selection, July 2020 conveyance, and its account of the harbor’s importance and later land-management discussions.",
+        "contentReviewScope": "Records the corporation’s 1976 land selection, July 2020 conveyance, and its account of the harbor’s importance and later land-management discussions.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-6",
+        "title": "Public Law 114–120, title V, subtitle C · Point Spencer",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ120/html/PLAW-114publ120.htm",
+        "publisher": "United States Congress · Government Publishing Office",
+        "type": "Government",
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "The law dated February 8, 2016 specifies distinct terms for federal, Alaska and Native-corporation land interests, obligations and coordination.",
+        "contentReviewScope": "The law dated February 8, 2016 specifies distinct terms for federal, Alaska and Native-corporation land interests, obligations and coordination.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-7",
+        "title": "Final patent signed at Point Spencer · July 30, 2020",
+        "url": "https://www.blm.gov/press-release/blm-alaska-conveys-lands-bering-straits-native-corporation",
+        "publisher": "Bureau of Land Management",
+        "type": "Government",
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "Records the conveyance and identifies Gail Schubert’s participation. Includes a federal photograph of the event.",
+        "contentReviewScope": "Records the conveyance and identifies Gail Schubert’s participation. Includes a federal photograph of the event.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-8",
+        "title": "BLM Alaska conveys lands to the Bering Straits Native Corporation",
+        "url": "https://beringstraits.com/blm-alaska-conveys-lands-to-bering-straits-native-corporation/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "Independently records the July 30 final patent and explains which claims and interests the conveyance addressed.",
+        "contentReviewScope": "Independently records the July 30 final patent and explains which claims and interests the conveyance addressed.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      },
+      {
+        "id": "ak-community-bering-straits-native-corporation-9",
+        "title": "Gail Anagick Schubert receives AFN Public Service Award",
+        "url": "https://beringstraits.com/gail-anagick-schubert-receives-afn-public-service-award/",
+        "publisher": "Bering Straits Native Corporation",
+        "type": "Indigenous-led",
+        "indigenousLed": true,
+        "topics": [
+          "Alaska Native regional corporation",
+          "Alaska"
+        ],
+        "annotation": "The 2025 recognition traces Schubert’s Unalakleet upbringing, mentoring and work in Native organizations and names her public award.",
+        "contentReviewScope": "The 2025 recognition traces Schubert’s Unalakleet upbringing, mentoring and work in Native organizations and names her public award.",
+        "accessed": "2026-12-21",
+        "contentReviewedAt": "2026-12-21"
+      }
+    ],
+    "sections": [
+      {
+        "title": "The land claims settlement and the corporation",
+        "text": "The regional corporation’s history describes its incorporation six months after the federal settlement law. It manages corporate land interests on behalf of shareholders. Kawerak’s regional guide distinguishes the corporation’s role from local Tribal governments and the responsibilities of the nonprofit consortium.",
+        "sourceIds": [
+          "ak-community-bering-straits-native-corporation-2",
+          "ak-community-bering-straits-native-corporation-1",
+          "ak-community-bering-straits-native-corporation-4"
+        ]
+      },
+      {
+        "title": "Port Clarence and Point Spencer",
+        "text": "The corporation reports that it selected land at Point Spencer in 1976. A 2016 federal law set out a process for different land interests and obligations. The Bureau of Land Management signed a federal patent on July 30, 2020 conveying just over 2,000 acres to the corporation. Read the law and the final conveyance announcement as separate records.",
+        "sourceIds": [
+          "ak-community-bering-straits-native-corporation-5",
+          "ak-community-bering-straits-native-corporation-6",
+          "ak-community-bering-straits-native-corporation-7",
+          "ak-community-bering-straits-native-corporation-8"
+        ]
+      },
+      {
+        "title": "Public records and regional leadership",
+        "text": "The corporation publishes a public chronology of its early organization and community programs. Its accounts document Gail Anagick Schubert’s participation in the Point Spencer conveyance and her recognition for public service. Those materials provide a local perspective alongside the federal land records.",
+        "sourceIds": [
+          "ak-community-bering-straits-native-corporation-3",
+          "ak-community-bering-straits-native-corporation-9",
+          "ak-community-bering-straits-native-corporation-7"
+        ]
+      }
+    ],
+    "identificationEvidence": [
+      {
+        "url": "https://beringstraits.com/about/",
+        "title": "About the regional Native corporation",
+        "publisher": "Bering Straits Native Corporation",
+        "scope": "Describes the separate 1972 regional corporation organized under ANCSA, its main office and land arrangements. This Directory entry is associated with Nome, Alaska.",
+        "reviewedAt": "2026-12-21",
+        "identityOnly": true,
+        "countsTowardMinimum": false
+      }
+    ],
+    "overview": "Bering Straits Native Corporation is the ANCSA regional corporation for the Seward Peninsula and eastern Norton Sound. Its published history dates state incorporation to June 23, 1972 and traces how its first board selected lands under the Alaska Native Claims Settlement Act.",
+    "overviewSourceIds": [
+      "ak-community-bering-straits-native-corporation-1",
+      "ak-community-bering-straits-native-corporation-2",
+      "ak-community-bering-straits-native-corporation-3",
+      "ak-community-bering-straits-native-corporation-4"
+    ],
+    "relationshipNote": "The sources document this entry’s association with Nome. The related Directory profiles offer further community and historical context.",
     "profileContentReviewedAt": "2026-12-21",
     "initialAdequacy": {
       "status": "Adequate initial introduction",

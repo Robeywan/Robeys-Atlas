@@ -3,19 +3,14 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 5266,
+    "selectedProfiles": 5268,
     "existingApache": 1,
-    "newProfileTreatments": 5265,
+    "newProfileTreatments": 5267,
     "newTreatmentsWithPhotographs": 5214,
-    "decorativeTreatmentsAwaitingPhotographs": 51,
+    "decorativeTreatmentsAwaitingPhotographs": 53,
     "autoEnrolledThisBuild": [
-      "big-delta-state-historical-park",
-      "dot-lake-village",
-      "dot-lake-village-cultural-archives",
-      "dot-lake-village-native-corporation",
-      "healy-lake-village-cultural-archive",
-      "mendas-chaag-native-corporation",
-      "sullivan-roadhouse-historical-museum"
+      "bering-straits-native-corporation",
+      "kawerak-eskimo-heritage-program"
     ]
   },
   "treatments": [
@@ -42553,6 +42548,29 @@
       "substantiveInspectedSources": 4
     },
     {
+      "slug": "bering-straits-native-corporation",
+      "name": "Bering Straits Native Corporation",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 50,
+      "angle": -4,
+      "composition": "ribbon",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:50;--profile-angle:-4deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 9
+    },
+    {
       "slug": "bermuda-and-new-england-family-reconnection",
       "name": "Bermuda and New England Family Reconnection",
       "originalId": null,
@@ -52337,13 +52355,52 @@
             "brevig-mission"
           ],
           "contextSources": []
+        },
+        {
+          "id": "ak-teller-reindeer-station-map-1894",
+          "title": "Map of Teller Reindeer Station and vicinity",
+          "alt": "An 1894 regional map shows Siberia and Alaska around the Bering Strait, with a scale and annotations for the reindeer program.",
+          "creator": "U.S. Coast and Geodetic Survey",
+          "credit": "U.S. Coast and Geodetic Survey · From The New York Public Library",
+          "date": "1894",
+          "scope": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it. Complete library sheet resized for the web. The archival scan retains the map’s scale, title and margins.",
+          "caption": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+          "sourceUrl": "https://old-digitalcollections.nypl.org/items/819f8ec0-ed99-0135-e7fb-43716cc5b37d",
+          "sourceImageUrl": "https://iiif.nypl.org/iiif/3/57513268/full/!1260,1260/0/default.jpg",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "teller",
+            "native-village-of-teller",
+            "brevig-mission"
+          ],
+          "asset": "assets/profile-visuals/ak-teller-reindeer-station-map-1894.jpg",
+          "cardAsset": "assets/profile-visuals/ak-teller-reindeer-station-map-1894-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · U.S. Coast and Geodetic Survey · From The New York Public Library",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 947,
+              "height": 1261,
+              "bytes": 233151,
+              "sha256": "8caf48e7002f3e9de8706bfe9d129b5f3fd6c68d698895974ac82fe336672c15"
+            },
+            "cardAsset": {
+              "width": 406,
+              "height": 540,
+              "bytes": 39659,
+              "sha256": "fddfd9f52ac6197f92cc0b22a21da08bc870e936bcf7e1be617bc1885c2e73c9"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 2,
-        "used": 2
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:209;--profile-angle:-64deg;--profile-photo:url(\"../../assets/profile-visuals/ak-brevig-mission-p108-2017.jpg\")",
       "preserveExistingApache": false,
@@ -205943,6 +206000,29 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "kawerak-eskimo-heritage-program",
+      "name": "Kawerak Eskimo Heritage Program",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 175,
+      "angle": 1,
+      "composition": "fold",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:175;--profile-angle:1deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
+    },
+    {
       "slug": "kawerak-inc",
       "name": "Kawerak, Inc.",
       "originalId": null,
@@ -205994,7 +206074,7 @@
           "cardAsset": "assets/profile-visuals/alaska-kawerak-katirvik-roche-2019-card.jpg"
         }
       ],
-      "eligibilityBasis": "Published developed profile",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -206004,8 +206084,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 1
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 12
     },
     {
       "slug": "kbeq-cultural-heritage-interpretive-site",
@@ -294127,7 +294207,7 @@
           }
         }
       ],
-      "eligibilityBasis": "Legacy developed profile; inspected-source assessment pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified photographs with scoped credits",
         "available": 1,
@@ -294137,8 +294217,8 @@
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "native-village-of-deering",
@@ -300150,13 +300230,89 @@
               "sha256": "741d4d8d06cff79bc2d6b786c51afaf4d88cbfadc44062d1288d5462f4663a55"
             }
           }
+        },
+        {
+          "id": "ak-teller-reindeer-station-herd-1894",
+          "title": "The reindeer herd at Teller Station",
+          "alt": "A dense group of reindeer stands on open, low tundra in a black-and-white photograph.",
+          "creator": "U.S. Bureau of Education",
+          "credit": "U.S. Bureau of Education reindeer report · Wikimedia Commons",
+          "date": "Published 1894",
+          "scope": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it. The Atlas resized the public source image for the web.",
+          "caption": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teller_Reindeer_Station_herd.png",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "teller",
+            "native-village-of-teller"
+          ],
+          "asset": "assets/profile-visuals/ak-teller-reindeer-station-herd-1894.jpg",
+          "cardAsset": "assets/profile-visuals/ak-teller-reindeer-station-herd-1894-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · U.S. Bureau of Education reindeer report · Wikimedia Commons",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 591,
+              "height": 285,
+              "bytes": 39787,
+              "sha256": "f925c9343462815bafbe4e42a2217dc61aadf407204356d5f16b873a2b7a859b"
+            },
+            "cardAsset": {
+              "width": 540,
+              "height": 260,
+              "bytes": 29921,
+              "sha256": "0f1bc6cd6456d201fea82ebcb197c99ba17c9a156f1471027ad2c4b35a7b3039"
+            }
+          }
+        },
+        {
+          "id": "ak-teller-reindeer-station-map-1894",
+          "title": "Map of Teller Reindeer Station and vicinity",
+          "alt": "An 1894 regional map shows Siberia and Alaska around the Bering Strait, with a scale and annotations for the reindeer program.",
+          "creator": "U.S. Coast and Geodetic Survey",
+          "credit": "U.S. Coast and Geodetic Survey · From The New York Public Library",
+          "date": "1894",
+          "scope": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it. Complete library sheet resized for the web. The archival scan retains the map’s scale, title and margins.",
+          "caption": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+          "sourceUrl": "https://old-digitalcollections.nypl.org/items/819f8ec0-ed99-0135-e7fb-43716cc5b37d",
+          "sourceImageUrl": "https://iiif.nypl.org/iiif/3/57513268/full/!1260,1260/0/default.jpg",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "teller",
+            "native-village-of-teller",
+            "brevig-mission"
+          ],
+          "asset": "assets/profile-visuals/ak-teller-reindeer-station-map-1894.jpg",
+          "cardAsset": "assets/profile-visuals/ak-teller-reindeer-station-map-1894-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · U.S. Coast and Geodetic Survey · From The New York Public Library",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 947,
+              "height": 1261,
+              "bytes": 233151,
+              "sha256": "8caf48e7002f3e9de8706bfe9d129b5f3fd6c68d698895974ac82fe336672c15"
+            },
+            "cardAsset": {
+              "width": 406,
+              "height": 540,
+              "bytes": 39659,
+              "sha256": "fddfd9f52ac6197f92cc0b22a21da08bc870e936bcf7e1be617bc1885c2e73c9"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:166;--profile-angle:30deg;--profile-photo:url(\"../../assets/profile-visuals/ak-native-village-of-teller-p70-2023.jpg\")",
       "preserveExistingApache": false,
@@ -436760,20 +436916,96 @@
               "sha256": "a7ef5983b6bea6942f73f02786369962eba6936f75da2a79d273a3eca867e3c4"
             }
           }
+        },
+        {
+          "id": "ak-teller-reindeer-station-herd-1894",
+          "title": "The reindeer herd at Teller Station",
+          "alt": "A dense group of reindeer stands on open, low tundra in a black-and-white photograph.",
+          "creator": "U.S. Bureau of Education",
+          "credit": "U.S. Bureau of Education reindeer report · Wikimedia Commons",
+          "date": "Published 1894",
+          "scope": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it. The Atlas resized the public source image for the web.",
+          "caption": "The 1894 federal report published this view of reindeer at Teller Station. The photograph shows the herd and the landscape around it.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teller_Reindeer_Station_herd.png",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "teller",
+            "native-village-of-teller"
+          ],
+          "asset": "assets/profile-visuals/ak-teller-reindeer-station-herd-1894.jpg",
+          "cardAsset": "assets/profile-visuals/ak-teller-reindeer-station-herd-1894-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · U.S. Bureau of Education reindeer report · Wikimedia Commons",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 591,
+              "height": 285,
+              "bytes": 39787,
+              "sha256": "f925c9343462815bafbe4e42a2217dc61aadf407204356d5f16b873a2b7a859b"
+            },
+            "cardAsset": {
+              "width": 540,
+              "height": 260,
+              "bytes": 29921,
+              "sha256": "0f1bc6cd6456d201fea82ebcb197c99ba17c9a156f1471027ad2c4b35a7b3039"
+            }
+          }
+        },
+        {
+          "id": "ak-teller-reindeer-station-map-1894",
+          "title": "Map of Teller Reindeer Station and vicinity",
+          "alt": "An 1894 regional map shows Siberia and Alaska around the Bering Strait, with a scale and annotations for the reindeer program.",
+          "creator": "U.S. Coast and Geodetic Survey",
+          "credit": "U.S. Coast and Geodetic Survey · From The New York Public Library",
+          "date": "1894",
+          "scope": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it. Complete library sheet resized for the web. The archival scan retains the map’s scale, title and margins.",
+          "caption": "The federal map shows coastal Alaska and Siberia, the Bering Strait, and the reindeer station’s regional setting. The agency prepared it for the Bureau of Education. The map names the historic station and presents the viewpoint of the public agency that commissioned it.",
+          "sourceUrl": "https://old-digitalcollections.nypl.org/items/819f8ec0-ed99-0135-e7fb-43716cc5b37d",
+          "sourceImageUrl": "https://iiif.nypl.org/iiif/3/57513268/full/!1260,1260/0/default.jpg",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "teller",
+            "native-village-of-teller",
+            "brevig-mission"
+          ],
+          "asset": "assets/profile-visuals/ak-teller-reindeer-station-map-1894.jpg",
+          "cardAsset": "assets/profile-visuals/ak-teller-reindeer-station-map-1894-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · U.S. Coast and Geodetic Survey · From The New York Public Library",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 947,
+              "height": 1261,
+              "bytes": 233151,
+              "sha256": "8caf48e7002f3e9de8706bfe9d129b5f3fd6c68d698895974ac82fe336672c15"
+            },
+            "cardAsset": {
+              "width": 406,
+              "height": 540,
+              "bytes": 39659,
+              "sha256": "fddfd9f52ac6197f92cc0b22a21da08bc870e936bcf7e1be617bc1885c2e73c9"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Legacy developed profile; inspected-source assessment pending",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:237;--profile-angle:34deg;--profile-photo:url(\"../../assets/profile-visuals/ak-native-village-of-teller-p70-2023.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 0
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 10
     },
     {
       "slug": "teller-mission-orphanage",
