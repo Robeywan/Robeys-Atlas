@@ -30,10 +30,11 @@ function navigation(places) {
 
 function releaseAssets(html) {
   const script = /(<script\b[^>]*\bsrc="(?:\/|(?:\.\.\/)*)map\.js)(?:\?v=[\w-]+)?"/;
-  if (script.test(html)) html = html.replace(script, '$1?v=regional-directory-1"');
-  else html = html.replace('</head>', '<script defer src="/map.js?v=regional-directory-1"></script></head>');
-  return html.replace(/(<link rel="stylesheet" href="(?:\/|(?:\.\.\/)*)styles\.css)(?:\?v=[\w-]+)?"/,
-    '$1?v=regional-directory-1"');
+  if (script.test(html)) html = html.replace(script, '$1?v=regional-directory-2"');
+  else html = html.replace('</head>', '<script defer src="/map.js?v=regional-directory-2"></script></head>');
+  return html
+    .replace(/(<link rel="stylesheet" href="(?:\/|(?:\.\.\/)*)styles\.css)(?:\?v=[\w-]+)?"/, '$1?v=regional-directory-2"')
+    .replace(/(<link rel="stylesheet" href="assets\/homepage-map-readability\.css)(?:\?v=[\w-]+)?"/, '$1?v=regional-directory-2"');
 }
 
 function withAnchor(fragment, element, html) {

@@ -45,17 +45,69 @@ async function scan(page) {
   assert.deepEqual(rules, [], page.url());
 }
 
+async function checkReadable(element, {usePagerSurface = false} = {}) {
+  assert(await element.isVisible());
+  const presentation = await element.evaluate((node, usePagerSurface) => {
+    const style = getComputedStyle(node);
+    const luminance = color => {
+      const channels = color.match(/\d+(?:\.\d+)?/g).slice(0, 3).map(value => {
+        const channel = Number(value) / 255;
+        return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+    };
+    const surface = usePagerSurface ? getComputedStyle(node.closest('.map-pagination')).backgroundColor : style.backgroundColor;
+    const [dark, light] = [luminance(style.color), luminance(surface)].sort((a, b) => a - b);
+    return {contrast:(light + 0.05) / (dark + 0.05), opaque:surface.startsWith('rgb('), weight:Number(style.fontWeight)};
+  }, usePagerSurface);
+  assert(presentation.opaque && presentation.contrast >= 4.5 && presentation.weight >= 700,
+    `Expected bold text on a solid, high-contrast surface: ${JSON.stringify(presentation)}`);
+}
+
+async function checkGuideAlignment(page, section) {
+  const layout = await page.locator('main .page-hero').evaluate(hero => {
+    const rect = node => {
+      const {left,right} = node.getBoundingClientRect();
+      return {left,right};
+    };
+    return {
+      hero:rect(hero),
+      guides:rect(document.querySelector('section[aria-labelledby="regional-study-guides"]')),
+      directory:rect(document.querySelector('.region-page'))
+    };
+  });
+  assert(await section.isVisible());
+  assert(Math.abs(layout.guides.left - layout.hero.left) <= 1, 'Regional list is indented from the heading');
+  assert(Math.abs(layout.guides.left - layout.directory.left) <= 1 &&
+    Math.abs(layout.guides.right - layout.directory.right) <= 1, 'Regional lists do not align');
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Regional guides reflow');
+}
+
+async function checkRegionBrowse(page) {
+  const list = page.locator('.region-page');
+  const label = list.locator('label[class$="-filter"]:visible');
+  const select = label.getByRole('combobox');
+  await checkReadable(label);
+  await checkReadable(label.locator('.map-filter-value'));
+  assert.equal(await label.locator('.map-filter-value').innerText(),
+    await select.evaluate(el => el.selectedOptions[0].label));
+  const target = await select.boundingBox();
+  assert(target?.width >= 24 && target.height >= 24, 'Regional filter target');
+  await checkReadable(list.getByRole('status'));
+  await checkReadable(list.getByRole('navigation', {name:/ directory pages$/}));
+}
+
 async function checkAlaskaGuides(page, {scanWithAxe = true} = {}) {
   const heading = page.getByRole('heading',{name:'Alaska Study Guides', level:2});
   assert.equal(new URL(page.url()).hash,'#regional-study-guides');
   await heading.waitFor({state:'visible'});
   await page.locator('#regional-study-guides:focus').waitFor();
   const section = page.getByRole('region',{name:'Alaska Study Guides'});
+  await checkGuideAlignment(page, section);
   const guide = section.getByRole('link',{
     name:'Alaska through the villages of Kodiak',exact:true
   });
   if (scanWithAxe) await scan(page);
-  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Regional guides reflow');
   await guide.press('Enter');
   await page.waitForURL('**/studies/alaska-through-the-villages-of-kodiak/',{waitUntil:'load'});
   const back = page.getByRole('link',{name:'Alaska Study Guides',exact:true});
@@ -197,6 +249,7 @@ try {
     await open(page,'/regions/us-id/');
     const list = page.locator('.region-page');
     const listFilter = list.locator('select[data-idaho-filter]');
+    await checkRegionBrowse(page);
     await listFilter.selectOption('Directory');
     const item = list.locator('#map-result-nations-bannock');
     await press(page,item,'**/nations/bannock/?*');
@@ -208,6 +261,7 @@ try {
 
     await open(page,'/?place=US-AK#map');
     await selectedTab('Tribes');
+    await checkReadable(results.locator('.map-page-summary:visible'), {usePagerSurface:true});
     const alaskaGuides = results.getByRole('link',{name:'Alaska Study Guides',exact:true});
     assert.equal(await alaskaGuides.evaluate(el => getComputedStyle(el).textDecorationLine),'underline');
     await inspect(page,alaskaGuides);
@@ -217,8 +271,40 @@ try {
     } else {
       await press(page,alaskaGuides,'**/regions/us-ak/#regional-study-guides');
     }
+    await checkRegionBrowse(page);
     await checkAlaskaGuides(page);
+    const alaskaStatus = list.getByRole('status');
+    assert.match(await alaskaStatus.innerText(), /^Alaska\. Showing 1–20 of \d+\. Page 1 of \d+\.$/);
+    await press(page,list.getByRole('button',{name:'Next',exact:true}));
+    assert.match(await alaskaStatus.innerText(), /^Alaska\. Showing 21–40 of \d+\. Page 2 of \d+\.$/);
+    await checkReadable(alaskaStatus);
+    await list.getByRole('combobox',{name:'Browse Alaska'}).selectOption('Study Guides');
+    const guideRows = list.locator('.map-nations > li');
+    const guideCount = await guideRows.count();
+    assert(guideCount > 0);
+    assert.equal(await guideRows.locator('a[id^="map-result-studies-"]').count(), guideCount);
+    assert.equal(await list.locator('.map-filter-value').innerText(), `Study Guides (${guideCount})`);
+    assert.equal(await alaskaStatus.innerText(), `Alaska. Showing 1–${guideCount} of ${guideCount}. Page 1 of 1.`);
+    assert.equal(await list.getByRole('navigation',{name:'Alaska directory pages'}).count(),0);
+    await checkReadable(alaskaStatus);
+    await list.getByRole('combobox',{name:'Browse Alaska'}).selectOption('');
+    if (width === 320) {
+      const zoomText = await page.addStyleTag({content:'html { font-size:200% }'});
+      const value = list.locator('.map-filter-value > span');
+      assert(await value.evaluate(el => {
+        const range = new Range();
+        range.selectNodeContents(el);
+        const bounds = el.getBoundingClientRect();
+        return [...range.getClientRects()].every(line => line.left >= bounds.left - 1 && line.right <= bounds.right + 1);
+      }), 'The selected option should wrap with enlarged text');
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Regional directory reflow with enlarged text');
+      await zoomText.evaluate(el => el.remove());
+    }
+    await page.emulateMedia({forcedColors:'active'});
+    await scan(page);
+    await page.emulateMedia({forcedColors:'none'});
     report.push({width,check:'Alaska map shortcut, regional guide list and reciprocal link'});
+    report.push({width,check:'Shared Alaska and Idaho filter and pagination contrast, focus, and reflow'});
 
     assert.deepEqual(errors,[]);
     await context.close();

@@ -50,9 +50,9 @@
   .atlas-home-page #map-results{flex:1 1 0px;height:0;max-height:none;min-height:0;margin-bottom:12px}
 }
 .atlas-home-page #map-results .map-pagination{
-  position:sticky;top:0;z-index:1;display:grid;grid-template-columns:auto 1fr auto;
-  gap:6px;align-items:center;padding:6px;background:#fff5dc;border:1px solid #c5b99f;
-  border-radius:5px;margin:12px 0;color:#214e44;text-align:center
+  position:sticky;top:0;z-index:1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;
+  gap:6px;align-items:center;padding:6px;background:#fff4da;border:1px solid #806344;
+  border-inline-start:4px solid #b48149;border-radius:5px;margin:12px 0;color:#19392f;text-align:center
 }
 .atlas-home-page .map-pagination button{
   padding:6px 10px;font:600 14px/1.25 var(--sans);color:#fff9e9;
@@ -60,14 +60,20 @@
 }
 .atlas-home-page .map-pagination button:enabled:hover{background:#754530}
 .atlas-home-page .map-pagination button:disabled{background:#f2e6ce;color:#695e48;border-color:#c5b99f;cursor:default;opacity:1}
-.atlas-home-page .map-page-summary{font-size:14px;font-weight:600;line-height:1.3}
+.atlas-home-page .map-page-summary{font-size:.9375rem;font-weight:750;line-height:1.4;overflow-wrap:anywhere}
+@media (forced-colors:active){
+  .atlas-home-page #map-results .map-pagination{color:CanvasText;background:Canvas;border-color:CanvasText}
+  .atlas-home-page .map-pagination button{color:ButtonText;background:ButtonFace;border-color:ButtonText}
+  .atlas-home-page .map-pagination button:enabled:hover{color:HighlightText;background:Highlight;border-color:Highlight}
+  .atlas-home-page .map-pagination button:disabled{color:GrayText;border-color:GrayText}
+  .atlas-home-page .map-pagination button:focus-visible{outline-color:Highlight}
+}
 @media(min-width:660px) and (max-width:780px){
   .atlas-home-page .map-layout{grid-template-columns:minmax(0,1.25fr) minmax(258px,1fr)}
   .atlas-home-page .map-sidebar{border-top:0;border-left:1px solid #bd9d67;padding:18px 14px}
 }
 @media(max-width:780px){
   .atlas-home-page .map-pagination button{padding:6px;font-size:13px}
-  .atlas-home-page .map-page-summary{font-size:13px}
   .atlas-home-page .map-nations>li>a{font-size:20px;overflow-wrap:anywhere}
 }
 @media(max-width:659px){

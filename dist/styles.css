@@ -149,13 +149,148 @@ body>.wrap:first-of-type{margin-top:20px;border-radius:5px 5px 0 0}
 @media(max-width:700px){.atlas-home-page .historic-image-open::before,.atlas-home-page .historic-image-open::after{background-size:cover,320px auto;background-position:center,center 42%}}
 @media print{.atlas-home-page .historic-image-open::before,.atlas-home-page .historic-image-open::after{display:none}}
 
-/* State and province directory pagination controls. */
-.atlas-map .map-pagination,
-.region-page .map-pagination { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; margin-block:1rem; }
+/* Align regional study guides with the heading and directory controls. */
+.prose[aria-labelledby="regional-study-guides"] {
+  max-width:750px;
+  margin:0 0 1.25rem;
+  padding:1rem clamp(1rem, 3vw, 1.75rem);
+  background:#fff4da;
+  border:1px solid #806344;
+  border-block-start:4px solid #b48149;
+  border-radius:.375rem;
+}
+.prose #regional-study-guides { margin-block-start:0; scroll-margin-block-start:1rem; }
+
+.region-page > label[class$="-filter"]:not([hidden]),
+.region-page > .map-page-status,
+.region-page > .map-pagination {
+  margin:0 0 1rem;
+  padding:.75rem 1rem;
+  color:#19392f;
+  background:#fff4da;
+  border:1px solid #806344;
+  border-radius:.375rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+.region-page > label[class$="-filter"]:not([hidden]) {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.5rem 1rem;
+  margin:0;
+  border-block-start:4px solid #b48149;
+  border-end-start-radius:0;
+  border-end-end-radius:0;
+}
+.region-page .map-filter-control {
+  position:relative;
+  display:inline-block;
+  min-width:min(14em, 100%);
+  max-width:100%;
+}
+.region-page .map-filter-value {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:.75em;
+  min-height:2.625rem;
+  padding:.4em .7em;
+  border:1px solid #577367;
+  border-radius:.3rem;
+  color:#19392f;
+  background:#fffdf6;
+  overflow-wrap:anywhere;
+}
+.region-page .map-filter-value::after {
+  content:"";
+  width:.45em;
+  height:.45em;
+  border:solid currentColor;
+  border-width:0 2px 2px 0;
+  transform:rotate(45deg);
+}
+.region-page .map-filter-control select {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  opacity:0;
+  cursor:pointer;
+  font:inherit;
+}
+.region-page > .map-page-status {
+  border-inline-start:4px solid #b48149;
+  font-variant-numeric:tabular-nums;
+}
+.region-page > label[class$="-filter"]:not([hidden]) + .map-page-status {
+  border-inline-start-width:1px;
+  border-block-start:0;
+  border-start-start-radius:0;
+  border-start-end-radius:0;
+}
+.atlas-map .map-pagination {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.625rem;
+  margin-block:1rem;
+}
+.region-page > .map-pagination {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  align-items:center;
+  gap:.625rem;
+  margin-block:1rem;
+}
 .atlas-map .map-pagination button,
-.region-page .map-pagination button { min-height:2.75rem; padding:.5rem .9rem; }
-.atlas-map .map-page-summary,
-.region-page .map-page-summary { margin:0; }
+.region-page > .map-pagination button { min-height:2.75rem; padding:.5rem .9rem; }
+.region-page > .map-pagination button {
+  max-width:100%;
+  color:#fffdf6;
+  background:#214735;
+  border:1px solid #214735;
+  border-radius:.3rem;
+  font:inherit;
+  cursor:pointer;
+}
+.region-page > .map-pagination button:enabled:hover { background:#754530; }
+.region-page > .map-pagination button:disabled {
+  color:#594c38;
+  background:#f1e4cb;
+  border-color:#88755c;
+  cursor:default;
+}
+.map-pagination .map-page-summary { margin:0; font-variant-numeric:tabular-nums; }
+.region-page > .map-pagination .map-page-summary { text-align:center; }
+.region-page :is(.map-filter-control:has(select:focus-visible), .map-pagination button:focus-visible),
+#regional-study-guides:focus-visible { outline:3px solid #174a36; outline-offset:3px; }
+@media (max-width:32.5rem) {
+  .region-page .map-filter-control { flex:1 1 100%; }
+  .region-page > .map-pagination { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .region-page > .map-pagination .map-page-summary { grid-area:1 / 1 / 2 / -1; }
+}
+@media (forced-colors:active) {
+  .page-hero:has(.region-chronology) p { color:CanvasText; }
+  .region-page > .map-pagination button {
+    color:ButtonText;
+    background:ButtonFace;
+    border-color:ButtonText;
+  }
+  .region-page > .map-pagination button:enabled:hover {
+    color:HighlightText;
+    background:Highlight;
+    border-color:Highlight;
+  }
+  .region-page > .map-pagination button:disabled {
+    color:GrayText;
+    border-color:GrayText;
+  }
+  .region-page :is(.map-filter-control:has(select:focus-visible), .map-pagination button:focus-visible),
+  #regional-study-guides:focus-visible { outline-color:Highlight; }
+}
 
 /* Hide bulk research download controls when JavaScript is unavailable. */
 a[download][href$="data/profiles.json"],

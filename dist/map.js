@@ -226,8 +226,21 @@ function mountMapPagination({container,list,items,label,inPanel,announce,focusTa
   return;
  }
  if(filter){
+  const control = document.createElement('span');
+  control.className = 'map-filter-control';
+  const value = document.createElement('span');
+  value.className = 'map-filter-value';
+  value.setAttribute('aria-hidden','true');
+  const text = document.createElement('span');
+  value.append(text);
+  filter.before(control);
+  control.append(value, filter);
   if([...filter.options].some(option=>option.value===requestedCollection)) filter.value=requestedCollection;
-  const applyFilter = () => { collection=filter.value; items=collection ? all.filter(item=>inCollection(item,collection)) : all; };
+  const applyFilter = () => {
+   collection=filter.value;
+   items=collection ? all.filter(item=>inCollection(item,collection)) : all;
+   text.textContent=filter.selectedOptions[0].label;
+  };
   applyFilter();
   if(entry&&!items.includes(entry)){ filter.value=''; applyFilter(); }
   filter.closest('label').hidden=false;
