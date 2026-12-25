@@ -3,9 +3,27 @@
   "redirect": false,
   "atlasPackage": true,
   "probes": [
-    {"file":"android-privacy/index.html","selector":".skip","key":"Enter","expect":"#main:focus","name":"Android privacy skip link"},
-    {"file":"android-privacy/index.html","selector":"a[href='#contact']","key":"Enter","expect":"#contact:focus","name":"Android privacy contact link"},
-    {"file":"android-privacy/index.html","selector":"footer a[href='#main']","key":"Enter","expect":"#main:focus","name":"Android privacy return link"},
+    {
+      "file": "android-privacy/index.html",
+      "selector": ".skip",
+      "key": "Enter",
+      "expect": "#main:focus",
+      "name": "Android privacy skip link"
+    },
+    {
+      "file": "android-privacy/index.html",
+      "selector": "a[href='#contact']",
+      "key": "Enter",
+      "expect": "#contact:focus",
+      "name": "Android privacy contact link"
+    },
+    {
+      "file": "android-privacy/index.html",
+      "selector": "footer a[href='#main']",
+      "key": "Enter",
+      "expect": "#main:focus",
+      "name": "Android privacy return link"
+    },
     {
       "file": "timeline/index.html",
       "selector": ".tc-atlas .tc-layers summary",
@@ -3826,6 +3844,39 @@
     "timeline/events/ak-point-spencer-land-patent-2020/index.html",
     "timeline/places/ak-reviewed-bering-strait-region-alaska/index.html",
     "timeline/places/ak-reviewed-teller/index.html",
-    "timeline/places/ak-reviewed-niukluk-river-country/index.html"
+    "timeline/places/ak-reviewed-niukluk-river-country/index.html",
+    "nations/birch-creek-tribe/index.html",
+    "nations/alaska-native-language-archive/index.html",
+    "nations/gwichin-steering-committee/index.html",
+    "nations/vuntut-gwitchin/index.html",
+    "famous-people/birch-creek-jimmy/index.html",
+    "famous-people/trimble-gilbert/index.html",
+    "famous-people/sarah-james/index.html",
+    "famous-people/lillian-garnett/index.html",
+    "treaties/ak-birch-creek-tribe-constitution-1999/index.html",
+    "studies/gwichin-language-and-community-records-in-the-yukon-flats/index.html",
+    "timeline/events/ak-birch-creek-jimmy-cabin-1898/index.html",
+    "timeline/events/ak-arctic-village-chief-christian-settlement-1909/index.html",
+    "timeline/events/ak-birch-creek-present-village-1916/index.html",
+    "timeline/events/ak-lillian-garnett-gwichin-teaching-1990/index.html",
+    "timeline/events/ak-birch-creek-traditional-constitution-1993/index.html",
+    "timeline/treaties/ak-birch-creek-tribe-constitution-1999/index.html",
+    "timeline/events/ak-alaska-native-language-archive-formed-2009/index.html",
+    "timeline/events/ak-venetie-culture-camp-2018/index.html",
+    "timeline/events/ak-arctic-village-community-plan-adopted-2019/index.html",
+    "timeline/events/ak-birch-creek-culture-and-wellness-camp-2019/index.html",
+    "timeline/events/ak-trimble-gilbert-national-heritage-fellow-2024/index.html",
+    "timeline/nations/native-village-of-venetie-tribal-government/index.html",
+    "timeline/nations/village-of-venetie/index.html",
+    "timeline/nations/arctic-village/index.html",
+    "timeline/nations/gwichin/index.html",
+    "timeline/nations/arctic-village-traditional-council/index.html",
+    "timeline/nations/vuntut-gwitchin/index.html",
+    "timeline/nations/birch-creek-tribe/index.html",
+    "timeline/nations/denduu-gwichin-tribal-council/index.html",
+    "timeline/nations/gwichin-steering-committee/index.html",
+    "timeline/places/ak-reviewed-birch-creek/index.html",
+    "timeline/places/ak-reviewed-arctic-village/index.html",
+    "timeline/regions/us-ak/page/48/index.html"
   ]
 }

@@ -3,14 +3,14 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 5268,
+    "selectedProfiles": 5270,
     "existingApache": 1,
-    "newProfileTreatments": 5267,
+    "newProfileTreatments": 5269,
     "newTreatmentsWithPhotographs": 5214,
-    "decorativeTreatmentsAwaitingPhotographs": 53,
+    "decorativeTreatmentsAwaitingPhotographs": 55,
     "autoEnrolledThisBuild": [
-      "bering-straits-native-corporation",
-      "kawerak-eskimo-heritage-program"
+      "alaska-native-language-archive",
+      "gwichin-steering-committee"
     ]
   },
   "treatments": [
@@ -10246,6 +10246,29 @@
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
       "substantiveInspectedSources": 7
+    },
+    {
+      "slug": "alaska-native-language-archive",
+      "name": "Alaska Native Language Archive",
+      "originalId": null,
+      "paper": "#e8f0ec",
+      "accent": "#2d5b53",
+      "hue": 102,
+      "angle": 17,
+      "composition": "fold",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#e8f0ec;--profile-accent:#2d5b53;--profile-hue:102;--profile-angle:17deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "alatna-traditional-council",
@@ -24927,7 +24950,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 5
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "arctic-village-traditional-council",
@@ -25020,7 +25043,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 7
+      "substantiveInspectedSources": 11
     },
     {
       "slug": "arikara",
@@ -46554,20 +46577,97 @@
             "birch-creek-tribe"
           ],
           "contextSources": []
+        },
+        {
+          "id": "ak-yukon-flats-usgs-2008",
+          "title": "Map of the Yukon Flats region · Figure 1",
+          "alt": "Relief map showing Birch Creek southwest of Fort Yukon and Venetie to the north, with the Yukon and Porcupine rivers.",
+          "creator": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "credit": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "date": "Published 2008",
+          "scope": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors. Figure cropped from the published page with its caption, map credits and scale retained. Web JPEG.",
+          "caption": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors.",
+          "sourceUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "sourceImageUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://pubs.usgs.gov/documentation/faq",
+          "profileSlugs": [
+            "birch-creek-tribe",
+            "denduu-gwichin-tribal-council",
+            "village-of-venetie",
+            "native-village-of-venetie-tribal-government"
+          ],
+          "asset": "assets/profile-visuals/yukon-flats-usgs-2008.jpg",
+          "cardAsset": "assets/profile-visuals/yukon-flats-usgs-2008-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1448,
+              "height": 778,
+              "bytes": 293119,
+              "sha256": "265654a27f6ac6d6e8649672f8dfb98ec6b316240284988a56de91743ab46278"
+            },
+            "cardAsset": {
+              "width": 740,
+              "height": 398,
+              "bytes": 78795,
+              "sha256": "5689707be89f35134e17a738d05edd44f336b11bbc0fbb899a1e38ffafd9eed1"
+            }
+          }
+        },
+        {
+          "id": "ak-birch-creek-enters-yukon-flats-blm-2014",
+          "title": "Birch Creek enters Yukon Flats",
+          "alt": "Aerial view of Birch Creek winding through spruce forest and open lowlands under a broad sky.",
+          "creator": "Bob Wick · Bureau of Land Management Alaska",
+          "credit": "Bob Wick · Bureau of Land Management Alaska",
+          "date": "June 29, 2014",
+          "scope": "Birch Creek flows from the hills into the Yukon Flats in Bob Wick’s 2014 landscape photograph. The Atlas resized the public source image for the web.",
+          "caption": "Birch Creek flows from the hills into the Yukon Flats in Bob Wick’s 2014 landscape photograph.",
+          "sourceUrl": "https://www.flickr.com/photos/blmalaska/18710716753/in/album-72157652998028423",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "birch-creek-tribe",
+            "denduu-gwichin-tribal-council"
+          ],
+          "asset": "assets/profile-visuals/birch-creek-yukon-flats-blm-2014.jpg",
+          "cardAsset": "assets/profile-visuals/birch-creek-yukon-flats-blm-2014-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Bob Wick · Bureau of Land Management Alaska",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 499,
+              "height": 333,
+              "bytes": 50927,
+              "sha256": "d7341e5c7a12db8c950ac7ed2656c85e1b9dfe2192e6d2c659ece31c4ae798f1"
+            },
+            "cardAsset": {
+              "width": 400,
+              "height": 267,
+              "bytes": 25669,
+              "sha256": "d6726570a36246bfb920ef3b745a301dbeb6cedb6c1a0b20ecb63f692ffd4762"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 2,
-        "used": 2
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:37;--profile-angle:-16deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-birch-creek-satellite-2026.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 9
+      "substantiveInspectedSources": 10
     },
     {
       "slug": "birch-narrows-dene-nation",
@@ -116371,20 +116471,97 @@
               "sha256": "bb77098c620f179d08787b17f333971afaf4a17b78d84aaaa23b259d96c99b2d"
             }
           }
+        },
+        {
+          "id": "ak-yukon-flats-usgs-2008",
+          "title": "Map of the Yukon Flats region · Figure 1",
+          "alt": "Relief map showing Birch Creek southwest of Fort Yukon and Venetie to the north, with the Yukon and Porcupine rivers.",
+          "creator": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "credit": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "date": "Published 2008",
+          "scope": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors. Figure cropped from the published page with its caption, map credits and scale retained. Web JPEG.",
+          "caption": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors.",
+          "sourceUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "sourceImageUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://pubs.usgs.gov/documentation/faq",
+          "profileSlugs": [
+            "birch-creek-tribe",
+            "denduu-gwichin-tribal-council",
+            "village-of-venetie",
+            "native-village-of-venetie-tribal-government"
+          ],
+          "asset": "assets/profile-visuals/yukon-flats-usgs-2008.jpg",
+          "cardAsset": "assets/profile-visuals/yukon-flats-usgs-2008-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1448,
+              "height": 778,
+              "bytes": 293119,
+              "sha256": "265654a27f6ac6d6e8649672f8dfb98ec6b316240284988a56de91743ab46278"
+            },
+            "cardAsset": {
+              "width": 740,
+              "height": 398,
+              "bytes": 78795,
+              "sha256": "5689707be89f35134e17a738d05edd44f336b11bbc0fbb899a1e38ffafd9eed1"
+            }
+          }
+        },
+        {
+          "id": "ak-birch-creek-enters-yukon-flats-blm-2014",
+          "title": "Birch Creek enters Yukon Flats",
+          "alt": "Aerial view of Birch Creek winding through spruce forest and open lowlands under a broad sky.",
+          "creator": "Bob Wick · Bureau of Land Management Alaska",
+          "credit": "Bob Wick · Bureau of Land Management Alaska",
+          "date": "June 29, 2014",
+          "scope": "Birch Creek flows from the hills into the Yukon Flats in Bob Wick’s 2014 landscape photograph. The Atlas resized the public source image for the web.",
+          "caption": "Birch Creek flows from the hills into the Yukon Flats in Bob Wick’s 2014 landscape photograph.",
+          "sourceUrl": "https://www.flickr.com/photos/blmalaska/18710716753/in/album-72157652998028423",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "profileSlugs": [
+            "birch-creek-tribe",
+            "denduu-gwichin-tribal-council"
+          ],
+          "asset": "assets/profile-visuals/birch-creek-yukon-flats-blm-2014.jpg",
+          "cardAsset": "assets/profile-visuals/birch-creek-yukon-flats-blm-2014-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Bob Wick · Bureau of Land Management Alaska",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 499,
+              "height": 333,
+              "bytes": 50927,
+              "sha256": "d7341e5c7a12db8c950ac7ed2656c85e1b9dfe2192e6d2c659ece31c4ae798f1"
+            },
+            "cardAsset": {
+              "width": 400,
+              "height": 267,
+              "bytes": 25669,
+              "sha256": "d6726570a36246bfb920ef3b745a301dbeb6cedb6c1a0b20ecb63f692ffd4762"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Published developed profile",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 3,
+        "used": 3
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:191;--profile-angle:-62deg;--profile-photo:url(\"../../assets/profile-visuals/alaska-birch-creek-satellite-2026.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 2
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 9
     },
     {
       "slug": "dene",
@@ -163950,6 +164127,29 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "gwichin-steering-committee",
+      "name": "Gwich’in Steering Committee",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 122,
+      "angle": 35,
+      "composition": "arc",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:122;--profile-angle:35deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 3
     },
     {
       "slug": "gwichin-tribal-council",
@@ -300919,20 +301119,60 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Aerial_view_of_of_arctic_village_adjacent_to_arctic_national_wildlife_refuge.jpg/500px-Aerial_view_of_of_arctic_village_adjacent_to_arctic_national_wildlife_refuge.jpg"
             }
           }
+        },
+        {
+          "id": "ak-yukon-flats-usgs-2008",
+          "title": "Map of the Yukon Flats region · Figure 1",
+          "alt": "Relief map showing Birch Creek southwest of Fort Yukon and Venetie to the north, with the Yukon and Porcupine rivers.",
+          "creator": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "credit": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "date": "Published 2008",
+          "scope": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors. Figure cropped from the published page with its caption, map credits and scale retained. Web JPEG.",
+          "caption": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors.",
+          "sourceUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "sourceImageUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://pubs.usgs.gov/documentation/faq",
+          "profileSlugs": [
+            "birch-creek-tribe",
+            "denduu-gwichin-tribal-council",
+            "village-of-venetie",
+            "native-village-of-venetie-tribal-government"
+          ],
+          "asset": "assets/profile-visuals/yukon-flats-usgs-2008.jpg",
+          "cardAsset": "assets/profile-visuals/yukon-flats-usgs-2008-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1448,
+              "height": 778,
+              "bytes": 293119,
+              "sha256": "265654a27f6ac6d6e8649672f8dfb98ec6b316240284988a56de91743ab46278"
+            },
+            "cardAsset": {
+              "width": 740,
+              "height": 398,
+              "bytes": 78795,
+              "sha256": "5689707be89f35134e17a738d05edd44f336b11bbc0fbb899a1e38ffafd9eed1"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Published developed profile",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#edf2e8;--profile-accent:#355b43;--profile-hue:297;--profile-angle:32deg;--profile-photo:url(\"../../assets/profile-visuals/ak-arctic-village-p6-0000.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 2
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 8
     },
     {
       "slug": "native-village-of-wales",
@@ -476125,20 +476365,60 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Aerial_view_of_of_arctic_village_adjacent_to_arctic_national_wildlife_refuge.jpg/500px-Aerial_view_of_of_arctic_village_adjacent_to_arctic_national_wildlife_refuge.jpg"
             }
           }
+        },
+        {
+          "id": "ak-yukon-flats-usgs-2008",
+          "title": "Map of the Yukon Flats region · Figure 1",
+          "alt": "Relief map showing Birch Creek southwest of Fort Yukon and Venetie to the north, with the Yukon and Porcupine rivers.",
+          "creator": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "credit": "Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "date": "Published 2008",
+          "scope": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors. Figure cropped from the published page with its caption, map credits and scale retained. Web JPEG.",
+          "caption": "Figure 1 of the 2008 USGS Yukon Flats report shows nearby communities and waterways. Its red line outlines the basin studied by the authors.",
+          "sourceUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "sourceImageUrl": "https://pubs.usgs.gov/sir/2007/5281/sir2007-5281.pdf#page=7",
+          "rightsLabel": "U.S. public domain",
+          "rightsUrl": "https://pubs.usgs.gov/documentation/faq",
+          "profileSlugs": [
+            "birch-creek-tribe",
+            "denduu-gwichin-tribal-council",
+            "village-of-venetie",
+            "native-village-of-venetie-tribal-government"
+          ],
+          "asset": "assets/profile-visuals/yukon-flats-usgs-2008.jpg",
+          "cardAsset": "assets/profile-visuals/yukon-flats-usgs-2008-card.jpg",
+          "contextSources": [],
+          "mediaType": "map",
+          "cardCredit": "Map · Elisabeth L. Rowan and Richard G. Stanley · U.S. Geological Survey",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1448,
+              "height": 778,
+              "bytes": 293119,
+              "sha256": "265654a27f6ac6d6e8649672f8dfb98ec6b316240284988a56de91743ab46278"
+            },
+            "cardAsset": {
+              "width": 740,
+              "height": 398,
+              "bytes": 78795,
+              "sha256": "5689707be89f35134e17a738d05edd44f336b11bbc0fbb899a1e38ffafd9eed1"
+            }
+          }
         }
       ],
       "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 2,
+        "used": 2
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:200;--profile-angle:50deg;--profile-photo:url(\"../../assets/profile-visuals/ak-arctic-village-p6-0000.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 4
+      "substantiveInspectedSources": 5
     },
     {
       "slug": "village-of-wainwright",
