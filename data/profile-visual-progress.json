@@ -3,14 +3,19 @@
   "scope": "Visual treatments for published developed profiles, explicitly adequate initial introductions, and later evidence-backed updates. Visual completion does not establish research completion or community endorsement. Apache retains its existing independent collage.",
   "decoration": "Neutral abstract interface forms are not attributed Indigenous artwork, traditional motifs, territorial maps, or historical reconstructions. Authentic photographs require reviewed identity, relevance, scope, and reuse records.",
   "summary": {
-    "selectedProfiles": 5270,
+    "selectedProfiles": 5277,
     "existingApache": 1,
-    "newProfileTreatments": 5269,
-    "newTreatmentsWithPhotographs": 5214,
-    "decorativeTreatmentsAwaitingPhotographs": 55,
+    "newProfileTreatments": 5276,
+    "newTreatmentsWithPhotographs": 5216,
+    "decorativeTreatmentsAwaitingPhotographs": 60,
     "autoEnrolledThisBuild": [
-      "alaska-native-language-archive",
-      "gwichin-steering-committee"
+      "cook-inlet-marine-mammal-council",
+      "historical-tyonek-reserve",
+      "st-nicholas-church-at-tyonek",
+      "tebughna-foundation",
+      "tyonek-native-corporation",
+      "tyonek-tribal-center",
+      "tyonek-tribal-conservation-district"
     ]
   },
   "treatments": [
@@ -103694,6 +103699,29 @@
       "substantiveInspectedSources": 0
     },
     {
+      "slug": "cook-inlet-marine-mammal-council",
+      "name": "Cook Inlet Marine Mammal Council",
+      "originalId": null,
+      "paper": "#eaf0f2",
+      "accent": "#365568",
+      "hue": 91,
+      "angle": -59,
+      "composition": "orbit",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#eaf0f2;--profile-accent:#365568;--profile-hue:91;--profile-angle:-59deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 8
+    },
+    {
       "slug": "cook-inlet-tribal-council",
       "name": "Cook Inlet Tribal Council",
       "originalId": null,
@@ -116410,7 +116438,7 @@
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
       "initialAdequacy": "Adequate initial introduction",
-      "substantiveInspectedSources": 3
+      "substantiveInspectedSources": 6
     },
     {
       "slug": "denduu-gwichin-tribal-council",
@@ -170944,6 +170972,67 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "historical-tyonek-reserve",
+      "name": "Historical Tyonek Reserve",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 39,
+      "angle": -56,
+      "composition": "wash",
+      "images": [
+        {
+          "id": "ak-tyonek-1939-charter-cover",
+          "title": "Tyonek corporate charter · 1940 title page",
+          "alt": "The printed title page identifies the corporate charter of the Native Village of Tyonek and the November 27, 1939 ratification.",
+          "creator": "U.S. Office of Indian Affairs · Library of Congress scan",
+          "credit": "U.S. Office of Indian Affairs · Library of Congress scan",
+          "date": "Published 1940",
+          "scope": "The separate federal corporate charter was ratified on the same day as the constitution. This is the title page of the 1940 printing. Cropped to the federal publication’s printed title page and resized for reading.",
+          "caption": "The separate federal corporate charter was ratified on the same day as the constitution. This is the title page of the 1940 printing.",
+          "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/llscd/40029003/40029003.pdf#page=1",
+          "rightsLabel": "U.S. public domain · Federal publication",
+          "rightsUrl": "https://www.copyright.gov/title17/92chap1.html",
+          "profileSlugs": [
+            "native-village-of-tyonek",
+            "historical-tyonek-reserve"
+          ],
+          "asset": "assets/profile-visuals/tyonek-corporate-charter-cover-1940.jpg",
+          "cardAsset": "assets/profile-visuals/tyonek-corporate-charter-cover-1940-card.jpg",
+          "contextSources": [],
+          "mediaType": "document",
+          "cardCredit": "Document · U.S. Office of Indian Affairs · Library of Congress scan",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 726,
+              "height": 1391,
+              "bytes": 67861,
+              "sha256": "55370606b22604f68a8f1af5dc909fab7609f3e67ea77c7f4cfdd6b0f4e577a2"
+            },
+            "cardAsset": {
+              "width": 344,
+              "height": 660,
+              "bytes": 21926,
+              "sha256": "c0ca21043f1d663cc22b2a426fb23b52ecad1f8ade65e053072ba3d1fa0796f1"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified images with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:39;--profile-angle:-56deg;--profile-photo:url(\"../../assets/profile-visuals/tyonek-corporate-charter-cover-1940.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 9
     },
     {
       "slug": "hitchiti",
@@ -300791,20 +300880,131 @@
               "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tyonek%2C_Alaska.jpg/500px-Tyonek%2C_Alaska.jpg"
             }
           }
+        },
+        {
+          "id": "ak-tyonek-culvert-ash-adams-2022",
+          "title": "Fish-Friendly in Tyonek, Alaska",
+          "alt": "A stream flows through a wide metal arch with rocks on both banks. People stand above and beyond the opening.",
+          "creator": "Ash Adams · U.S. Fish and Wildlife Service",
+          "credit": "Ash Adams · U.S. Fish and Wildlife Service",
+          "date": "August 29, 2022",
+          "scope": "Fish-passage work at Tyonek, photographed by Ash Adams on August 29, 2022. Prepared as a web JPEG with embedded location and device metadata removed.",
+          "caption": "Fish-passage work at Tyonek, photographed by Ash Adams on August 29, 2022.",
+          "sourceUrl": "https://www.fws.gov/media/fish-friendly-tyonek-ak-ash-adams",
+          "rightsLabel": "Public domain · U.S. Fish and Wildlife Service",
+          "rightsUrl": "https://www.fws.gov/media/fish-friendly-tyonek-ak-ash-adams",
+          "profileSlugs": [
+            "tyonek",
+            "native-village-of-tyonek",
+            "tyonek-tribal-conservation-district"
+          ],
+          "asset": "assets/profile-visuals/tyonek-culvert-ash-adams-2022.jpg",
+          "cardAsset": "assets/profile-visuals/tyonek-culvert-ash-adams-2022-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Ash Adams · U.S. Fish and Wildlife Service",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1400,
+              "height": 933,
+              "bytes": 354813,
+              "sha256": "bc5c47b53f4e5d2aac88956673f61bb9ca73b7e988fb65e66c5919ca2913c7bc"
+            },
+            "cardAsset": {
+              "width": 660,
+              "height": 440,
+              "bytes": 80672,
+              "sha256": "3defec6b9ef99eac9b7871a933396f8e651ef5aa8004e13ef2a46d3adaf18b9d"
+            }
+          }
+        },
+        {
+          "id": "ak-tyonek-1939-constitution-cover",
+          "title": "Tyonek constitution · 1940 title page",
+          "alt": "The printed title page identifies the constitution and bylaws of the Native Village of Tyonek and the November 27, 1939 ratification.",
+          "creator": "U.S. Office of Indian Affairs · Library of Congress scan",
+          "credit": "U.S. Office of Indian Affairs · Library of Congress scan",
+          "date": "Published 1940",
+          "scope": "In 1940 the Government Printing Office published the constitution and bylaws ratified the previous year. Cropped to the federal publication’s printed title page and resized for reading.",
+          "caption": "In 1940 the Government Printing Office published the constitution and bylaws ratified the previous year.",
+          "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/llscd/40029066/40029066.pdf#page=1",
+          "rightsLabel": "U.S. public domain · Federal publication",
+          "rightsUrl": "https://www.copyright.gov/title17/92chap1.html",
+          "profileSlugs": [
+            "native-village-of-tyonek"
+          ],
+          "asset": "assets/profile-visuals/tyonek-constitution-cover-1940.jpg",
+          "cardAsset": "assets/profile-visuals/tyonek-constitution-cover-1940-card.jpg",
+          "contextSources": [],
+          "mediaType": "document",
+          "cardCredit": "Document · U.S. Office of Indian Affairs · Library of Congress scan",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 673,
+              "height": 1449,
+              "bytes": 67113,
+              "sha256": "d087786545106b984816244dfa38914757583a89c5965f6903a4a2b85a51d7d1"
+            },
+            "cardAsset": {
+              "width": 307,
+              "height": 660,
+              "bytes": 22578,
+              "sha256": "45161a1791a07f82a284ef472cea3969c21bbbc3f55c8c7afa18f4ea231c73f9"
+            }
+          }
+        },
+        {
+          "id": "ak-tyonek-1939-charter-cover",
+          "title": "Tyonek corporate charter · 1940 title page",
+          "alt": "The printed title page identifies the corporate charter of the Native Village of Tyonek and the November 27, 1939 ratification.",
+          "creator": "U.S. Office of Indian Affairs · Library of Congress scan",
+          "credit": "U.S. Office of Indian Affairs · Library of Congress scan",
+          "date": "Published 1940",
+          "scope": "The separate federal corporate charter was ratified on the same day as the constitution. This is the title page of the 1940 printing. Cropped to the federal publication’s printed title page and resized for reading.",
+          "caption": "The separate federal corporate charter was ratified on the same day as the constitution. This is the title page of the 1940 printing.",
+          "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/llscd/40029003/40029003.pdf#page=1",
+          "rightsLabel": "U.S. public domain · Federal publication",
+          "rightsUrl": "https://www.copyright.gov/title17/92chap1.html",
+          "profileSlugs": [
+            "native-village-of-tyonek",
+            "historical-tyonek-reserve"
+          ],
+          "asset": "assets/profile-visuals/tyonek-corporate-charter-cover-1940.jpg",
+          "cardAsset": "assets/profile-visuals/tyonek-corporate-charter-cover-1940-card.jpg",
+          "contextSources": [],
+          "mediaType": "document",
+          "cardCredit": "Document · U.S. Office of Indian Affairs · Library of Congress scan",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 726,
+              "height": 1391,
+              "bytes": 67861,
+              "sha256": "55370606b22604f68a8f1af5dc909fab7609f3e67ea77c7f4cfdd6b0f4e577a2"
+            },
+            "cardAsset": {
+              "width": 344,
+              "height": 660,
+              "bytes": 21926,
+              "sha256": "c0ca21043f1d663cc22b2a426fb23b52ecad1f8ade65e053072ba3d1fa0796f1"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Published developed profile",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
-        "status": "Verified photographs with scoped credits",
-        "available": 1,
-        "used": 1
+        "status": "Verified images with scoped credits",
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#f7f0e3;--profile-accent:#684c2f;--profile-hue:272;--profile-angle:44deg;--profile-photo:url(\"../../assets/profile-visuals/ak-native-village-of-tyonek-p64-2011.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Still unfinished",
-      "substantiveInspectedSources": 3
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 17
     },
     {
       "slug": "native-village-of-unalakleet",
@@ -422129,6 +422329,29 @@
       "substantiveInspectedSources": 3
     },
     {
+      "slug": "st-nicholas-church-at-tyonek",
+      "name": "St. Nicholas Church at Tyonek",
+      "originalId": null,
+      "paper": "#f5ece7",
+      "accent": "#744d3b",
+      "hue": 63,
+      "angle": -48,
+      "composition": "wash",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:63;--profile-angle:-48deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
+    },
+    {
       "slug": "st-nicholas-church-atka",
       "name": "St. Nicholas Church, Atka",
       "originalId": null,
@@ -435705,6 +435928,29 @@
       "researchComplete": false,
       "initialAdequacy": "Not assessed",
       "substantiveInspectedSources": 0
+    },
+    {
+      "slug": "tebughna-foundation",
+      "name": "Tebughna Foundation",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 141,
+      "angle": -28,
+      "composition": "sweep",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:141;--profile-angle:-28deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "tecumseh-and-harrison-at-vincennes",
@@ -462729,20 +462975,166 @@
               "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/AK/63360/AK_Tyonek%20A-4_359998_1958_63360_geo.pdf"
             }
           }
+        },
+        {
+          "id": "ak-tyonek-culvert-ash-adams-2022",
+          "title": "Fish-Friendly in Tyonek, Alaska",
+          "alt": "A stream flows through a wide metal arch with rocks on both banks. People stand above and beyond the opening.",
+          "creator": "Ash Adams · U.S. Fish and Wildlife Service",
+          "credit": "Ash Adams · U.S. Fish and Wildlife Service",
+          "date": "August 29, 2022",
+          "scope": "Fish-passage work at Tyonek, photographed by Ash Adams on August 29, 2022. Prepared as a web JPEG with embedded location and device metadata removed.",
+          "caption": "Fish-passage work at Tyonek, photographed by Ash Adams on August 29, 2022.",
+          "sourceUrl": "https://www.fws.gov/media/fish-friendly-tyonek-ak-ash-adams",
+          "rightsLabel": "Public domain · U.S. Fish and Wildlife Service",
+          "rightsUrl": "https://www.fws.gov/media/fish-friendly-tyonek-ak-ash-adams",
+          "profileSlugs": [
+            "tyonek",
+            "native-village-of-tyonek",
+            "tyonek-tribal-conservation-district"
+          ],
+          "asset": "assets/profile-visuals/tyonek-culvert-ash-adams-2022.jpg",
+          "cardAsset": "assets/profile-visuals/tyonek-culvert-ash-adams-2022-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Ash Adams · U.S. Fish and Wildlife Service",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1400,
+              "height": 933,
+              "bytes": 354813,
+              "sha256": "bc5c47b53f4e5d2aac88956673f61bb9ca73b7e988fb65e66c5919ca2913c7bc"
+            },
+            "cardAsset": {
+              "width": 660,
+              "height": 440,
+              "bytes": 80672,
+              "sha256": "3defec6b9ef99eac9b7871a933396f8e651ef5aa8004e13ef2a46d3adaf18b9d"
+            }
+          }
         }
       ],
-      "eligibilityBasis": "Evidence-backed research update since the recorded baseline",
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
       "imageCoverage": {
         "status": "Verified images with scoped credits",
-        "available": 3,
-        "used": 3
+        "available": 4,
+        "used": 4
       },
       "style": "--profile-paper:#f5ece7;--profile-accent:#744d3b;--profile-hue:15;--profile-angle:-54deg;--profile-photo:url(\"../../assets/profile-visuals/ak-native-village-of-tyonek-p64-2011.jpg\")",
       "preserveExistingApache": false,
       "treatmentStatus": "Card-coordinated profile backdrop prepared",
       "researchComplete": false,
-      "initialAdequacy": "Not assessed",
-      "substantiveInspectedSources": 6
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 17
+    },
+    {
+      "slug": "tyonek-native-corporation",
+      "name": "Tyonek Native Corporation",
+      "originalId": null,
+      "paper": "#f3eae4",
+      "accent": "#754439",
+      "hue": 314,
+      "angle": -46,
+      "composition": "wash",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f3eae4;--profile-accent:#754439;--profile-hue:314;--profile-angle:-46deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 5
+    },
+    {
+      "slug": "tyonek-tribal-center",
+      "name": "Tyonek Tribal Center",
+      "originalId": null,
+      "paper": "#f2eaf1",
+      "accent": "#654561",
+      "hue": 260,
+      "angle": 57,
+      "composition": "wash",
+      "images": [],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Decorative treatment; authentic imagery pending",
+        "available": 0,
+        "used": 0
+      },
+      "style": "--profile-paper:#f2eaf1;--profile-accent:#654561;--profile-hue:260;--profile-angle:57deg;--profile-photo:none",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 2
+    },
+    {
+      "slug": "tyonek-tribal-conservation-district",
+      "name": "Tyonek Tribal Conservation District",
+      "originalId": null,
+      "paper": "#f3efd9",
+      "accent": "#68602f",
+      "hue": 61,
+      "angle": 7,
+      "composition": "orbit",
+      "images": [
+        {
+          "id": "ak-tyonek-culvert-ash-adams-2022",
+          "title": "Fish-Friendly in Tyonek, Alaska",
+          "alt": "A stream flows through a wide metal arch with rocks on both banks. People stand above and beyond the opening.",
+          "creator": "Ash Adams · U.S. Fish and Wildlife Service",
+          "credit": "Ash Adams · U.S. Fish and Wildlife Service",
+          "date": "August 29, 2022",
+          "scope": "Fish-passage work at Tyonek, photographed by Ash Adams on August 29, 2022. Prepared as a web JPEG with embedded location and device metadata removed.",
+          "caption": "Fish-passage work at Tyonek, photographed by Ash Adams on August 29, 2022.",
+          "sourceUrl": "https://www.fws.gov/media/fish-friendly-tyonek-ak-ash-adams",
+          "rightsLabel": "Public domain · U.S. Fish and Wildlife Service",
+          "rightsUrl": "https://www.fws.gov/media/fish-friendly-tyonek-ak-ash-adams",
+          "profileSlugs": [
+            "tyonek",
+            "native-village-of-tyonek",
+            "tyonek-tribal-conservation-district"
+          ],
+          "asset": "assets/profile-visuals/tyonek-culvert-ash-adams-2022.jpg",
+          "cardAsset": "assets/profile-visuals/tyonek-culvert-ash-adams-2022-card.jpg",
+          "contextSources": [],
+          "mediaType": "photograph",
+          "cardCredit": "Photo · Ash Adams · U.S. Fish and Wildlife Service",
+          "reviewedAt": "2026-12-21",
+          "derivatives": {
+            "asset": {
+              "width": 1400,
+              "height": 933,
+              "bytes": 354813,
+              "sha256": "bc5c47b53f4e5d2aac88956673f61bb9ca73b7e988fb65e66c5919ca2913c7bc"
+            },
+            "cardAsset": {
+              "width": 660,
+              "height": 440,
+              "bytes": 80672,
+              "sha256": "3defec6b9ef99eac9b7871a933396f8e651ef5aa8004e13ef2a46d3adaf18b9d"
+            }
+          }
+        }
+      ],
+      "eligibilityBasis": "Explicit initial-adequacy assessment",
+      "imageCoverage": {
+        "status": "Verified photographs with scoped credits",
+        "available": 1,
+        "used": 1
+      },
+      "style": "--profile-paper:#f3efd9;--profile-accent:#68602f;--profile-hue:61;--profile-angle:7deg;--profile-photo:url(\"../../assets/profile-visuals/tyonek-culvert-ash-adams-2022.jpg\")",
+      "preserveExistingApache": false,
+      "treatmentStatus": "Card-coordinated profile backdrop prepared",
+      "researchComplete": false,
+      "initialAdequacy": "Adequate initial introduction",
+      "substantiveInspectedSources": 4
     },
     {
       "slug": "tzeachten-first-nation",
