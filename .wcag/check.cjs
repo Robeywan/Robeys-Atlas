@@ -13,6 +13,7 @@ function walk(dir=''){
  for(const x of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){
   if(x.name.startsWith('.')||x.isSymbolicLink()||['node_modules','vendor','test-results','playwright-report'].includes(x.name))continue;
   const rel=dir+x.name;
+  if(snapshot&&x.isFile())includeInSnapshot(rel);
   if(x.isDirectory())walk(rel+'/');
   else if(/\.html?$/i.test(x.name))files.push(rel);
   else if(/\.(pdf|docx?|xlsx?|pptx?|epub)$/i.test(x.name))report.documents++;
@@ -24,7 +25,8 @@ function fault(rule,file){
  if(report.samples.length<30)report.samples.push([rule,file]);
 }
 function structure(file){
- const doc=parse(fs.readFileSync(path.join(root,file),'utf8'));report.html++;
+ const absolute=path.join(root,file);
+ const doc=parse(snapshot?snapshot.get(absolute).toString('utf8'):fs.readFileSync(absolute,'utf8'));report.html++;
  let hasTitle=false,outline=[],hasH1=false;
  function visit(n){
   const t=n.tagName,a=Object.fromEntries((n.attrs||[]).map(x=>[x.name,x.value]));
@@ -43,21 +45,39 @@ function structure(file){
  const key=section+'|'+outline.join('|');
  if(!families.has(key))families.set(key,file);
 }
+// Immutable release checks only. Preserve the same paths, bytes and browser
+// assertions while removing repeated disk seeks from the interaction tests.
+const snapshot=process.env.ATLAS_REVIEW_SNAPSHOT==='1'?new Map():null;
+function includeInSnapshot(rel){
+ const file=path.join(root,rel);
+ if(fs.realpathSync(file)!==file||!fs.statSync(file).isFile())throw Error('Invalid release file: '+rel);
+ const bytes=fs.readFileSync(file);
+ if(bytes.length!==fs.statSync(file).size)throw Error('Incomplete release file: '+rel);
+ snapshot.set(file,bytes);
+}
 const server=http.createServer((req,res)=>{
  try{
   const u=new URL(req.url,'http://localhost'),segments=decodeURIComponent(u.pathname).split('/').filter(Boolean);
   if(segments.some(s=>s.startsWith('.')||s.includes('\\')||s.includes(':')))throw Error();
   let file=path.join(root,...segments);
-  if(fs.statSync(file).isDirectory())file=path.join(file,'index.html');
-  const relative=path.relative(root,fs.realpathSync(file));
-  if(relative.startsWith('..')||path.isAbsolute(relative)||!fs.statSync(file).isFile())throw Error();
+  if(snapshot){
+   if(!snapshot.has(file))file=path.join(file,'index.html');
+   if(!snapshot.has(file))throw Error();
+  }else{
+   if(fs.statSync(file).isDirectory())file=path.join(file,'index.html');
+   const relative=path.relative(root,fs.realpathSync(file));
+   if(relative.startsWith('..')||path.isAbsolute(relative)||!fs.statSync(file).isFile())throw Error();
+  }
   const ext=path.extname(file).slice(1).toLowerCase();
   res.setHeader('Content-Type',(mime[ext]||'application/octet-stream')+(/^(html?|js|mjs|css|json)$/.test(ext)?'; charset=utf-8':''));
+  if(snapshot)return res.end(snapshot.get(file));
   fs.createReadStream(file).on('error',()=>res.destroy()).pipe(res);
  }catch{res.writeHead(404);res.end()}
 });
 async function test(){
- walk();if(!files.length)throw Error('No HTML in output');
+ walk();
+ if(snapshot)console.log('Release files in memory',snapshot.size);
+ if(!files.length)throw Error('No HTML in output');
  if(!files.includes('index.html')&&!setup.entry)throw Error('Missing entry page');
  const inventory=new Set(files);
  const missing=[setup.entry||'index.html',...(setup.paths||[]),...(setup.probes||[]).map(p=>p.file),...process.argv.slice(3)].filter(f=>!inventory.has(f));

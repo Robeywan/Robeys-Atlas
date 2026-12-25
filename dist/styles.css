@@ -379,7 +379,10 @@ details[data-tl-regions] li > a {
 
 .region-back { color:#183e33; margin-block:.8rem 1rem; }
 main > .region-back { margin-inline:auto; width:min(calc(100% - 2rem), 72rem); }
-.region-back p { margin:.4rem 0; font-size:1rem; }
+.region-back p { display:block; width:fit-content; max-width:100%; box-sizing:border-box; margin:.4rem 0; padding:.32rem .7rem; background:#f4f0df; color:#183e33; font-size:1rem; line-height:1.55; font-weight:700; border-inline-start:.25rem solid #86542c; overflow-wrap:anywhere; }
+@media screen {
+  .famous-people-page .page-hero .person-facts { color:#fff3dc; background:#183e33; padding:.5rem .8rem; border-inline-start:.25rem solid #dca65a; width:fit-content; max-width:100%; box-sizing:border-box; overflow-wrap:anywhere; }
+}
 .region-back ul { display:flex; flex-wrap:wrap; gap:.4rem; margin:0; padding:0; list-style:none; }
 .region-back a { display:inline-flex; align-items:center; gap:.35rem; box-sizing:border-box; max-width:100%; min-height:2.75rem; padding:.45rem .7rem; border:1px solid #527160; border-radius:.35rem; background:#f4f0df; color:#183e33; font:inherit; font-weight:650; overflow-wrap:anywhere; text-decoration:underline; text-underline-offset:.18em; }
 .region-back a:hover { background:#e0eadc; color:#183e33; }
@@ -475,3 +478,6 @@ main > .region-back { margin-inline:auto; width:min(calc(100% - 2rem), 72rem); }
   .page-hero details.region-place-list li a {color:LinkText;background:Canvas}
   .page-hero details.region-place-list :is(a,summary):focus-visible {outline-color:Highlight;box-shadow:none}
 }
+
+/* Long editorial references and source titles must reflow at high zoom. */
+#identification-references, .profile-sources, .source-list { overflow-wrap: anywhere; }

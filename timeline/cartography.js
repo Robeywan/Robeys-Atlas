@@ -334,7 +334,7 @@ function makeFrame(container, options, state) {
       link(note,frame.terrain.label,frame.terrain.url);
       const riverWater=frame.terrain.riverWater;
       if(riverWater){
-        node(note,'p','','Selected modern river channels. '+riverWater.features.map(water=>water.name).join(' · '));
+        node(note,'p','',(riverWater.description||'Selected modern river channels.')+' '+riverWater.features.map(water=>water.name).join(' · '));
         link(note,riverWater.source.title,riverWater.source.url);
       }
       const lakeWater=frame.terrain.lakeWater;
@@ -343,6 +343,7 @@ function makeFrame(container, options, state) {
         link(note,lakeWater.source.title,lakeWater.source.url);
       }
     }else node(note,'p','',frame.coast?'Modern coastlines generalized by Natural Earth.':'Modern shaded relief. Map services and data available from U.S. Geological Survey, National Geospatial Program. Blank areas may lack elevation coverage.');
+    if(frame.referenceSource)link(note,frame.referenceSource.label,frame.referenceSource.url);
     link(note,'Local map sources and frames',base+'detail.json');
     if(nearby.length){
       node(note,'p','',(frame.gnisTowns?'Selected modern Census and USGS places for orientation.':'Selected modern Census places for orientation.')+' Some lie beyond the map edge. '+nearby.map(t=>t[2]+', '+t[3]).join(' · '));

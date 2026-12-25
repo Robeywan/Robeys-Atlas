@@ -1,3 +1,5 @@
+import { lighterHome, tagRegion } from './lighter-home.mjs';
+import { categorizeMapRows } from './region-return.mjs';
 // Produce an isolated Pages artifact from the complete, recoverable dist/ tree.
 import assert from 'node:assert/strict';
 import { treatyCatalog } from './treaty-search.mjs';
@@ -159,7 +161,9 @@ function walk(folder = '') {
     if (name.endsWith('.html') || (!local && /\.(json|js|css|svg|webmanifest)$/.test(name))) {
       const source = text(name);
       const html = name.endsWith('.html');
-      const content = rewrite(name, html ? addRegionalReturns(enhance(timeline.connect(refreshNavigation(source, name), name), name), name, profileCategories) : source);
+      let content = rewrite(name, html ? addRegionalReturns(enhance(timeline.connect(refreshNavigation(source, name), name), name), name, profileCategories) : source);
+      if(name==='index.html')content=lighterHome(content);
+      if(name.startsWith('regions/')&&html)content=tagRegion(content,name,profileCategories,categorizeMapRows);
       if (html) access.collect(name, content);
       writeFileSync(out, content);
       after += Buffer.byteLength(content);

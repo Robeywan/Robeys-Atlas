@@ -32,7 +32,14 @@ const exceptionalSites = new Set([
   'pueblo-bonito','ute-mountain-tribal-park','uxbenka-and-santa-cruz','weippe-prairie-and-nimiipuu-camas','white-bird-and-the-flight-of-1877'
 ]);
 
-export function regionalProfileCategory({slug,kind,name}) {
+// A reviewed category takes priority over the wording of an entry's title.
+// These are collection labels, independent of recognition or jurisdiction.
+const reviewedTabs = new Set(['Tribes','Museums','Historic Sites','Other Entries']);
+export function regionalProfileCategory({slug,kind,name,regionalCategory}) {
+  if (regionalCategory !== undefined) {
+    if (!reviewedTabs.has(regionalCategory)) throw Error('Invalid regional category for '+slug);
+    return regionalCategory;
+  }
   if (communityProfiles.has(slug) || [peoples,nations,communities].some(pattern => pattern.test(kind))) return 'Tribes';
   if (museumCenters.has(slug) || museum.test(name) || (museum.test(kind) && !/museum or cultural center/i.test(kind) && !museumSubject.test(kind))) return 'Museums';
   if (exceptionalSites.has(slug) || site.test(kind) || site.test(name)) return 'Historic Sites';

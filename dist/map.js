@@ -299,10 +299,102 @@ const minWidth=original[2]/6;
 let view=[...original],drag=null,touchGesture=null;
 const links=[...svg.querySelectorAll('[data-map-region]')];
 const islandHitArea=svg.querySelector('.map-island-hit-area');
-function choose(id,{focus=false,restore=false}={}){
+// Use the same ordinary HTML offered to readers without JavaScript. Only the
+// chosen list is parsed, in an inert template. Never import a page's head,
+// scripts, unrelated links, private request state or arbitrary markup.
+let activeRegion=null;
+const recent=new Map();
+function readRegion(html,id,source){
+ if(!html.includes('class="region-page" data-directory-region="'+id+'"'))throw Error('Region mismatch');
+ const text=html.match(/<ul class="map-nations">([^]*?)<\/ul>/)?.[1];
+ if(text===undefined)throw Error('No regional list');
+ const fragment=document.createElement('template');
+ fragment.innerHTML=text;
+ const rows=Array.from(fragment.content.children);
+ if(rows.length!==Number(source.dataset.size))throw Error('Region version changed');
+ const allowed=new Set(['LI','A','IMG','SPAN','SMALL','DETAILS','SUMMARY','DIV','STRONG','P']);
+ const attrs=new Set(['data-collection','data-map-collection','class','target','rel','loading','decoding','width','height','alt','aria-hidden']);
+ for(const node of fragment.content.querySelectorAll('*')){
+   if(!allowed.has(node.tagName)||node.namespaceURI!=='http://www.w3.org/1999/xhtml')throw Error('Unexpected list markup');
+   for(const {name,value} of Array.from(node.attributes)){
+     if(attrs.has(name))continue;
+     if(name==='id'&&node.tagName==='A'&&entryHash.test('#'+value)){
+       node.dataset.mapResult=value;
+       node.removeAttribute('id');
+       continue;
+     }
+     if(name==='href'&&node.tagName==='A'||name==='src'&&node.tagName==='IMG'){
+       const url=new URL(value,new URL(source.dataset.directoryPath,location.href));
+       if(!['http:','https:'].includes(url.protocol)||url.username||url.password)throw Error('Invalid source link');
+       if(name==='src'&&url.origin!==location.origin&&url.origin!=='https://media.robeys-atlas.workers.dev')throw Error('Image host');
+       node.setAttribute(name,value.startsWith('../../')?value.slice(6):url.href);
+       continue;
+     }
+     throw Error('Unexpected regional attribute');
+   }
+ }
+ for(const row of rows){
+   const link=row.firstElementChild;
+   if(row.tagName!=='LI'||!link?.matches('a[data-map-result]')||new URL(link.getAttribute('href'),location.href).origin!==location.origin||
+     (source.hasAttribute('data-map-collections')&&!mapCategories.includes(row.dataset.mapCollection)))throw Error('Unexpected result');
+ }
+ return rows;
+}
+async function choose(id,{focus=false,restore=false}={}){
  const template=document.getElementById('map-template-'+id);if(!template)return;
  const sourceList=template.content.querySelector('.map-nations');if(sourceList&&sourceList.parentNode!==template.content)return;
- const items=sourceList?Array.from(sourceList.children):[],shell=document.createDocumentFragment();let list=null;
+ const initialFocus=document.activeElement;
+ activeRegion?.abort();
+ const controller=activeRegion=new AbortController();
+ let items=sourceList?Array.from(sourceList.children):[];
+ const path=sourceList?.dataset.directoryPath;
+ if(path){
+  if(!regionId.test(id)||path!=='regions/'+id.toLowerCase()+'/')return;
+  select.value=id;
+  const name=select.selectedOptions[0]?.textContent||id;
+  const status=document.getElementById('map-selection-status');
+  const message=document.createElement('p'),direct=document.createElement('a');
+  const box=document.createElement('div');
+  box.className='map-welcome map-loading';
+  direct.href=path;
+  direct.textContent='Open the '+name+' regional directory';
+  message.textContent=status.textContent='Loading '+name+' entries…';
+  box.append(message,direct);
+  results.replaceChildren(box);
+  results.setAttribute('aria-busy','true');
+  const timer=setTimeout(()=>controller.abort(),15000);
+  try{
+    if(recent.has(id))items=recent.get(id);
+    else{
+      const response=await fetch(path,{signal:controller.signal,credentials:'omit',mode:'same-origin',
+         redirect:'error',headers:{Accept:'text/html'}});
+      if(!response.ok||!/^text\/html\b/i.test(response.headers.get('content-type')||''))throw Error('Unavailable');
+      const html=await response.text();
+      if(activeRegion!==controller)return;
+      items=readRegion(html,id,sourceList);
+      if(recent.size>=3)recent.delete(recent.keys().next().value);
+      recent.set(id,items);
+    }
+  }catch(error){
+    if(activeRegion!==controller)return;
+    const retry=document.createElement('button');
+    retry.type='button';
+    retry.textContent='Try again';
+    retry.addEventListener('click',()=>choose(id,{focus:true,restore}));
+    message.textContent=status.textContent='The '+name+' entries could not load here. Try again or open the regional directory.';
+    box.append(retry);
+    if(focus&&(document.activeElement===initialFocus||document.activeElement===document.body))direct.focus();
+    return;
+  }finally{
+    clearTimeout(timer);
+    if(activeRegion===controller)results.removeAttribute('aria-busy');
+  }
+  if(activeRegion!==controller)return;
+  // A slow response must not take focus from someone already using a different control.
+  if(box.contains(document.activeElement))focus=true;
+  else if(document.activeElement!==initialFocus&&document.activeElement!==document.body)focus=false;
+ }
+ const shell=document.createDocumentFragment();let list=null;
  for(const node of template.content.childNodes){if(node===sourceList){list=node.cloneNode(false);list.id='map-results-list';shell.append(list);}else shell.append(node.cloneNode(true));}
  results.replaceChildren(shell);select.value=id;
  const heading=results.querySelector('.map-result-heading');

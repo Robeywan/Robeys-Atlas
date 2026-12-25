@@ -118,12 +118,12 @@ export function regionalProfileCategories(profiles) {
   return new Map(profiles.map(profile => [profile.slug, regionalProfileCategory(profile)]));
 }
 
-function categorizeMapRows(markup, profileCategories, id) {
+export function categorizeMapRows(markup, profileCategories, id) {
   assert(profileCategories, 'Missing Directory profile types for ' + id);
   return markup.replace(/<ul class="map-nations">([^]*?)<\/ul>/, (_, rows) => {
     const annotated = rows.replace(/<li([^>]*)>(\s*<a href="([^"]+)"[^]*?)<\/li>/g, (row, attrs, anchor, href) => {
       const group = attrs.match(/\bdata-collection="([^"]+)"/)?.[1] || anchor.match(/<span class="map-association"><strong>([^<]+)<\/strong>/)?.[1];
-      const slug = href.match(/^(?:nations|treaties\/records)\/([a-z0-9-]+)\/$/)?.[1];
+      const slug = href.replace(/^(?:\.\.\/)+/,'').match(/^(?:nations|treaties\/records)\/([a-z0-9-]+)\/$/)?.[1];
       const category = id === 'US-MN' && slug === '1854-treaty-authority' ? 'Other Entries' : group === 'Directory' ? profileCategories.get(slug) : ({'Historical Maps':'Maps','Study Guides':'Guides'})[group] || group;
       assert(category, id+' '+href);
       return '<li'+attrs+' data-map-collection="'+category+'">'+anchor+'</li>';

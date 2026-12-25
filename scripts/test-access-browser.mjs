@@ -31,8 +31,10 @@ try {
     await page.waitForLoadState('load', {timeout:60000});
     const directory = page.locator('#nation-results');
     const links = directory.locator('.nation-link');
-    assert(await links.count() > 25, 'Permanent Directory profile links are in the homepage HTML');
-    const picture = directory.locator('li:not([hidden]) .directory-card-art.has-photo').first();
+    const count = Number((await page.locator('.directory-totals dd').first().innerText()).replaceAll(',',''));
+    assert(count > 5000);
+    assert.equal(await links.count(), count, 'Every Directory link remains available in the homepage HTML');
+    const picture = directory.locator(javaScriptEnabled ? 'li:not([hidden]) .directory-card-art.has-photo' : 'li').first();
     const background = await picture.evaluate(node => getComputedStyle(node).backgroundImage);
     if (javaScriptEnabled) {
       assert.match(background, /^url\(/, 'Visible Directory cards retain their photos');
@@ -44,6 +46,7 @@ try {
       assert.equal(await visible.nth(25).locator('a:focus').count(), 1);
     } else {
       assert.equal(background, 'none', 'The static Directory skips decorative thumbnail downloads');
+      assert.equal(await directory.locator('[style*="background-image"], img').count(),0);
       assert(await links.last().isVisible(), 'The full static Directory remains visible');
       await follow('#nation-results .nation-link');
       assert.equal(await page.locator('main h1').count(), 1);

@@ -3,7 +3,7 @@
 
 const scope = new URL(self.registration.scope);
 const cachePrefix = 'robeys-atlas-pwa:' + scope.href + ':';
-const shellCache = cachePrefix + 'shell-v6';
+const shellCache = cachePrefix + 'shell-v8';
 const pageCache = cachePrefix + 'pages-v1';
 const assetCache = cachePrefix + 'assets-v1';
 const activeCaches = new Set([shellCache, pageCache, assetCache]);
@@ -140,10 +140,24 @@ async function storeBounded(name, url, body, headers) {
   index.set(url.href, body.size);
 }
 
-async function remember(response, url, isPage) {
-  if (!publicResponse(response, url)) return;
+function eligibleResponse(response, url, isPage) {
+  if (!publicResponse(response, url) || !response.body) return false;
   const type = response.headers.get('Content-Type') || '';
-  if (isPage ? !/^text\/html\b/i.test(type) : /^text\/html\b/i.test(type)) return;
+  if (isPage ? !/^text\/html\b/i.test(type) : /^text\/html\b/i.test(type)) return false;
+  return !(Number(response.headers.get('Content-Length')) > limits[isPage ? pageCache : assetCache].perFile);
+}
+
+// A warmup fetch has no reader except us. Release the body when the response
+// cannot be saved, or large maps can hold every connection open.
+function discard(response) {
+  if (response.body && !response.bodyUsed) response.body.cancel().catch(() => {});
+}
+
+async function remember(response, url, isPage) {
+  if (!eligibleResponse(response, url, isPage)) {
+    discard(response);
+    return;
+  }
   const name = isPage ? pageCache : assetCache;
   const body = await readWithinLimit(response, limits[name].perFile);
   if (!body || !body.size) return;
@@ -201,7 +215,10 @@ self.addEventListener('fetch', event => {
   const url = exactURL(request.url);
   if (relativePath(url) === null) return;
   const navigating = request.mode === 'navigate';
-  const isPage = navigating && researchPage(url);
+  // Cache the same public regional HTML whether opened directly or from the map.
+  const regionalList = !navigating && request.mode === 'same-origin' &&
+    !url.search && /^regions\/[a-z0-9-]+\/$/.test(relativePath(url));
+  const isPage = (navigating || regionalList) && researchPage(url);
   const shellPage = navigating && corePaths.has(url.pathname) && !localAsset(url);
   const htmlNavigation = navigating && /(?:\/|\.html|\/[^/.]+)$/.test(url.pathname);
   if (!isPage && !shellPage && !htmlNavigation && !localAsset(url)) return;
@@ -215,7 +232,10 @@ self.addEventListener('fetch', event => {
         indexes.get(name)?.delete(url.href);
       });
     }
-    if (isPage || (!navigating && localAsset(url))) return remember(response.clone(), url, isPage);
+    // Keep the page's copy intact. Clone only a body we can consume.
+    if ((isPage || (!navigating && localAsset(url))) && eligibleResponse(response, url, isPage)) {
+      return remember(response.clone(), url, isPage);
+    }
   }).catch(() => {});
   if (isPage) {
     savingPages.set(url.href, saving);
@@ -226,7 +246,10 @@ self.addEventListener('fetch', event => {
     let slowTimer;
     const preferred = network.then(response => {
       // A real not-found stays not-found; only outages may use a stored copy.
-      if (response.status >= 500) throw new Error('Host unavailable');
+      if (response.status >= 500) {
+        discard(response);
+        throw new Error('Host unavailable');
+      }
       return response;
     });
     try {
@@ -234,7 +257,11 @@ self.addEventListener('fetch', event => {
       const early = await Promise.race([preferred, slow]);
       if (early) return early;
       const saved = await lookup(url, isPage);
-      return saved || await preferred;
+      if (saved) {
+        preferred.then(discard, () => {});
+        return saved;
+      }
+      return await preferred;
     } catch {
       return offlineResponse(url, isPage, navigating);
     } finally {
@@ -243,14 +270,26 @@ self.addEventListener('fetch', event => {
   })());
 });
 
+const warming = new Map();
+function warm(url, isPage) {
+  // Both registration and Timeline readiness can request the same file.
+  if (warming.has(url.href)) return warming.get(url.href);
+  const work = (async () => {
+    if (await lookup(url, isPage)) return true;
+    const response = await networkRequest(new Request(url.href));
+    const allow = publicResponse(response, url);
+    await remember(response, url, isPage);
+    return allow;
+  })().finally(() => warming.delete(url.href));
+  warming.set(url.href, work);
+  return work;
+}
+
 async function fillFirstVisit(url, assetURLs) {
   // The very first navigation and its resources may predate service-worker control.
   const inFlight = savingPages.get(url.href);
   if (inFlight) await inFlight;
-  if (!await lookup(url, true)) {
-    const response = await networkRequest(new Request(url.href));
-    await remember(response, url, true);
-  }
+  if (!await warm(url, true)) return;
   const eligible = [];
   let images = 0;
   for (const value of new Set(assetURLs.slice(0, 32))) {
@@ -262,10 +301,7 @@ async function fillFirstVisit(url, assetURLs) {
   }
   // Limit concurrent warmup on the first visit, including newly introduced page-specific CSS.
   for (let i = 0; i < eligible.length; i += 4) {
-    await Promise.allSettled(eligible.slice(i, i + 4).map(async asset => {
-      if (await lookup(asset, false)) return;
-      await remember(await networkRequest(new Request(asset.href)), asset, false);
-    }));
+    await Promise.allSettled(eligible.slice(i, i + 4).map(asset => warm(asset, false)));
   }
 }
 

@@ -15,7 +15,7 @@ const require=createRequire(import.meta.url);
 const dep=name=>require.resolve(name,{paths:[local,shared]});
 const reports=mkdtempSync(join(tmpdir(),'atlas-access-'));
 const edge=join(process.env['ProgramFiles(x86)']||'','Microsoft','Edge','Application','msedge.exe');
-const env={...process.env,ATLAS_AXE:dep('axe-core/axe.min.js'),ATLAS_PLAYWRIGHT:join(dep('playwright/package.json'),'..','index.mjs'),
+const env={...process.env,ATLAS_REVIEW_SNAPSHOT:'1',ATLAS_AXE:dep('axe-core/axe.min.js'),ATLAS_PLAYWRIGHT:join(dep('playwright/package.json'),'..','index.mjs'),
   WCAG_REPORT:join(reports,'review.json')};
 if(!env.ATLAS_BROWSER&&existsSync(edge))env.ATLAS_BROWSER=edge;
 console.log('Private review files',reports);
@@ -34,8 +34,12 @@ try{
   });
   await test('scripts/test-wcag.mjs',url,join(reports,'layouts.json'));
   await test('scripts/test-app-icons.mjs',url);
+  await test('scripts/test-map-sources-and-cache.mjs',url,join(reports,'map-sources-and-cache.json'));
+  await test('scripts/test-reference-reflow.mjs',url,join(reports,'reference-reflow.json'));
   await test('scripts/test-access-interactions.mjs',url,join(reports,'interactions.json'));
   await test('scripts/test-treaty-search.mjs',url,join(reports,'treaty-search.json'));
+  await test('scripts/test-backdrop-people.mjs',url,join(reports,'portraits.json'));
+  await test('scripts/test-home.mjs',url,join(reports,'home.json'));
   await test('scripts/test-collection-paging.mjs',url,join(reports,'collection-paging.json'));
   await test('scripts/test-r2-media.mjs',url,dest);
   await test('scripts/test-access-browser.mjs',url);

@@ -1,3 +1,6 @@
+import { lighterHome, tagRegion, verifyHome } from './lighter-home.mjs';
+import { categorizeMapRows } from './region-return.mjs';
+import { verifyDeliveryCards } from './verify-delivery-cards.mjs';
 // Validate the actual Pages folder, including embedded data, CSS and offline backups.
 import assert from 'node:assert/strict';
 import { treatyCatalog, checkTreatyListing } from './treaty-search.mjs';
@@ -29,14 +32,16 @@ const home = readFileSync(join(original,'index.html'),'utf8');
 const addRegionalReturns = regionalReturns(home);
 const profileCategories = regionalProfileCategories(JSON.parse(readFileSync(join(original,'data/profiles.json'),'utf8')));
 const publishedHome=readFileSync(join(pages,'index.html'),'utf8');
-const mapTabs = verifyMapTabs(home,publishedHome);
-console.log({tabbedRegions:Object.keys(mapTabs).length,regionalResults:Object.values(mapTabs).reduce((sum,count)=>sum+count,0)});
-console.log(verifyRegionalStudyGuides(pages,publishedHome));
 const previews=readPreviews();
 const originals=new Map(items.filter(m=>m.name===m.card).map(m=>[m.name,m]));
 assert.equal(info.scaledPreviews,originals.size);
 const mediaByPreview = new Map([...moved.values()].map(row=>[row.card,row]));
 const timeline = generateTimeline(undefined,mediaByPreview);
+const fullHome=addRegionalReturns(enhance(timeline.connect(refreshNavigation(home,'index.html'),'index.html'),'index.html'),'index.html',profileCategories);
+const reconstructed=verifyHome(fullHome,publishedHome,name=>readFileSync(join(pages,name),'utf8'));
+const mapTabs = verifyMapTabs(home,reconstructed);
+console.log({tabbedRegions:Object.keys(mapTabs).length,regionalResults:Object.values(mapTabs).reduce((sum,count)=>sum+count,0)});
+console.log(verifyRegionalStudyGuides(pages,reconstructed));
 let bytes = 0, pictures = 0, refs = 0;
 assert.equal(moved.size, info.objects);
 assert.equal(urls.size, items.length);
@@ -79,7 +84,9 @@ function check(folder = '') {
     }
     if (info.local) {
       const source = readFileSync(join(original, name));
-      const expected = name.endsWith('.html') ? Buffer.from(addRegionalReturns(enhance(timeline.connect(refreshNavigation(source.toString('utf8'), name),name),name),name,profileCategories)) : source;
+      let expected = name.endsWith('.html') ? Buffer.from(addRegionalReturns(enhance(timeline.connect(refreshNavigation(source.toString('utf8'), name),name),name),name,profileCategories)) : source;
+      if(name==='index.html')expected=Buffer.from(lighterHome(expected.toString('utf8')));
+      if(name.startsWith('regions/')&&name.endsWith('.html'))expected=Buffer.from(tagRegion(expected.toString('utf8'),name,profileCategories,categorizeMapRows));
       assert(readFileSync(file).equals(expected), name);
       continue;
     }
@@ -132,6 +139,7 @@ for (const {image} of cards) if (image?.startsWith('assets/')) assert(files.has(
 assert.equal(files.size, info.files);
 assert.equal(bytes, info.after);
 assert.equal(seen.size, moved.size, 'Every remote image must have a published page');
+console.log(verifyDeliveryCards(pages));
 assert.equal(info.headroom, 1_000_000_000 - bytes);
 assert(info.headroom >= 0);
 console.log({ pagesBytes: bytes, files: files.size, photos: moved.size, pictureBackups: pictures, remoteReferences: refs });
