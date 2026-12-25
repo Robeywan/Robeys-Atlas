@@ -332,6 +332,11 @@ function makeFrame(container, options, state) {
     if(frame.terrain){
       node(note,'p','','Modern relief and generalized coastlines.');
       link(note,frame.terrain.label,frame.terrain.url);
+      const riverWater=frame.terrain.riverWater;
+      if(riverWater){
+        node(note,'p','','Selected modern river channels. '+riverWater.features.map(water=>water.name).join(' · '));
+        link(note,riverWater.source.title,riverWater.source.url);
+      }
       const lakeWater=frame.terrain.lakeWater;
       if(lakeWater){
         node(note,'p','','Selected modern lakes and bays. '+lakeWater.features.map(lake=>lake.name).join(' · '));

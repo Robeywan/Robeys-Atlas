@@ -75,6 +75,8 @@ const agreements=new Map([
   ["ak-native-village-of-tyonek-constitution-1939","The linked map locates the present community of Tyonek along Cook Inlet."],
   ["ak-native-village-of-tyonek-corporate-charter-1939","The linked map locates the present community of Tyonek along Cook Inlet."],
   ["ak-tyonek-tribal-conservation-district-agreement-2005","The linked map locates the present community of Tyonek along Cook Inlet."],
+  ["ak-native-village-of-noatak-constitution-1939","Modern Noatak provides geographic orientation for the 1939 records."],
+  ["ak-native-village-of-noatak-corporate-charter-1939","Modern Noatak provides geographic orientation for the 1939 records."],
   ['gb-russia-northwest-coast-convention-1825','British–Russian convention on imperial claims and navigation along the Northwest Coast.'],
   ['us-russia-treaty-of-cession-1867','Bilateral treaty covering lands Russia claimed in Alaska. Indigenous nations were absent from the negotiations.'],
   ['us-gb-alaska-boundary-convention-1903','United States–Great Britain agreement setting up a tribunal for the Alaska boundary.'],

@@ -29,6 +29,8 @@ export function surroundings(id){
     ' '+data('detail.json','Map frames and methods')+'</p>'+
     (frame.terrain?.lakeWater?'<p>'+link(frame.terrain.lakeWater.source.url,frame.terrain.lakeWater.source.title)+
       ' · Selected lakes and bays. '+esc(frame.terrain.lakeWater.features.map(lake=>lake.name).join(' · '))+'</p>':'')+
+    (frame.terrain?.riverWater?'<p>'+link(frame.terrain.riverWater.source.url,frame.terrain.riverWater.source.title)+
+      ' · Selected modern river channels. '+esc(frame.terrain.riverWater.features.map(water=>water.name).join(' · '))+'</p>':'')+
     (labels.length?'<p>'+data('towns.json',frame.gnisTowns?'Census and USGS place references':'Census place references')+(frame.gnisTowns?' · '+link(frame.gnisTowns,'USGS populated places'):'')+' · Some nearby towns lie beyond the frame. '+esc(labels.join(' · '))+'</p>':'')+
     (channels.length?'<p>'+data('water.geojson','Selected USGS waterways')+' · Generalized for regional scale only. '+esc(channels.join(' · '))+'</p>':'')+'</details>';
 }
