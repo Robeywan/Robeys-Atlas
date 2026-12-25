@@ -173,7 +173,7 @@ export function buildMap({cwd,profiles,e,document,write,directoryDesigns,studyGu
     write(`regions/${r.key}/index.html`,r.id==='US-ND'?regionPage.replace('map.js"','map.js?v=north-dakota-1"').replace('styles.css?v=home-entry-patterns-4','styles.css?v=north-dakota-1'):collections.has(r.id)?regionPage.replace('map.js"','map.js?v=south-dakota-1"').replace('styles.css?v=home-entry-patterns-4','styles.css?v=south-dakota-1'):regionPage.replace('styles.css?v=home-entry-patterns-4','styles.css?v=south-dakota-1'));
   }
   write('regions/index.html',document('Explore by region','A text alternative to the interactive map, with states, provinces and countries.',`<main id="main" class="wrap"><section class="page-hero"><div class="eyebrow">A place to begin</div><h1>Explore by region</h1><p>${e(note)}</p><a href="../index.html#map">← Interactive map</a></section><div class="region-index">${groups.map(g=>`<section id="${e(norm(g))}"><h2>${e(g)}</h2><ul>${regions.filter(r=>r.group===g).map(r=>`<li><a href="${r.key}/">${e(r.name)}</a><span>${new Set(r.items.map(a=>a.profile.slug)).size} entries</span></li>`).join('')}</ul></section>`).join('')}</div><p class="map-credit">${credits} <a href="../data/map-provenance.json">Boundary provenance</a> · <a href="../data/region-associations.json">Regional evidence index</a>.</p></main>`,'../'));
-  write('data/region-associations.json',JSON.stringify(index,null,2));
+  write('data/region-associations.json',JSON.stringify(index)+'\n');
   write('data/map-connection-gaps.json',JSON.stringify(gaps,null,2));
   write('data/map-regions.geojson',JSON.stringify(boundaries));
   write('data/map-provenance.json',fs.readFileSync(cwd+'/data/map-provenance.json','utf8'));

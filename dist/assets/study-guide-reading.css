@@ -92,3 +92,46 @@
   .guide-table { overflow:visible }
   .guide-table th, .guide-table td { min-width:0; padding:.2rem; overflow-wrap:anywhere }
 }
+
+/* Study and profile headers share the same surface. Keep small type
+   legible even when a theme or photograph changes the background. */
+.famous-people-page .page-hero p.person-facts {
+  background:#103b40;color:#fff4db;font-weight:700;
+  padding:.65em .8em;border-inline-start:.2em solid #d9b572;
+  margin-block:.85em;line-height:1.55;overflow-wrap:anywhere;
+}
+.guide-heading details.linked-events,.page-hero details.linked-events {
+  background:#fff8e9;color:#193f42;max-width:44rem;
+  margin-block:.85rem;border-radius:.35rem;border:1px solid #866933;
+  text-align:left;overflow-wrap:anywhere;
+}
+details.linked-events summary {
+  display:list-item;cursor:pointer;min-height:44px;
+  background:#f5e9cf;color:#173f43;font-weight:700;
+  padding:.72rem 1rem;line-height:1.45;border-radius:.3rem;
+}
+details.linked-events summary::marker {color:#79431e}
+details.linked-events ol {margin:.6em 0;padding-inline:2.6em 1em;line-height:1.55}
+details.linked-events li+li {border-top:1px solid #cdbf9f}
+.guide-heading details.linked-events a,.page-hero details.linked-events a {
+  display:block;color:#084d53;background:#fff8e9;
+  padding-block:.5em;text-decoration:underline;text-underline-offset:.2em;
+}
+details.linked-events :is(a,summary):focus-visible {
+  outline:3px solid #123f43;outline-offset:-3px;scroll-margin-block:6rem;
+}
+@media(max-width:38rem){
+  .study-guides-page .page-hero h1,.guide-heading h1 {
+    font-size:clamp(1.6rem,8.8vw,2.6rem);line-height:1.16;
+    overflow-wrap:anywhere;text-wrap:balance;hyphens:auto;
+  }
+}
+@media(forced-colors:active){
+  .famous-people-page .page-hero p.person-facts,details.linked-events,details.linked-events summary{
+    background:Canvas;color:CanvasText;border-color:CanvasText;
+  }
+  details.linked-events :is(a,summary):focus-visible {outline-color:Highlight}
+}
+@media print{
+  .famous-people-page .page-hero p.person-facts{background:white;color:black}
+}

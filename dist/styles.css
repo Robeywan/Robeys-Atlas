@@ -417,3 +417,61 @@ main > .region-back { margin-inline:auto; width:min(calc(100% - 2rem), 72rem); }
     outline:3px solid Highlight; outline-offset:3px;
   }
 }
+
+.page-hero details.region-place-list {
+  margin-block-start:1rem;
+  color:#183e35;
+  background:#faf5e5;
+  border:1px solid #405f55;
+  border-inline-start:.3rem solid #cc9c50;
+  border-radius:.4rem;
+  text-align:start;
+  font:500 1rem/1.55 "DM Sans",sans-serif;
+  max-inline-size:100%;
+}
+.page-hero details.region-place-list summary {
+  color:#173e34;
+  background:#faf5e5;
+  border-radius:.35rem;
+  padding:.8rem 1rem;
+  cursor:pointer;
+  font-weight:750;
+  overflow-wrap:anywhere;
+  min-block-size:44px;
+}
+.page-hero details.region-place-list[open] summary {border-block-end:1px solid #a89e7c}
+.page-hero details.region-place-list ul {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));
+  gap:.35rem 1.25rem;
+  margin:0;
+  padding:.875rem 1.15rem 1.15rem 2rem;
+}
+.page-hero details.region-place-list li {min-inline-size:0;margin:0;padding:0}
+.page-hero details.region-place-list li::marker {color:#70502a}
+.page-hero details.region-place-list li a {
+  display:inline-flex;
+  align-items:center;
+  min-block-size:2.5rem;
+  max-inline-size:100%;
+  font-weight:650;
+  color:#124938;
+  background:#faf5e5;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+  overflow-wrap:anywhere;
+  scroll-margin-block:6rem 2rem;
+}
+.page-hero details.region-place-list li a:visited {color:#583c56}
+.page-hero details.region-place-list :is(a,summary):focus-visible {
+  outline:3px solid #155043;
+  outline-offset:2px;
+  box-shadow:0 0 0 6px #faf5e5;
+}
+.page-hero details.region-place-list :is(a,summary):hover {text-decoration:underline;text-decoration-thickness:.15em}
+@media(forced-colors:active) {
+  .page-hero details.region-place-list,.page-hero details.region-place-list summary {background:Canvas;color:CanvasText;border-color:CanvasText}
+  .page-hero details.region-place-list li::marker {color:CanvasText}
+  .page-hero details.region-place-list li a {color:LinkText;background:Canvas}
+  .page-hero details.region-place-list :is(a,summary):focus-visible {outline-color:Highlight;box-shadow:none}
+}

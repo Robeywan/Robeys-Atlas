@@ -29,7 +29,7 @@ export function fixAccess(html, name) {
     '$1 role="group" aria-label=');
   if(name==='sources/index.html')html=html.replace('reading-room.js?v=1','reading-room.js?v=access-2');
   if(/^regions\/[a-z0-9-]+\/index\.html$/.test(name)&&html.includes('class="region-chronology"')){
-    html=html.replace(/styles\.css\?v=[\w-]+/,'styles.css?v=region-focus-1');
+    html=html.replace(/styles\.css\?v=[\w-]+/,name==='regions/us-ak/index.html'?'styles.css?v=ak-places-1':'styles.css?v=region-focus-1');
   }
   if(html.includes('class="reservation-reference"')){
     html=html.replace(/(<link rel="stylesheet" href="(?:\/|(?:\.\.\/)*)styles\.css)(?:\?v=[\w-]+)?"/,'$1?v=reservation-reference-1"');
@@ -38,7 +38,7 @@ export function fixAccess(html, name) {
     html=html.replace(/(<link rel="stylesheet" href="(?:\/|(?:\.\.\/)*)styles\.css)(?:\?v=[\w-]+)?"/,'$1?v=regional-timeline-targets-1"');
   }
   html=html.replace(/site-color-theme\.css\?v=[\w-]+/g,'site-color-theme.css?v=contrast-2');
-  html=html.replace(/study-guide-reading\.css\?v=[\w-]+/g,'study-guide-reading.css?v=2')
+  html=html.replace(/study-guide-reading\.css\?v=[\w-]+/g,'study-guide-reading.css?v=timeline-links-1')
     .replace(/treaties\.css\?v=[\w-]+/g,'treaties.css?v=5');
   return html.replace(/(<script\b[^>]*\bsrc="(?:\.\.\/|\.\/|\/)*app\.js\?v=)[\w-]+"/,
     '$1access-1"');

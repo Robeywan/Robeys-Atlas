@@ -318,7 +318,7 @@ for(const p of profiles){
 write('data/directory-card-designs.json',JSON.stringify(directoryDesigns.catalogue));
 write('data/profile-visual-progress.json',JSON.stringify(profileVisuals.catalogue));
 write('data/queued-directory-entries.json',fs.readFileSync(path.join(cwd,'data/queued-directory-entries.json'),'utf8'));
-write('data/profile-visual-assets.json',fs.readFileSync(path.join(cwd,'data/profile-visual-assets.json'),'utf8'));
+write('data/profile-visual-assets.json',JSON.stringify(studyData('profile-visual-assets'))+'\n');
 write('data/starter-guide-policy.json',JSON.stringify(starterGuidePolicy,null,2));
 for(const file of startingCohortFiles)write('data/'+file,fs.readFileSync(path.join(cwd,'data',file),'utf8'));
 write('data/virginia-research-20261102.json',fs.readFileSync(path.join(cwd,'research/virginia-research-20261102.json'),'utf8'));

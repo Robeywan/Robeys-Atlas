@@ -201,6 +201,20 @@
     },
     {
       "file": "regions/us-ak/index.html",
+      "selector": "details.region-place-list > summary",
+      "key": "Enter",
+      "expect": "details.region-place-list[open] li > a",
+      "name": "Open the Alaska place timeline list"
+    },
+    {
+      "file": "regions/us-ak/index.html",
+      "selector": "details.region-place-list > summary",
+      "key": "Space",
+      "expect": "details.region-place-list:not([open]) > summary",
+      "name": "Close the Alaska place timeline list"
+    },
+    {
+      "file": "regions/us-ak/index.html",
       "selector": "select[data-alaska-filter]",
       "key": "ArrowDown",
       "expect": ".map-nations li:not([hidden]) a",
@@ -219,6 +233,20 @@
       "key": "Enter",
       "expect": "#tl-reservation-map .tc-layers .tc-sheet",
       "name": "Annette Island Reserve map layers"
+    },
+    {
+      "file": "studies/tyonek-through-community-history-and-public-records/index.html",
+      "selector": "details.linked-events > summary",
+      "key": "Enter",
+      "expect": "details.linked-events[open] li > a",
+      "name": "Open related Timeline events in a study guide"
+    },
+    {
+      "file": "studies/tyonek-through-community-history-and-public-records/index.html",
+      "selector": "details.linked-events > summary",
+      "key": "Space",
+      "expect": "details.linked-events:not([open]) > summary",
+      "name": "Close related Timeline events in a study guide"
     }
   ],
   "paths": [
@@ -3960,6 +3988,49 @@
     "timeline/events/ak-noatak-solar-battery-first-phase-2023/index.html",
     "timeline/places/ak-reviewed-noatak/index.html",
     "timeline/places/ak-reviewed-noatak-river-watershed/index.html",
-    "timeline/regions/us-ak/page/51/index.html"
+    "timeline/regions/us-ak/page/51/index.html",
+    "nations/tetlin-national-wildlife-refuge/index.html",
+    "nations/tetlin-school/index.html",
+    "nations/tetlin-native-reserve/index.html",
+    "nations/tetlin-native-corporation/index.html",
+    "nations/walter-northway-school/index.html",
+    "nations/tetlin-national-wildlife-refuge-visitor-center/index.html",
+    "famous-people/cora-demit/index.html",
+    "famous-people/sylvia-pitka/index.html",
+    "famous-people/polly-hyslop/index.html",
+    "famous-people/alfred-john-tetlin/index.html",
+    "famous-people/mary-tyone/index.html",
+    "famous-people/bruce-ervin/index.html",
+    "treaties/ak-native-village-of-tetlin-constitution-1940/index.html",
+    "treaties/ak-native-village-of-tetlin-corporate-charter-1940/index.html",
+    "studies/upper-tanana-tetlin-and-northway/index.html",
+    "timeline/events/ak-tetlin-first-school-1923/index.html",
+    "timeline/events/ak-tetlin-native-reserve-withdrawn-1930/index.html",
+    "timeline/events/ak-northway-log-schoolhouse-1940/index.html",
+    "timeline/treaties/ak-native-village-of-tetlin-constitution-1940/index.html",
+    "timeline/treaties/ak-native-village-of-tetlin-corporate-charter-1940/index.html",
+    "timeline/events/ak-northway-wartime-staging-field-1940/index.html",
+    "timeline/events/ak-northway-community-named-1942/index.html",
+    "timeline/events/ak-tetlin-former-reserve-revoked-1971/index.html",
+    "timeline/events/ak-tetlin-native-corporation-organized-1973/index.html",
+    "timeline/events/ak-alfred-john-tetlin-junior-dictionary-1979/index.html",
+    "timeline/events/ak-tetlin-us-survey-2547-plat-accepted-1979/index.html",
+    "timeline/events/ak-tetlin-wildlife-refuge-designated-1980/index.html",
+    "timeline/events/ak-tetlin-native-corporation-patent-1981/index.html",
+    "timeline/events/ak-tetlin-refuge-visitor-center-built-1989/index.html",
+    "timeline/events/ak-cora-demit-tetlin-refuge-interpreter-1991/index.html",
+    "timeline/events/ak-mary-tyone-oral-histories-published-1996/index.html",
+    "timeline/events/ak-tetlin-ancsa-stock-ruling-2006/index.html",
+    "timeline/events/ak-tetlin-visitor-exhibits-renovated-2010/index.html",
+    "timeline/events/ak-sylvia-pitka-tetlin-refuge-2011/index.html",
+    "timeline/events/ak-tetlin-upper-tanana-language-workshop-2014/index.html",
+    "timeline/events/ak-northway-bruce-ervin-university-honor-2020/index.html",
+    "timeline/events/ak-northway-tribal-courthouse-completed-2020/index.html",
+    "timeline/events/ak-northway-community-plan-adopted-2021/index.html",
+    "timeline/places/ak-reviewed-tetlin/index.html",
+    "timeline/places/ak-reviewed-historical-tetlin-native-reserve/index.html",
+    "timeline/places/ak-reviewed-northway-village/index.html",
+    "timeline/places/ak-reviewed-tetlin-national-wildlife-refuge/index.html",
+    "timeline/regions/us-ak/page/52/index.html"
   ]
 }

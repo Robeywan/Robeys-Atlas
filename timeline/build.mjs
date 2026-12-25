@@ -1,3 +1,4 @@
+import {alaskaPlaces} from './alaska-place-directory.mjs';
 import {reservations,reservationPages,reserveLinks,note} from './reservations.mjs';
 import {credits} from './visuals.mjs';
 import {landscapeCredit} from './landscape.mjs';
@@ -183,13 +184,23 @@ export function generateTimeline(overrides,originals=new Map()){
     const regional=regions?.length?'<details data-tl-regions><summary>Regional timelines ('+regions.length+')</summary><ul>'+
       regions.map(r=>'<li>'+link(path('regions',r.id.toLowerCase()),r.id==='US-DC'?'District of Columbia':r.name)+'</li>').join('')+
       '</ul><p>These histories provide regional context. A connection to a region does not imply participation in its events.</p></details>':'';
+    if(key==='regions/us-ak'){
+      const marker='<nav class="region-chronology" aria-label="Regional research">';
+      const index=html.indexOf(marker);
+      const end=html.indexOf('</nav>',index);
+      if(index<0||end<index)throw Error('Missing Alaska regional research navigation');
+      return html.slice(0,end+6)+alaskaPlaces(places,path,link)+html.slice(end+6);
+    }
     if(key==='regions/'+slug){
       const refs=Object.entries(places).filter(([,p])=>p.code?.toLowerCase()===slug);
       for(const [id] of refs)targets.push(['places',id]);
     }
     const maps=key==='nations/'+slug?reserveLinks(slug):'';
     const histories=eventLinks.get(key);
-    const historyLinks=histories?.length?'<p data-tl-link>'+histories.join(' · ')+'</p>':'';
+    const historyLinks=histories?.length>3?
+      '<details class="linked-events" data-tl-link><summary>Related Timeline events ('+histories.length+')</summary><ol>'+
+        histories.map(a=>'<li>'+a+'</li>').join('')+'</ol></details>':
+      histories?.length?'<p data-tl-link>'+histories.join(' · ')+'</p>':'';
     if(!targets.length&&!regional&&!maps&&!historyLinks)return html;
     const direct=targets.length?'<p data-tl-link>'+targets.map(([g,id])=>link(path(g,id),'View timeline'+(targets.length===1?'':' · '+db[g][id].name))).join(' / ')+'</p>':'';
     return html.replace('</h1>',()=>'</h1>'+direct+maps+regional+historyLinks);
